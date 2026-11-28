@@ -1,33 +1,33 @@
 {
- "updated": 1795903438881,
+ "updated": 1795905975442,
  "stats": {
   "BBC Sport": 24,
   "Sky Sports": 2,
   "talkSPORT": 8,
   "The Guardian": "실패: 403",
   "football.london": 25,
-  "Evening Standard": 7,
-  "The Sun": 2,
+  "Evening Standard": 5,
+  "The Sun": 3,
   "Mirror": 4,
   "Daily Mail": 5,
   "Telegraph": 5,
-  "Independent": 3,
+  "Independent": 1,
   "Express": 0,
   "Sports Mole": 9,
   "CaughtOffside": 0,
   "90min": 1,
   "The Athletic": 2,
-  "구글뉴스(영어)": "실패: 503",
+  "구글뉴스(영어)": 70,
   "인터풋볼": 2,
   "풋볼리스트": 0,
   "베스트일레븐": 3,
-  "구글뉴스(한국어)": "실패: 503",
+  "구글뉴스(한국어)": 44,
   "Talk Chelsea": 10,
   "Chelsea News": 10,
   "The Chelsea Blog": 10,
   "Chelsea Supporters Trust": 10,
-  "첼시 공식": "실패: 503",
-  "FotMob": "실패: 403",
+  "첼시 공식": 80,
+  "FotMob": 10,
   "이번 상대": "다음 경기를 못 찾음"
  },
  "match": {
@@ -844,6 +844,41 @@
  },
  "items": [
   {
+   "id": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1CSmFaNGg2Q0FIWGF2RjB0OWtWR0FkRW9zLTBjUU90TFBsS1FUVTBwOGsyMUJ3MEwwUm94SnN2c1ltVHVPczdYQjd5UGEtR2lpby1WWGwyS0J4SzM4aHBRWlpYRDh1Z3lRX3Y1eEVB?oc=5",
+   "title": "[그랑프리] 첼시 류-라이언 베다드, 번쩍 들고",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1CSmFaNGg2Q0FIWGF2RjB0OWtWR0FkRW9zLTBjUU90TFBsS1FUVTBwOGsyMUJ3MEwwUm94SnN2c1ltVHVPczdYQjd5UGEtR2lpby1WWGwyS0J4SzM4aHBRWlpYRDh1Z3lRX3Y1eEVB?oc=5",
+   "source": "www.gukjenews.com",
+   "group": "한국 언론",
+   "date": 1795905316000,
+   "added": 1795905969030,
+   "cat": null,
+   "titleKo": "[그랑프리] 첼시 류-라이언 베다드, 번쩍 들고"
+  },
+  {
+   "id": "https://www.standard.co.uk/sport/football/ashley-cole-chelsea-fc-sack-decision-b1306846.html",
+   "title": "Chelsea legend ‘in talks’ over manager job as sack decision looms",
+   "link": "https://www.standard.co.uk/sport/football/ashley-cole-chelsea-fc-sack-decision-b1306846.html",
+   "source": "Evening Standard",
+   "group": "영국 언론",
+   "date": 1795904666000,
+   "image": "https://static.standard.co.uk/2026/11/28/22/2240818721..?width=1200&auto=webp&crop=3%3A2",
+   "added": 1795905969029,
+   "cat": "이적",
+   "titleKo": "첼시의 전설, 감독 경질 결정이 임박한 가운데 감독직을 놓고 '협상 중'"
+  },
+  {
+   "id": "https://www.thesun.co.uk/sport/41195289/ashley-cole-talks-manager-efl-club-bristol-rovers/",
+   "title": "Chelsea legend Ashley Cole ‘in talks to take charge at struggling EFL club’ just months after quitting England role",
+   "link": "https://www.thesun.co.uk/sport/41195289/ashley-cole-talks-manager-efl-club-bristol-rovers/",
+   "source": "The Sun",
+   "group": "영국 언론",
+   "date": 1795904168000,
+   "image": "https://www.thesun.co.uk/wp-content%2Fuploads%2F2026%2F11%2Fashley-cole-head-coach-cesena-1126136762.jpg?quality%3D90%26strip%3Dall",
+   "added": 1795905969029,
+   "cat": "이적",
+   "titleKo": "첼시의 전설 애슐리 콜, 잉글랜드 대표팀 코치직 사임 몇 달 만에 'EFL 하위권 구단 감독직 논의 중'"
+  },
+  {
    "id": "https://talksport.com/football/4736574/chelsea-bottom-half-finish-xabi-alonso-jason-cundy/",
    "title": "Jason Cundy tips Chelsea for bottom half finish as Xabi Alonso decision questioned",
    "link": "https://talksport.com/football/4736574/chelsea-bottom-half-finish-xabi-alonso-jason-cundy/",
@@ -853,7 +888,8 @@
    "added": 1795903437574,
    "cat": null,
    "imgTried": true,
-   "image": "https://talksport.com/wp-content/uploads/2026/11/crop-4736585.jpg?strip=all&quality=100&w=1404&h=935&crop=1"
+   "image": "https://talksport.com/wp-content/uploads/2026/11/crop-4736585.jpg?strip=all&quality=100&w=1404&h=935&crop=1",
+   "titleKo": "제이슨 컨디, 샤비 알론소의 결정에 의문을 제기하며 첼시가 하위권에 머물 것이라고 전망"
   },
   {
    "id": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNdzZnS1h3YmZTLW9pclJ5Rl9uN0xzeFdlSUV6X0txUUVEQWc0cFpGRGhOUFNZQlpHbEV3MDZxeDcwUFZmd3M4cXhGOTd5VG83cjFjaXJlV1hRS1ZhREhUMEFUQmlmR3dxVnFVcTREalY5RkFKeDViZk45Q1JfOFZiVTM0Z3VzeUQtY3dqeEg1Mmc?oc=5",
@@ -1316,6 +1352,17 @@
    "added": 1795867346421,
    "cat": null,
    "titleKo": "비난을 받고 있는 첼시가 직면한 11가지 문제"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQVTYteUJLSWJPTndvOHo3TXdqWUhjOVppeVhJSkpCR0NnSlQyQnd1VllMaDhpNVlybmRwc2ZHYVVKbzZPUkZWU3RWem9MTTBUOEZhd19EQ00zUmluVzJ4ZlJBdjhYZVhVVlNnclloaFI5cnY4MWhGM01HSWo0SVR3amtKMFNMeXVEMzI2SWtEcmpQY3pDOW1YTXEwWGpwbnRoZV9KVFZfMjBOeVRhU1VCNmEtSDhYQm5nTGdiMmUwNXlhekhmYnFzWkVFR3ZFTXFPTE1FaTdRMFFpRWR6TTZHVVFtUmVZU3VS?oc=5",
+   "title": "Chelsea and Brighton battle for Argentina’s latest wonderkid",
+   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQVTYteUJLSWJPTndvOHo3TXdqWUhjOVppeVhJSkpCR0NnSlQyQnd1VllMaDhpNVlybmRwc2ZHYVVKbzZPUkZWU3RWem9MTTBUOEZhd19EQ00zUmluVzJ4ZlJBdjhYZVhVVlNnclloaFI5cnY4MWhGM01HSWo0SVR3amtKMFNMeXVEMzI2SWtEcmpQY3pDOW1YTXEwWGpwbnRoZV9KVFZfMjBOeVRhU1VCNmEtSDhYQm5nTGdiMmUwNXlhekhmYnFzWkVFR3ZFTXFPTE1FaTdRMFFpRWR6TTZHVVFtUmVZU3VS?oc=5",
+   "source": "TribalFootball",
+   "group": "영국 언론",
+   "date": 1795864381000,
+   "added": 1795905969029,
+   "cat": null,
+   "titleKo": "첼시와 브라이턴, 아르헨티나의 최신 원더키드를 놓고 경쟁"
   },
   {
    "id": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQTGpEckFQRndMMkNZOERzQVpJaDJlRXZLUW5mWERnelpPY1B1bTlsTGxtdEVWa0lqQjNfMFBSWVF6Ym1yNG82TTh6RHBQUVBwWUZrVENONkhtV1NBclZXckwwZmNvNUpwT2VWWFhkOXpZYVdQZVBObElEbTJ6RVNyZ1FCeEx6Q2dUdjZCNS1WQjdnVVVpLU5QWGh5cGdVR01yNHd5em5jYUlOY1oweVRhY0VSQmhBTXB3RDB2QlRZdw?oc=5",
@@ -3336,6 +3383,17 @@
    "titleKo": "리버풀의 출장 정지 위험: 첼시와의 맞대결을 앞두고 프리미어리그에서 아슬아슬한 줄타기를 하는 핵심 듀오"
   },
   {
+   "id": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNeTJRTm1VZGgwX202UlgybU5zdThyZWJ0UHdWbXQtQmxSYVc1eHBFZGJNdUxlSmhJUV9WNE1yMnp5UlFfcGEwT1RNT0N2bHRqTUg0VmMzQ2h4UTlGMkRnS0xQODRyVkhkUU45SlB1dkZDdUxpbE5GY2s0NjZoekNVY0YwcDF4SWtXSm9HWmoxNjYxSjRlZFpxcHRzZ25NTmJPNXEwY0VFTEVjMWk3eG5GYkdRMW9GMTBSemdOeTl6MFdCRDRWVEpBZldR?oc=5",
+   "title": "Chelsea injury update: Caicedo, Joao Pedro, James latest return dates",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNeTJRTm1VZGgwX202UlgybU5zdThyZWJ0UHdWbXQtQmxSYVc1eHBFZGJNdUxlSmhJUV9WNE1yMnp5UlFfcGEwT1RNT0N2bHRqTUg0VmMzQ2h4UTlGMkRnS0xQODRyVkhkUU45SlB1dkZDdUxpbE5GY2s0NjZoekNVY0YwcDF4SWtXSm9HWmoxNjYxSjRlZFpxcHRzZ25NTmJPNXEwY0VFTEVjMWk3eG5GYkdRMW9GMTBSemdOeTl6MFdCRDRWVEpBZldR?oc=5",
+   "source": "London Evening Standard",
+   "group": "영국 언론",
+   "date": 1795801171000,
+   "added": 1795905969030,
+   "cat": "부상",
+   "titleKo": "첼시 부상자 소식: 카이세도, 주앙 페드로, 제임스의 최근 복귀일"
+  },
+  {
    "id": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9ZSXRTU1ljSVBmV1BBVGJBZTlWNU9xVG5MNDJQaG0zaVcyeFhxdHFwYlZnaFduWU9PMjdqNUt5eUdpRUMxNlRDYm0xRVhRRHdJMG9FQVo5blFsR3dpRjcxalJXWnh5QQ?oc=5",
    "title": "Men's Profiles | Team",
    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9ZSXRTU1ljSVBmV1BBVGJBZTlWNU9xVG5MNDJQaG0zaVcyeFhxdHFwYlZnaFduWU9PMjdqNUt5eUdpRUMxNlRDYm0xRVhRRHdJMG9FQVo5blFsR3dpRjcxalJXWnh5QQ?oc=5",
@@ -4199,62 +4257,6 @@
    "added": 1795767056603,
    "cat": null,
    "titleKo": "사비 알론소, 첼시의 두 스타 선수에 대한 제이미 캐러거의 발언에 동의하지 않아"
-  },
-  {
-   "id": "https://www.football.london/chelsea-fc/news/predicted-chelsea-team-vs-nottingham-34972031",
-   "title": "Predicted Chelsea team vs Nottingham Forest as Wesley Fofana decision made and Estevao benched",
-   "link": "https://www.football.london/chelsea-fc/news/predicted-chelsea-team-vs-nottingham-34972031",
-   "source": "football.london",
-   "group": "영국 언론",
-   "date": 1795762800000,
-   "image": "https://i2-prod.football.london/incoming/article34972120.ece/ALTERNATES/s615/0_GettyImages-2306177416.jpg",
-   "added": 1795767056602,
-   "cat": "프리뷰",
-   "titleKo": "웨슬리 포파나에 대한 결정이 내려지고 에스테바오가 벤치에 앉은 가운데, 첼시 팀이 노팅엄 포레스트와 맞붙을 것으로 예상됩니다."
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPZF9WMGl4S3BZTFJLcmRxT0FVQzh3OVVJWExYZF9YdGc3UVBDUkVGdlRQcHB6ZHdBYkRqYm1CQkdCODk5X0kzMGY0YUdyMUJZWTBtTnpGQmthb1dZcFBoOUJWQXpnbUxYSWlyYzNXLTNxczM1UGZmdTZ4cFBOWEFFRkxMQ243ODA3VEZCc3dDaEk?oc=5",
-   "title": "Chelsea XI vs Nottingham Forest – Predicted lineup and team news",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPZF9WMGl4S3BZTFJLcmRxT0FVQzh3OVVJWExYZF9YdGc3UVBDUkVGdlRQcHB6ZHdBYkRqYm1CQkdCODk5X0kzMGY0YUdyMUJZWTBtTnpGQmthb1dZcFBoOUJWQXpnbUxYSWlyYzNXLTNxczM1UGZmdTZ4cFBOWEFFRkxMQ243ODA3VEZCc3dDaEk?oc=5",
-   "source": "Yahoo Sports",
-   "group": "영국 언론",
-   "date": 1795761900000,
-   "added": 1795771203452,
-   "cat": "프리뷰",
-   "titleKo": "첼시 베스트 11 vs 노팅엄 포레스트 – 예상 선발 명단 및 팀 소식"
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNRnVKWXAwZThrMjBwM25ON1NEQjBGX2lVa2V3S2l6QmdZRXV1MFNsSFI2YkFmZTJqRmhOWHJUd0Npc203RnZpNGVXbHNJcWdOUjF1UUpMNDJuazdFcHBWdU1PUTloc0l6b0pxaFJtZGlNWS1FVG5VTXczRjdKdlJFbjdoTkZlekQ5VGgxeVpUQ0hRd3pHT2s4aU1MdzhnR2F5T3JENHVRcDVJMVhYMWNaRERjOFVvMEZiY25uRDFMYVZJSzBiVmNXSjF4eFozQmdBTkNrQXZ3?oc=5",
-   "title": "How to watch Nottm Forest vs Chelsea: TV channel and live stream",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNRnVKWXAwZThrMjBwM25ON1NEQjBGX2lVa2V3S2l6QmdZRXV1MFNsSFI2YkFmZTJqRmhOWHJUd0Npc203RnZpNGVXbHNJcWdOUjF1UUpMNDJuazdFcHBWdU1PUTloc0l6b0pxaFJtZGlNWS1FVG5VTXczRjdKdlJFbjdoTkZlekQ5VGgxeVpUQ0hRd3pHT2s4aU1MdzhnR2F5T3JENHVRcDVJMVhYMWNaRERjOFVvMEZiY25uRDFMYVZJSzBiVmNXSjF4eFozQmdBTkNrQXZ3?oc=5",
-   "source": "London Evening Standard",
-   "group": "영국 언론",
-   "date": 1795759330000,
-   "added": 1795761869057,
-   "cat": null,
-   "titleKo": "노팅엄 포레스트 대 첼시 경기 시청 방법: TV 채널 및 실시간 스트리밍"
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPQVFxVlZoYTBMaEx6YXpKLVNHeUoxbXlSSlltTmZIeEZaR2NJS3RwRXRZaUZNRzhBRVdCNE1qYk5jdG13VnVOaE4yVDl5RjZ0TWVsRDRfQlJ2REtKS1Btc1plR3FTWk8wOEFyQnNpdkNESFg5YWtNR0dMY0ZnVGhTU3dWMA?oc=5",
-   "title": "Drake Legends",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPQVFxVlZoYTBMaEx6YXpKLVNHeUoxbXlSSlltTmZIeEZaR2NJS3RwRXRZaUZNRzhBRVdCNE1qYk5jdG13VnVOaE4yVDl5RjZ0TWVsRDRfQlJ2REtKS1Btc1plR3FTWk8wOEFyQnNpdkNESFg5YWtNR0dMY0ZnVGhTU3dWMA?oc=5",
-   "source": "첼시 공식",
-   "group": "공식·FotMob",
-   "date": 1795759311000,
-   "added": 1795771203453,
-   "cat": null,
-   "titleKo": "드레이크 레전드"
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNV2t3dnVWalZick1JenlYWFdHZnRSY3NiQkU2RWRKYnE0c1FXckFwM0FNSWJXUjE3cktnNnNhUy05eExPbzlzU0dfTXIxcGFOUjNFRW5kWEJMZlFaUlZ2LUFYTGI2UHJkQUcxMzBwSlBrZEJsd1BDRzNHVGEzclF0QlhieUhDaFJkTk93OVJfOE1ycVZzZG1JLThDUEY?oc=5",
-   "title": "CLUB CHELSEA SEAT ONLY",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNV2t3dnVWalZick1JenlYWFdHZnRSY3NiQkU2RWRKYnE0c1FXckFwM0FNSWJXUjE3cktnNnNhUy05eExPbzlzU0dfTXIxcGFOUjNFRW5kWEJMZlFaUlZ2LUFYTGI2UHJkQUcxMzBwSlBrZEJsd1BDRzNHVGEzclF0QlhieUhDaFJkTk93OVJfOE1ycVZzZG1JLThDUEY?oc=5",
-   "source": "첼시 공식",
-   "group": "공식·FotMob",
-   "date": 1795759248000,
-   "added": 1795771203453,
-   "cat": null,
-   "titleKo": "클럽 첼시 좌석 전용"
   }
  ]
 }
