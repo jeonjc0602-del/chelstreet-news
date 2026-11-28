@@ -1,15 +1,15 @@
 {
- "updated": 1795900586557,
+ "updated": 1795903438881,
  "stats": {
   "BBC Sport": 24,
   "Sky Sports": 2,
-  "talkSPORT": 7,
+  "talkSPORT": 8,
   "The Guardian": "실패: 403",
   "football.london": 25,
-  "Evening Standard": 8,
+  "Evening Standard": 7,
   "The Sun": 2,
   "Mirror": 4,
-  "Daily Mail": 7,
+  "Daily Mail": 5,
   "Telegraph": 5,
   "Independent": 3,
   "Express": 0,
@@ -17,17 +17,17 @@
   "CaughtOffside": 0,
   "90min": 1,
   "The Athletic": 2,
-  "구글뉴스(영어)": "실패: 429",
+  "구글뉴스(영어)": "실패: 503",
   "인터풋볼": 2,
   "풋볼리스트": 0,
   "베스트일레븐": 3,
-  "구글뉴스(한국어)": 43,
+  "구글뉴스(한국어)": "실패: 503",
   "Talk Chelsea": 10,
   "Chelsea News": 10,
   "The Chelsea Blog": 10,
   "Chelsea Supporters Trust": 10,
-  "첼시 공식": 80,
-  "FotMob": 10,
+  "첼시 공식": "실패: 503",
+  "FotMob": "실패: 403",
   "이번 상대": "다음 경기를 못 찾음"
  },
  "match": {
@@ -843,6 +843,18 @@
   ]
  },
  "items": [
+  {
+   "id": "https://talksport.com/football/4736574/chelsea-bottom-half-finish-xabi-alonso-jason-cundy/",
+   "title": "Jason Cundy tips Chelsea for bottom half finish as Xabi Alonso decision questioned",
+   "link": "https://talksport.com/football/4736574/chelsea-bottom-half-finish-xabi-alonso-jason-cundy/",
+   "source": "talkSPORT",
+   "group": "영국 언론",
+   "date": 1795903165000,
+   "added": 1795903437574,
+   "cat": null,
+   "imgTried": true,
+   "image": "https://talksport.com/wp-content/uploads/2026/11/crop-4736585.jpg?strip=all&quality=100&w=1404&h=935&crop=1"
+  },
   {
    "id": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNdzZnS1h3YmZTLW9pclJ5Rl9uN0xzeFdlSUV6X0txUUVEQWc0cFpGRGhOUFNZQlpHbEV3MDZxeDcwUFZmd3M4cXhGOTd5VG83cjFjaXJlV1hRS1ZhREhUMEFUQmlmR3dxVnFVcTREalY5RkFKeDViZk45Q1JfOFZiVTM0Z3VzeUQtY3dqeEg1Mmc?oc=5",
    "title": "Internationals: Buchanan books World Cup place",
@@ -4243,18 +4255,6 @@
    "added": 1795771203453,
    "cat": null,
    "titleKo": "클럽 첼시 좌석 전용"
-  },
-  {
-   "id": "https://www.standard.co.uk/sport/football/how-to-watch-nottm-forest-vs-chelsea-fc-tv-channel-live-stream-premier-league-today-b1306619.html",
-   "title": "How to watch Nottingham Forest vs Chelsea: TV channel and live stream for Premier League today",
-   "link": "https://www.standard.co.uk/sport/football/how-to-watch-nottm-forest-vs-chelsea-fc-tv-channel-live-stream-premier-league-today-b1306619.html",
-   "source": "Evening Standard",
-   "group": "영국 언론",
-   "date": 1795759224000,
-   "image": "https://static.standard.co.uk/2026/11/26/22/52/NFChe.jpeg?width=1200&auto=webp&crop=3%3A2",
-   "added": 1795761869056,
-   "cat": null,
-   "titleKo": "노팅엄 포레스트 대 첼시 경기 시청 방법: 오늘 프리미어리그 경기 TV 채널 및 라이브 스트리밍"
   }
  ]
 }
