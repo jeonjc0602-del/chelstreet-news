@@ -1,5 +1,5 @@
 {
- "updated": 1795919085510,
+ "updated": 1795922270978,
  "stats": {
   "BBC Sport": 24,
   "Sky Sports": 2,
@@ -13,15 +13,15 @@
   "Telegraph": 5,
   "Independent": 1,
   "Express": 0,
-  "Sports Mole": 10,
+  "Sports Mole": 9,
   "CaughtOffside": 0,
   "90min": 1,
   "The Athletic": 2,
-  "구글뉴스(영어)": 69,
+  "구글뉴스(영어)": 71,
   "인터풋볼": 1,
-  "풋볼리스트": 0,
+  "풋볼리스트": 1,
   "베스트일레븐": 2,
-  "구글뉴스(한국어)": 48,
+  "구글뉴스(한국어)": 50,
   "Talk Chelsea": 10,
   "Chelsea News": 10,
   "The Chelsea Blog": 10,
@@ -844,6 +844,19 @@
  },
  "items": [
   {
+   "id": "http://www.footballist.co.kr/news/articleView.html?idxno=217404",
+   "title": "‘맨유와 최다 실점 경쟁 중’ 알론소호 첼시 3연패! 노팅엄한테도 수비진 와르르",
+   "link": "http://www.footballist.co.kr/news/articleView.html?idxno=217404",
+   "source": "풋볼리스트",
+   "group": "한국 언론",
+   "date": 1795954136000,
+   "added": 1795922266099,
+   "cat": null,
+   "titleKo": "‘맨유와 최다 실점 경쟁 중’ 알론소호 첼시 3연패! 노팅엄한테도 수비진 와르르",
+   "imgTried": true,
+   "image": "https://cdn.footballist.co.kr/news/thumbnail/202611/217404_183459_85_v150.jpg"
+  },
+  {
    "id": "https://www.interfootball.co.kr/news/articleView.html?idxno=699481",
    "title": "첼시 ‘에이스’ 콜 파머의 부진은 언제까지...노팅엄전 슈팅+박스 내 터치 ‘0회’ 대굴욕",
    "link": "https://www.interfootball.co.kr/news/articleView.html?idxno=699481",
@@ -855,6 +868,28 @@
    "titleKo": "첼시 ‘에이스’ 콜 파머의 부진은 언제까지...노팅엄전 슈팅+박스 내 터치 ‘0회’ 대굴욕",
    "imgTried": true,
    "image": "https://cdn.interfootball.co.kr/news/thumbnail/202611/699481_833990_4516_v150.jpg"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9OLXNZUkh1MHpSQng4TTNQUFFBci13Sk5vOE1iT3VBTFc1MW4yV1RtVGFBNjNWTUItNVMwR0RnOFdqMUJfbklMaGhFMS1PTnhKTFVrUF94ZjcwUlBuNU1ybnFzVDZVaVEwMGfSAWxBVV95cUxPT1NjX19Vc1NiNlc3Q2hjdWQ4eFNoSm5VNFp4bEFNNlhmR3RiaXNUbE1SNnE2RktrUTFLc05COUFrSWktM2Qwc3dOejJGUGJxSWo2UENjSEVRb1hCSVkzaGhJZXFnT1d1cUlaZ04?oc=5",
+   "title": "어쩌다 이 지경까지…선수는 무단 인터뷰 파문, 팬들은 욕설, '12경기 6패' 첼시의 대혼란",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9OLXNZUkh1MHpSQng4TTNQUFFBci13Sk5vOE1iT3VBTFc1MW4yV1RtVGFBNjNWTUItNVMwR0RnOFdqMUJfbklMaGhFMS1PTnhKTFVrUF94ZjcwUlBuNU1ybnFzVDZVaVEwMGfSAWxBVV95cUxPT1NjX19Vc1NiNlc3Q2hjdWQ4eFNoSm5VNFp4bEFNNlhmR3RiaXNUbE1SNnE2RktrUTFLc05COUFrSWktM2Qwc3dOejJGUGJxSWo2UENjSEVRb1hCSVkzaGhJZXFnT1d1cUlaZ04?oc=5",
+   "source": "더게이트",
+   "group": "한국 언론",
+   "date": 1795920900000,
+   "added": 1795922266099,
+   "cat": "인터뷰",
+   "titleKo": "어쩌다 이 지경까지…선수는 무단 인터뷰 파문, 팬들은 욕설, '12경기 6패' 첼시의 대혼란"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPaFhNelN1dXZQd3NHbERkdWZ0ckt2ZllZaXIybE02aFNjekVUZEplUHFNbDdVdVFFRjFmMVVuNTdHODVpNmFnLTlrX3JXTDI1YlRHNVdEcE5CV0xOZzlyTzNfR2lUSmRHT294QklwY1I3QTlyRFdWMnB0Umk0Um11Um5qQmg2Ri1hMXlBQ2E1UXdsWVdscUdYT2tudXNtclZManZmR1B1aGhrdGxrODJQVkhrLWpuUV9Vcm9vOXFoeHZaQkIzS01GZjkxbkFSTS1Vb0tUeTVWX1NWOUNqaTRmSDBn0gH2AUFVX3lxTE5fc2tVcjYyX2RiR1FEZUNnc3RfZTJIOXAtTldqbWFVN3pSS1ZmenFIa1U3ZHhjUWFhUzVMQUd2b3JiSHRoRkRIVVNRUkhHSFZ3TG5fTGNxdC1ObGNzVkx1LVV4a05kQlhEb1JmYUluM19GdnNKbjkydXVGMkZWNkQzZ1NvNmFPcUxVN0FRQnl0NGl4V1RSTnN4dnpnakVBWWFIZ2FyRXZ5MERPRmxGUl8wVjAzRk5kVy1ha1UweGpSRklmbUxXR3lkNy1VXzRCQm5mQUNiNndnR25kMk9Mb3FUQmZ6UXprUEpkWnZHVUNEU0ZrRnV3Zw?oc=5",
+   "title": "Dozens gather at Chelsea City Hall to honor man killed after high school football game",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPaFhNelN1dXZQd3NHbERkdWZ0ckt2ZllZaXIybE02aFNjekVUZEplUHFNbDdVdVFFRjFmMVVuNTdHODVpNmFnLTlrX3JXTDI1YlRHNVdEcE5CV0xOZzlyTzNfR2lUSmRHT294QklwY1I3QTlyRFdWMnB0Umk0Um11Um5qQmg2Ri1hMXlBQ2E1UXdsWVdscUdYT2tudXNtclZManZmR1B1aGhrdGxrODJQVkhrLWpuUV9Vcm9vOXFoeHZaQkIzS01GZjkxbkFSTS1Vb0tUeTVWX1NWOUNqaTRmSDBn0gH2AUFVX3lxTE5fc2tVcjYyX2RiR1FEZUNnc3RfZTJIOXAtTldqbWFVN3pSS1ZmenFIa1U3ZHhjUWFhUzVMQUd2b3JiSHRoRkRIVVNRUkhHSFZ3TG5fTGNxdC1ObGNzVkx1LVV4a05kQlhEb1JmYUluM19GdnNKbjkydXVGMkZWNkQzZ1NvNmFPcUxVN0FRQnl0NGl4V1RSTnN4dnpnakVBWWFIZ2FyRXZ5MERPRmxGUl8wVjAzRk5kVy1ha1UweGpSRklmbUxXR3lkNy1VXzRCQm5mQUNiNndnR25kMk9Mb3FUQmZ6UXprUEpkWnZHVUNEU0ZrRnV3Zw?oc=5",
+   "source": "Boston 25 News",
+   "group": "영국 언론",
+   "date": 1795919100000,
+   "added": 1795922266098,
+   "cat": null,
+   "titleKo": "고등학교 미식축구 경기 후 사망한 남성을 추모하기 위해 첼시 시청에 수십 명이 모였습니다."
   },
   {
    "id": "https://www.sportsmole.co.uk/football/aston-villa/transfer-talk/news/emery-dealt-gbp152-8m-reality-check-over-january-transfer-target_610099.html",
@@ -1161,6 +1196,17 @@
    "titleKo": "PGA U21 여자 리그 vs 브라이턴 앤 호브 앨비언 여자 U21"
   },
   {
+   "id": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFA5THFRLUhrNXZ6VVRuMXNQR3BsZGVlYkxrNDBlMGxZQ2dKZTJQME9BQXdHRWJ5dnVBX25HSlJ3WGtqN29kMlRKVmgwb24waVU?oc=5",
+   "title": "PSG Prepare January Funds for Chelsea Winger Estevao",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFA5THFRLUhrNXZ6VVRuMXNQR3BsZGVlYkxrNDBlMGxZQ2dKZTJQME9BQXdHRWJ5dnVBX25HSlJ3WGtqN29kMlRKVmgwb24waVU?oc=5",
+   "source": "懂球帝",
+   "group": "영국 언론",
+   "date": 1795887240000,
+   "added": 1795922266099,
+   "cat": null,
+   "titleKo": "PSG, 첼시 윙어 에스테바오 영입을 위한 1월 이적 자금 준비"
+  },
+  {
    "id": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNV3lKeXNVM3lWNlZpYkRyU2RFX2FPOTY2RUdETXFmazNNdmprZXZpSE44MTlaSWpDaXFINDNQal84bHZ6bjI4NGJnYnUtLTVoLWZYYm5ha2JDcklzaFNybE5KYTZDc1ZLTGlsa2tQVFN6b0RvUl8tcXJxeXRITGtMcW5Gd2N0M0d5X3hVaUY0YXVvOWE2OUpGYnlmTzcxeVBkT3pyZ2M4NXBXVHlfTG1n?oc=5",
    "title": "MSport Brings Football Fans Closer to the Game with Chelsea, BVB and #BetOnAlmostAnything",
    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNV3lKeXNVM3lWNlZpYkRyU2RFX2FPOTY2RUdETXFmazNNdmprZXZpSE44MTlaSWpDaXFINDNQal84bHZ6bjI4NGJnYnUtLTVoLWZYYm5ha2JDcklzaFNybE5KYTZDc1ZLTGlsa2tQVFN6b0RvUl8tcXJxeXRITGtMcW5Gd2N0M0d5X3hVaUY0YXVvOWE2OUpGYnlmTzcxeVBkT3pyZ2M4NXBXVHlfTG1n?oc=5",
@@ -1194,6 +1240,17 @@
    "added": 1795891366158,
    "cat": null,
    "titleKo": "첼시 축구 클럽의 17억 3천만 파운드 지출에도 불구하고 상황이 악화되는 이유"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPd3MzTXFfTVRNQ2Z5bFplMTFqY082dVdPZEtLV2N2RGVPYm9BZ0t6a3ZHNWQxUlRhUm5CT2kxUXBzc01maW9kb2lSc1Y5My01eFVrbHdmN2ZsMURqMVgydVNkdlRFWVA3enEybVV2ZmpfUWhFTVpCYjZlRUJCdVNfT2R4X2xjSTNfMEt1UHZRRFZvSlpX?oc=5",
+   "title": "Ranking every BlueCo Chelsea manager by points per game: Alonso 4th...",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPd3MzTXFfTVRNQ2Z5bFplMTFqY082dVdPZEtLV2N2RGVPYm9BZ0t6a3ZHNWQxUlRhUm5CT2kxUXBzc01maW9kb2lSc1Y5My01eFVrbHdmN2ZsMURqMVgydVNkdlRFWVA3enEybVV2ZmpfUWhFTVpCYjZlRUJCdVNfT2R4X2xjSTNfMEt1UHZRRFZvSlpX?oc=5",
+   "source": "Planet Football",
+   "group": "영국 언론",
+   "date": 1795883400000,
+   "added": 1795922266099,
+   "cat": null,
+   "titleKo": "경기당 득점으로 본 첼시의 모든 감독 순위: 알론소 4위..."
   },
   {
    "id": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNR1lmT0dUalloN3Z2akhtSEdXbkx6T0U5ZnhOdTVrdmhWMGhQU3pQNUlJQ2NpazQ4NVZ4ZUlxeF9VV2lSODRaY21HZU9BME5JRDdCYnNhTmtsVE9CWDIxT0Q5TzZMaXd0UjMtbk00eEFuLW5GNVNhVE1jVlhRNTE5MG9sTQ?oc=5",
@@ -4191,65 +4248,6 @@
    "added": 1795818338886,
    "cat": null,
    "titleKo": "첼시의 스타 케이티 맥케이프, WSL 이달의 선수 후보에 오르다"
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNUGFqMmc1cWVSR01ncG52aklNclBteGpkR0NWVklhZ1Vjay1VMFFjY2Y5R3FQcVVhOFVoZjgySmEtcFpxTjNONWVXSlp4bVVnU1hKWE9NOHBHRVBnb2ZhX2NEOEpXVFUxWTJZZTdVR2JzcVllcjkyTHVNWmhMTlNEV0k3VTNjUXpvR2ZYVlNQcDluNE85UjFuODVaaGlRWjh2alFjN2FlNUpyYTQxdi1BaHNVbVVUR1gzWjlXWXljRUxXbHFqZ1loUEFrRS1ROVVmVkE3eVNKdl9Xd2FZX280aUExbDF0ZDZ3SmZ6Ug?oc=5",
-   "title": "Chelsea transfer news, rumours and gossip: Live updates and latest on deals, signings, loans and contracts",
-   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNUGFqMmc1cWVSR01ncG52aklNclBteGpkR0NWVklhZ1Vjay1VMFFjY2Y5R3FQcVVhOFVoZjgySmEtcFpxTjNONWVXSlp4bVVnU1hKWE9NOHBHRVBnb2ZhX2NEOEpXVFUxWTJZZTdVR2JzcVllcjkyTHVNWmhMTlNEV0k3VTNjUXpvR2ZYVlNQcDluNE85UjFuODVaaGlRWjh2alFjN2FlNUpyYTQxdi1BaHNVbVVUR1gzWjlXWXljRUxXbHFqZ1loUEFrRS1ROVVmVkE3eVNKdl9Xd2FZX280aUExbDF0ZDZ3SmZ6Ug?oc=5",
-   "source": "Sky Sports",
-   "group": "영국 언론",
-   "date": 1795775933000,
-   "added": 1795867346421,
-   "cat": "이적",
-   "titleKo": "첼시 이적 소식, 루머 및 가십: 이적, 영입, 임대 및 계약에 대한 실시간 업데이트와 최신 소식"
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQcjQySWw1ckRzMFFFWVU3dVVjT1VqWkhQbEpXMTZqSzVSNHBabXIwaG1kY19wWnVqOVpIWTNTOXNZLTc3UHNOLU51YUlxblpyQzN0N1pVU1I1b0tRS2c5Mk51c3hsNE9wbG45aU1WZ0huT2d4YzdKTk1uR1N1RzlGck1waUhlR040c1BpamszSQ?oc=5",
-   "title": "Nottingham Forest vs Chelsea | Focused on three points | Video",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQcjQySWw1ckRzMFFFWVU3dVVjT1VqWkhQbEpXMTZqSzVSNHBabXIwaG1kY19wWnVqOVpIWTNTOXNZLTc3UHNOLU51YUlxblpyQzN0N1pVU1I1b0tRS2c5Mk51c3hsNE9wbG45aU1WZ0huT2d4YzdKTk1uR1N1RzlGck1waUhlR040c1BpamszSQ?oc=5",
-   "source": "첼시 공식",
-   "group": "공식·FotMob",
-   "date": 1795775721000,
-   "added": 1795778386140,
-   "cat": null,
-   "titleKo": "노팅엄 포레스트 vs 첼시 | 3점 획득에 집중 | 동영상"
-  },
-  {
-   "id": "https://www.talkchelsea.net/news-now/alonso-how-summer-signing-chelsea-tonight/",
-   "title": "Xabi Alonso on how summer signing can help Chelsea in his second game",
-   "link": "https://www.talkchelsea.net/news-now/alonso-how-summer-signing-chelsea-tonight/",
-   "source": "Talk Chelsea",
-   "group": "팬 블로그",
-   "date": 1795773600000,
-   "image": "https://icdn.talkchelsea.net/wp-content/uploads/2026/11/Xabi-Alonso-speaks-in-his-presser-414x268.jpg",
-   "added": 1795775220330,
-   "cat": null,
-   "titleKo": "샤비 알론소, 여름 이적 시장에서 영입한 선수가 두 번째 경기에서 첼시를 어떻게 도울 수 있을지에 대해 이야기하다"
-  },
-  {
-   "id": "https://www.besteleven.com/news/articleView.html?idxno=314385",
-   "title": "PK 내주고 승부차기까지 실축했는데 웃음이 나와? 첼시 포파나 인터뷰 논란, 사비 알론소 감독 “다시 반복하지 마” 경고",
-   "link": "https://www.besteleven.com/news/articleView.html?idxno=314385",
-   "source": "베스트일레븐",
-   "group": "한국 언론",
-   "date": 1795772915000,
-   "added": 1795743727003,
-   "cat": "인터뷰",
-   "titleKo": "PK 내주고 승부차기까지 실축했는데 웃음이 나와? 첼시 포파나 인터뷰 논란, 사비 알론소 감독 “다시 반복하지 마” 경고",
-   "imgTried": true,
-   "image": "https://cdn.besteleven.com/news/photo/202611/314385_245520_4650.jpg"
-  },
-  {
-   "id": "https://www.football.london/chelsea-fc/news/xabi-alonso-jamie-carragher-criticism-34973752",
-   "title": "Xabi Alonso hits back at Jamie Carragher over criticism of two Chelsea stars",
-   "link": "https://www.football.london/chelsea-fc/news/xabi-alonso-jamie-carragher-criticism-34973752",
-   "source": "football.london",
-   "group": "영국 언론",
-   "date": 1795772158000,
-   "image": "https://i2-prod.football.london/incoming/article34973758.ece/ALTERNATES/s615/0_GettyImages-2306413206.jpg",
-   "added": 1795775220329,
-   "cat": null,
-   "titleKo": "사비 알론소, 첼시의 두 스타 선수에 대한 제이미 캐러거의 비판에 반격"
   }
  ]
 }
