@@ -1,13 +1,13 @@
 {
- "updated": 1795933351914,
+ "updated": 1795938163569,
  "stats": {
   "BBC Sport": 24,
-  "Sky Sports": 2,
+  "Sky Sports": 0,
   "talkSPORT": 8,
   "The Guardian": "실패: 403",
   "football.london": 25,
   "Evening Standard": 2,
-  "The Sun": "실패: 기사 목록 없음",
+  "The Sun": 2,
   "Mirror": 4,
   "Daily Mail": 5,
   "Telegraph": 5,
@@ -20,8 +20,8 @@
   "구글뉴스(영어)": 71,
   "인터풋볼": 1,
   "풋볼리스트": 1,
-  "베스트일레븐": 1,
-  "구글뉴스(한국어)": 53,
+  "베스트일레븐": 0,
+  "구글뉴스(한국어)": 52,
   "Talk Chelsea": 10,
   "Chelsea News": 10,
   "The Chelsea Blog": 10,
@@ -868,6 +868,18 @@
    "titleKo": "첼시 ‘에이스’ 콜 파머의 부진은 언제까지...노팅엄전 슈팅+박스 내 터치 ‘0회’ 대굴욕",
    "imgTried": true,
    "image": "https://cdn.interfootball.co.kr/news/thumbnail/202611/699481_833990_4516_v150.jpg"
+  },
+  {
+   "id": "https://www.football.london/chelsea-fc/news/xabi-alonso-wesley-fofana-fans-34980036",
+   "title": "Xabi Alonso's strong statement on Wesley Fofana after Chelsea fans turn on defender",
+   "link": "https://www.football.london/chelsea-fc/news/xabi-alonso-wesley-fofana-fans-34980036",
+   "source": "football.london",
+   "group": "영국 언론",
+   "date": 1795935600000,
+   "image": "https://i2-prod.football.london/incoming/article34980044.ece/ALTERNATES/s615/0_GettyImages-2306661905.jpg",
+   "added": 1795938161041,
+   "cat": null,
+   "titleKo": "첼시 팬들이 수비수를 비난하자, 사비 알론소가 웨슬리 포파나에 대해 강경한 입장을 밝혔다."
   },
   {
    "id": "https://www.football.london/chelsea-fc/transfer-news/chelsea-transfer-news-january-alonso-34981432",
@@ -4237,18 +4249,6 @@
    "added": 1795781950812,
    "cat": null,
    "titleKo": "프리미어 리그 12라운드: 첼시와 맨체스터 유나이티드는 위기에서 벗어날 방법을 모색한다."
-  },
-  {
-   "id": "https://www.standard.co.uk/sport/football/chelsea-fc-leeds-attitude-chavarria-nottingham-forest-b1306665.html",
-   "title": "Chelsea star slams attitude in Leeds thrashing: ‘It wasn’t right’",
-   "link": "https://www.standard.co.uk/sport/football/chelsea-fc-leeds-attitude-chavarria-nottingham-forest-b1306665.html",
-   "source": "Evening Standard",
-   "group": "영국 언론",
-   "date": 1795779157000,
-   "image": "https://static.standard.co.uk/2026/11/27/11/2306316741..?width=1200&auto=webp&crop=3%3A2",
-   "added": 1795781950811,
-   "cat": null,
-   "titleKo": "첼시의 스타 선수가 리즈전 대패에 대한 태도를 비난하다: '옳지 않았습니다'"
   }
  ]
 }
