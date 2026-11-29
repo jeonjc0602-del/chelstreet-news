@@ -1,5 +1,5 @@
 {
- "updated": 1795930096225,
+ "updated": 1795933351914,
  "stats": {
   "BBC Sport": 24,
   "Sky Sports": 2,
@@ -7,20 +7,20 @@
   "The Guardian": "실패: 403",
   "football.london": 25,
   "Evening Standard": 2,
-  "The Sun": 3,
+  "The Sun": "실패: 기사 목록 없음",
   "Mirror": 4,
   "Daily Mail": 5,
   "Telegraph": 5,
   "Independent": 1,
   "Express": 0,
   "Sports Mole": 9,
-  "CaughtOffside": 0,
+  "CaughtOffside": 1,
   "90min": 1,
   "The Athletic": 2,
   "구글뉴스(영어)": 71,
   "인터풋볼": 1,
   "풋볼리스트": 1,
-  "베스트일레븐": 2,
+  "베스트일레븐": 1,
   "구글뉴스(한국어)": 53,
   "Talk Chelsea": 10,
   "Chelsea News": 10,
@@ -870,6 +870,30 @@
    "image": "https://cdn.interfootball.co.kr/news/thumbnail/202611/699481_833990_4516_v150.jpg"
   },
   {
+   "id": "https://www.football.london/chelsea-fc/transfer-news/chelsea-transfer-news-january-alonso-34981432",
+   "title": "5 Chelsea transfers that can happen in January as £75m agreement reached",
+   "link": "https://www.football.london/chelsea-fc/transfer-news/chelsea-transfer-news-january-alonso-34981432",
+   "source": "football.london",
+   "group": "영국 언론",
+   "date": 1795932000000,
+   "image": "https://i2-prod.chroniclelive.co.uk/incoming/article34981409.ece/ALTERNATES/s615/0_Nottingham-Forest-FC-v-Chelsea-FC-Premier-League-202627.jpg",
+   "added": 1795933345952,
+   "cat": "이적",
+   "titleKo": "7,500만 파운드의 합의가 이뤄지면서 1월에 이뤄질 수 있는 첼시의 5건의 이적"
+  },
+  {
+   "id": "https://www.caughtoffside.com/2026/11/29/report-chelsea-eye-another-south-american-sensation/",
+   "title": "Report: Chelsea eye another South American sensation as transfer interest intensifies",
+   "link": "https://www.caughtoffside.com/2026/11/29/report-chelsea-eye-another-south-american-sensation/",
+   "source": "CaughtOffside",
+   "group": "영국 언론",
+   "date": 1795930940000,
+   "image": "https://icdn.caughtoffside.com/2026/10/COS-Featured_Hero-Image-Templates.jpg",
+   "added": 1795933345952,
+   "cat": "이적",
+   "titleKo": "보도: 이적 시장 관심이 고조되는 가운데 첼시가 또 다른 남미의 유망주를 눈여겨보고 있음"
+  },
+  {
    "id": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOdDJXMlZhRklDVW5YODhJYjI0dGMtTjhwYTY1OC1iZUJsRXJmQXhOdktyTFF6Wl84YnN5cXVuWE00eDBRUTd0enNpdUxybURoRHhMLWxrMnBDT05xck05aU9mZ3hDQjZTMUdwdThGMXZKbjctcHoydHAwdmVmYUR4NktnZXlwOWlrNzdxUk1EVmhuNVZ4cFQwWkVn?oc=5",
    "title": "Chelsea FC - Crystal Palace prediction & tips 02.12.2026",
    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOdDJXMlZhRklDVW5YODhJYjI0dGMtTjhwYTY1OC1iZUJsRXJmQXhOdktyTFF6Wl84YnN5cXVuWE00eDBRUTd0enNpdUxybURoRHhMLWxrMnBDT05xck05aU9mZ3hDQjZTMUdwdThGMXZKbjctcHoydHAwdmVmYUR4NktnZXlwOWlrNzdxUk1EVmhuNVZ4cFQwWkVn?oc=5",
@@ -924,6 +948,17 @@
    "added": 1795919083141,
    "cat": "이적",
    "titleKo": "애스턴 빌라 이적 소식: 71경기에서 50골을 넣은 첼시와 PSG와 연결된 공격수가 우나이 에메리 감독에게 1월 '현실 점검'을 선사합니다."
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPbHlvWnA3WXIzcUV0dWJOZXVWVG9HVUx1WHFMd1VuUlFoUkVzclhucmwyUW1oU2V1T19YUlFKaVBEa2FXZkh5NlN6V3BwM1c5eklfLVpyWXJ3UzRNMjFTY2hBcTBVSUx5QTB6UGtoUlpBQWIwRkpjTjF0bHRyeDl2V3dRUDZwaWhLUlBlUFhzVThqa1F4dFhBX2VzMnhRSDNEMWFfX25qN0FBcTd1enp1OGxFWFFadFFsZ1VBR2dhbTVXa0hCekZ2RG5OS1lHalVwWENNWDNGU3VQQjVERWJpVkJjSlVGOUJi?oc=5",
+   "title": "Chelsea must beat Crystal Palace, but are the players behind under-fire boss Xabi Alonso, asks Paul Merson",
+   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPbHlvWnA3WXIzcUV0dWJOZXVWVG9HVUx1WHFMd1VuUlFoUkVzclhucmwyUW1oU2V1T19YUlFKaVBEa2FXZkh5NlN6V3BwM1c5eklfLVpyWXJ3UzRNMjFTY2hBcTBVSUx5QTB6UGtoUlpBQWIwRkpjTjF0bHRyeDl2V3dRUDZwaWhLUlBlUFhzVThqa1F4dFhBX2VzMnhRSDNEMWFfX25qN0FBcTd1enp1OGxFWFFadFFsZ1VBR2dhbTVXa0hCekZ2RG5OS1lHalVwWENNWDNGU3VQQjVERWJpVkJjSlVGOUJi?oc=5",
+   "source": "Sky Sports",
+   "group": "영국 언론",
+   "date": 1795911910000,
+   "added": 1795933345952,
+   "cat": null,
+   "titleKo": "첼시는 크리스털 팰리스를 이겨야 하지만, 선수들이 비난을 받고 있는 사비 알론소 감독을 지지하고 있을까요? 폴 머슨이 묻습니다."
   },
   {
    "id": "https://news.google.com/rss/articles/CBMibkFVX3lxTE14Z1FwTnZWWTFCZnR1VFhaNENrRkJnUFd1VGcyOVFPYUJhNy1VdzBYS2o1YjA0ZkVFNGlnbHZSbnNhVEVCd2p5aGd0cVNYNk1OOUJ0b291RkFFVk5CMDVDc0hzRVNZUE1NclltNkJn?oc=5",
@@ -2123,6 +2158,17 @@
    "added": 1795879903747,
    "cat": null,
    "titleKo": "첼시 축구 테이블 게임 - 20인치"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB4bTY4LW43RFBBeDRVUElpV0pFRjFFQ3pwelh2Zm4yUjNUMzJxb1FYX2paNGFxU0NtN3FCaUtfQW9nN2JzUUFRQTh6WXNVenpSU3A2TlFFWkhmR05PTE5OVzhaS2ltaEdpbWd2NVZjRlluQmFhLVRfb0ZOQ0RsV2c?oc=5",
+   "title": "Leeds - Chelsea",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB4bTY4LW43RFBBeDRVUElpV0pFRjFFQ3pwelh2Zm4yUjNUMzJxb1FYX2paNGFxU0NtN3FCaUtfQW9nN2JzUUFRQTh6WXNVenpSU3A2TlFFWkhmR05PTE5OVzhaS2ltaEdpbWd2NVZjRlluQmFhLVRfb0ZOQ0RsV2c?oc=5",
+   "source": "Flashscore.com",
+   "group": "영국 언론",
+   "date": 1795842332000,
+   "added": 1795933345952,
+   "cat": null,
+   "titleKo": "리즈 - 첼시"
   },
   {
    "id": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBZdEVBemRmbFhiYU1VOXFnQVZoMTdLUWJVQTM2T3c1Tm5KY04yaVJrUmdyQVEweHB2V2hNcU5SRXBzV3drbUM4Wk93ZWFmNTg?oc=5",
@@ -4203,50 +4249,6 @@
    "added": 1795781950811,
    "cat": null,
    "titleKo": "첼시의 스타 선수가 리즈전 대패에 대한 태도를 비난하다: '옳지 않았습니다'"
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNaFV6VkJVYnM4Wkh3Q0pQWDZUMGNJNHNVbzVvWUVDYjdNNjgzVDVmYWIwZ003bHVBUTBxQ1pibGlyc0RkQzlhRmt4c3EtV2p5Q0h2aDVPdDJ1bFZUVTVwWWdvNU5ldDZjN1dHM0VfdnJfTTdXeUl6Vjk3NmNINTMyRHpZQzYyZEcyQUNxNE9Vb3VwNHg5RFFIM2hOZVFfUUE3dS1MOUJGVGkta2Vwd1E?oc=5",
-   "title": "‘It wasn’t right’: Chelsea star slams attitude in Leeds thrashing",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNaFV6VkJVYnM4Wkh3Q0pQWDZUMGNJNHNVbzVvWUVDYjdNNjgzVDVmYWIwZ003bHVBUTBxQ1pibGlyc0RkQzlhRmt4c3EtV2p5Q0h2aDVPdDJ1bFZUVTVwWWdvNU5ldDZjN1dHM0VfdnJfTTdXeUl6Vjk3NmNINTMyRHpZQzYyZEcyQUNxNE9Vb3VwNHg5RFFIM2hOZVFfUUE3dS1MOUJGVGkta2Vwd1E?oc=5",
-   "source": "London Evening Standard",
-   "group": "영국 언론",
-   "date": 1795779157000,
-   "added": 1795781950812,
-   "cat": null,
-   "titleKo": "'잘못된 일이었다': 첼시의 스타 선수가 리즈전 대패에 대한 태도를 비난하다"
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOb3VXY3JNaWY5a25jdUNOQ05DbnBjTTVseDdWS0ltN0p2TGdlb0d5dTRyeUVyZjg0QTk2N3lrLU9wZVoxMWhhcndhTTEydEhTUFNldUhqcHBDZ0thWFh3MmQwUU9QY3hFY0M1U3lpbnNaaTdOVi1ZRURxTTFIcmhmRnZmb0JBY1lVWnIxSW1UZmRLWmdBTno5NlpOMnEyUHcyVmc?oc=5",
-   "title": "Chelsea vs Nottingham Forest Predicted Lineups & Team News",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOb3VXY3JNaWY5a25jdUNOQ05DbnBjTTVseDdWS0ltN0p2TGdlb0d5dTRyeUVyZjg0QTk2N3lrLU9wZVoxMWhhcndhTTEydEhTUFNldUhqcHBDZ0thWFh3MmQwUU9QY3hFY0M1U3lpbnNaaTdOVi1ZRURxTTFIcmhmRnZmb0JBY1lVWnIxSW1UZmRLWmdBTno5NlpOMnEyUHcyVmc?oc=5",
-   "source": "Last Word On Sports",
-   "group": "영국 언론",
-   "date": 1795778610000,
-   "added": 1795793901407,
-   "cat": "프리뷰",
-   "titleKo": "첼시 vs 노팅엄 포레스트 예상 선발 명단 및 팀 소식"
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNcDdtZmRERk9xSm00eFU5SUlBek43aXRzaFAyN1VRc1djZDIwRVktVEJBeVJNaXBhXzBNSkpBWW1ISEF4U2JvalZ3OHp3aEl1ejFrWkZ1OUFRSFAwQWl6R2xKdTdKNEhqdzN3TU1zMGlNSnJwVzk3akxSOUEyRFhSZTZueEs0em5tTWxkZ3pxWjRQTG44dWF4cFN6OA?oc=5",
-   "title": "Cobham Unseen: pre-Nottingham Forest (a) | Video",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNcDdtZmRERk9xSm00eFU5SUlBek43aXRzaFAyN1VRc1djZDIwRVktVEJBeVJNaXBhXzBNSkpBWW1ISEF4U2JvalZ3OHp3aEl1ejFrWkZ1OUFRSFAwQWl6R2xKdTdKNEhqdzN3TU1zMGlNSnJwVzk3akxSOUEyRFhSZTZueEs0em5tTWxkZ3pxWjRQTG44dWF4cFN6OA?oc=5",
-   "source": "첼시 공식",
-   "group": "공식·FotMob",
-   "date": 1795778121000,
-   "added": 1795778386140,
-   "cat": null,
-   "titleKo": "코범 비하인드: 노팅엄 포레스트 원정 경기 전(a) | 동영상"
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQTnJIcjdrTTFGZHZOcVhUMHZJU0pBTGdoS1VpNW9LZDQ4ZERSNFJXZWtGeEUtM3Jaa21ZUUllWUhsU1BGa1pSdjNhMTNvYzVxdW8tV1hBR1ppUHViTVl6YkN6U2RzUWhVd0o1WE9ZZ3ViOUViRWlXQ3llaGtDSDdOVE9tZ05nRzQ2elZWRFUyZnVrU1hwX0VDWjhxa3ZMcTU4VnNPUmJtX0hYLTRCd3BSQw?oc=5",
-   "title": "Football hospitality tickets – Club Chelsea’s VIP Premier League package gifting and Blue Friday offers are here",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQTnJIcjdrTTFGZHZOcVhUMHZJU0pBTGdoS1VpNW9LZDQ4ZERSNFJXZWtGeEUtM3Jaa21ZUUllWUhsU1BGa1pSdjNhMTNvYzVxdW8tV1hBR1ppUHViTVl6YkN6U2RzUWhVd0o1WE9ZZ3ViOUViRWlXQ3llaGtDSDdOVE9tZ05nRzQ2elZWRFUyZnVrU1hwX0VDWjhxa3ZMcTU4VnNPUmJtX0hYLTRCd3BSQw?oc=5",
-   "source": "Chelsea Football Club",
-   "group": "영국 언론",
-   "date": 1795778100000,
-   "added": 1795781950812,
-   "cat": null,
-   "titleKo": "축구 경기 관람 티켓 – 클럽 첼시의 VIP 프리미어리그 패키지 선물 및 블루 프라이데이 특가 상품이 준비되어 있습니다."
   }
  ]
 }
