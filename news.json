@@ -1,5 +1,5 @@
 {
- "updated": 1796036227106,
+ "updated": 1796039683172,
  "stats": {
   "BBC Sport": 24,
   "Sky Sports": 1,
@@ -7,21 +7,21 @@
   "The Guardian": "실패: 403",
   "football.london": 25,
   "Evening Standard": 3,
-  "The Sun": 0,
+  "The Sun": 1,
   "Mirror": 0,
-  "Daily Mail": 4,
+  "Daily Mail": 2,
   "Telegraph": 5,
   "Independent": 0,
-  "Express": 0,
-  "Sports Mole": 8,
+  "Express": "실패: 403",
+  "Sports Mole": 7,
   "CaughtOffside": 4,
   "90min": 1,
   "The Athletic": 2,
-  "구글뉴스(영어)": 71,
+  "구글뉴스(영어)": 69,
   "인터풋볼": 0,
   "풋볼리스트": 1,
-  "베스트일레븐": 0,
-  "구글뉴스(한국어)": 21,
+  "베스트일레븐": 1,
+  "구글뉴스(한국어)": 22,
   "Talk Chelsea": 10,
   "Chelsea News": 10,
   "The Chelsea Blog": 10,
@@ -844,6 +844,42 @@
  },
  "items": [
   {
+   "id": "https://www.besteleven.com/news/articleView.html?idxno=314498",
+   "title": "토트넘·첼시도 못한 공식전 '11연승' 달리다니… 리버풀에 감독 내준 본머스, 마르코 로제 신임 사령탑과 함께 ‘돌풍’",
+   "link": "https://www.besteleven.com/news/articleView.html?idxno=314498",
+   "source": "베스트일레븐",
+   "group": "한국 언론",
+   "date": 1796069130000,
+   "added": 1796039677285,
+   "cat": null,
+   "titleKo": "토트넘·첼시도 못한 공식전 '11연승' 달리다니… 리버풀에 감독 내준 본머스, 마르코 로제 신임 사령탑과 함께 ‘돌풍’",
+   "imgTried": true,
+   "image": "https://cdn.besteleven.com/news/photo/202611/314498_245882_53.jpg"
+  },
+  {
+   "id": "https://www.thesun.co.uk/sport/41207235/chelsea-brian-brobbey-rio-ngumoha-andrew-pennie/",
+   "title": "Chelsea tie down ‘next Brian Brobbey’ and avoid Rio Ngumoha mistake as wonderkid Andrew Pennie, 17, signs new deal",
+   "link": "https://www.thesun.co.uk/sport/41207235/chelsea-brian-brobbey-rio-ngumoha-andrew-pennie/",
+   "source": "The Sun",
+   "group": "영국 언론",
+   "date": 1796039577000,
+   "image": "https://www.thesun.co.uk/wp-content%2Fuploads%2F2026%2F11%2FOQ-OP-PENNIE.jpg?quality%3D90%26strip%3Dall",
+   "added": 1796039677285,
+   "cat": "오피셜",
+   "titleKo": "첼시, '제2의 브라이언 브로비'를 영입하고 17세 원더키드 앤드루 페니와 새 계약을 체결하며 리오 응모하 영입 실패를 피하다"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQVS1LR2Q2eC16blRwNE5Pem9tMlNld2NHbHBUM1VDeHlDTEVOdkFaMm5uaUIyV3F4UGZJX2k0eG9hbUtoX01OS2xpY0EzNDFMd1VhX3lXTnQwN01McGF4NzItdFJaQlY0M1ZDckZkNjNlWmc0Q1hzMjUtbFJ3OWh2Yk1nbVhNM3pNZnY1eVhscUVldTVSWi16dDhveERyTjRZSC1nMXkwY2tQUU5kWjZRajZlaE56cHQ3T0I0SEZXRU0zRktLY2htRGFkR0cyM1V4NnRNS0FHUURGbGVpd3NpOExhTmQ?oc=5",
+   "title": "Keith Wyness outlines Tom Brady's potential role at Chelsea and reveals what difference he will make",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQVS1LR2Q2eC16blRwNE5Pem9tMlNld2NHbHBUM1VDeHlDTEVOdkFaMm5uaUIyV3F4UGZJX2k0eG9hbUtoX01OS2xpY0EzNDFMd1VhX3lXTnQwN01McGF4NzItdFJaQlY0M1ZDckZkNjNlWmc0Q1hzMjUtbFJ3OWh2Yk1nbVhNM3pNZnY1eVhscUVldTVSWi16dDhveERyTjRZSC1nMXkwY2tQUU5kWjZRajZlaE56cHQ3T0I0SEZXRU0zRktLY2htRGFkR0cyM1V4NnRNS0FHUURGbGVpd3NpOExhTmQ?oc=5",
+   "source": "Football Insider",
+   "group": "영국 언론",
+   "date": 1796036921000,
+   "added": 1796039677285,
+   "cat": "인터뷰",
+   "titleKo": "키스 와이네스가 톰 브래디의 첼시에서의 잠재적 역할을 설명하고 그가 가져올 변화에 대해 밝힙니다."
+  },
+  {
    "id": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNNHZrMllqdUk3Q0hCcm1GdHNtZ3JLSzJDWXhLLThsMEZiZlM1NkdoYWZiYnFWdjNreDM2VG5XeHRnTWlrcW44MC1BeHhYVGZTUUFyVjJFTm5ZUEhnbzEyUzJWQllDdGtQS3FUeG05NWhJdnFCNFF3WlU1cFhzREZpcVZ6VXVLX1FjSFk3aG5SZEtzbzVuMXBNcnprTmJWZUxiQUdQX0ducDBna21WU284TlBiSzBVRjhtWGU0YVoycXhrU0plU1ZjU0FmVjkxTC02QmVpR3Q2LWM2R2NYdjFWMkU3YzNOM3pKbHZRWmJIZw?oc=5",
    "title": "Chelsea XI vs Crystal Palace: Confirmed team news and predicted lineup",
    "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNNHZrMllqdUk3Q0hCcm1GdHNtZ3JLSzJDWXhLLThsMEZiZlM1NkdoYWZiYnFWdjNreDM2VG5XeHRnTWlrcW44MC1BeHhYVGZTUUFyVjJFTm5ZUEhnbzEyUzJWQllDdGtQS3FUeG05NWhJdnFCNFF3WlU1cFhzREZpcVZ6VXVLX1FjSFk3aG5SZEtzbzVuMXBNcnprTmJWZUxiQUdQX0ducDBna21WU284TlBiSzBVRjhtWGU0YVoycXhrU0plU1ZjU0FmVjkxTC02QmVpR3Q2LWM2R2NYdjFWMkU3YzNOM3pKbHZRWmJIZw?oc=5",
@@ -1266,6 +1302,17 @@
    "added": 1795978121072,
    "cat": null,
    "titleKo": "첼시 고등학교 추수감사절 미식축구 경기 후 경기장 밖에서 살해된 로버트 아코스타를 위한 추모 행사 개최"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOOGhmVDJReFZkellvRlZGakFzd1BwbXhhVDFvTjlJbVJfQ0RvUk9UbDlQdkxTZFc2akdaM1FiOE9ydll1c09fNnZXdnl0Ny1Jb0RjbVEyZTYtenpWTWFSaDFMblBKRHI2dnppYm15aTFjaGdQU09DT1dlZTB6Z2d2dllzeVoweWJvX3QxbVRPa2NIWmN3MGc?oc=5",
+   "title": "Match report: Nottingham Forest 3-2 Chelsea | News | Official Site",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOOGhmVDJReFZkellvRlZGakFzd1BwbXhhVDFvTjlJbVJfQ0RvUk9UbDlQdkxTZFc2akdaM1FiOE9ydll1c09fNnZXdnl0Ny1Jb0RjbVEyZTYtenpWTWFSaDFMblBKRHI2dnppYm15aTFjaGdQU09DT1dlZTB6Z2d2dllzeVoweWJvX3QxbVRPa2NIWmN3MGc?oc=5",
+   "source": "Chelsea Football Club",
+   "group": "영국 언론",
+   "date": 1795967529000,
+   "added": 1796039677285,
+   "cat": "오피셜",
+   "titleKo": "경기 보고서: 노팅엄 포레스트 3-2 첼시 | 뉴스 | 공식 사이트"
   },
   {
    "id": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNQ0ZLb2toaWdvMWlqYkV3cEgwaVNZRTZ3Y09GdzVWR1FaT2IzQ2N6Z2pFVG0yZkluWVo0TjNTai1qZWIyUVhQUWZ1YURhaW9HUHZGYkZra2VBdk04c0dBdXAwZDJlMWxPZnkwM25Qb0d3d1U2dF9XNnp2LUhtZE1sNnlnbVBKZkhNbGRhVjlNYmJSM3p1WE45YnhGS19sWElKcWUzY2kxUlp2dU1ERWxwejVaVnhGTHYyZjcyVGh5b0hzM0RPZmVoZA?oc=5",
@@ -4192,52 +4239,6 @@
    "added": 1795818338885,
    "cat": "프리뷰",
    "titleKo": "첼시 선수 평가: 임시로 구성된 포백 수비진은 전혀 칭찬받을 만한 활약을 펼치지 못했으며, 하프타임에 교체 투입된 에메가가 유일한 활력소였습니다."
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPbGtDUG55OFFRaE1oNFdOS2o4TDdoTzBXOC0wU05vblA3SE9URDRfSW1FaW5hLUhNZUVtTUtYNFlVamw4amhzeENWN2Z0Nms5OEE4TWZ2VVVRTlIzaUNSemhBdEFBWU5kQlNvWEgzdldFYjlFSHQ1Sk14aUZxTE82Q0xqU0lrM1RSb2lNdFd4QWRUd2JRQ1BsaXpfa1lfNUc2WWVnRFBtZnBFWW1iT1VfTjNhY3BUUUF0YTFBWHo3WDJtMXNOdm1DR2VON01vaGxyRTBTOGpvTl9NSDFtSU1R?oc=5",
-   "title": "Soccer-Chelsea suffer third successive loss as Gibbs-White grabs double for Nottingham Forest",
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPbGtDUG55OFFRaE1oNFdOS2o4TDdoTzBXOC0wU05vblA3SE9URDRfSW1FaW5hLUhNZUVtTUtYNFlVamw4amhzeENWN2Z0Nms5OEE4TWZ2VVVRTlIzaUNSemhBdEFBWU5kQlNvWEgzdldFYjlFSHQ1Sk14aUZxTE82Q0xqU0lrM1RSb2lNdFd4QWRUd2JRQ1BsaXpfa1lfNUc2WWVnRFBtZnBFWW1iT1VfTjNhY3BUUUF0YTFBWHo3WDJtMXNOdm1DR2VON01vaGxyRTBTOGpvTl9NSDFtSU1R?oc=5",
-   "source": "The Star",
-   "group": "영국 언론",
-   "date": 1795818060000,
-   "added": 1795821721927,
-   "cat": null,
-   "titleKo": "축구 - 깁스-화이트가 노팅엄 포레스트의 두 골을 책임지며 첼시가 3연패를 당했습니다."
-  },
-  {
-   "id": "https://www.independent.co.uk/sport/football/wesley-fofana-boo-chelsea-nottingham-forest-b3093070.html",
-   "title": "Chelsea fans boo Wesley Fofana during nightmare at Nottingham Forest",
-   "link": "https://www.independent.co.uk/sport/football/wesley-fofana-boo-chelsea-nottingham-forest-b3093070.html",
-   "source": "Independent",
-   "group": "영국 언론",
-   "date": 1795817907000,
-   "image": "https://static.independent.co.uk/2026/11/27/22/2026-11-27T211739Z_1955003831_UP1EMBR1N5EDC_RTRMADP_3_SOCCER-ENGLAND-NFO-CHE.JPG?width=1200&auto=webp&trim=497%2C184%2C327%2C934",
-   "added": 1795818338885,
-   "cat": null,
-   "titleKo": "첼시 팬들, 노팅엄 포레스트와의 경기에서 최악의 경기를 펼친 웨슬리 포파나에게 야유를 보냄"
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPY0E2WlNvUGlHcEJ4NU04bUhwME42WWxaeVJPTFJyTWdCdjJfcENfV09KSUxxdFpsU0pWMEdHVGtZVHhYZlhkU2MtamFNWTg1eGkzZ2w0NzJkZG5RT1NRODR0aHB5SmZfTzl1bXVxeEFVLU5RSU1TZHpENVNqU2NzY3BsSWljUS1fZTlweUZrWnVaZU9aaTVnbkROUnNLSDl4YVptWGdHRXJJT0lraUtmaVhRZEhibVo1ekNRNFAyYw?oc=5",
-   "title": "Nottingham Forest 3-2 Chelsea | Premier League highlights",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPY0E2WlNvUGlHcEJ4NU04bUhwME42WWxaeVJPTFJyTWdCdjJfcENfV09KSUxxdFpsU0pWMEdHVGtZVHhYZlhkU2MtamFNWTg1eGkzZ2w0NzJkZG5RT1NRODR0aHB5SmZfTzl1bXVxeEFVLU5RSU1TZHpENVNqU2NzY3BsSWljUS1fZTlweUZrWnVaZU9aaTVnbkROUnNLSDl4YVptWGdHRXJJT0lraUtmaVhRZEhibVo1ekNRNFAyYw?oc=5",
-   "source": "Sky Sports",
-   "group": "영국 언론",
-   "date": 1795817818000,
-   "added": 1795821721927,
-   "cat": null,
-   "titleKo": "노팅엄 포레스트 3-2 첼시 | 프리미어리그 하이라이트"
-  },
-  {
-   "id": "https://www.standard.co.uk/sport/football/chelsea-fc-xabi-alonso-nottingham-forest-b1306772.html",
-   "title": "Nottingham Forest 3-2 Chelsea: Pressure increases on Xabi Alonso after third successive defeat",
-   "link": "https://www.standard.co.uk/sport/football/chelsea-fc-xabi-alonso-nottingham-forest-b1306772.html",
-   "source": "Evening Standard",
-   "group": "영국 언론",
-   "date": 1795817450000,
-   "image": "https://static.standard.co.uk/2026/11/27/21/2306610435..?width=1200&auto=webp&crop=3%3A2",
-   "added": 1795818338885,
-   "cat": null,
-   "titleKo": "노팅엄 포레스트 3-2 첼시: 3연패 후 샤비 알론소 감독에 대한 압박이 가중됨"
   }
  ]
 }
