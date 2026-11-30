@@ -1,5 +1,5 @@
 {
- "updated": 1796020819499,
+ "updated": 1796026893343,
  "stats": {
   "BBC Sport": 24,
   "Sky Sports": 0,
@@ -14,19 +14,19 @@
   "Independent": 0,
   "Express": 0,
   "Sports Mole": 7,
-  "CaughtOffside": 3,
+  "CaughtOffside": 4,
   "90min": 1,
   "The Athletic": 2,
-  "구글뉴스(영어)": 70,
+  "구글뉴스(영어)": "실패: 429",
   "인터풋볼": 0,
   "풋볼리스트": 1,
   "베스트일레븐": 0,
-  "구글뉴스(한국어)": 27,
+  "구글뉴스(한국어)": 25,
   "Talk Chelsea": 10,
   "Chelsea News": 10,
   "The Chelsea Blog": 10,
   "Chelsea Supporters Trust": 10,
-  "첼시 공식": 80,
+  "첼시 공식": 78,
   "FotMob": 10,
   "이번 상대": "다음 경기를 못 찾음"
  },
@@ -843,6 +843,18 @@
   ]
  },
  "items": [
+  {
+   "id": "https://www.caughtoffside.com/2026/11/30/arsenal-join-man-united-man-city-chelsea-star/",
+   "title": "Arsenal join Man United and Man City in race to sign £75m-rated Chelsea star",
+   "link": "https://www.caughtoffside.com/2026/11/30/arsenal-join-man-united-man-city-chelsea-star/",
+   "source": "CaughtOffside",
+   "group": "영국 언론",
+   "date": 1796025781000,
+   "image": "https://icdn.caughtoffside.com/2026/10/COS-Featured_Hero-Image-Templates-18-1.jpg",
+   "added": 1796026890723,
+   "cat": null,
+   "titleKo": "아스널, 맨유와 맨시티에 이어 첼시의 7,500만 파운드급 스타 영입 경쟁에 합류"
+  },
   {
    "id": "https://www.caughtoffside.com/2026/11/30/report-chelsea-controversial-transfer-decision-spanish-international/",
    "title": "Report: Chelsea could make controversial transfer decision to land Spanish international",
@@ -4226,17 +4238,6 @@
    "added": 1795821721927,
    "cat": null,
    "titleKo": "노팅엄 포레스트 vs 첼시: 모건 깁스-화이트, 또다시 골망을 흔들다"
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQWFQ0RlNvZFYzSXNxU2g3WVd2VXhrQ2RmNUN0ZWQzTS1wYVZ0YjdWZUJHU2FpVVJCUnJocFFTRGhhZ0FzT1pIak9YRUw2TVB0VnRJODZTSGN5RkdxckQyeFBNVmgza0hsdGNleFNnUHJhb2xNQ2FLeER1OG1xb0xMN1dlUXpMSmdodl9hcmVmLVBGWVQ2dmFlMjRSVWFJZm04SHFWZ0VULXZ4WnNtSjQzZHk0SUlPaHFLN3VxTkxYMzlockJzWThjbmpLV016RWJ0RmhUdWkxTzQxREU?oc=5",
-   "title": "Chelsea Transfer News Today: Alex Scott latest as signing confirmed",
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQWFQ0RlNvZFYzSXNxU2g3WVd2VXhrQ2RmNUN0ZWQzTS1wYVZ0YjdWZUJHU2FpVVJCUnJocFFTRGhhZ0FzT1pIak9YRUw2TVB0VnRJODZTSGN5RkdxckQyeFBNVmgza0hsdGNleFNnUHJhb2xNQ2FLeER1OG1xb0xMN1dlUXpMSmdodl9hcmVmLVBGWVQ2dmFlMjRSVWFJZm04SHFWZ0VULXZ4WnNtSjQzZHk0SUlPaHFLN3VxTkxYMzlockJzWThjbmpLV016RWJ0RmhUdWkxTzQxREU?oc=5",
-   "source": "LiveScore",
-   "group": "영국 언론",
-   "date": 1795815437000,
-   "added": 1795864534650,
-   "cat": "오피셜",
-   "titleKo": "첼시 이적 소식 오늘: 알렉스 스콧 영입 확정 소식"
   }
  ]
 }
