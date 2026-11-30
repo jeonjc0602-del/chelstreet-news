@@ -1,32 +1,32 @@
 {
- "updated": 1796026893343,
+ "updated": 1796032210154,
  "stats": {
   "BBC Sport": 24,
   "Sky Sports": 0,
-  "talkSPORT": 6,
+  "talkSPORT": "실패: 기사 목록 없음",
   "The Guardian": "실패: 403",
   "football.london": 25,
   "Evening Standard": 2,
-  "The Sun": 0,
+  "The Sun": "실패: 기사 목록 없음",
   "Mirror": 0,
   "Daily Mail": 4,
   "Telegraph": 5,
   "Independent": 0,
   "Express": 0,
-  "Sports Mole": 7,
+  "Sports Mole": 8,
   "CaughtOffside": 4,
   "90min": 1,
   "The Athletic": 2,
-  "구글뉴스(영어)": "실패: 429",
+  "구글뉴스(영어)": 70,
   "인터풋볼": 0,
   "풋볼리스트": 1,
   "베스트일레븐": 0,
-  "구글뉴스(한국어)": 25,
+  "구글뉴스(한국어)": 22,
   "Talk Chelsea": 10,
   "Chelsea News": 10,
   "The Chelsea Blog": 10,
   "Chelsea Supporters Trust": 10,
-  "첼시 공식": 78,
+  "첼시 공식": 80,
   "FotMob": 10,
   "이번 상대": "다음 경기를 못 찾음"
  },
@@ -844,6 +844,53 @@
  },
  "items": [
   {
+   "id": "https://www.standard.co.uk/sport/football/transfer-news-live-arsenal-fc-man-utd-chelsea-liverpool-nusa-paz-richarlison-b1303142.html",
+   "title": "Transfer news LIVE: Nusa to Arsenal, Paz talks; Man Utd shock target, Chelsea, Liverpool latest",
+   "link": "https://www.standard.co.uk/sport/football/transfer-news-live-arsenal-fc-man-utd-chelsea-liverpool-nusa-paz-richarlison-b1303142.html",
+   "source": "Evening Standard",
+   "group": "영국 언론",
+   "date": 1796031053000,
+   "image": "https://static.standard.co.uk/2026/11/30/8/31/FotoJet.jpg?width=1200&auto=webp&crop=3%3A2",
+   "added": 1796032195530,
+   "cat": "이적",
+   "titleKo": "이적 시장 뉴스 라이브: 누사가 아스널로, 파즈 협상; 맨유의 깜짝 영입 대상, 첼시, 리버풀 최신 소식"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOclFHVjZ1M2IzdDRyb0FPX0I3XzJ5VTZaaHZQTHJib1FnUFhraFI2TUFrVVVXQjlnMFpRSjBCUzExOW9NeWE0QjU1bVNXcFhlMTVUV2NoT0pTVC0xdzNGUjFNRm1GUkRDMGJCN1FoWmRZNVNEUVdYaDQzalBpbUExV2stN2NuSzl4RUoxQlloUERsSXpxSkxFdWFwY00xSG12ZTg2N3NsRjJNNWlPYnpJOUFkTEs?oc=5",
+   "title": "Chelsea Diary: Men's double-header, Academy action and women’s international week ahead",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOclFHVjZ1M2IzdDRyb0FPX0I3XzJ5VTZaaHZQTHJib1FnUFhraFI2TUFrVVVXQjlnMFpRSjBCUzExOW9NeWE0QjU1bVNXcFhlMTVUV2NoT0pTVC0xdzNGUjFNRm1GUkRDMGJCN1FoWmRZNVNEUVdYaDQzalBpbUExV2stN2NuSzl4RUoxQlloUERsSXpxSkxFdWFwY00xSG12ZTg2N3NsRjJNNWlPYnpJOUFkTEs?oc=5",
+   "source": "Chelsea Football Club",
+   "group": "영국 언론",
+   "date": 1796030400000,
+   "added": 1796032195530,
+   "cat": null,
+   "titleKo": "첼시 다이어리: 남성팀 더블헤더, 아카데미 경기, 여성팀의 국제 경기 주간이 다가옵니다"
+  },
+  {
+   "id": "https://chelsea.news/2026/11/liverpool-head-to-stamford-bridge-after-everton-derby-draw-ends-their-winning-run/",
+   "title": "Liverpool head to Stamford Bridge after Everton derby draw ends their winning run",
+   "link": "https://chelsea.news/2026/11/liverpool-head-to-stamford-bridge-after-everton-derby-draw-ends-their-winning-run/",
+   "source": "Chelsea News",
+   "group": "팬 블로그",
+   "date": 1796027613000,
+   "image": "https://chelsea.news/wp-content/uploads/2026/11/match-241375.jpg",
+   "added": 1796032195531,
+   "cat": null,
+   "titleKo": "에버턴과의 더비전 무승부로 연승 행진을 마감한 리버풀, 스탬퍼드 브리지로 향하다"
+  },
+  {
+   "id": "https://www.sportsmole.co.uk/football/man-city/feature/var-is-not-the-problem-english-officials-are-change-is-urgently-needed_610173.html",
+   "title": "VAR is not the problem, English officials are: Change is urgently needed in the Premier League",
+   "link": "https://www.sportsmole.co.uk/football/man-city/feature/var-is-not-the-problem-english-officials-are-change-is-urgently-needed_610173.html",
+   "source": "Sports Mole",
+   "group": "영국 언론",
+   "date": 1796027400000,
+   "image": "https://www.sportsmole.co.uk/thumbor/nP1xuAlmokTPBdVlJspVDrkkNTE=/1200x0/smart/filters:format(webp)/https%3A%2F%2Fsportsmole-media-prod.s3.gra.io.cloud.ovh.net%2Fuploads%2F2026%2F11%2Fsm-azzuu-pl-webb-refs-6b0d20028ed23014755137.jpg",
+   "added": 1796032195530,
+   "cat": "오피셜",
+   "titleKo": "VAR이 문제가 아니라 잉글랜드 심판진이 문제입니다. 프리미어리그에는 시급히 변화가 필요합니다."
+  },
+  {
    "id": "https://www.caughtoffside.com/2026/11/30/arsenal-join-man-united-man-city-chelsea-star/",
    "title": "Arsenal join Man United and Man City in race to sign £75m-rated Chelsea star",
    "link": "https://www.caughtoffside.com/2026/11/30/arsenal-join-man-united-man-city-chelsea-star/",
@@ -854,6 +901,40 @@
    "added": 1796026890723,
    "cat": null,
    "titleKo": "아스널, 맨유와 맨시티에 이어 첼시의 7,500만 파운드급 스타 영입 경쟁에 합류"
+  },
+  {
+   "id": "https://chelsea.news/2026/11/chelsea-reportedly-rule-out-garnacho-return-as-getafe-show-interest/",
+   "title": "Chelsea reportedly rule out Garnacho return as boyhood club Getafe show interest",
+   "link": "https://chelsea.news/2026/11/chelsea-reportedly-rule-out-garnacho-return-as-getafe-show-interest/",
+   "source": "Chelsea News",
+   "group": "팬 블로그",
+   "date": 1796024881000,
+   "image": "https://chelsea.news/wp-content/uploads/2026/11/chelsea-news-garnacho-getafe-winger-run.jpg",
+   "added": 1796032195531,
+   "cat": null,
+   "titleKo": "게타페가 관심을 보임에 따라 첼시가 가르나초의 복귀를 배제한 것으로 알려짐"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQV0VyenJwTk1OcVJReDlMVERVVm9jZVNiMTAtdVZTbzUwd2JVV3ktQk9tdmlvdGQzeEdpbVJ6RzhPbldKNWl4OUVNQmlHM05YZVJRMEdkTzJyaUpkYmYtQVhURzN4T1RJTHc3SGU4WWJqV1d2UDJRMWRPUHAzRVZJWDlrcl9NaFZYOWt5ZXF5R21BTUNNbWxxVHlxM2pIWTBk?oc=5",
+   "title": "Keeping a clean sheet is hardest task in football — just ask United and Chelsea",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQV0VyenJwTk1OcVJReDlMVERVVm9jZVNiMTAtdVZTbzUwd2JVV3ktQk9tdmlvdGQzeEdpbVJ6RzhPbldKNWl4OUVNQmlHM05YZVJRMEdkTzJyaUpkYmYtQVhURzN4T1RJTHc3SGU4WWJqV1d2UDJRMWRPUHAzRVZJWDlrcl9NaFZYOWt5ZXF5R21BTUNNbWxxVHlxM2pIWTBk?oc=5",
+   "source": "The Times",
+   "group": "영국 언론",
+   "date": 1796022000000,
+   "added": 1796032195530,
+   "cat": null,
+   "titleKo": "무실점 경기를 치르는 것은 축구에서 가장 어려운 일입니다. 맨유와 첼시에 물어보세요."
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNb0djWEQ5VmZuTkczNW41NzUxQ3ROaW9CaUJ5T2hremNxZTZRYXRKNXdkblBmQTdxc25TOU5ZSDlpdkdZSnF6V3QxZnVXQUhnQ2EwS1BCUWFSWnVOVWtZcXRJVkxiZ001Z011NnJob1dxVXplR3N5emUxcGc3TXJoYl9uMFVNSzduWXBfNmQ5TzB5VFh0LTdNY2tVbUJrTDcyTWJRVTY4UWlWbThuODEwSS1ZbWlOQTlZLV9oQTNiNlVjd0wzdEFsczNXbDZDOHpVRF81VkM1UkJac3FmWXZjSzRUQW9sYTdtd1duMVBQMGEtLUUxbUE?oc=5",
+   "title": "Fabrizio Romano Transfer News: Chelsea back Alonso, Man Utd player gone, Barca target gem",
+   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNb0djWEQ5VmZuTkczNW41NzUxQ3ROaW9CaUJ5T2hremNxZTZRYXRKNXdkblBmQTdxc25TOU5ZSDlpdkdZSnF6V3QxZnVXQUhnQ2EwS1BCUWFSWnVOVWtZcXRJVkxiZ001Z011NnJob1dxVXplR3N5emUxcGc3TXJoYl9uMFVNSzduWXBfNmQ5TzB5VFh0LTdNY2tVbUJrTDcyTWJRVTY4UWlWbThuODEwSS1ZbWlOQTlZLV9oQTNiNlVjd0wzdEFsczNXbDZDOHpVRF81VkM1UkJac3FmWXZjSzRUQW9sYTdtd1duMVBQMGEtLUUxbUE?oc=5",
+   "source": "FootballTransfers.com",
+   "group": "영국 언론",
+   "date": 1796021880000,
+   "added": 1796032195531,
+   "cat": "이적",
+   "titleKo": "파브리치오 로마노 이적 소식: 첼시, 알론소 지지, 맨유 선수 이적, 바르셀로나의 영입 대상"
   },
   {
    "id": "https://www.caughtoffside.com/2026/11/30/report-chelsea-controversial-transfer-decision-spanish-international/",
@@ -969,6 +1050,17 @@
    "added": 1796015899401,
    "cat": "이적",
    "titleKo": "프리미어리그 이적 최신 소식: 첼시, 에스테바오 스왑 이적 검토 중. 아스널, 프레스네다 영입 추진"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRVNNSEVWY2lLQUxBVDJGeUFsR2lNcnBUOXE3bml2cjhpVS13UmlCYi01aE5GVkxmQVl6dUhZUzFnNkUtbExJN25rbWdzVDMtQnlZLUFtSExfVDJpc182cC1nSkpMb3JqWmhKNUpCTE1ka1dsaU1oZEdVVFlVa0pkX0I2bDM2NkNQ?oc=5",
+   "title": "Chelsea: Romano reveals Xabi Alonso sack decision and makes next manager claim",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRVNNSEVWY2lLQUxBVDJGeUFsR2lNcnBUOXE3bml2cjhpVS13UmlCYi01aE5GVkxmQVl6dUhZUzFnNkUtbExJN25rbWdzVDMtQnlZLUFtSExfVDJpc182cC1nSkpMb3JqWmhKNUpCTE1ka1dsaU1oZEdVVFlVa0pkX0I2bDM2NkNQ?oc=5",
+   "source": "Football365",
+   "group": "영국 언론",
+   "date": 1796002535000,
+   "added": 1796032195531,
+   "cat": "인터뷰",
+   "titleKo": "첼시: 로마노가 사비 알론소 경질 결정에 대해 밝히고 다음 감독에 대한 주장을 펼칩니다."
   },
   {
    "id": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE14d1ZTeFBCTzZ6YjZ2SWdTS3g1bzAyWXJncjFwWlJOczQ2OU9qVjF3eDVZb1BBSTZTcXk2Q2plY203SkRxM3dMQk5fMA?oc=5",
@@ -1941,6 +2033,17 @@
    "titleKo": "깁스-화이트의 멀티골로 노팅엄 포레스트가 첼시를 3-2로 제압하다"
   },
   {
+   "id": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQThfNU5lQURkdHduelFHQ0tVd2NKSlp1dEk4dGJReW5ROXd5ank0Vk9OZXNnUmZPSExnQVJVS19MTDk0cHl0UmlDbllFLXNRNjV6SFplU3RDOUZaYVRjcWhpNWRUQ1lDRy1SMi1ESzU4cEdVd1oyUGxNcUVxdzNfZHBrZkJoS3g4QVhkcXFzbjk2UzY1dnFEd2gzcmo5RDBRQ3BCdHFON0jSAa4BQVVfeXFMTmdZc1Z5QnpvX2FpZ0hZMXVtd24tM1FQM3M5YTFOZmp5b0EtZ2lFSU5YTmxvUFgydTdZSWNGYVFjSHJ4RC14N0pIWFNHTEVPVkxuczFYWkJIek1OdmFsekdyM25Eb25jVDFDbnpRRFFCUDJJUURVWVRDRW1ha01IbTM5dldNYkJZRTk1MUNSQmlQOGlhQVBtZklyWUxDSlgtVlVZb1FRREFPdUtBX2RB?oc=5",
+   "title": "Xabi Alonso sends message to Chelsea Players after Nottingham Forest Defeat",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQThfNU5lQURkdHduelFHQ0tVd2NKSlp1dEk4dGJReW5ROXd5ank0Vk9OZXNnUmZPSExnQVJVS19MTDk0cHl0UmlDbllFLXNRNjV6SFplU3RDOUZaYVRjcWhpNWRUQ1lDRy1SMi1ESzU4cEdVd1oyUGxNcUVxdzNfZHBrZkJoS3g4QVhkcXFzbjk2UzY1dnFEd2gzcmo5RDBRQ3BCdHFON0jSAa4BQVVfeXFMTmdZc1Z5QnpvX2FpZ0hZMXVtd24tM1FQM3M5YTFOZmp5b0EtZ2lFSU5YTmxvUFgydTdZSWNGYVFjSHJ4RC14N0pIWFNHTEVPVkxuczFYWkJIek1OdmFsekdyM25Eb25jVDFDbnpRRFFCUDJJUURVWVRDRW1ha01IbTM5dldNYkJZRTk1MUNSQmlQOGlhQVBtZklyWUxDSlgtVlVZb1FRREFPdUtBX2RB?oc=5",
+   "source": "NotjustOk",
+   "group": "영국 언론",
+   "date": 1795893525000,
+   "added": 1796032195531,
+   "cat": null,
+   "titleKo": "사비 알론소, 노팅엄 포레스트에 패한 첼시 선수들에게 메시지 전해"
+  },
+  {
    "id": "https://www.thesun.co.uk/sport/41188638/psg-target-chelsea-flop-estevao-khvicha-kvaratskhelia-desire-doue/",
    "title": "Chelsea misfit Estevao ‘lined up by PSG for January transfer’ after being left on bench in Nottingham Forest defeat",
    "link": "https://www.thesun.co.uk/sport/41188638/psg-target-chelsea-flop-estevao-khvicha-kvaratskhelia-desire-doue/",
@@ -2293,6 +2396,17 @@
    "titleKo": "첼시 팬들이 자팀 선수에게 등을 돌리자 웨슬리 포파나가 과감한 조치를 취하다"
   },
   {
+   "id": "https://news.google.com/rss/articles/CBMipAFBVV95cUxORnVPQWVEdW1kVXJ5V2MzaXllUHZpNzNTWkE0Nk05Tm9XQzhDMWNJRFQwTG0yNF9zZDh1WkxqVlF0U2huSVNjdkQ0SXNIZ0ZSbmRZYlVEdnRROUtXZFBqakYzV09KV0dTQUhGMTBqQXJmSnpZUVFHRnZWTTRjS0RXcVo5WDJRanc2WFkwQ0lRM2J6N3dWQk9Qa1BzdnJVdnBaREtBetIBqgFBVV95cUxOU0hFQ201QXJEYTNpdjVsQkltTTFLYXZTTDQ2ZF9KMmNuYjltb2FVNmdPaDVIajdaeWIzeTJEQ1ZseDdNYllFZnpyVUZDbXJjU01uMDVkcVBkYlZaRDVza3F2YTB4dG9JNGRfTXRTOXlTUnlETF9rcVV5bTBLeWhTSXBUMldjS0RtVkhXY0xXUElJTV9EMFd2SXRsQzBxeDJJd2ZuNF9Ub0FhUQ?oc=5",
+   "title": "'I really wanted to stay': Willian on leaving Chelsea for Arsenal",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxORnVPQWVEdW1kVXJ5V2MzaXllUHZpNzNTWkE0Nk05Tm9XQzhDMWNJRFQwTG0yNF9zZDh1WkxqVlF0U2huSVNjdkQ0SXNIZ0ZSbmRZYlVEdnRROUtXZFBqakYzV09KV0dTQUhGMTBqQXJmSnpZUVFHRnZWTTRjS0RXcVo5WDJRanc2WFkwQ0lRM2J6N3dWQk9Qa1BzdnJVdnBaREtBetIBqgFBVV95cUxOU0hFQ201QXJEYTNpdjVsQkltTTFLYXZTTDQ2ZF9KMmNuYjltb2FVNmdPaDVIajdaeWIzeTJEQ1ZseDdNYllFZnpyVUZDbXJjU01uMDVkcVBkYlZaRDVza3F2YTB4dG9JNGRfTXRTOXlTUnlETF9rcVV5bTBLeWhTSXBUMldjS0RtVkhXY0xXUElJTV9EMFd2SXRsQzBxeDJJd2ZuNF9Ub0FhUQ?oc=5",
+   "source": "Tribuna.com",
+   "group": "영국 언론",
+   "date": 1795871760000,
+   "added": 1796032195531,
+   "cat": null,
+   "titleKo": "'정말 남고 싶었어요': 윌리안, 첼시를 떠나 아스널로 이적"
+  },
+  {
    "id": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNVFZTVXpaSHVPSXQwa2VqcmlSbE84dUdMSjBuMTloNkdZVWhBYjBEV2cxbnNQcnlPMTlZbHpod2xRYjRsVE0xM0pGY0hJR1M3RjhJWEJGcVItQkFNN0ZfM3FYamtVRW5sUlFFTW5nNjNib245RG9jRE9zR0Izd1hxZWZEcE5CSjBNYVJGSE9Ka9IBlAFBVV95cUxPbFlSRkg1Sjc0Rk9jR1FPYjFzS3R1NUVRRTNoZnNJdERRUVM4YmtvZE0xbWpGaHN4N1MwNWxsRmUyY2t2Xy1TV3lfUlQ2NnkyZjBiRlpzSGhndk44bXBEWnc0U2p2S1YyUHE5RWFoLVBvdGZUV3Nld1EwckhCeGRFOXhVR0EyWFpCcW14Y1VnZUdLVk5z?oc=5",
    "title": "Five managers who could replace Xabi Alonso if Chelsea forced to sack boss",
    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNVFZTVXpaSHVPSXQwa2VqcmlSbE84dUdMSjBuMTloNkdZVWhBYjBEV2cxbnNQcnlPMTlZbHpod2xRYjRsVE0xM0pGY0hJR1M3RjhJWEJGcVItQkFNN0ZfM3FYamtVRW5sUlFFTW5nNjNib245RG9jRE9zR0Izd1hxZWZEcE5CSjBNYVJGSE9Ka9IBlAFBVV95cUxPbFlSRkg1Sjc0Rk9jR1FPYjFzS3R1NUVRRTNoZnNJdERRUVM4YmtvZE0xbWpGaHN4N1MwNWxsRmUyY2t2Xy1TV3lfUlQ2NnkyZjBiRlpzSGhndk44bXBEWnc0U2p2S1YyUHE5RWFoLVBvdGZUV3Nld1EwckhCeGRFOXhVR0EyWFpCcW14Y1VnZUdLVk5z?oc=5",
@@ -2404,6 +2518,17 @@
    "added": 1795879903745,
    "cat": null,
    "titleKo": "첼시: 폴 머슨, 선수들이 샤비 알론소를 위해 뛰고 있는지 의문 제기"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQNkxpcVQ0cjhJYzhRLXZMM0dCaEswREFDWnBhdVhkUVVYa1dlY3NCUnVmNHJTT1ZGZ1BiZmpZMjJpemptWkxzODFzLU16aGpTcGlvck9pS0hJWEozZE1DQ1o3UlJ4MDBjQnc1Y2d6aTU0djF2b0VnaHJvYUZmRGhwT09JYUpudVVtX1VZbThraWJ0LU5vVFBPZnNzaG9iMlAtc09KZS03a3daSHJIVWZFZXJqTXQzRzZXTDhMUkxoenFnLVE?oc=5",
+   "title": "\"I wouldn’t have any of this nonsense\" - Chelsea icon makes feelings clear about Xabi Alonso amid sack rumours",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQNkxpcVQ0cjhJYzhRLXZMM0dCaEswREFDWnBhdVhkUVVYa1dlY3NCUnVmNHJTT1ZGZ1BiZmpZMjJpemptWkxzODFzLU16aGpTcGlvck9pS0hJWEozZE1DQ1o3UlJ4MDBjQnc1Y2d6aTU0djF2b0VnaHJvYUZmRGhwT09JYUpudVVtX1VZbThraWJ0LU5vVFBPZnNzaG9iMlAtc09KZS03a3daSHJIVWZFZXJqTXQzRzZXTDhMUkxoenFnLVE?oc=5",
+   "source": "Sportskeeda",
+   "group": "영국 언론",
+   "date": 1795869060000,
+   "added": 1796032195531,
+   "cat": "이적",
+   "titleKo": "\"나는 이런 터무니없는 일은 용납하지 않을 것이다\" - 첼시의 전설이 사임설이 돌고 있는 사비 알론소에 대한 자신의 생각을 명확히 밝힘"
   },
   {
    "id": "https://www.skysports.com/watch/video/13617459/chelsea-latest-is-xabi-alonso-under-increasing-pressure-afgter-3-2-defeat-to-nottingham-forest",
@@ -2658,6 +2783,17 @@
    "titleKo": "리더십이 없는 첼시, 다시 혼돈에 빠지다"
   },
   {
+   "id": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNM20xQVkwaFNTdmZXUXB6ZW9mTVNIbWZqU3M4QXFvZ3VHdG1KVUZXVlpzZVBKSF9hVHJMM29TQzh0ZWw4Z2lzWkJIVnpSR1BIZUFzYzh5YWxvVUJ1QkZCb05Tb0tQX2c5VWQycllTdTMyWDQwV3JxZ0NreHJIb1RyaktsUWw4N1ZjNGN1eXFmMWdFMEFFS1dxOGRnblRrOWJl0gGgAUFVX3lxTE0zbTFBWTBoU1N2ZldRcHplb2ZNU0htZmpTczhBcW9ndUd0bUpVRldWWnNlUEpIX2FUckwzb1NDOHRlbDhnaXNaQkhWelJHUEhlQXNjOHlhbG9VQnVCRkJvTlNvS1BfZzlVZDJyWVN1MzJYNDBXcnFnQ2t4ckhvVHJqS2xRbDg3VmM0Y3V5cWYxZ0UwQUVLV3E4ZGduVGs5YmU?oc=5",
+   "title": "Xabi Alonso problems at Chelsea could get even worse with star at risk of Liverpool ban",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNM20xQVkwaFNTdmZXUXB6ZW9mTVNIbWZqU3M4QXFvZ3VHdG1KVUZXVlpzZVBKSF9hVHJMM29TQzh0ZWw4Z2lzWkJIVnpSR1BIZUFzYzh5YWxvVUJ1QkZCb05Tb0tQX2c5VWQycllTdTMyWDQwV3JxZ0NreHJIb1RyaktsUWw4N1ZjNGN1eXFmMWdFMEFFS1dxOGRnblRrOWJl0gGgAUFVX3lxTE0zbTFBWTBoU1N2ZldRcHplb2ZNU0htZmpTczhBcW9ndUd0bUpVRldWWnNlUEpIX2FUckwzb1NDOHRlbDhnaXNaQkhWelJHUEhlQXNjOHlhbG9VQnVCRkJvTlNvS1BfZzlVZDJyWVN1MzJYNDBXcnFnQ2t4ckhvVHJqS2xRbDg3VmM0Y3V5cWYxZ0UwQUVLV3E4ZGduVGs5YmU?oc=5",
+   "source": "Liverpool.com",
+   "group": "영국 언론",
+   "date": 1795861629000,
+   "added": 1796032195531,
+   "cat": null,
+   "titleKo": "리버풀의 영입 금지 조치로 인해 첼시의 사비 알론소 감독 선임 문제가 더욱 악화될 수 있습니다."
+  },
+  {
    "id": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOQUlrNlVFbDBYMDVkcDJDS0xndjlyc2luTVhMXzl2ang3SXI4QU9OOHJTUVNER0FBVUtWZUVya2VyNTFmV3FDdGhHdENWTlpQMG1YM3RyNFdydTdHa3AxN2poTjBMQUlmRDBtUTluN3Jtc0VXRXpRdUFRWTAxRkpoWjIxSGE4b1g5N2ZTS2NMdlotYTVETjJLSTJ6ckRzLTNDcUdGWUFIOXZodE9XWi0wRTFjenpoLUlVX1ZodGE4T19PSXNVeEF4NkRQMkhrQVcwN3c?oc=5",
    "title": "Jair Cunha is new Nottingham Forest hero, 100% stat vs Chelsea proves he's undroppable",
    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOQUlrNlVFbDBYMDVkcDJDS0xndjlyc2luTVhMXzl2ang3SXI4QU9OOHJTUVNER0FBVUtWZUVya2VyNTFmV3FDdGhHdENWTlpQMG1YM3RyNFdydTdHa3AxN2poTjBMQUlmRDBtUTluN3Jtc0VXRXpRdUFRWTAxRkpoWjIxSGE4b1g5N2ZTS2NMdlotYTVETjJLSTJ6ckRzLTNDcUdGWUFIOXZodE9XWi0wRTFjenpoLUlVX1ZodGE4T19PSXNVeEF4NkRQMkhrQVcwN3c?oc=5",
@@ -2702,6 +2838,17 @@
    "added": 1795861522009,
    "cat": null,
    "titleKo": "샤비 알론소, 첼시 팬들이 웨슬리 포파나에게 '여기서 환영받지 못한다'고 말하자 응답하다"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOZERmQzZoZ09LZEVYUUJRNkllUVVSdWRsbFAtcUVpNWg1RXF3ZUhiWUliNFFZWXdhMTRrWjdIUDN5SDdSVFhJNDBuTGhwMVMtQzJ5bjZOTXBJbGVUTDRmWDMyY2NfNTRBRVNOdGlXYTlYLVQ4c2NTZkZxRFY5SWwycUFRNnIwVGZFV1I4RUFxblgyZXBXWGRVU2tNMHR0Z1JC0gGmAUFVX3lxTFBrTEdLRVN1d2RhXzN0NS1mSThUVjkwQWo5NWZ5WU54ZVpRZTJhMmxSY3lJb294ZjdrMTc1OHlxeFdqbzUwSUhVcmJlYTJKVnF4Mm1jUmwxQkt1aEU5WlFwWVNkTTRJSk1wNzlvbmlfWkdWMGppeDdad3I5TDJFMmhSYnRyWG13Y0ZnY0ItdFdNTHh2MEF6MzFBZnVDdHVScE01R3F6NEE?oc=5",
+   "title": "PSG consider winter swoop for Chelsea’s €34m prospect Estevao",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOZERmQzZoZ09LZEVYUUJRNkllUVVSdWRsbFAtcUVpNWg1RXF3ZUhiWUliNFFZWXdhMTRrWjdIUDN5SDdSVFhJNDBuTGhwMVMtQzJ5bjZOTXBJbGVUTDRmWDMyY2NfNTRBRVNOdGlXYTlYLVQ4c2NTZkZxRFY5SWwycUFRNnIwVGZFV1I4RUFxblgyZXBXWGRVU2tNMHR0Z1JC0gGmAUFVX3lxTFBrTEdLRVN1d2RhXzN0NS1mSThUVjkwQWo5NWZ5WU54ZVpRZTJhMmxSY3lJb294ZjdrMTc1OHlxeFdqbzUwSUhVcmJlYTJKVnF4Mm1jUmwxQkt1aEU5WlFwWVNkTTRJSk1wNzlvbmlfWkdWMGppeDdad3I5TDJFMmhSYnRyWG13Y0ZnY0ItdFdNTHh2MEF6MzFBZnVDdHVScE01R3F6NEE?oc=5",
+   "source": "Tribuna.com",
+   "group": "영국 언론",
+   "date": 1795860000000,
+   "added": 1796032195531,
+   "cat": null,
+   "titleKo": "PSG, 첼시의 3,400만 유로짜리 유망주 에스테바오를 겨울 이적 시장에서 영입할 계획"
   },
   {
    "id": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPZEpjMWV0ZVNOMFItYk1lODk0cUZzMjNnNzBYb3laZFRjLWdfcTlSd2dVcHZoaW1aVlBFaEtZWVlYN3I5VkVZQ2hwc2hfWUJYZjNMd09LYUIzZ0laZUxyY3hZYWFDdUpfQnpud2R6VWlEd2s2elZzTjdHZ3VrSEhQcU9OMUpzSDdKdEt1TExrT0J3RkFm?oc=5",
@@ -4089,155 +4236,6 @@
    "added": 1795975180382,
    "cat": null,
    "titleKo": "노팅엄 포레스트 vs 첼시 | 경기"
-  },
-  {
-   "id": "https://www.bbc.co.uk/sport/football/articles/cmwy85xxjgxvo?at_medium=RSS&at_campaign=rss",
-   "title": "Gibbs-White stars, Fofana struggles - player ratings for Forest v Chelsea",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cmwy85xxjgxvo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "group": "영국 언론",
-   "date": 1795816788000,
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/1da8/live/2c6e0460-eaaf-11f1-bf81-6f3b4557bf15.jpg",
-   "added": 1795818338884,
-   "cat": "프리뷰",
-   "titleKo": "깁스-화이트의 활약, 포파나의 부진 - 노팅엄 포레스트 대 첼시 선수 평점"
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMia0FVX3lxTE45MEVkUk5EYjNTaDdlRThkYkFPNWlXVWJjalNpOEhJRWlVbC1fQkxZRkV2UUptdE41Q0pmUW83WU1FLVh4U2diWGJfUHlnXzlLUUtDVnpmdkJzbExobmV0am9PRVdxS3lDZV93?oc=5",
-   "title": "Nottm Forest 3-2 Chelsea: How the players rated",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE45MEVkUk5EYjNTaDdlRThkYkFPNWlXVWJjalNpOEhJRWlVbC1fQkxZRkV2UUptdE41Q0pmUW83WU1FLVh4U2diWGJfUHlnXzlLUUtDVnpmdkJzbExobmV0am9PRVdxS3lDZV93?oc=5",
-   "source": "BBC",
-   "group": "영국 언론",
-   "date": 1795816788000,
-   "added": 1795818338885,
-   "cat": null,
-   "titleKo": "노팅엄 포레스트 3-2 첼시: 선수 평점"
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPWkRXX3R1NllvZzR3UERSYXNfT1EwcDBIeTVTLThxU3FGdVc1NlhGUUU1c0FwbnYtb3NSeWs1X09UdkpLalRvRkVrSHp1R3V4YkQ3ZFRrUzVjNzJoUVNUUHVWWU52dG5EOTZXc0VXdEZRNktjTnQ1SC02anh5U3hVYUw5SWpvbmNpdEtzWERB?oc=5",
-   "title": "Nottingham Forest 3-2 Chelsea, Premier League: Post-match reaction, ratings",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPWkRXX3R1NllvZzR3UERSYXNfT1EwcDBIeTVTLThxU3FGdVc1NlhGUUU1c0FwbnYtb3NSeWs1X09UdkpLalRvRkVrSHp1R3V4YkQ3ZFRrUzVjNzJoUVNUUHVWWU52dG5EOTZXc0VXdEZRNktjTnQ1SC02anh5U3hVYUw5SWpvbmNpdEtzWERB?oc=5",
-   "source": "Yahoo Sports",
-   "group": "영국 언론",
-   "date": 1795816716000,
-   "added": 1795818338885,
-   "cat": "프리뷰",
-   "titleKo": "노팅엄 포레스트 3-2 첼시, 프리미어리그: 경기 후 반응, 평점"
-  },
-  {
-   "id": "https://www.mirror.co.uk/sport/football/match-reports/nottingham-forest-chelsea-premier-league-37924253",
-   "title": "Toxic Chelsea's woes continue as Nottingham Forest add to Xabi Alonso's misery",
-   "link": "https://www.mirror.co.uk/sport/football/match-reports/nottingham-forest-chelsea-premier-league-37924253",
-   "source": "Mirror",
-   "group": "영국 언론",
-   "date": 1795816678000,
-   "image": "https://i2-prod.mirror.co.uk/incoming/article37924426.ece/ALTERNATES/s615/0_GettyImages-2307171785.jpg",
-   "added": 1795818338885,
-   "cat": null,
-   "titleKo": "노팅엄 포레스트가 사비 알론소의 고통을 가중시키면서 첼시의 악재는 계속됩니다."
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPeWs2cmZzWXhsWGVaMXJBa3hMYXlqSDlGSkVXMnpDRG5PLXF0bWx0SC1QclB1bGR1REpJZTJJNjlYbW1pZ3RUd1RlYzR3VTQ0NmxFNTZ0VG1pVFJna0UwYko4WmRzVlE1MElqWWtGZWdyTXF5T2FFdk4tOEl0akFBRjV3ZGJZeUlxdGhsWUFEbTJ6NFZFWU0yUnJuRnZ2cWFzXzFNdU1MOGJKZw?oc=5",
-   "title": "Premier League 2 report: Norwich City 2-5 Chelsea Cobham Next Gen",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPeWs2cmZzWXhsWGVaMXJBa3hMYXlqSDlGSkVXMnpDRG5PLXF0bWx0SC1QclB1bGR1REpJZTJJNjlYbW1pZ3RUd1RlYzR3VTQ0NmxFNTZ0VG1pVFJna0UwYko4WmRzVlE1MElqWWtGZWdyTXF5T2FFdk4tOEl0akFBRjV3ZGJZeUlxdGhsWUFEbTJ6NFZFWU0yUnJuRnZ2cWFzXzFNdU1MOGJKZw?oc=5",
-   "source": "첼시 공식",
-   "group": "공식·FotMob",
-   "date": 1795816536000,
-   "added": 1795818338886,
-   "cat": null,
-   "titleKo": "프리미어리그 2 경기 결과: 노리치 시티 2-5 첼시 코범 넥스트젠"
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOal9PbjkxTE9aYkdPNkxsNDJhSGdPeWZrNFk4THFaaVNGdFEwRng2Um9HVTYxQ2xZMUxLbTZLQ1Q3dUNfdzhwUUdSYU5ISElyNW9kc0dQcUU0ZzEtZmFYZWc3RkpFWkJZN2tWTmIwRnlTVHdmaldrTmdreWduejh4X01fXzVnSWFDOUJIWTgtanFzMy0xVnc?oc=5",
-   "title": "Nottingham Forest vs Chelsea: Emmanuel Emegha gives visitors late hope",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOal9PbjkxTE9aYkdPNkxsNDJhSGdPeWZrNFk4THFaaVNGdFEwRng2Um9HVTYxQ2xZMUxLbTZLQ1Q3dUNfdzhwUUdSYU5ISElyNW9kc0dQcUU0ZzEtZmFYZWc3RkpFWkJZN2tWTmIwRnlTVHdmaldrTmdreWduejh4X01fXzVnSWFDOUJIWTgtanFzMy0xVnc?oc=5",
-   "source": "Sky Sports",
-   "group": "영국 언론",
-   "date": 1795816472000,
-   "added": 1795818338885,
-   "cat": null,
-   "titleKo": "노팅엄 포레스트 대 첼시: 에마뉘엘 에메가가 원정팀에 막판 희망을 안겨주다"
-  },
-  {
-   "id": "https://www.thesun.co.uk/sport/41177696/xabi-alonso-clings-on-fofana-horror-show/",
-   "title": "Nottingham Forest 3 Chelsea 2: Alonso clinging on to his job as baffling XI and Fofana horror show blow up in his face",
-   "link": "https://www.thesun.co.uk/sport/41177696/xabi-alonso-clings-on-fofana-horror-show/",
-   "source": "The Sun",
-   "group": "영국 언론",
-   "date": 1795816443000,
-   "image": "https://www.thesun.co.uk/wp-content%2Fuploads%2F2026%2F11%2Fnewspress-collage-4efoc6dfz-1795815839176.jpg?quality%3D90%26strip%3Dall%261795815864%261795815864",
-   "added": 1795818338885,
-   "cat": null,
-   "titleKo": "노팅엄 포레스트 3-2 첼시: 알론소 감독, 혼란스러운 선발 명단과 포파나의 최악의 경기력으로 인해 감독직을 유지하기 어려워짐"
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMinAFBVV95cUxObUFpeU9va2lUeUJ3WW1TeHJmTHUxNGFFR0dadGxMa0pXLXRPdVpFZWxmU2o5eG1UaEp2aEFwSEtLTXRUWlNqZ3NiSXdydUl1Q2wzanlwaTVoaGpvU1RnUzJSeDdpZVo0ZmxyMGNTblVLbl9SaUZnb3VhcjNjeG9ka205VUlXN2ZoaWxyMFdpb2JubXptMFNZXzNZbmc?oc=5",
-   "title": "Chelsea beaten by Nottingham Forest as pressure increases on Alonso",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxObUFpeU9va2lUeUJ3WW1TeHJmTHUxNGFFR0dadGxMa0pXLXRPdVpFZWxmU2o5eG1UaEp2aEFwSEtLTXRUWlNqZ3NiSXdydUl1Q2wzanlwaTVoaGpvU1RnUzJSeDdpZVo0ZmxyMGNTblVLbl9SaUZnb3VhcjNjeG9ka205VUlXN2ZoaWxyMFdpb2JubXptMFNZXzNZbmc?oc=5",
-   "source": "London Evening Standard",
-   "group": "영국 언론",
-   "date": 1795816441000,
-   "added": 1795818338885,
-   "cat": null,
-   "titleKo": "노팅엄 포레스트에 패한 첼시, 알론소 감독에 대한 압박이 가중되다"
-  },
-  {
-   "id": "https://www.football.london/chelsea-fc/news/chelsea-player-ratings-vs-nottingham-34978795",
-   "title": "Chelsea player ratings vs Nottingham Forest as 2/10 abysmal, Palmer poor and Rogers frustrates",
-   "link": "https://www.football.london/chelsea-fc/news/chelsea-player-ratings-vs-nottingham-34978795",
-   "source": "football.london",
-   "group": "영국 언론",
-   "date": 1795816427000,
-   "image": "https://i2-prod.football.london/incoming/article34979347.ece/ALTERNATES/s615/0_GettyImages-2307164098.jpg",
-   "added": 1795818338884,
-   "cat": "프리뷰",
-   "titleKo": "노팅엄 포레스트와의 경기에서 첼시 선수 평점: 2/10 최악, 팔머 부진, 로저스 실망"
-  },
-  {
-   "id": "https://www.talkchelsea.net/news-now/emegha-chelsea-a-chance-quick-reactions/",
-   "title": "(Video): Emegha’s quick reactions and well-timed run give Chelsea a chance",
-   "link": "https://www.talkchelsea.net/news-now/emegha-chelsea-a-chance-quick-reactions/",
-   "source": "Talk Chelsea",
-   "group": "팬 블로그",
-   "date": 1795816035000,
-   "image": "https://icdn.talkchelsea.net/wp-content/uploads/2026/11/Emmanuel-Emegha-scores-for-Chelsea-e1795817544747-414x228.jpg",
-   "added": 1795818338886,
-   "cat": null,
-   "titleKo": "(동영상): 에메가의 빠른 반응과 적절한 타이밍의 질주로 첼시가 기회를 잡았습니다."
-  },
-  {
-   "id": "https://www.skysports.com/football/nottingham-forest-vs-chelsea/report/559562",
-   "title": "Forest beat Chelsea to heap pressure on Alonso as Fofana is booed",
-   "link": "https://www.skysports.com/football/nottingham-forest-vs-chelsea/report/559562",
-   "source": "Sky Sports",
-   "group": "영국 언론",
-   "date": 1795815900000,
-   "image": "https://e2.365dm.com/26/11/1920x1080/skysports-morgan-gibbs-white_7418255.jpg?20261127214157",
-   "added": 1795818338884,
-   "cat": null,
-   "titleKo": "포레스트, 첼시를 꺾고 알론소 감독에게 압박 가해. 포파나, 야유 받아"
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNUzZhQkM0R0NsZ1h3Nkp5b29yeTVQU1BMSldvWHJUZzB4c1RtRWpoMEdSN0VWTThnX1dZUDIxRWhZWWRmWWIzeG9FZkN0dnU1OEQzY0pJV0VsUlY3eG5ZSmZiUFg2WGdGUk5NTmtVczRiWjNBSV9tcUYxdVBETWl1SGZNRFFTSTg?oc=5",
-   "title": "Bournemouth - Chelsea",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNUzZhQkM0R0NsZ1h3Nkp5b29yeTVQU1BMSldvWHJUZzB4c1RtRWpoMEdSN0VWTThnX1dZUDIxRWhZWWRmWWIzeG9FZkN0dnU1OEQzY0pJV0VsUlY3eG5ZSmZiUFg2WGdGUk5NTmtVczRiWjNBSV9tcUYxdVBETWl1SGZNRFFTSTg?oc=5",
-   "source": "Flashscore.com",
-   "group": "영국 언론",
-   "date": 1795815757000,
-   "added": 1795852020549,
-   "cat": null,
-   "titleKo": "본머스 - 첼시"
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNRllmVnp5M0lIQ0stQXMzcFd5TTQwbmZLWjYtSWRNRF94QTNWd3NTOFM1VmVtS0h5RDJuT2Y0aWlmM28wNkN3eng2VG8zM0RabE5WeDVIRDhYNGt2X1lQQVVFVGdnUzBsXzFrRnRKSlpfUWl6MlZ0NXdVV0ZFNFdETS12aWVwbGdFYmY5MWtCMUdyVUphenJVbktqTmU?oc=5",
-   "title": "Nottingham Forest vs Chelsea: Morgan Gibbs-White nets again",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNRllmVnp5M0lIQ0stQXMzcFd5TTQwbmZLWjYtSWRNRF94QTNWd3NTOFM1VmVtS0h5RDJuT2Y0aWlmM28wNkN3eng2VG8zM0RabE5WeDVIRDhYNGt2X1lQQVVFVGdnUzBsXzFrRnRKSlpfUWl6MlZ0NXdVV0ZFNFdETS12aWVwbGdFYmY5MWtCMUdyVUphenJVbktqTmU?oc=5",
-   "source": "Sky Sports",
-   "group": "영국 언론",
-   "date": 1795815607000,
-   "added": 1795821721927,
-   "cat": null,
-   "titleKo": "노팅엄 포레스트 vs 첼시: 모건 깁스-화이트, 또다시 골망을 흔들다"
   }
  ]
 }
