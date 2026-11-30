@@ -1,5 +1,5 @@
 {
- "updated": 1795996159533,
+ "updated": 1795998863933,
  "stats": {
   "BBC Sport": 24,
   "Sky Sports": 0,
@@ -21,13 +21,13 @@
   "인터풋볼": 0,
   "풋볼리스트": 1,
   "베스트일레븐": 0,
-  "구글뉴스(한국어)": 37,
+  "구글뉴스(한국어)": 34,
   "Talk Chelsea": 10,
   "Chelsea News": 10,
   "The Chelsea Blog": 10,
   "Chelsea Supporters Trust": 10,
   "첼시 공식": 80,
-  "FotMob": 10,
+  "FotMob": "실패: 403",
   "이번 상대": "다음 경기를 못 찾음"
  },
  "match": {
@@ -843,6 +843,16 @@
   ]
  },
  "items": [
+  {
+   "id": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNWTFGeDNDTzlnenlBVUhTMGMtWTJicHVVWE8yVVNjNkhqUVZQVlg5ZkZoOUd2ZGc1STZ5ejFDSjI3Sm01SmlkN0xLQndaX1huc1k4Q2NVM1ZjQ05SR3F1bjFNaWgwTHUtbFZENnJLTWlxN2w1XzVTS1dDYVdPR2M2VUNyOVhtRmIxU0NOem52RlB0MGNfYlFiODN4RDlWQUhTQlI5QkdWbzFVSWh5RWZEcHVqZXBmUQ?oc=5",
+   "title": "Vigil honors Boston man killed at Chelsea football game as police seek footage",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNWTFGeDNDTzlnenlBVUhTMGMtWTJicHVVWE8yVVNjNkhqUVZQVlg5ZkZoOUd2ZGc1STZ5ejFDSjI3Sm01SmlkN0xLQndaX1huc1k4Q2NVM1ZjQ05SR3F1bjFNaWgwTHUtbFZENnJLTWlxN2w1XzVTS1dDYVdPR2M2VUNyOVhtRmIxU0NOem52RlB0MGNfYlFiODN4RDlWQUhTQlI5QkdWbzFVSWh5RWZEcHVqZXBmUQ?oc=5",
+   "source": "News Link Live",
+   "group": "영국 언론",
+   "date": 1795996555000,
+   "added": 1795998863500,
+   "cat": null
+  },
   {
    "id": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNeUhsSGFsTVgwNXQ5V0o5Ynh2RmstdnRGTmVuQzJmeFNwNG5USVBCRENXMG1nQmFubUdGbHdmRU5XN3lHeUtEbmNIZ2pZMjN3Wm53MnVXNXUtUm85RjkxcHVWOWs4blRlTW5DRlVyb0RMZDN5NG1weTRFUXo5OWxWdUU0bTFiMmN0clFESzMwRQ?oc=5",
    "title": "Football Live Scores: Chelsea vs Crystal Palace, English Premier League, 2026/27 | Nine Wide World of Sports",
@@ -4232,17 +4242,6 @@
    "added": 1795811232710,
    "cat": null,
    "titleKo": "“강한 성격과 뚜렷한 개성” – 사비 알론소, 팀의 큰 변화에 대해"
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBaM281TnVLMW5QT3pnU1lWal9VaE8tOUVUWTVRQkRnei1GY3JwSnhTdjRyVHpsa2l5eGxwVlYtbXBmWTNlTkRzOVAtRVNUTTA?oc=5",
-   "title": "Chelsea lead Premier League in shooting accuracy as Nottingham Forest rank last",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBaM281TnVLMW5QT3pnU1lWal9VaE8tOUVUWTVRQkRnei1GY3JwSnhTdjRyVHpsa2l5eGxwVlYtbXBmWTNlTkRzOVAtRVNUTTA?oc=5",
-   "source": "懂球帝",
-   "group": "영국 언론",
-   "date": 1795808340000,
-   "added": 1795847331581,
-   "cat": null,
-   "titleKo": "첼시가 슈팅 정확도에서 프리미어리그 1위를 차지했으며, 노팅엄 포레스트는 최하위를 기록했습니다."
   }
  ]
 }
