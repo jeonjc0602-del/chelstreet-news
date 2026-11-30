@@ -1,13 +1,13 @@
 {
- "updated": 1796032210154,
+ "updated": 1796036227106,
  "stats": {
   "BBC Sport": 24,
-  "Sky Sports": 0,
-  "talkSPORT": "실패: 기사 목록 없음",
+  "Sky Sports": 1,
+  "talkSPORT": 7,
   "The Guardian": "실패: 403",
   "football.london": 25,
-  "Evening Standard": 2,
-  "The Sun": "실패: 기사 목록 없음",
+  "Evening Standard": 3,
+  "The Sun": 0,
   "Mirror": 0,
   "Daily Mail": 4,
   "Telegraph": 5,
@@ -17,11 +17,11 @@
   "CaughtOffside": 4,
   "90min": 1,
   "The Athletic": 2,
-  "구글뉴스(영어)": 70,
+  "구글뉴스(영어)": 71,
   "인터풋볼": 0,
   "풋볼리스트": 1,
   "베스트일레븐": 0,
-  "구글뉴스(한국어)": 22,
+  "구글뉴스(한국어)": 21,
   "Talk Chelsea": 10,
   "Chelsea News": 10,
   "The Chelsea Blog": 10,
@@ -844,6 +844,65 @@
  },
  "items": [
   {
+   "id": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNNHZrMllqdUk3Q0hCcm1GdHNtZ3JLSzJDWXhLLThsMEZiZlM1NkdoYWZiYnFWdjNreDM2VG5XeHRnTWlrcW44MC1BeHhYVGZTUUFyVjJFTm5ZUEhnbzEyUzJWQllDdGtQS3FUeG05NWhJdnFCNFF3WlU1cFhzREZpcVZ6VXVLX1FjSFk3aG5SZEtzbzVuMXBNcnprTmJWZUxiQUdQX0ducDBna21WU284TlBiSzBVRjhtWGU0YVoycXhrU0plU1ZjU0FmVjkxTC02QmVpR3Q2LWM2R2NYdjFWMkU3YzNOM3pKbHZRWmJIZw?oc=5",
+   "title": "Chelsea XI vs Crystal Palace: Confirmed team news and predicted lineup",
+   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNNHZrMllqdUk3Q0hCcm1GdHNtZ3JLSzJDWXhLLThsMEZiZlM1NkdoYWZiYnFWdjNreDM2VG5XeHRnTWlrcW44MC1BeHhYVGZTUUFyVjJFTm5ZUEhnbzEyUzJWQllDdGtQS3FUeG05NWhJdnFCNFF3WlU1cFhzREZpcVZ6VXVLX1FjSFk3aG5SZEtzbzVuMXBNcnprTmJWZUxiQUdQX0ducDBna21WU284TlBiSzBVRjhtWGU0YVoycXhrU0plU1ZjU0FmVjkxTC02QmVpR3Q2LWM2R2NYdjFWMkU3YzNOM3pKbHZRWmJIZw?oc=5",
+   "source": "London Evening Standard",
+   "group": "영국 언론",
+   "date": 1796035377000,
+   "added": 1796036217952,
+   "cat": "오피셜",
+   "titleKo": "첼시 XI vs 크리스털 팰리스: 확정된 팀 소식 및 예상 선발 명단"
+  },
+  {
+   "id": "https://www.standard.co.uk/sport/football/chelsea-fc-xi-vs-crystal-palace-confirmed-team-news-predicted-lineup-injury-latest-premier-league-2026-b1306984.html",
+   "title": "Chelsea XI vs Crystal Palace: Confirmed team news, predicted lineup, injury latest for Premier League",
+   "link": "https://www.standard.co.uk/sport/football/chelsea-fc-xi-vs-crystal-palace-confirmed-team-news-predicted-lineup-injury-latest-premier-league-2026-b1306984.html",
+   "source": "Evening Standard",
+   "group": "영국 언론",
+   "date": 1796035003000,
+   "image": "https://static.standard.co.uk/2026/11/30/10/03/ChelseaPredictedXI2627.png?width=1200&auto=webp&crop=3%3A2",
+   "added": 1796036217952,
+   "cat": "오피셜",
+   "titleKo": "첼시 XI vs 크리스털 팰리스: 확정된 팀 소식, 예상 선발 명단, 프리미어리그 부상자 최신 소식"
+  },
+  {
+   "id": "https://www.skysports.com/football/news/11095/13618306/xabi-alonso-is-in-trouble-if-chelsea-lose-to-crystal-palace-this-week-says-paul-merson",
+   "title": "Merson: Alonso is in trouble if Chelsea lose to Palace",
+   "link": "https://www.skysports.com/football/news/11095/13618306/xabi-alonso-is-in-trouble-if-chelsea-lose-to-crystal-palace-this-week-says-paul-merson",
+   "source": "Sky Sports",
+   "group": "영국 언론",
+   "date": 1796034000000,
+   "image": "https://e2.365dm.com/26/11/1920x1080/skysports-merson-says-premier-league_7414330.jpg?20261123112357",
+   "added": 1796036217951,
+   "cat": null,
+   "titleKo": "머슨: 첼시가 팰리스에 패한다면 알론소 감독은 곤경에 처할 것"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMijAFBVV95cUxORFJ5MmlwZ3g1WW5iNU5CQ1gwSWRlejJPeXlKay1oZTZzOU9FSmI1NnZwczgyaElhM3F4OFV1d3FQZEppVVZKSWNkdVhZMWw5UGV1T0gzN21PUWZya0Zlc202LTVFTHRlQ2pvXzkxV2JXZmhfMlJOZDBodDFsOUdDZDJZZU10OVgtelZkVA?oc=5",
+   "title": "Chelsea vs Crystal Palace Preview, prediction, injury news & lineups | Premier League 2026-27",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxORFJ5MmlwZ3g1WW5iNU5CQ1gwSWRlejJPeXlKay1oZTZzOU9FSmI1NnZwczgyaElhM3F4OFV1d3FQZEppVVZKSWNkdVhZMWw5UGV1T0gzN21PUWZya0Zlc202LTVFTHRlQ2pvXzkxV2JXZmhfMlJOZDBodDFsOUdDZDJZZU10OVgtelZkVA?oc=5",
+   "source": "Khel Now",
+   "group": "영국 언론",
+   "date": 1796032740000,
+   "added": 1796036217952,
+   "cat": "부상",
+   "titleKo": "첼시 vs 크리스털 팰리스 경기 프리뷰, 예측, 부상 소식 및 선발 명단 | 2026-27시즌 프리미어리그"
+  },
+  {
+   "id": "https://talksport.com/football/4738145/alan-pardew-james-maddison-england-recall-reaction-tottenham/",
+   "title": "James Maddison tipped for first England call-up in nearly three years amid Chelsea duo concerns",
+   "link": "https://talksport.com/football/4738145/alan-pardew-james-maddison-england-recall-reaction-tottenham/",
+   "source": "talkSPORT",
+   "group": "영국 언론",
+   "date": 1796031511000,
+   "added": 1796036217951,
+   "cat": null,
+   "titleKo": "첼시 듀오에 대한 우려 속에서 제임스 매디슨이 거의 3년 만에 잉글랜드 대표팀에 처음으로 차출될 것으로 예상됩니다.",
+   "imgTried": true,
+   "image": "https://talksport.com/wp-content/uploads/2026/11/crop-4738259.jpg?strip=all&quality=100&w=1920&h=1080&crop=1"
+  },
+  {
    "id": "https://www.standard.co.uk/sport/football/transfer-news-live-arsenal-fc-man-utd-chelsea-liverpool-nusa-paz-richarlison-b1303142.html",
    "title": "Transfer news LIVE: Nusa to Arsenal, Paz talks; Man Utd shock target, Chelsea, Liverpool latest",
    "link": "https://www.standard.co.uk/sport/football/transfer-news-live-arsenal-fc-man-utd-chelsea-liverpool-nusa-paz-richarlison-b1303142.html",
@@ -854,6 +913,18 @@
    "added": 1796032195530,
    "cat": "이적",
    "titleKo": "이적 시장 뉴스 라이브: 누사가 아스널로, 파즈 협상; 맨유의 깜짝 영입 대상, 첼시, 리버풀 최신 소식"
+  },
+  {
+   "id": "https://www.sportsmole.co.uk/football/chelsea/injuries-and-suspensions/anyone-back-for-alonso-chelsea-injury-suspension-list-vs-crystal-palace_610186.html",
+   "title": "Chelsea injury, suspension list and return dates vs. Crystal Palace: Reece James, Joao Pedro, Jorrel Hato latest",
+   "link": "https://www.sportsmole.co.uk/football/chelsea/injuries-and-suspensions/anyone-back-for-alonso-chelsea-injury-suspension-list-vs-crystal-palace_610186.html",
+   "source": "Sports Mole",
+   "group": "영국 언론",
+   "date": 1796030640000,
+   "image": "https://www.sportsmole.co.uk/thumbor/L7pfeVBdBMR7rVR0UXKvtnv_mSQ=/1200x0/smart/filters:format(webp)/https%3A%2F%2Fsportsmole-media-prod.s3.gra.io.cloud.ovh.net%2Fuploads%2F2026%2F11%2Ficonsportxalamy-3g16t6d-1-6aeda480e002c833544915.jpg",
+   "added": 1796036217952,
+   "cat": "부상",
+   "titleKo": "첼시 부상, 출장 정지 명단 및 복귀 일정(크리스털 팰리스전): 리스 제임스, 주앙 페드로, 조렐 하토 최근 소식"
   },
   {
    "id": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOclFHVjZ1M2IzdDRyb0FPX0I3XzJ5VTZaaHZQTHJib1FnUFhraFI2TUFrVVVXQjlnMFpRSjBCUzExOW9NeWE0QjU1bVNXcFhlMTVUV2NoT0pTVC0xdzNGUjFNRm1GUkRDMGJCN1FoWmRZNVNEUVdYaDQzalBpbUExV2stN2NuSzl4RUoxQlloUERsSXpxSkxFdWFwY00xSG12ZTg2N3NsRjJNNWlPYnpJOUFkTEs?oc=5",
@@ -913,6 +984,17 @@
    "added": 1796032195531,
    "cat": null,
    "titleKo": "게타페가 관심을 보임에 따라 첼시가 가르나초의 복귀를 배제한 것으로 알려짐"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQVjlxcnB1Y3RVVkJQZXVVbVhyalRZWFZIenhkVzFlRmFnemgydWJ2U0gxemxaMnBtU1g4RzZPM2FVcEZtalIydXJMWmtrMEVjNkdWbjZCMnNWNkg5YW1qa28xYmZtWTF1akZ0ckRzelp2OFFSUGVSMnU4Wk5SVkFRRkNTaEpnOWpabko4ZFlNSlc5Zm9tS0RBSzVBLVB4VlUtdXFUVS1JRVnSAagBQVVfeXFMUFY5cXJwdWN0VVZCUGV1VW1YcmpUWVhWSHp4ZFcxZUZhZ3poMnVidlNIMXpsWjJwbVNYOEc2TzNhVXBGbWpSMnVyTFprazBFYzZHVm42QjJzVjZIOWFtamtvMWJmbVkxdWpGdHJEc3padjhRUlBlUjJ1OFpOUlZBUUZDU2hKZzlqWm5KOGRZTUpXOWZvbUtEQUs1QS1QeFZVLXVxVFUtSUVZ?oc=5",
+   "title": "Chelsea teammates back Estevao as Alonso keeps him on bench",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQVjlxcnB1Y3RVVkJQZXVVbVhyalRZWFZIenhkVzFlRmFnemgydWJ2U0gxemxaMnBtU1g4RzZPM2FVcEZtalIydXJMWmtrMEVjNkdWbjZCMnNWNkg5YW1qa28xYmZtWTF1akZ0ckRzelp2OFFSUGVSMnU4Wk5SVkFRRkNTaEpnOWpabko4ZFlNSlc5Zm9tS0RBSzVBLVB4VlUtdXFUVS1JRVnSAagBQVVfeXFMUFY5cXJwdWN0VVZCUGV1VW1YcmpUWVhWSHp4ZFcxZUZhZ3poMnVidlNIMXpsWjJwbVNYOEc2TzNhVXBGbWpSMnVyTFprazBFYzZHVm42QjJzVjZIOWFtamtvMWJmbVkxdWpGdHJEc3padjhRUlBlUjJ1OFpOUlZBUUZDU2hKZzlqWm5KOGRZTUpXOWZvbUtEQUs1QS1QeFZVLXVxVFUtSUVZ?oc=5",
+   "source": "Chelsea FC Latest News .com",
+   "group": "영국 언론",
+   "date": 1796024252000,
+   "added": 1796036217953,
+   "cat": null,
+   "titleKo": "알론소 감독이 에스타우를 벤치에 앉혀 두자, 첼시 팀 동료들이 에스타우를 지지"
   },
   {
    "id": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQV0VyenJwTk1OcVJReDlMVERVVm9jZVNiMTAtdVZTbzUwd2JVV3ktQk9tdmlvdGQzeEdpbVJ6RzhPbldKNWl4OUVNQmlHM05YZVJRMEdkTzJyaUpkYmYtQVhURzN4T1RJTHc3SGU4WWJqV1d2UDJRMWRPUHAzRVZJWDlrcl9NaFZYOWt5ZXF5R21BTUNNbWxxVHlxM2pIWTBk?oc=5",
@@ -4156,86 +4238,6 @@
    "added": 1795818338885,
    "cat": null,
    "titleKo": "노팅엄 포레스트 3-2 첼시: 3연패 후 샤비 알론소 감독에 대한 압박이 가중됨"
-  },
-  {
-   "id": "https://www.skysports.com/watch/video/13617372/nottingham-forest-3-2-chelsea-premier-league-highlights",
-   "title": "Chelsea woes continue as Gibbs-White fires Forest to victory",
-   "link": "https://www.skysports.com/watch/video/13617372/nottingham-forest-3-2-chelsea-premier-league-highlights",
-   "source": "Sky Sports",
-   "group": "영국 언론",
-   "date": 1795817280000,
-   "image": "https://e1.365dm.com/26/11/1920x1080/skysports-chelsea-forest_7418280.jpg?20261127220106",
-   "added": 1795818338884,
-   "cat": null,
-   "titleKo": "깁스-화이트의 득점으로 포레스트가 승리하며 첼시의 부진이 계속됩니다."
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTjU3eUJGa2lvNmtWRTZuYmZydzBNZnJFQ1BRdzR0Rm1FVGpkX0Q2QUJsZURzTkJjRDZWZnZ1Y244Y3Y3a1RVZFlXRGxhQ1V3eFhSRzhvOTZoVWNncWZoR2pqaHlQZjdYYUlIYVNrRHlMUjVYSXZHdkFoLWRqYlVubWIwODN2QlJrb3ZYcnBLMGdlVlNZMDVuWlVwSFQ0Wm1xcnJDMTlPVm5HSXR1dDY3OW9lcw?oc=5",
-   "title": "Chelsea player ratings: Defender handed 3/10 for ‘critical error’",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTjU3eUJGa2lvNmtWRTZuYmZydzBNZnJFQ1BRdzR0Rm1FVGpkX0Q2QUJsZURzTkJjRDZWZnZ1Y244Y3Y3a1RVZFlXRGxhQ1V3eFhSRzhvOTZoVWNncWZoR2pqaHlQZjdYYUlIYVNrRHlMUjVYSXZHdkFoLWRqYlVubWIwODN2QlJrb3ZYcnBLMGdlVlNZMDVuWlVwSFQ0Wm1xcnJDMTlPVm5HSXR1dDY3OW9lcw?oc=5",
-   "source": "London Evening Standard",
-   "group": "영국 언론",
-   "date": 1795817162000,
-   "added": 1795821721927,
-   "cat": "프리뷰",
-   "titleKo": "첼시 선수 평점: 수비수가 '치명적인 실수'로 3/10점 받음"
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQeEU4RXhLNTBlWGZpSmRoWEloNVI3alk1RU1qWjFmcnJONWJ3MUs1Zll6a2ZJWHRvREs4X0dkbjBJck13SURBbmJldE9HclozWHJtYXZVazF5eEdZVzJCUUhOeUJLN01VZW9HV2N3YTA2S0tfM0lhN2R6ZUJMaDBDaVdmaHZQRjhBd19mTg?oc=5",
-   "title": "Match report: Nottingham Forest 3-2 Chelsea | News | Official Site",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQeEU4RXhLNTBlWGZpSmRoWEloNVI3alk1RU1qWjFmcnJONWJ3MUs1Zll6a2ZJWHRvREs4X0dkbjBJck13SURBbmJldE9HclozWHJtYXZVazF5eEdZVzJCUUhOeUJLN01VZW9HV2N3YTA2S0tfM0lhN2R6ZUJMaDBDaVdmaHZQRjhBd19mTg?oc=5",
-   "source": "Chelsea Football Club",
-   "group": "영국 언론",
-   "date": 1795817133000,
-   "added": 1795818338885,
-   "cat": "오피셜",
-   "titleKo": "경기 보고서: 노팅엄 포레스트 3-2 첼시 | 뉴스 | 공식 사이트"
-  },
-  {
-   "id": "https://www.talkchelsea.net/news/chelsea-rank-errors-big-chances-faced/",
-   "title": "Where Chelsea rank for errors, big chances faced and other key defensive stats",
-   "link": "https://www.talkchelsea.net/news/chelsea-rank-errors-big-chances-faced/",
-   "source": "Talk Chelsea",
-   "group": "팬 블로그",
-   "date": 1795817118000,
-   "image": "https://icdn.talkchelsea.net/wp-content/uploads/2026/11/Getty-Images-14-414x270.jpg",
-   "added": 1795818338886,
-   "cat": "프리뷰",
-   "titleKo": "첼시의 실책, 상대한 결정적 기회 및 기타 주요 수비 지표 순위"
-  },
-  {
-   "id": "https://www.standard.co.uk/sport/football/chelsea-fc-player-ratings-fofana-emegha-nottingham-forest-b1306764.html",
-   "title": "Chelsea player ratings vs Nottingham Forest: Defender handed 3/10 for ‘critical error’ in worrying defeat",
-   "link": "https://www.standard.co.uk/sport/football/chelsea-fc-player-ratings-fofana-emegha-nottingham-forest-b1306764.html",
-   "source": "Evening Standard",
-   "group": "영국 언론",
-   "date": 1795817114000,
-   "image": "https://static.standard.co.uk/2026/11/27/22/2307164418..?width=1200&auto=webp&crop=3%3A2",
-   "added": 1795818338885,
-   "cat": "프리뷰",
-   "titleKo": "노팅엄 포레스트전 첼시 선수 평점: 수비수가 '치명적인 실수'로 인해 우려스러운 패배를 당하며 3/10점 획득"
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPbDY3dTM1ZUNQY1FMcDZzWlJoMktmZEt3X0c1UkpXQ3hacGktclVxU1BON3diSWhfVGZFOERwZGJIN2c5TU5RM1o4REZMVmlhVGwwbzQ1OG91eVNnSXl2aDJGUnhndjU1Vk1rb0xnaHpwV1N2X1I2Yl82M1IxN0tqczM5RTQxOXJzc045U3RGWG1ZN0Y1ZC1OVGY4dkpkbWdjdm5FWjlQcW1WVW1zOWcwV3gwQTYzVjhkblJBTWJDRWQzMTdIcWtjWTZaWFZNenUyYnVmeXdsRUxaSE5Nc3piZm9zRzRMelNH?oc=5",
-   "title": "Chelsea Cup Nike Away Stadium Shirt 2026-27 - Kids with Sarwie 42 printing",
-   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPbDY3dTM1ZUNQY1FMcDZzWlJoMktmZEt3X0c1UkpXQ3hacGktclVxU1BON3diSWhfVGZFOERwZGJIN2c5TU5RM1o4REZMVmlhVGwwbzQ1OG91eVNnSXl2aDJGUnhndjU1Vk1rb0xnaHpwV1N2X1I2Yl82M1IxN0tqczM5RTQxOXJzc045U3RGWG1ZN0Y1ZC1OVGY4dkpkbWdjdm5FWjlQcW1WVW1zOWcwV3gwQTYzVjhkblJBTWJDRWQzMTdIcWtjWTZaWFZNenUyYnVmeXdsRUxaSE5Nc3piZm9zRzRMelNH?oc=5",
-   "source": "첼시 공식",
-   "group": "공식·FotMob",
-   "date": 1795817081000,
-   "added": 1795870736799,
-   "cat": null,
-   "titleKo": "첼시 컵 나이키 원정 경기장 유니폼 상의 2026-27 - 아동용, Sarwie 42 프린트"
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMingFBVV95cUxNUllhYVRFRGZHNmZIcGo1anZ6UVdmd1ZYQUd0MDdMTnNZam0yTkcxTEd2QzQxazMtWHd4V19hVkZ5VTJ6VjBpU3lmMlhuZXY5cFk0TTBoSVI5a1NNY0ZqQk1lR0lUTEMzRGU2bm1WZHd5V2VFQ1RxU1hyLW53MU1YR1dXQUFhZHQ4NmZYeEdpVTRYUmZOU2JRcThqWVpkdw?oc=5",
-   "title": "Nottingham Forest v Chelsea | Match",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNUllhYVRFRGZHNmZIcGo1anZ6UVdmd1ZYQUd0MDdMTnNZam0yTkcxTEd2QzQxazMtWHd4V19hVkZ5VTJ6VjBpU3lmMlhuZXY5cFk0TTBoSVI5a1NNY0ZqQk1lR0lUTEMzRGU2bm1WZHd5V2VFQ1RxU1hyLW53MU1YR1dXQUFhZHQ4NmZYeEdpVTRYUmZOU2JRcThqWVpkdw?oc=5",
-   "source": "첼시 공식",
-   "group": "공식·FotMob",
-   "date": 1795816800000,
-   "added": 1795975180382,
-   "cat": null,
-   "titleKo": "노팅엄 포레스트 vs 첼시 | 경기"
   }
  ]
 }
