@@ -1,12 +1,12 @@
 {
- "updated": 1796077802275,
+ "updated": 1796081609213,
  "stats": {
   "BBC Sport": 24,
   "Sky Sports": 1,
   "talkSPORT": 7,
   "The Guardian": "실패: 403",
   "football.london": 25,
-  "Evening Standard": 5,
+  "Evening Standard": 6,
   "The Sun": 3,
   "Mirror": 0,
   "Daily Mail": 2,
@@ -17,11 +17,11 @@
   "CaughtOffside": 1,
   "90min": 1,
   "The Athletic": 2,
-  "구글뉴스(영어)": 71,
-  "인터풋볼": 0,
+  "구글뉴스(영어)": 66,
+  "인터풋볼": 1,
   "풋볼리스트": 1,
   "베스트일레븐": 1,
-  "구글뉴스(한국어)": 21,
+  "구글뉴스(한국어)": 13,
   "Talk Chelsea": 10,
   "Chelsea News": 10,
   "The Chelsea Blog": 10,
@@ -844,6 +844,43 @@
  },
  "items": [
   {
+   "id": "https://www.interfootball.co.kr/news/articleView.html?idxno=699642",
+   "title": "맨유에 가려져서 그렇지 만만치않다...'최근 5경기 4패' 첼시, 내부 분열까지! \"젊은 선수들이 헨더슨과 웰백 존중 안 해\"",
+   "link": "https://www.interfootball.co.kr/news/articleView.html?idxno=699642",
+   "source": "인터풋볼",
+   "group": "한국 언론",
+   "date": 1796113500000,
+   "added": 1796081604463,
+   "cat": null,
+   "titleKo": "맨유에 가려져서 그렇지 만만치않다...'최근 5경기 4패' 첼시, 내부 분열까지! \"젊은 선수들이 헨더슨과 웰백 존중 안 해\"",
+   "imgTried": true,
+   "image": "https://cdn.interfootball.co.kr/news/thumbnail/202612/699642_834349_955_v150.jpg"
+  },
+  {
+   "id": "https://www.bbc.co.uk/sport/football/videos/ck8794q2q3qvo?at_medium=RSS&at_campaign=rss",
+   "title": "Are Alonso's Chelsea struggles going under the radar?",
+   "link": "https://www.bbc.co.uk/sport/football/videos/ck8794q2q3qvo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "group": "영국 언론",
+   "date": 1796081140000,
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/8050/live/41ba98c0-ed15-11f1-99b6-a35a62fa4264.jpg",
+   "added": 1796081604461,
+   "cat": null,
+   "titleKo": "알론소의 첼시에서의 어려움이 주목받지 못하고 있나요?"
+  },
+  {
+   "id": "https://www.standard.co.uk/sport/football/chelsea-fc-estevao-alonso-sack-merson-b1307117.html",
+   "title": "Xabi Alonso told the Chelsea player he must play against Crystal Palace or risk sack",
+   "link": "https://www.standard.co.uk/sport/football/chelsea-fc-estevao-alonso-sack-merson-b1307117.html",
+   "source": "Evening Standard",
+   "group": "영국 언론",
+   "date": 1796077348000,
+   "image": "https://static.standard.co.uk/2026/11/30/20/01M8FHT67BM7AYD1TGZ1YTFHD8.jpg?width=1200&auto=webp&crop=3%3A2",
+   "added": 1796081604462,
+   "cat": null,
+   "titleKo": "사비 알론소 감독, 첼시 선수에게 크리스털 팰리스와의 경기 출전 또는 경질 위험을 통보"
+  },
+  {
    "id": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPSmo2VUs2QWsyNWt2aUphbngtY3dnMHV6ZjNHRmhiYkNlaUxTSXJpbWRYREhGRmdXZ3NfeXF0QnVJU1o4a2Q4QWU0RDcwOWNGRzRvQmUyNWJ0R3JRM3I2Zzc4SmdjN0ZralNiemZ5UVpwREdxb0dVeVdvYVE3Ti1rOWJUelRhUnRpd3ZhTVJSaGM3RDJzUm9wdg?oc=5",
    "title": "Alonso told the one Chelsea player he must play against Crystal Palace or risk sack",
    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPSmo2VUs2QWsyNWt2aUphbngtY3dnMHV6ZjNHRmhiYkNlaUxTSXJpbWRYREhGRmdXZ3NfeXF0QnVJU1o4a2Q4QWU0RDcwOWNGRzRvQmUyNWJ0R3JRM3I2Zzc4SmdjN0ZralNiemZ5UVpwREdxb0dVeVdvYVE3Ti1rOWJUelRhUnRpd3ZhTVJSaGM3RDJzUm9wdg?oc=5",
@@ -1416,6 +1453,17 @@
    "added": 1796070467724,
    "cat": null,
    "titleKo": "첼시 뉴스, 득점, 하이라이트 등"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQdlZKS19NLUlOWlFvTmRUaUtzTWxFVkVOU0RXY0NXVEZrYWlzVjJpUHNnblRENldlZF9sUl9aeExNWlFQRDJUUGpKVFhFb0dLb3B4aFFuN3lOUU1ZdGFYUlNhQ0I2OEpuWDlQNW56VGFQeWZpRHpCcG00RmZMLXY3WHdoYk8?oc=5",
+   "title": "Tottenham Hotspur - Chelsea",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQdlZKS19NLUlOWlFvTmRUaUtzTWxFVkVOU0RXY0NXVEZrYWlzVjJpUHNnblRENldlZF9sUl9aeExNWlFQRDJUUGpKVFhFb0dLb3B4aFFuN3lOUU1ZdGFYUlNhQ0I2OEpuWDlQNW56VGFQeWZpRHpCcG00RmZMLXY3WHdoYk8?oc=5",
+   "source": "Flashscore.com",
+   "group": "영국 언론",
+   "date": 1796041925000,
+   "added": 1796081604462,
+   "cat": null,
+   "titleKo": "토트넘 홋스퍼 - 첼시"
   },
   {
    "id": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQcXNpaExfcmQyY2NVaW1OdDl3QUVTQ3FuanM1TnBvS29KYTBTMFNaRXlyQjYzM2JHMzJuT3Z3TzQtekZIQ2xKZXFta3hzUGdkdng1SjVYMDN5cGlkVVd2aGM0N2NDUEFwS21wY1VDTFI1dUowdU1OYmNVY2ozRlRmTDU5cFFPOFdyNE1DT1VONEozbG9yUGlPMjFOcWhpQ1FzaHlFWjh2TG9uTW1TdUlKcmlNTXRqU25QUmlIRW12NkVJV0ZRWWc?oc=5",
@@ -4170,6 +4218,17 @@
    "titleKo": "노팅엄 포레스트 3-2 첼시: 모건 깁스-화이트의 멀티골로 사비 알론소 감독에게 압박이 가해지고, 웨슬리 포파나는 야유를 받았습니다."
   },
   {
+   "id": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOU05xNFFjWGdEbVZZZGNoaTFtOV9CRVpOR0JKNjJ2UTRTRTgzcy1pTS1sb2tRV2diRWVvQ0hDQlZnWDY1ZGl6VW94VFRTREVscW82VHFyTFFQbVRIVDBYcHhEeGE0WWNUTHhYRUFfUThfRUphRUp0bDVaOU1OZmYwcXN5NFR2Rl91clhvSkZabzQ2Q3ppZERlNW9tWFJzb3hvaFpLenN3Mkk?oc=5",
+   "title": "PL Extended: Nottingham Forest 3-2 Chelsea | Video",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOU05xNFFjWGdEbVZZZGNoaTFtOV9CRVpOR0JKNjJ2UTRTRTgzcy1pTS1sb2tRV2diRWVvQ0hDQlZnWDY1ZGl6VW94VFRTREVscW82VHFyTFFQbVRIVDBYcHhEeGE0WWNUTHhYRUFfUThfRUphRUp0bDVaOU1OZmYwcXN5NFR2Rl91clhvSkZabzQ2Q3ppZERlNW9tWFJzb3hvaFpLenN3Mkk?oc=5",
+   "source": "첼시 공식",
+   "group": "공식·FotMob",
+   "date": 1795844495000,
+   "added": 1796081604463,
+   "cat": null,
+   "titleKo": "프리미어리그 연장전: 노팅엄 포레스트 3-2 첼시 | 동영상"
+  },
+  {
    "id": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVmR4VVhjQWNYTEZaenRnV3pMTUxTd1F3SzVQLXEyOHdpeG5odGlkX1p3NEZuaW1MMkw0bHRWa2piUHdvMUstZmZHQVg1aFJOc1dHbXpKcEJhOC1qMHkydzFwM0VMcHpFTlhNN21FY2V5TkpzV2FhQTFIMHlCNVNzVHFyVEVYRi1YTWVwMmpUazBEOUdGTE1zVzZtMXo4SFJG?oc=5",
    "title": "'Not many things are going our way' | Video",
    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVmR4VVhjQWNYTEZaenRnV3pMTUxTd1F3SzVQLXEyOHdpeG5odGlkX1p3NEZuaW1MMkw0bHRWa2piUHdvMUstZmZHQVg1aFJOc1dHbXpKcEJhOC1qMHkydzFwM0VMcHpFTlhNN21FY2V5TkpzV2FhQTFIMHlCNVNzVHFyVEVYRi1YTWVwMmpUazBEOUdGTE1zVzZtMXo4SFJG?oc=5",
@@ -4190,61 +4249,6 @@
    "added": 1795855074986,
    "cat": null,
    "titleKo": "노하, 첼시의 2025/26 프리미어리그 커뮤니티 주장으로 선정"
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOQS1ZMmNKUm9HaUpRTGxtSnNCRHFzUXREZTJjOXlvV0FfU3J1aUI1eXM2aldpNlFIS2psdVRFaGxwNXQ2NFpCUXF4ajNvNFdsTzNQNDRyZGpnVUthWktSUmMxQ0k0RVRRSXEwa0l1X1F3RkxfTXQwcmtpdHN6TXJSVTR3VldzMG5KT21NdEMtc0kzSXNoaXJQOVJQcXRNNk5tbTdUcHBvNWNacTRFRVJHMVIyNERXTmlLLV9ScTBpRTVlRUlFeDNyQjhTWEowb2k2a2VNNDdHOA?oc=5",
-   "title": "Chelsea Football Table Game - 20 Inch",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOQS1ZMmNKUm9HaUpRTGxtSnNCRHFzUXREZTJjOXlvV0FfU3J1aUI1eXM2aldpNlFIS2psdVRFaGxwNXQ2NFpCUXF4ajNvNFdsTzNQNDRyZGpnVUthWktSUmMxQ0k0RVRRSXEwa0l1X1F3RkxfTXQwcmtpdHN6TXJSVTR3VldzMG5KT21NdEMtc0kzSXNoaXJQOVJQcXRNNk5tbTdUcHBvNWNacTRFRVJHMVIyNERXTmlLLV9ScTBpRTVlRUlFeDNyQjhTWEowb2k2a2VNNDdHOA?oc=5",
-   "source": "첼시 공식",
-   "group": "공식·FotMob",
-   "date": 1795842610000,
-   "added": 1795879903747,
-   "cat": null,
-   "titleKo": "첼시 축구 테이블 게임 - 20인치"
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB4bTY4LW43RFBBeDRVUElpV0pFRjFFQ3pwelh2Zm4yUjNUMzJxb1FYX2paNGFxU0NtN3FCaUtfQW9nN2JzUUFRQTh6WXNVenpSU3A2TlFFWkhmR05PTE5OVzhaS2ltaEdpbWd2NVZjRlluQmFhLVRfb0ZOQ0RsV2c?oc=5",
-   "title": "Leeds - Chelsea",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB4bTY4LW43RFBBeDRVUElpV0pFRjFFQ3pwelh2Zm4yUjNUMzJxb1FYX2paNGFxU0NtN3FCaUtfQW9nN2JzUUFRQTh6WXNVenpSU3A2TlFFWkhmR05PTE5OVzhaS2ltaEdpbWd2NVZjRlluQmFhLVRfb0ZOQ0RsV2c?oc=5",
-   "source": "Flashscore.com",
-   "group": "영국 언론",
-   "date": 1795842332000,
-   "added": 1795933345952,
-   "cat": null,
-   "titleKo": "리즈 - 첼시"
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNLURMOFpzSHFNa3dPSmFhcExHenYxdUZqRS1IVUt3cTZXbzhLdFhDSll3SHFSQkhER0tqMDJfR0R5eElaOHVvbDhZUnlfdktXMlBKRmRFVkkwOHdoWFdwU21HMVNueFNfaTlwLWhCbnU1R2F0RmFNblI2NWhQUmdhV2RCYWk?oc=5",
-   "title": "Chelsea - Liverpool",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNLURMOFpzSHFNa3dPSmFhcExHenYxdUZqRS1IVUt3cTZXbzhLdFhDSll3SHFSQkhER0tqMDJfR0R5eElaOHVvbDhZUnlfdktXMlBKRmRFVkkwOHdoWFdwU21HMVNueFNfaTlwLWhCbnU1R2F0RmFNblI2NWhQUmdhV2RCYWk?oc=5",
-   "source": "Flashscore.com",
-   "group": "영국 언론",
-   "date": 1795841572000,
-   "added": 1795941366908,
-   "cat": null,
-   "titleKo": "첼시 - 리버풀"
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBZdEVBemRmbFhiYU1VOXFnQVZoMTdLUWJVQTM2T3c1Tm5KY04yaVJrUmdyQVEweHB2V2hNcU5SRXBzV3drbUM4Wk93ZWFmNTg?oc=5",
-   "title": "Pat Nevin voices Cole Palmer concern and compares Chelsea form dip to Phil Foden",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBZdEVBemRmbFhiYU1VOXFnQVZoMTdLUWJVQTM2T3c1Tm5KY04yaVJrUmdyQVEweHB2V2hNcU5SRXBzV3drbUM4Wk93ZWFmNTg?oc=5",
-   "source": "懂球帝",
-   "group": "영국 언론",
-   "date": 1795841220000,
-   "added": 1795855074986,
-   "cat": null,
-   "titleKo": "팻 네빈, 콜 파머에 대한 우려를 표명하고 첼시의 부진을 필 포든과 비교"
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMickFVX3lxTFBvVmxQdUhyeU5USkltTnpjZm1yVHdFS0J6MWxaUTNMcDFsNFBXUF8wY1hteFkwdURra2JoZjdDdUVSMU1KN3NKTDVIWTNUc2VZNXhpM09YN00wRzBsNkdMZDRTSE9pdWRnUTVoMElvWk05dw?oc=5",
-   "title": "[오피셜] ‘수비 붕괴’ 첼시 팬들이 정말 그리워하는데...‘42세’ 괴물 티아고 실바, 플루미넨시와 1년 재계약",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBvVmxQdUhyeU5USkltTnpjZm1yVHdFS0J6MWxaUTNMcDFsNFBXUF8wY1hteFkwdURra2JoZjdDdUVSMU1KN3NKTDVIWTNUc2VZNXhpM09YN00wRzBsNkdMZDRTSE9pdWRnUTVoMElvWk05dw?oc=5",
-   "source": "www.fourfourtwo.co.kr",
-   "group": "한국 언론",
-   "date": 1795838400000,
-   "added": 1795840197554,
-   "cat": "오피셜",
-   "titleKo": "[오피셜] ‘수비 붕괴’ 첼시 팬들이 정말 그리워하는데...‘42세’ 괴물 티아고 실바, 플루미넨시와 1년 재계약"
   }
  ]
 }
