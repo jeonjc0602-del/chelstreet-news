@@ -1,5 +1,5 @@
 {
- "updated": 1796092782830,
+ "updated": 1796099997842,
  "stats": {
   "BBC Sport": 24,
   "Sky Sports": 1,
@@ -17,18 +17,18 @@
   "CaughtOffside": 1,
   "90min": 1,
   "The Athletic": 2,
-  "구글뉴스(영어)": 70,
+  "구글뉴스(영어)": 66,
   "인터풋볼": 1,
   "풋볼리스트": 1,
   "베스트일레븐": 1,
-  "구글뉴스(한국어)": 13,
+  "구글뉴스(한국어)": 12,
   "Talk Chelsea": 10,
   "Chelsea News": 10,
   "The Chelsea Blog": 10,
   "Chelsea Supporters Trust": 10,
-  "첼시 공식": 72,
-  "FotMob": "실패: 403",
-  "이번 상대": "Crystal Palace · 새 기사 55건"
+  "첼시 공식": 80,
+  "FotMob": 10,
+  "이번 상대": "Crystal Palace · 새 기사 62건"
  },
  "match": {
   "id": "8299111091161481232",
@@ -40,6 +40,16 @@
   "kickoff": 1796239800000,
   "state": "pre",
   "items": [
+   {
+    "id": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBDS0NqZjhyQzlsS0VyYlFyWms2YzJRcVJ0TmJ4c1lrWlFIWC1PdVNndUpVSThCei1hcUpzV19Bc2huUnlWYU9JNzdyc1J6Z2ZfbDQyRmx6YU52bDlCTEhQcElza2MwR3pZQTdvUFAwZ25XMXE3VUlPaV9meDRFUXPSAZMBQVVfeXFMUHdRMk5KYlBfYUdFTEVNSkpqaFpMSmRwSURYeGFhVElXY2lZa2ZYV0Z5OG1zVGM2S0ZDNHI0NU5JWUwyYURNUDlreGxITjRQZjZJajA1aVgyTnA1UHhRYk9uNmFhNC1YU3owMG1uRndUMktNb2NnQUhMNWcza0N5cDFuMFhWRzVuY1NxZ3RXVzhKX2ZV?oc=5",
+    "title": "Chelsea faces squad discord claims amid poor form under Alonso",
+    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBDS0NqZjhyQzlsS0VyYlFyWms2YzJRcVJ0TmJ4c1lrWlFIWC1PdVNndUpVSThCei1hcUpzV19Bc2huUnlWYU9JNzdyc1J6Z2ZfbDQyRmx6YU52bDlCTEhQcElza2MwR3pZQTdvUFAwZ25XMXE3VUlPaV9meDRFUXPSAZMBQVVfeXFMUHdRMk5KYlBfYUdFTEVNSkpqaFpMSmRwSURYeGFhVElXY2lZa2ZYV0Z5OG1zVGM2S0ZDNHI0NU5JWUwyYURNUDlreGxITjRQZjZJajA1aVgyTnA1UHhRYk9uNmFhNC1YU3owMG1uRndUMktNb2NnQUhMNWcza0N5cDFuMFhWRzVuY1NxZ3RXVzhKX2ZV?oc=5",
+    "source": "Chosunbiz",
+    "date": 1796090460000,
+    "added": 1796099965842,
+    "tag": "도발·발언",
+    "titleKo": "알론소 감독 체제에서 부진한 성적을 거두는 가운데, 첼시가 팀 내 불화설에 직면했습니다."
+   },
    {
     "id": "https://news.google.com/rss/articles/CBMib0FVX3lxTE00MHJ1SFVRY045cHZhRDlkZ2hrTE9iWUpqX1lLNFpYWkcyeDZ1VkxBd0ZZR1VQZ29MNHd1T0FOV2tpMnVlNVZra05HX1JUeGk4bVR5TjdRdU9uLWRQalB1MUtWNzNHcm1PdFBPWWRFONIBb0FVX3lxTE00MHJ1SFVRY045cHZhRDlkZ2hrTE9iWUpqX1lLNFpYWkcyeDZ1VkxBd0ZZR1VQZ29MNHd1T0FOV2tpMnVlNVZra05HX1JUeGk4bVR5TjdRdU9uLWRQalB1MUtWNzNHcm1PdFBPWWRFOA?oc=5",
     "title": "'벌써 6패 불화설' 첼시도 맨유만큼 어지럽다...\"어린 선수들이 베테랑들 존중 안 한다는 이야기\"",
@@ -67,7 +77,8 @@
     "source": "Tribuna.com",
     "date": 1796084128000,
     "added": 1796092782501,
-    "tag": "상대 소식"
+    "tag": "상대 소식",
+    "titleKo": "'알론소는 들어야 합니다': 첼시 팬들이 크리스털 팰리스와의 경기를 앞두고 요구하는 한 가지 주요 변화"
    },
    {
     "id": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1zYk1VM2NNUjl5TGp2SUFXTXNGUzFzNUctMm5aeUhaZXEtenNReU5NQm1qNGN3NV9fajNjdjhJQ0N1c1dUaXFVeFRUV3lsWTA?oc=5",
@@ -426,7 +437,8 @@
     "source": "懂球帝",
     "date": 1796047560000,
     "added": 1796092782501,
-    "tag": "도발·발언"
+    "tag": "도발·발언",
+    "titleKo": "알론소가 크리스털 팰리스의 압박에 직면하자, 쁘띠는 첼시의 라커룸이 '큰 혼란'에 빠졌다고 주장합니다."
    },
    {
     "id": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNLTJHVE5YMnFDSFgwaUFmYTBPazlvQXF6eFdzYW50SlozLWtUSnhXczN5SzhCZTJZNldOY01ZMjU0R2tBZ21WeTZVbnpwV0JxeXhibExxRTRPRnN3bDB3OGJBOU11WjZSOTg4VUV2ZFlmNmpRSDRsUWxhQndpeEJBeGZRNUdJaVhLb1FsSmd3akhYTi1QVnp6MXFqaG9mUEdvZVd1N3lNYWV0NVBBQ0NUYnE2Z1pTNjN2ODUyXzZyNS1VYU5tMVRNay1wbGJyRURqenNBUTF1Smg?oc=5",
@@ -485,7 +497,8 @@
     "source": "懂球帝",
     "date": 1796038440000,
     "added": 1796085061102,
-    "tag": "상대 소식"
+    "tag": "상대 소식",
+    "titleKo": "사비 알론소, 3연패 후 크리스털 팰리스와의 경기를 앞두고 첼시의 전술을 재정비할 예정"
    },
    {
     "id": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNTWxFM2NrM3o2NHFnVVdoOVQ3RFV0WEswVXhtSkxScVNNeldyUXc4a1pMMzFZazVlSjFqanJMWWN4VGNsM2ZqWFZzZ19lR251Vmw3WWRQQXFZc0gyemp6aTBnSzFmZDVISzNpMWVKaVc0NmZCcllJYVp5b1c4VFdpLWduczBXUXFkWVM3Y1hpdlNkWkhQZS1hdGpUZ21TUVBVVTg5RjNURnZQSWRhMlRCaTNVR0lkcENCTlhVNA?oc=5",
@@ -494,7 +507,8 @@
     "source": "LiveScore",
     "date": 1796037183000,
     "added": 1796085061101,
-    "tag": "라인업·팀뉴스"
+    "tag": "라인업·팀뉴스",
+    "titleKo": "첼시 vs 크리스털 팰리스 경기 예측: 첼시, 스탬퍼드 브리지에서 많은 득점이 나올 경기를 통해 승리 행진을 재개할 것"
    },
    {
     "id": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQajFqUkRVYzRUOUFuNWl3cVVDNTYwaUk0ZmItclpWWHp1OHJ5VkJvckJhRC0xTWRNRGlSU1BIYWVkTWo3LVZtQ3RYZEVscWZ0MHEwOWl2RWhtTGpZT2M3a281QTMxdURWZXpVbzdLcmJxRFFNOEJNeGJrTGc5bjhWUlRYdnhrRFV5SHYwRnpTTmhiN09TcTNaWGtpajFhcUE4d1hQc0xhX0E?oc=5",
@@ -503,7 +517,8 @@
     "source": "Read Crystal Palace",
     "date": 1796036887000,
     "added": 1796085061101,
-    "tag": "상대 소식"
+    "tag": "상대 소식",
+    "titleKo": "크리스털 팰리스 대 첼시 경기 티켓 구매 방법: 판매 단계 및 새로운 규정"
    },
    {
     "id": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPY2QzWTNHWXZVU3dBZDNZX1FzMHpGeE5maGRIb0R0VUpCdnVMTnR6ejQwUnBDaHZtLXRzVTdPSzNVRDNhcG5JSlRFN3l4dlNiWENIWGh1Z1Zvc3ItX21PZmNKTi0wZV9OWi1wbzJDX241YWhoOUVkTjZ0OWtkWU1odjJkN201ZUhPcHhUVVlxb3FaTVdraGQ4S2xNNUZjS0hvSl95ZUE3R2lORUx2dWQzQmVocXFHc1lfSlJ1Q214OGtrb19uQUx4aUthNUhFc083?oc=5",
@@ -516,13 +531,24 @@
     "titleKo": "폴 머슨, \"첼시가 이번 주 크리스털 팰리스에 패한다면 사비 알론소 감독은 위기에 처할 것\"이라고 말함"
    },
    {
+    "id": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQVnhXZ0FQRXk3c2J5cEFDLXI1T0hwT3ZSVGR3SnRDVVBiR1ZYMllBYUVsNk9mbzJCUVA2aWlXLXlxajJSMFVzVWFJSlFTSDQ0VDVjVXlvWUZFa2hKZFgtQ2RZbDR3dVVUeTNjNERXOTdwQjh5VnMzSE1Vb1E4YkRjWW55UUNhTUlnV1dlcjI1OE1HV2w4Vko1TUtyUHlvX1VBTWFBcldYZDN3UDc4b3Z6WTRIVWdXcy1rVFFoNllXQjVScmNTWnc?oc=5",
+    "title": "Xabi Alonso is in trouble if Chelsea lose to Crystal Palace this week, says Paul Merson",
+    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQVnhXZ0FQRXk3c2J5cEFDLXI1T0hwT3ZSVGR3SnRDVVBiR1ZYMllBYUVsNk9mbzJCUVA2aWlXLXlxajJSMFVzVWFJSlFTSDQ0VDVjVXlvWUZFa2hKZFgtQ2RZbDR3dVVUeTNjNERXOTdwQjh5VnMzSE1Vb1E4YkRjWW55UUNhTUlnV1dlcjI1OE1HV2w4Vko1TUtyUHlvX1VBTWFBcldYZDN3UDc4b3Z6WTRIVWdXcy1rVFFoNllXQjVScmNTWnc?oc=5",
+    "source": "Manx Radio",
+    "date": 1796035920000,
+    "added": 1796099965842,
+    "tag": "도발·발언",
+    "titleKo": "폴 머슨, \"첼시가 이번 주 크리스털 팰리스에 패한다면 사비 알론소는 곤경에 처할 것\"이라고 말함"
+   },
+   {
     "id": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPcUJEdEt0TGw0LUhDVXFBYUIwT0hWQlBYdEpYXzZKMGQtNmVidDNlRjBGZ1F3bHFmcWNyeGd0aXI2ZkxhNmUxakpuMW4zNXctLXQ4SnNTdTJFRGtjQTdPR0FZNkQ5Nm1Ba1RDd25kTkFqdTV3UWZSbmMxd2E2OG1VX3pn?oc=5",
     "title": "Chelsea XI vs Crystal Palace: Confirmed team news, predicted lineup, injury latest for Premier League",
     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPcUJEdEt0TGw0LUhDVXFBYUIwT0hWQlBYdEpYXzZKMGQtNmVidDNlRjBGZ1F3bHFmcWNyeGd0aXI2ZkxhNmUxakpuMW4zNXctLXQ4SnNTdTJFRGtjQTdPR0FZNkQ5Nm1Ba1RDd25kTkFqdTV3UWZSbmMxd2E2OG1VX3pn?oc=5",
     "source": "Yahoo",
     "date": 1796035003000,
     "added": 1796085061101,
-    "tag": "라인업·팀뉴스"
+    "tag": "라인업·팀뉴스",
+    "titleKo": "첼시 XI vs 크리스털 팰리스: 확정된 팀 소식, 예상 선발 명단, 프리미어리그 부상자 최신 소식"
    },
    {
     "id": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQaGpaODRmSkZqeHBQeUdpNWRCYl9RZzg3Z2s3aHVPd0JkZWd6Sl83TERrbVdTN21OOEY2dVR1N28tX3BUYWtxTTZ5aVpjTnJ4eGxRdlN0TVVMVHpoWEJQR0NFOHFzOURBbUdVYThiSm9KTXdqcTN3dmxSbEsta19CUEVOR3daLVFNUExURlVPbkQxck9mbHdyR2phNUhnUG9oUVA4?oc=5",
@@ -531,7 +557,8 @@
     "source": "TOD",
     "date": 1796034979000,
     "added": 1796085061101,
-    "tag": "상대 소식"
+    "tag": "상대 소식",
+    "titleKo": "첼시 vs 크리스털 팰리스 경기 시청하기"
    },
    {
     "id": "https://news.google.com/rss/articles/CBMijAFBVV95cUxORFJ5MmlwZ3g1WW5iNU5CQ1gwSWRlejJPeXlKay1oZTZzOU9FSmI1NnZwczgyaElhM3F4OFV1d3FQZEppVVZKSWNkdVhZMWw5UGV1T0gzN21PUWZya0Zlc202LTVFTHRlQ2pvXzkxV2JXZmhfMlJOZDBodDFsOUdDZDJZZU10OVgtelZkVA?oc=5",
@@ -550,7 +577,8 @@
     "source": "beIN SPORTS",
     "date": 1796030688000,
     "added": 1796085061101,
-    "tag": "상대 소식"
+    "tag": "상대 소식",
+    "titleKo": "첼시 vs 크리스털 팰리스"
    },
    {
     "id": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxORFc3dTBISzloeGV0aUdlcTlOUjgxRUhNMy1fS0p3ODBiYWdTeEwwNXNqb2U3SE9PNzFLMk9VdGk5amc5VC02R1NSd2xMOHRpRGgySUZyYjJXcEZmZFRfWGhnWGxkQUhaRUpMc01WZlp2LUZLRnhlZHlGZ3JtRFp6UlFvV2trT05ndGhESGxtcnM0V000WUp0cmtpRlpsbzEyOXlLN2dtS1l5M01fU1d3X05VWS0tZGVYcU13RDlhN01fNmMzX0hjeEZ4RHZOMXFwYkFtLXNBdDBjeUhFUFpPNGhURFNjR0o1bWc?oc=5",
@@ -559,7 +587,8 @@
     "source": "Sports Mole",
     "date": 1796030640000,
     "added": 1796085061102,
-    "tag": "라인업·팀뉴스"
+    "tag": "라인업·팀뉴스",
+    "titleKo": "첼시 부상, 출장 정지 명단 및 복귀일(크리스털 팰리스전): 리스 제임스, 주앙 페드로, 조렐 하토 최근 소식"
    },
    {
     "id": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdEM1bXJhakJOM0I5WUdYdUFzTHRKV0FzUHowcmZGbThVLVF2N0lnTmgzdzQyWnVneXpDdE5XOVB1WURhRWZiWkVabGotaFZCYVU0MGRHY00zSWs5X19rWmlDT2owZ1AzTWRLS2xUazhaRXJzWk9oTWN0Ql9nQWpnRVRfQUpDckpDRlBIRk5Dc0JfNUNDMVp5bGlmQWcxaHZxdFZjWjQybEtwZjMxOUp0S0l0UExhTVcxS01j?oc=5",
@@ -568,7 +597,8 @@
     "source": "The Chelsea Chronicle",
     "date": 1796029200000,
     "added": 1796085061102,
-    "tag": "라인업·팀뉴스"
+    "tag": "라인업·팀뉴스",
+    "titleKo": "첼시의 크리스털 팰리스전 예상 선발 명단 – 전방 라인 재편 예정"
    },
    {
     "id": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZWRyWGVjTlp0Znd3ZGVEcnAzck9Ta095NTFvZVpMNDFOZXZ3aTg2Qk1fa1VVX2xHM3luUEFrb2VGcVp6Q2JnbWgxeWpRUlNmcnVjS08xdklfTjdfWVp4LUxYdXZNNjI2bXY3ZE5uNVI5ZlBVYmd0Q1l2VDVtbVVkU3ZmcDhlbWJiNjZsMWlfYUxUekZlVTlvU3B5Um12aEdtc2lkNlNR0gGrAUFVX3lxTFBTVTNtRVprYVp5TGFjSnVHNVNNLTdDcGUzM19HRm15bVE2QmpTYlhwcnZCX2lMTmFzUVg0Tkt0ekRjRk9pd096enBoamxfRFhXUDhZZ2pnZVB3c0ZZU196RXRRUXFOQldPOWZZZmp5cjBRdjlrdHAteXN0SFdPX0dhenFjYWI5LTY5NlN1Y1VJZ2otWVg0MmtCclVxMXV0TnFsV3VacGpMVWhKRQ?oc=5",
@@ -577,7 +607,8 @@
     "source": "Hull Live",
     "date": 1796029200000,
     "added": 1796085061102,
-    "tag": "상대 소식"
+    "tag": "상대 소식",
+    "titleKo": "크리스털 팰리스의 스트라이커, 헐 시티전 패배가 팀에 타격을 주었다는 대담한 주장을 펼치다"
    },
    {
     "id": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBFby1YcEgxTTV5WGdMSGZQVlFuV2puZHhIQXpiemo5WHNEOUwxa0I5VFlKRXN0bkdRbkhodnpzVHZyczk4eHM5ZVBERXYxMjQ?oc=5",
@@ -586,7 +617,8 @@
     "source": "懂球帝",
     "date": 1796012220000,
     "added": 1796085061102,
-    "tag": "상대 소식"
+    "tag": "상대 소식",
+    "titleKo": "크리스털 팰리스, 스트란드 라르센과 워튼의 추가 시간 골에도 불구하고 홈에서 헐 시티에 2-3으로 패배"
    },
    {
     "id": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBOeEt6dXR0bmdObFNkS0w2TUg1NmtOWkRXSmVsLWctLUltRExwbkg4NkFGRTdRUnotSHVValdFenNhckpHZFZmT1Z1UHpvczdCZ00zSEZTYnBGQUJ0RW9PY2ctcll3VE93VWlqaXFkem9tTjBCdUtiSw?oc=5",
@@ -595,7 +627,8 @@
     "source": "The Sports Bank",
     "date": 1796004222000,
     "added": 1796085061102,
-    "tag": "라인업·팀뉴스"
+    "tag": "라인업·팀뉴스",
+    "titleKo": "첼시 팀 소식 vs 크리스털 팰리스: 막상스 라크루아, 주앙 페드로, 제이미 기텐스"
    },
    {
     "id": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOQ1d1dGQxNFczX0g1MldPQVRVblBBYjBrbUQwWHF3Q1h3RWR2d0s4bjd3clJsX3BsYjlHdkRnN0JsYzc3Y0IyZkk3WFZFMDJqNk5rR1RaM3A5VDJ6c2w5NzVZakoxQUlwWWszWEwwV3JYdENTRmJRSndWZmxhXzI0YUdpRHJEeTN3SU1lajlHb1BWLTFweVo0?oc=5",
@@ -604,7 +637,8 @@
     "source": "Yahoo Sports",
     "date": 1795996800000,
     "added": 1796085061102,
-    "tag": "상대 소식"
+    "tag": "상대 소식",
+    "titleKo": "크리스털 팰리스 선수들, 우려스러운 부진을 막기 위해 라커룸 회의 개최"
    },
    {
     "id": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5Mam0yczluNGJvclZyNzFfZ1hlclVLaXRmRkk4RUZDei1RN2t6SWJmbVU2cXNVLTFuQ1pUTDk0TW5HbTlycnFqbmtuZFg2REpQb2JPSHA5NncxZUFSdHpEQU5OTDdfdTJhdC1UUlBNbHJablJnU0VMdzRCSQ?oc=5",
@@ -613,7 +647,8 @@
     "source": "Soccer News",
     "date": 1795986265000,
     "added": 1796085061102,
-    "tag": "라인업·팀뉴스"
+    "tag": "라인업·팀뉴스",
+    "titleKo": "예측: 첼시 vs 크리스털 팰리스"
    },
    {
     "id": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPa2luLVlkcWJPaWl0MXU5Q0hCTzBVVWo4aGFGdTFWSHFoLVdzOHZjcXlobk1Ycm1Oc3o5TFlkUE1VMEFwdXdzdjQzZGNyblRpT1ZlQUI0MGN5WGtUOG1lR2ROS3BIdWtHUEV0Z24yZ21ZeGFIazdzbWR0ZUtOYXYxeXN6d0tna3UwMlZVdGUyNFRSaU5tRGpDWUNfSVNHQXJlZHRtQTM3NUE0d3Z5RHIxbkU3bEh4MXBnSm5WMjd1LWRPdXN2SUZfVtIBzgFBVV95cUxQci1NQ2xOOWFiMkp4a0JQSlNjMUJRelJSYzV1MWI1bFFWS0FlT2JDWEw5dGt3Vjl2LUNwZVFUQ0V6NU4yVEhIOVpUSDJoYlhBVjV5MlhNX1loR0R0cnczclZjRjIxZVRLaWVPemxtV2RSbU1HdENneFpVMEpiVDhtWUp1b1JFSFo1OWd4RlNPdU5FbW1xUTlQeFhEUUEzVGR4Z05ZWTFjc015dWtWSjlKckxJQVM1U1REYmdZcUI1by02bkxQbEg5OEJ3ZG4yZw?oc=5",
@@ -622,7 +657,8 @@
     "source": "Tribuna.com",
     "date": 1795983420000,
     "added": 1796085061102,
-    "tag": "도발·발언"
+    "tag": "도발·발언",
+    "titleKo": "'첼시가 오랫동안 치른 경기 중 가장 중요한 경기 중 하나': 폴 머슨, 크리스털 팰리스와의 경기를 앞두고 알론소에게 경고"
    },
    {
     "id": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1FeUtnMzFobXUwdy1STXliWkJpcFJVSmpnX0JZOTlmRG5GWFAtbFdadWFoencwc1FmWms1Unc0VWFYVXlmbnBzVFFORm8xQ1ZkRm5FVDd5bXdiY0N1a0Nxd3NDb0dJTG1h?oc=5",
@@ -631,7 +667,8 @@
     "source": "BBC",
     "date": 1795982402000,
     "added": 1796085061102,
-    "tag": "상대 소식"
+    "tag": "상대 소식",
+    "titleKo": "프리미어리그 하이라이트: 크리스털 팰리스 2-3 헐 시티"
    },
    {
     "id": "https://news.google.com/rss/articles/CBMicEFVX3lxTE43cmNBYjJFa0s3SnlGTHlfT3dDZ05WSWZ2dm5sR2dUWEFJREJyZlJKcEtaTU5JYWJ1TTEyaEdxempDYmVOZ3ROYm1OMjlEZmI1VkIzVnZpakFGUFd1X1FZXzZmWHZZVHZXNTlGQ1E0OUI?oc=5",
@@ -640,7 +677,8 @@
     "source": "Dave.Sport",
     "date": 1795979255000,
     "added": 1796085061102,
-    "tag": "상대 소식"
+    "tag": "상대 소식",
+    "titleKo": "크리스털 팰리스 대 맨유 경기 시청 방법: TV 및 킥오프 시간"
    },
    {
     "id": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOR2dlRzB1alNfOVZHaVlILVloNW5RRC1QUG03Uk4xbzhSTy1RWEhhdlBtVGpJQnNfMGVGc1VXSDFpUTAzUFlpUkxUYWJCNmVWRjd3WjBZQ1Q5Z2tVWG0ycktkX25KaUZSaDctNE9pMlRhYjUyeTl4TnZuelRBNTljUm40Z3RVZGJqVzhhdVg1YTVvT05EM1J3bWlqNTM4ZldHOGNlT2lWOEk1QzFSNHQ2V1hvaWJ3YVdHTkhHbGhXVUlHRkVFS24ydQ?oc=5",
@@ -649,7 +687,8 @@
     "source": "The Times",
     "date": 1795976592000,
     "added": 1796085061102,
-    "tag": "상대 소식"
+    "tag": "상대 소식",
+    "titleKo": "토마스 프랑크 감독 체제에서 오래된 문제가 지속되면서 크리스털 팰리스는 강등 위기에 처한 것으로 보인다."
    },
    {
     "id": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPUlRmQU1kcnNmNTNxQkhCLV9HakY4cm9ESjIwM1BHaFZ4Tm1Rc0p2a0lFeWtJWU84QkR0TE04YklvcmFKR2R6czR5NEdnSkN1SVRwclVRbHRnYkhTOUh2Y0swWndiUDNMblR2MlRsdU1xZHNXeVU5bG1MNTJfX21QS3JJQlNKY2NqVFcydVFkRlM0aGRfSlhnRXZpS29ZSW9hYWstc2xmXzRfSk4zRS15NGw2OE45VklFVUtVMVhDZVpfQkM3U2VTMlVmbl9wVFR4QVNqZkZQcjl3b1gyZGxZMk1LSW1HQngyeFE?oc=5",
@@ -658,7 +697,18 @@
     "source": "Goal.com",
     "date": 1795976110000,
     "added": 1796085061102,
-    "tag": "상대 소식"
+    "tag": "상대 소식",
+    "titleKo": "'10경기 후에 다시 물어보세요' - 토마스 프랭크 감독, 헐 시티에 패배하며 최하위로 떨어진 크리스털 팰리스의 수비 문제에 대해 반박"
+   },
+   {
+    "id": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQdXdfQVVodktvTHJjMlJabUlSWENkWHRYR3lmMl80V09TYTBkWG0wR1R3bWdBNWRpb1BSRS1WaWN4YWtnRUMtZmxyakd0QUxZWGs2UVpHLS15Y293dUx5MzhyZDBTcWJrTjBtRTdKTGdkRWJEcnVuRXdqZmpnWUhidUdlbHVqMVlSamg4?oc=5",
+    "title": "‘It’s very simple’ – Frank on Hull City loss and where Crystal Palace must improve",
+    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQdXdfQVVodktvTHJjMlJabUlSWENkWHRYR3lmMl80V09TYTBkWG0wR1R3bWdBNWRpb1BSRS1WaWN4YWtnRUMtZmxyakd0QUxZWGs2UVpHLS15Y293dUx5MzhyZDBTcWJrTjBtRTdKTGdkRWJEcnVuRXdqZmpnWUhidUdlbHVqMVlSamg4?oc=5",
+    "source": "Yahoo Sports",
+    "date": 1795976040000,
+    "added": 1796099965842,
+    "tag": "상대 소식",
+    "titleKo": "‘매우 간단합니다’ – 프랭크 감독, 헐 시티전 패배와 크리스털 팰리스가 개선해야 할 점에 대해 언급"
    },
    {
     "id": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1fZFFQVDRQZEx1RTZZMkkxeXhPZlhVbGN0VUE3TzhVZy1ia2p6bVlEZF9xcWNQQjhDUmxqenA3SHRLcFZ4em8tNEJuUEtmQTdseWRZNHpjRGtxOHBIQkZFYXhpRDQwV3hN?oc=5",
@@ -667,7 +717,18 @@
     "source": "BBC",
     "date": 1795975727000,
     "added": 1796085061102,
-    "tag": "상대 소식"
+    "tag": "상대 소식",
+    "titleKo": "크리스털 팰리스, 패배로 '망신'을 당했지만 반전을 이룰 수 있을까요?"
+   },
+   {
+    "id": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWkdHdkJVM1hldVR4MU5hUXJqYkQwU2lPUmVVQWtQeXZ0MHdEZDVtTW1zSk9pSmpUTkk4LVNrQ0c1UmVPR3RPa1hlNkQ0bHdyN01uVkxlcXJwNkNBUGZzcDQzdGdIUlgxbHdVS1ptcHcySTlaTGNjREV6TFdrdEhVczlZVFhDVkszalk4eXp6dnBnM20tRVpVU0FWd25qaC1FS2xTamdRRzI5NWdkWlM3Sk1JUGFMVGhm?oc=5",
+    "title": "Hull City beat Crystal Palace 3-2 in the Premier League",
+    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWkdHdkJVM1hldVR4MU5hUXJqYkQwU2lPUmVVQWtQeXZ0MHdEZDVtTW1zSk9pSmpUTkk4LVNrQ0c1UmVPR3RPa1hlNkQ0bHdyN01uVkxlcXJwNkNBUGZzcDQzdGdIUlgxbHdVS1ptcHcySTlaTGNjREV6TFdrdEhVczlZVFhDVkszalk4eXp6dnBnM20tRVpVU0FWd25qaC1FS2xTamdRRzI5NWdkWlM3Sk1JUGFMVGhm?oc=5",
+    "source": "KarloBag.eu",
+    "date": 1795972879000,
+    "added": 1796099965842,
+    "tag": "상대 소식",
+    "titleKo": "헐 시티가 프리미어리그에서 크리스털 팰리스를 3-2로 이겼습니다."
    },
    {
     "id": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQbHNUMWlTZTUza1k4UVB1N0pUa0dNdDhjWlpYQllvZDJkbXNtMTFZaWtFR0hOdElkRFlsWGhZRG0tT3RWaURVd3Mta19tMkMzZnE1WFFZMjNVamdfYTQyT2FVVlRvdDRMdmN2WW1TM3hPMnp0bTJYM1NqcFVkSVhfeGZ4Qnp6RmdqaU9RbDNIUG45RG8?oc=5",
@@ -676,7 +737,8 @@
     "source": "Yahoo Sports",
     "date": 1795972622000,
     "added": 1796085061102,
-    "tag": "상대 소식"
+    "tag": "상대 소식",
+    "titleKo": "크리스털 팰리스, 헐 시티를 상대로 대승을 거뒀음에도 불구하고 여전히 최하위"
    },
    {
     "id": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQV2syNEVYUGRnT0c1SjJRYkU1bkhtdUdJOWJxVHVvamt1VG53X25Gakt4d2I4eEVuaXdIc2p1MjA3TEk4bFlDVi12RUlWcVZ0aVBYU2h0NnlHQnBBOFhLRGRGNXVuSEc4Z28ycDAzeXdvSXdOOEE2a0hXRzJ6Qmt1YmhkeEZXekFkV2JiTjg1dGIyMFAzLWtYZW9DQ1lHOFRsbU5tT2RJblBkYXA0NGw4VW52UjctVm9W?oc=5",
@@ -689,13 +751,24 @@
     "titleKo": "첼시 vs 크리스털 팰리스 경기 프리뷰: TV 채널, 킥오프 시간 및 시청 방법 | 뉴스 | 공식 사이트"
    },
    {
+    "id": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1hcjdYaTJ5RVZtbE9ZVWVQaThuMUROQjJaTTg3YVYtRFJ2d1F5eVNDSWdZNnFRbE84MnBBd3FGbWhudFVENVh6Mk9aRQ?oc=5",
+    "title": "크리스탈 팰리스와 승점 1점 차…맨유 12라운드 맞대결 : 스포츠",
+    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1hcjdYaTJ5RVZtbE9ZVWVQaThuMUROQjJaTTg3YVYtRFJ2d1F5eVNDSWdZNnFRbE84MnBBd3FGbWhudFVENVh6Mk9aRQ?oc=5",
+    "source": "재경일보",
+    "date": 1795971300000,
+    "added": 1796099965842,
+    "tag": "상대 소식",
+    "titleKo": "크리스탈 팰리스와 승점 1점 차…맨유 12라운드 맞대결 : 스포츠"
+   },
+   {
     "id": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNMjBrWTVxU1FHbEZjbG9mQ19qMlJiak10UGtwdjFIbkhrUjdEZ1liWkpySHFudEdESVpGa2o0M0pBaE9rVEl6Z1NxcjFzTkxoRDZvZTdPVWdudUtxN05WSm5hMnNjb2YxOThySnpMMEhnem1EcTFxRmxuaGdsMVY1QnRRbWNJdw?oc=5",
     "title": "Crystal Palace 2-3 Hull: What Frank said",
     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNMjBrWTVxU1FHbEZjbG9mQ19qMlJiak10UGtwdjFIbkhrUjdEZ1liWkpySHFudEdESVpGa2o0M0pBaE9rVEl6Z1NxcjFzTkxoRDZvZTdPVWdudUtxN05WSm5hMnNjb2YxOThySnpMMEhnem1EcTFxRmxuaGdsMVY1QnRRbWNJdw?oc=5",
     "source": "Yahoo Sports",
     "date": 1795970929000,
     "added": 1796085061102,
-    "tag": "상대 소식"
+    "tag": "상대 소식",
+    "titleKo": "크리스털 팰리스 2-3 헐 시티: 프랭크의 말"
    },
    {
     "id": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPMmpHRDhFaVBaS3p6S09FRE5MSmNqMHZ6QWdSVkJJMjRJZXFiSjU3WVctMHBZY2owT3ZwQmFHdnJzcWE5ekdBaFR4M1JGSTJGNFYtc1pRWDBUa1BTZmJweGJnbGFSMmFjSFQ0N285ZklOWFRGY0NUQzV6Yjk2dVhpWXEtZThaeGw5aEdyM292VmZ2SXdoWHA0Tk5mMTQ0VGMwOHZaWHFNOXE0WEhhWnRVaw?oc=5",
@@ -704,7 +777,8 @@
     "source": "Crystal Palace F.C.",
     "date": 1795970566000,
     "added": 1796085061102,
-    "tag": "상대 소식"
+    "tag": "상대 소식",
+    "titleKo": "경기 하이라이트 | 크리스털 팰리스 2-3 헐 시티"
    },
    {
     "id": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOWEJSdTlNeE12YjVIZGFKckJjTkctdUtHMWZ6OGZGTXBCT1N3cVB1X0VMZWlaRExBeFN1T205bFV5aXcyN1ZoYkZJOVNCVVdMam9uWTlDS3U5aXBSeDdfVGdNNVhzWFl1UkRKbkZLdkk4dXVkbVQwOHdxVW5qb09OVzlqZTJjdw?oc=5",
@@ -713,7 +787,8 @@
     "source": "Yahoo Sports",
     "date": 1795970517000,
     "added": 1796085061102,
-    "tag": "상대 소식"
+    "tag": "상대 소식",
+    "titleKo": "크리스털 팰리스 2-3 헐 시티: 야키로비치 감독의 소감"
    },
    {
     "id": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB0b2pfSy1kNnFCZUdWakVIRnZCUmRJazM1UmU0NGlJT2JWajlFTkJ1VWsza2xJZEp2Wjl1UWVZM0R5dHBhOC1KbTNnM3VRc0UwRENPbk5UQUdlT1RXX0YzUnVtUGh4ZnBYZV9QTXowaXZsQkY2V0QzTGEtSS1CVGc?oc=5",
@@ -722,7 +797,8 @@
     "source": "Dave.Sport",
     "date": 1795969835000,
     "added": 1796085061102,
-    "tag": "상대 소식"
+    "tag": "상대 소식",
+    "titleKo": "크리스털 팰리스 대 헐 시티: 헐 시티가 3-2 승리를 지켜냅니다."
    },
    {
     "id": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1tdGJyanQzaEdJN2RneDZ1N0dESWdleW1SRnFBOFdiNHExUG12YV9Ub0VYT1J6R0pTTEh2X25MMjhDTDFmMVI1YzM2cWIzQTVzenNJWEFyUzNPYzE2MDRZN0dBSVQ0RnBXZmN6bEhB?oc=5",
@@ -731,7 +807,8 @@
     "source": "Irish Examiner",
     "date": 1795969800000,
     "added": 1796085061102,
-    "tag": "상대 소식"
+    "tag": "상대 소식",
+    "titleKo": "헐시티가 연승을 거두면서 크리스털 팰리스는 맨체스터 유나이티드 바로 뒤에 위치한 최하위 자리를 유지했습니다."
    },
    {
     "id": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5JV2lzN1o3cFdsVWxldlVTcXJTSzZIQ0V6V3ZqYWlGMnRiUHlpSHdKa0JXZmp6aDRwczdpLXRWbEVfS0Y5YkVGbUszVk53NXNNTUZwclljNk50cERvMUVTeW9QYWJoMUdZVG8xNzBBaW1hQjQ?oc=5",
@@ -740,72 +817,28 @@
     "source": "Dave.Sport",
     "date": 1795969730000,
     "added": 1796085061102,
-    "tag": "상대 소식"
-   },
-   {
-    "id": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPUUItSWRHLVR0eWx5WHdOcFRLMmhQZHA1WGY5dlUyZ1NLbVphaFkzanJXY2RONnU0NXJVN056VlQ0dFBDa1FjRFJJS0lNVFdKZXo3WkE4dmIweEhscjlvRUZ6YjRYODl0RFRJWDRCVi01MXE2UTluYVZSSF96THBaRGZqbFV5dw?oc=5",
-    "title": "Crystal Palace 2-3 Hull City - send us your thoughts",
-    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPUUItSWRHLVR0eWx5WHdOcFRLMmhQZHA1WGY5dlUyZ1NLbVphaFkzanJXY2RONnU0NXJVN056VlQ0dFBDa1FjRFJJS0lNVFdKZXo3WkE4dmIweEhscjlvRUZ6YjRYODl0RFRJWDRCVi01MXE2UTluYVZSSF96THBaRGZqbFV5dw?oc=5",
-    "source": "Yahoo Sports",
-    "date": 1795968140000,
-    "added": 1796085061102,
-    "tag": "상대 소식"
-   },
-   {
-    "id": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOWmh5TC03a0N4MXdZU01yZlI4SzlzbkRLd0gzZVNBOHViLWhqcXNVX0VmTUpYV1hNZWxZdUt2c21LakRFdElCeHpLbmpLbmlrTlZsUjZjUFZTMTFadXhDeFlsYkE1R2RIUmxOWGJxU1dSRm9IYXQtMkZzQUZ3c3FwRE9GTjU5ZzdhUkRXNjNfWDdhamNTS3I1MUltQnNHS2Y4aEI3RG5MVldMZWFNRDEyaEJ3?oc=5",
-    "title": "Crystal Palace vs Hull City: Where to watch, live stream, TV channel and kick-off time",
-    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOWmh5TC03a0N4MXdZU01yZlI4SzlzbkRLd0gzZVNBOHViLWhqcXNVX0VmTUpYV1hNZWxZdUt2c21LakRFdElCeHpLbmpLbmlrTlZsUjZjUFZTMTFadXhDeFlsYkE1R2RIUmxOWGJxU1dSRm9IYXQtMkZzQUZ3c3FwRE9GTjU5ZzdhUkRXNjNfWDdhamNTS3I1MUltQnNHS2Y4aEI3RG5MVldMZWFNRDEyaEJ3?oc=5",
-    "source": "Goal.com",
-    "date": 1795968104000,
-    "added": 1796085061102,
-    "tag": "상대 소식"
-   },
-   {
-    "id": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOM3h6QTdWX1BIVzNrR3Fnb2Jlcm5DT3dzZTZWWG50dVhobThUZXVSUFY5LXdRbmlQU3JDRjZhamkyQmktaFBaN1MtTi0zVGdudFBsdUNxdng4NjZQRkpPeWphSkFLeVhhODQxNm1uQ0JTQVpnNmwzUGZ3ekVEaGFVU0V5Z080ZmNBVXRScFBmaXhTTzBR?oc=5",
-    "title": "Crystal Palace vs Hull | Regan Slater makes it THREE for the visitors",
-    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOM3h6QTdWX1BIVzNrR3Fnb2Jlcm5DT3dzZTZWWG50dVhobThUZXVSUFY5LXdRbmlQU3JDRjZhamkyQmktaFBaN1MtTi0zVGdudFBsdUNxdng4NjZQRkpPeWphSkFLeVhhODQxNm1uQ0JTQVpnNmwzUGZ3ekVEaGFVU0V5Z080ZmNBVXRScFBmaXhTTzBR?oc=5",
-    "source": "Sky Sports",
-    "date": 1795967717000,
-    "added": 1796085061102,
-    "tag": "상대 소식"
-   },
-   {
-    "id": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQd3g2Ynh2WE41ZW9LVlRQa2c3VlQwUUdwNXJsTzBBa3Zoai1ERk9RRm12QlVCdkFSa2hlM3g1N2RpNlhsX2pvWGtqOUZuZzBYYVQyUjR0c0lFNFJzcmxMTi16bDlSVjE1QnhjZXpjek9iZU5ia1d3ZWVyZ3hSTlRVVDV2bw?oc=5",
-    "title": "Pre-match Chelsea vs Crystal Palace, Premier League Round 13",
-    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQd3g2Ynh2WE41ZW9LVlRQa2c3VlQwUUdwNXJsTzBBa3Zoai1ERk9RRm12QlVCdkFSa2hlM3g1N2RpNlhsX2pvWGtqOUZuZzBYYVQyUjR0c0lFNFJzcmxMTi16bDlSVjE1QnhjZXpjek9iZU5ia1d3ZWVyZ3hSTlRVVDV2bw?oc=5",
-    "source": "BeSoccer Livescore",
-    "date": 1795967360000,
-    "added": 1796085061102,
-    "tag": "상대 소식"
-   },
-   {
-    "id": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNeUhsSGFsTVgwNXQ5V0o5Ynh2RmstdnRGTmVuQzJmeFNwNG5USVBCRENXMG1nQmFubUdGbHdmRU5XN3lHeUtEbmNIZ2pZMjN3Wm53MnVXNXUtUm85RjkxcHVWOWs4blRlTW5DRlVyb0RMZDN5NG1weTRFUXo5OWxWdUU0bTFiMmN0clFESzMwRQ?oc=5",
-    "title": "Football Live Scores: Chelsea vs Crystal Palace, English Premier League, 2026/27 | Nine Wide World of Sports",
-    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNeUhsSGFsTVgwNXQ5V0o5Ynh2RmstdnRGTmVuQzJmeFNwNG5USVBCRENXMG1nQmFubUdGbHdmRU5XN3lHeUtEbmNIZ2pZMjN3Wm53MnVXNXUtUm85RjkxcHVWOWs4blRlTW5DRlVyb0RMZDN5NG1weTRFUXo5OWxWdUU0bTFiMmN0clFESzMwRQ?oc=5",
-    "source": "Nine.com.au",
-    "date": 1795966595000,
-    "added": 1796085061101,
     "tag": "상대 소식",
-    "titleKo": "축구 실시간 스코어: 첼시 vs 크리스털 팰리스, 잉글랜드 프리미어리그, 2026/27 | Nine Wide World of Sports"
+    "titleKo": "크리스털 팰리스 vs 헐시티 선수 평점: 맥버니와 슬레이터의 활약"
    },
    {
-    "id": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNcFpLZmFHMkUwbXFfUlM3bS01UXhjMENuTFJIdjdjX011MHVNcEFhVElteEdiSkJYYUpLeGsydDIxOUZmSWhJYzR3Y2tqRnFNSFRFWUVMZjFFS0VuVHQxY2xvYWRxTGV0SG00NzF2eFJyUjRZMVRNUzFFUnNpd1hyMk9ka1Q0NGRQcGtnV0o2WWhnd1lIN1E?oc=5",
-    "title": "크리스탈 팰리스 vs 헐 시티 생중계: 선발 라인업",
-    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNcFpLZmFHMkUwbXFfUlM3bS01UXhjMENuTFJIdjdjX011MHVNcEFhVElteEdiSkJYYUpLeGsydDIxOUZmSWhJYzR3Y2tqRnFNSFRFWUVMZjFFS0VuVHQxY2xvYWRxTGV0SG00NzF2eFJyUjRZMVRNUzFFUnNpd1hyMk9ka1Q0NGRQcGtnV0o2WWhnd1lIN1E?oc=5",
-    "source": "Vietnam.vn",
-    "date": 1795965337000,
-    "added": 1796085061102,
-    "tag": "라인업·팀뉴스",
-    "titleKo": "크리스탈 팰리스 vs 헐 시티 생중계: 선발 라인업"
-   },
-   {
-    "id": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNRWc4bTVNa0xiNmtKdTVZVk9kZkxzaEtjcElhYlItRjkyYlA0QWNRZ0ZIUmJNU1BSVmpsSFlUZlBqR3N6QUFURlp6Q2piUENVWjB0ajNFQXFYN0lFVGVQWG9ZelNYSE5TU09WWVFoazNTd3NwbWpOdkE0ZUV5MWdHazBwWnY1TV9FcGVjR3VuSFVqZFk?oc=5",
-    "title": "Crystal Palace vs Hull | Oli McBurnie heads Hull ahead at Palace",
-    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNRWc4bTVNa0xiNmtKdTVZVk9kZkxzaEtjcElhYlItRjkyYlA0QWNRZ0ZIUmJNU1BSVmpsSFlUZlBqR3N6QUFURlp6Q2piUENVWjB0ajNFQXFYN0lFVGVQWG9ZelNYSE5TU09WWVFoazNTd3NwbWpOdkE0ZUV5MWdHazBwWnY1TV9FcGVjR3VuSFVqZFk?oc=5",
+    "id": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNRVRqc25HRHhWOEVDQ25vaFpHWFYyUFVXMVFCN1p6TXZMVThNaXh3ZllpM2M4dVlwVGRaX0dtYWh0T3RROVh5QVpOLUhCa0RzWjN1LXFlTkZMNkRiRkpBZkVpRmF2Q0Q1MUVZT2hRWXFPVUsyczRQLUh3YzZnT3RHdDM1TEZvUkZfNE1aQmg0akNtMGVtbDhNV1FB?oc=5",
+    "title": "Crystal Palace vs Hull | Adam Wharton nips in with a second for Palace late on",
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNRVRqc25HRHhWOEVDQ25vaFpHWFYyUFVXMVFCN1p6TXZMVThNaXh3ZllpM2M4dVlwVGRaX0dtYWh0T3RROVh5QVpOLUhCa0RzWjN1LXFlTkZMNkRiRkpBZkVpRmF2Q0Q1MUVZT2hRWXFPVUsyczRQLUh3YzZnT3RHdDM1TEZvUkZfNE1aQmg0akNtMGVtbDhNV1FB?oc=5",
     "source": "Sky Sports",
-    "date": 1795964441000,
-    "added": 1796085061102,
-    "tag": "상대 소식"
+    "date": 1795968990000,
+    "added": 1796099965842,
+    "tag": "상대 소식",
+    "titleKo": "크리스털 팰리스 vs 헐 시티 | 아담 워튼이 후반 막판에 크리스털 팰리스의 두 번째 골을 넣습니다."
+   },
+   {
+    "id": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQSGVfRjl6czZyMTRremRDT1Rodi1mc0F3OGhhc3dCWXg2cDBZbDhsTDdlNklOVHVmTjFKMHpYMXRSMllqYUxndXJPLWZUY2JUdmRZUXFaMUQ2eHQ4QzB5TFNIOERteXppRlhIc1hYT3BIWktxcER5bF9qNjZZakJnOFZlTHVubDJZVzdIM0hFMktFeG5ObGdfZU5yQ01qLWlpSDhoWDNPZ1k0ZGV1VHZHRkdtQ2J1UEc0amZhSXBrM19xNXh2RE1QdFVKcUNTZEZsUVZsRHN2eUJxaFA3OXhz?oc=5",
+    "title": "Crystal Palace remain bottom after Hull triumph in London for back-to-back wins",
+    "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQSGVfRjl6czZyMTRremRDT1Rodi1mc0F3OGhhc3dCWXg2cDBZbDhsTDdlNklOVHVmTjFKMHpYMXRSMllqYUxndXJPLWZUY2JUdmRZUXFaMUQ2eHQ4QzB5TFNIOERteXppRlhIc1hYT3BIWktxcER5bF9qNjZZakJnOFZlTHVubDJZVzdIM0hFMktFeG5ObGdfZU5yQ01qLWlpSDhoWDNPZ1k0ZGV1VHZHRkdtQ2J1UEc0amZhSXBrM19xNXh2RE1QdFVKcUNTZEZsUVZsRHN2eUJxaFA3OXhz?oc=5",
+    "source": "The Irish News",
+    "date": 1795968542000,
+    "added": 1796099965842,
+    "tag": "상대 소식",
+    "titleKo": "크리스털 팰리스, 런던에서 헐 시티에 패배하며 최하위 유지"
    }
   ]
  },
@@ -822,6 +855,28 @@
    "titleKo": "맨유에 가려져서 그렇지 만만치않다...'최근 5경기 4패' 첼시, 내부 분열까지! \"젊은 선수들이 헨더슨과 웰백 존중 안 해\"",
    "imgTried": true,
    "image": "https://cdn.interfootball.co.kr/news/thumbnail/202612/699642_834349_955_v150.jpg"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMi-ApBVV95cUxOSTd1cHFmTGsxVGV1b2dyU2MzUjVNa0Q2Ym9TSmxJTlRiUGpGOEJJeUVSNFFOeEwxRk92MU93Y0NpdFo0anJpTHM0STR0aC1KTENOb2RGYzNkU09pckZkUUtyTXRPZWd0bW0zSnRkNzZrZkhWbGpFVDRBX2ROcUI5LW9SNmFQNjlOS3VsWWtRRncySmF3dWVMYmRoQmc4RlR5dXY0S3owdVhqR21Pc2NVdjZtcFJWOUtrZVlmRzJKOW1BSEJiS0FIdC1RVXlqOW5NUERlaXZYa1VpbWlrcWptTDY4QW5zQkY2OG1nT2ZkeTFoX1lwM0IyTzQ5QmoyMm5xakNZeXJSVjg0MTdtZWx5VUZJeUxDRVp5NUZNVnNONHFOdVpiTEgzX1hERGZFYVNqMld3QnVmbzE2QzAtRzVKTXdwY1piYXBjbzZtZUlpVUVzR1ZNVXladmQ5Y0J3RjhQb0NxTHd6ZUxfQXlIeEc5MUxaVXljVndHdHhqbEVXaEZNdEpSeUlveGRQbVg3MU53WlFSRVZMSWZQX1lpdEFZU2FqZ1ZaOF9Ta1hRVFowYW1MRE1QdU5mVTNXMlhnaHo2Q2lPekV0LXVOazJqN3FQNXhIblgyNGhESVFFcmNqdHN1UHU4V1VHTjJ6UmFXZmdiV0RnZ2FLUHZ1ZDlfMzRWQjV0VjhENmJlSzRFeF9fTHZ2Y1FJVkg4VlA5Nll5X1hHTXBtWklMaUxYaUZucEY1OXNnb1pMcFdPR0RpNEVwRDVPNXpiRGxCOXdOTGFsTnZjZktXSTRfWjluWnJ4Z3pVb3E3WlNPbEpza2cyal9lSU9SRndoU1hwXzBqUHRYYTNONWNsUFFVWWtCSFlCV2xsbmtkY1ljTTdCVFlOTnBhaFBPa0ZxUlpRMmswLUY0RUlkaEF0enpUZkc4MjdNOUVwdDNIeEJnb3c0cXVOYzFDN2IyQ3JOQS1CSTN2OG1aaWVPLTBCTDhVbnBkSmpTeVEtcjFhNVRXdFF2VEpROG01T0hlSnFxc09iQVdaNWczNUVoT3I3czhaU1pmMVk1WjFrX1pjeVJKY2lKSXBjSWlFRks1YWtnVlkxQzhmd1ltT0dLeUhWazcxRENUXy1XTGwzanlrb1gyQ1BabmMza2VtZ1NKX2M5bl9pdWU0SWxLM2wwNXpnM0Npb2g2eE9ZTGFscG12YUUzS2RrSEJ6RXl0MFZNbEtRaG5hc0JGMjl3ZGpJcEp6Z0FJZWVnMlB5bmhCTnE2Y21kcWp5RHFMc0JtMmpqT0lnM3JFeV9oeTFiX2NOeDFydDl3eFQxNUI2OElQV2s0a052ejRmbC1POWlwMzRoZVAtLUhmSC1vSnpxQ0tQSE9lZmpqc2g3aHUxMklhbE0xbGlJNHpDNEY5NnBiUGxrbkVNZHNxY0s2R2ZVR3RKNW1lYlhlZjZfcjZ6XzBLUFlrd3lEOHVGZFpiYmtRam40VDZaV2JSZ1JFM1dsdlp5RFZTQUtybUptNlpjTG5JdFM1SFpRa3BvNHo1VmRvM1E2WEhwSVBuMUcxaDM0UXdIb2EyQjd6OS1QNFRhNVhsa3FKTklQbGFCejlxTGlMVmpTUFFXb01TOGd6MjNoMm4xR3BlUENnUDhFdFpNX2VOMkJ4aHZxREJOTjVHWXFKZGU3SDdBc0RDWkVja2VPQXFEZ3dFS1hfcVQwYTJKajNpeW12VXBzWWFjX3dmZDVQQlZYWXFsVU13Z0xKT0hjT0ZtSHRoS29tZ0dDNV9KUmFNU2padFl5RUlqQ0hmaXBiZHdKVmpSOVNkWklLcGxNaDREWGJaUXJxZTkyTkRqYVk2RUswT2ZhQWZudUhiR3ZkU2tEaVJEcmszbg?oc=5",
+   "title": "이럴 수가! '11월 전패' 첼시, 알론소 와도 '엉망진창'…레전드 충격 폭로 \"헨더슨·웰벡 존중 않는 어린 선수 많다\"",
+   "link": "https://news.google.com/rss/articles/CBMi-ApBVV95cUxOSTd1cHFmTGsxVGV1b2dyU2MzUjVNa0Q2Ym9TSmxJTlRiUGpGOEJJeUVSNFFOeEwxRk92MU93Y0NpdFo0anJpTHM0STR0aC1KTENOb2RGYzNkU09pckZkUUtyTXRPZWd0bW0zSnRkNzZrZkhWbGpFVDRBX2ROcUI5LW9SNmFQNjlOS3VsWWtRRncySmF3dWVMYmRoQmc4RlR5dXY0S3owdVhqR21Pc2NVdjZtcFJWOUtrZVlmRzJKOW1BSEJiS0FIdC1RVXlqOW5NUERlaXZYa1VpbWlrcWptTDY4QW5zQkY2OG1nT2ZkeTFoX1lwM0IyTzQ5QmoyMm5xakNZeXJSVjg0MTdtZWx5VUZJeUxDRVp5NUZNVnNONHFOdVpiTEgzX1hERGZFYVNqMld3QnVmbzE2QzAtRzVKTXdwY1piYXBjbzZtZUlpVUVzR1ZNVXladmQ5Y0J3RjhQb0NxTHd6ZUxfQXlIeEc5MUxaVXljVndHdHhqbEVXaEZNdEpSeUlveGRQbVg3MU53WlFSRVZMSWZQX1lpdEFZU2FqZ1ZaOF9Ta1hRVFowYW1MRE1QdU5mVTNXMlhnaHo2Q2lPekV0LXVOazJqN3FQNXhIblgyNGhESVFFcmNqdHN1UHU4V1VHTjJ6UmFXZmdiV0RnZ2FLUHZ1ZDlfMzRWQjV0VjhENmJlSzRFeF9fTHZ2Y1FJVkg4VlA5Nll5X1hHTXBtWklMaUxYaUZucEY1OXNnb1pMcFdPR0RpNEVwRDVPNXpiRGxCOXdOTGFsTnZjZktXSTRfWjluWnJ4Z3pVb3E3WlNPbEpza2cyal9lSU9SRndoU1hwXzBqUHRYYTNONWNsUFFVWWtCSFlCV2xsbmtkY1ljTTdCVFlOTnBhaFBPa0ZxUlpRMmswLUY0RUlkaEF0enpUZkc4MjdNOUVwdDNIeEJnb3c0cXVOYzFDN2IyQ3JOQS1CSTN2OG1aaWVPLTBCTDhVbnBkSmpTeVEtcjFhNVRXdFF2VEpROG01T0hlSnFxc09iQVdaNWczNUVoT3I3czhaU1pmMVk1WjFrX1pjeVJKY2lKSXBjSWlFRks1YWtnVlkxQzhmd1ltT0dLeUhWazcxRENUXy1XTGwzanlrb1gyQ1BabmMza2VtZ1NKX2M5bl9pdWU0SWxLM2wwNXpnM0Npb2g2eE9ZTGFscG12YUUzS2RrSEJ6RXl0MFZNbEtRaG5hc0JGMjl3ZGpJcEp6Z0FJZWVnMlB5bmhCTnE2Y21kcWp5RHFMc0JtMmpqT0lnM3JFeV9oeTFiX2NOeDFydDl3eFQxNUI2OElQV2s0a052ejRmbC1POWlwMzRoZVAtLUhmSC1vSnpxQ0tQSE9lZmpqc2g3aHUxMklhbE0xbGlJNHpDNEY5NnBiUGxrbkVNZHNxY0s2R2ZVR3RKNW1lYlhlZjZfcjZ6XzBLUFlrd3lEOHVGZFpiYmtRam40VDZaV2JSZ1JFM1dsdlp5RFZTQUtybUptNlpjTG5JdFM1SFpRa3BvNHo1VmRvM1E2WEhwSVBuMUcxaDM0UXdIb2EyQjd6OS1QNFRhNVhsa3FKTklQbGFCejlxTGlMVmpTUFFXb01TOGd6MjNoMm4xR3BlUENnUDhFdFpNX2VOMkJ4aHZxREJOTjVHWXFKZGU3SDdBc0RDWkVja2VPQXFEZ3dFS1hfcVQwYTJKajNpeW12VXBzWWFjX3dmZDVQQlZYWXFsVU13Z0xKT0hjT0ZtSHRoS29tZ0dDNV9KUmFNU2padFl5RUlqQ0hmaXBiZHdKVmpSOVNkWklLcGxNaDREWGJaUXJxZTkyTkRqYVk2RUswT2ZhQWZudUhiR3ZkU2tEaVJEcmszbg?oc=5",
+   "source": "Goal.com",
+   "group": "한국 언론",
+   "date": 1796099724000,
+   "added": 1796099962319,
+   "cat": null,
+   "titleKo": "이럴 수가! '11월 전패' 첼시, 알론소 와도 '엉망진창'…레전드 충격 폭로 \"헨더슨·웰벡 존중 않는 어린 선수 많다\""
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPNFc4eFZFaTY0UW5qTjN1cFloVnFnZV9tWUNkaW9fN0RTSjlCX0I2YjVrVGVmdHQ4anhGUWQ5ZkswejdGcGw2a2twTFZhRkZNLVhTRVdzV3RsR05wV1Z6UzU3TGsxb0p0VWx0enFjNVlZTlhjSi1EUnMtaFQtaUpvWHBXc1hZMnFvZms0ajY4YnZpcDk2d25PcFJzek9VTFEwLWRVQmwxWTdtanlVZlJfRVU2WEl1XzQ3X2pGVUI0TVh4ZEV3dFRLQmY1UTdUU0VQcnA5OXpFQVpzeTYxc1dLTUU2VW3SAeoBQVVfeXFMTmZoanpSTnRkTWJMaXRqRHNrSmZBTXY0MFJDRmJGNU5tTkh3WTJFYkdqek15ZTR5NVl1eDJEYnhZeTlXbEZZQkd3RmMxYnR1Tk5weTdXNjhITHhQTUFBN0pZU0Z3QzNzLTJvMEFRVFFIWDRoV2ZnbWFsNFN1M29ZYllHSm5rY0w5dUs0aGMyY0VPaWxjaUVpbkM5Z3RWc0hkZTA4WWF4YUhaQjhWRVgyN3lEeTFqZm5QUm9nV0p5UGNrSTRXZ3NwbHhpeGNRQ2lQUVF4elVzbmwtUXZ3LVdLeXkyaDBPNzBmek9n?oc=5",
+   "title": "Is Xabi Alonso's job at Chelsea FC in danger after subpar results? Paul Merson weighs in",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPNFc4eFZFaTY0UW5qTjN1cFloVnFnZV9tWUNkaW9fN0RTSjlCX0I2YjVrVGVmdHQ4anhGUWQ5ZkswejdGcGw2a2twTFZhRkZNLVhTRVdzV3RsR05wV1Z6UzU3TGsxb0p0VWx0enFjNVlZTlhjSi1EUnMtaFQtaUpvWHBXc1hZMnFvZms0ajY4YnZpcDk2d25PcFJzek9VTFEwLWRVQmwxWTdtanlVZlJfRVU2WEl1XzQ3X2pGVUI0TVh4ZEV3dFRLQmY1UTdUU0VQcnA5OXpFQVpzeTYxc1dLTUU2VW3SAeoBQVVfeXFMTmZoanpSTnRkTWJMaXRqRHNrSmZBTXY0MFJDRmJGNU5tTkh3WTJFYkdqek15ZTR5NVl1eDJEYnhZeTlXbEZZQkd3RmMxYnR1Tk5weTdXNjhITHhQTUFBN0pZU0Z3QzNzLTJvMEFRVFFIWDRoV2ZnbWFsNFN1M29ZYllHSm5rY0w5dUs0aGMyY0VPaWxjaUVpbkM5Z3RWc0hkZTA4WWF4YUhaQjhWRVgyN3lEeTFqZm5QUm9nV0p5UGNrSTRXZ3NwbHhpeGNRQ2lQUVF4elVzbmwtUXZ3LVdLeXkyaDBPNzBmek9n?oc=5",
+   "source": "India TV News",
+   "group": "영국 언론",
+   "date": 1796097607000,
+   "added": 1796099962319,
+   "cat": null,
+   "titleKo": "부진한 성적을 거둔 후 첼시 FC의 사비 알론소 감독의 입지가 위태로운가요? 폴 머슨의 의견"
   },
   {
    "id": "https://news.google.com/rss/articles/CBMib0FVX3lxTE00MHJ1SFVRY045cHZhRDlkZ2hrTE9iWUpqX1lLNFpYWkcyeDZ1VkxBd0ZZR1VQZ29MNHd1T0FOV2tpMnVlNVZra05HX1JUeGk4bVR5TjdRdU9uLWRQalB1MUtWNzNHcm1PdFBPWWRFONIBb0FVX3lxTE00MHJ1SFVRY045cHZhRDlkZ2hrTE9iWUpqX1lLNFpYWkcyeDZ1VkxBd0ZZR1VQZ29MNHd1T0FOV2tpMnVlNVZra05HX1JUeGk4bVR5TjdRdU9uLWRQalB1MUtWNzNHcm1PdFBPWWRFOA?oc=5",
@@ -854,7 +909,8 @@
    "date": 1796083283000,
    "image": "https://static.standard.co.uk/2026/11/30/16/03/Untitled-Design-(22).png?width=1200&auto=webp&crop=3%3A2",
    "added": 1796085056833,
-   "cat": null
+   "cat": null,
+   "titleKo": "아스널, 첼시, 토트넘 홋스퍼를 기념하는 새로운 우표"
   },
   {
    "id": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1zYk1VM2NNUjl5TGp2SUFXTXNGUzFzNUctMm5aeUhaZXEtenNReU5NQm1qNGN3NV9fajNjdjhJQ0N1c1dUaXFVeFRUV3lsWTA?oc=5",
@@ -1190,6 +1246,17 @@
    "titleKo": "첼시 - 포트 베일 7-0"
   },
   {
+   "id": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE12Qmx3TzVHcnVBNUtvR0FBeUVacmpCaVdSX3BMUTN6NFViVU9Ha2c0Y1hKWW5ybEFHZjdBVFhvNm5SMXhvWm0yc3Rmc184cDBZR3Yxd2U4TElQZThTd0NHLUdhbw?oc=5",
+   "title": "프리미어리그 14라운드 심판 배정: 북런던 더비는 올리버, 첼시-리버풀전은 후퍼 주심",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE12Qmx3TzVHcnVBNUtvR0FBeUVacmpCaVdSX3BMUTN6NFViVU9Ha2c0Y1hKWW5ybEFHZjdBVFhvNm5SMXhvWm0yc3Rmc184cDBZR3Yxd2U4TElQZThTd0NHLUdhbw?oc=5",
+   "source": "AllFootball",
+   "group": "한국 언론",
+   "date": 1796053259000,
+   "added": 1796099962319,
+   "cat": null,
+   "titleKo": "프리미어리그 14라운드 심판 배정: 북런던 더비는 올리버, 첼시-리버풀전은 후퍼 주심"
+  },
+  {
    "id": "https://www.sportsmole.co.uk/football/chelsea/news/chelsea-bidding-to-avoid-historic-palace-streak-in-key-pl-showdown_610224.html",
    "title": "Chelsea vs. Crystal Palace: Xabi Alonso bidding to avoid historic Eagles streak in key Premier League fixture",
    "link": "https://www.sportsmole.co.uk/football/chelsea/news/chelsea-bidding-to-avoid-historic-palace-streak-in-key-pl-showdown_610224.html",
@@ -1414,7 +1481,19 @@
    "group": "공식·FotMob",
    "date": 1796045641000,
    "added": 1796085056835,
-   "cat": null
+   "cat": null,
+   "titleKo": "첼시 랜야드"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQTzd5T3ZBUjFoSnAyN1I3enlnTlF5VmNFTXBlRXozeWFQLS1Sc2FjcF9tN2R6RmFEVENWTEMyTi1UWE5tbUtKQ043N0JCVm10VW92amZLVE1RSHA1Qlc4TmpyZHNrYWdHRjI4azJVN3EzUkxaNlVDSU1CQ005VUdSNVhaOWs?oc=5",
+   "title": "Mohamed Zongo set for Chelsea after transfer plan U-turn",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQTzd5T3ZBUjFoSnAyN1I3enlnTlF5VmNFTXBlRXozeWFQLS1Sc2FjcF9tN2R6RmFEVENWTEMyTi1UWE5tbUtKQ043N0JCVm10VW92amZLVE1RSHA1Qlc4TmpyZHNrYWdHRjI4azJVN3EzUkxaNlVDSU1CQ005VUdSNVhaOWs?oc=5",
+   "source": "Six Sports",
+   "group": "영국 언론",
+   "date": 1796045400000,
+   "added": 1796099962319,
+   "cat": "이적",
+   "titleKo": "모하메드 종고, 이적 계획 번복 후 첼시행 확정"
   },
   {
    "id": "https://talksport.com/football/4738391/chelsea-next-cesc-fabregas-charlie-colkett-cobham-next-gen/",
@@ -1531,6 +1610,17 @@
    "titleKo": "첼시 고등학교 학생들이 추수감사절 미식축구 경기 중 발생한 치명적인 총격 사건 이후 수업에 복귀했습니다."
   },
   {
+   "id": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPd1BCUEZjZXVTV3NVVEx5VHJDMXBocXRnYXJjcnJiQmZ4YXhhaUU5bGtmTzJ0Z0dGX2RCX3Y3UXBDeFlHeGVZdFlLZGJnUUkwN1NnSUxMNEw3aWgzVFR5aFphV1RlUjdzSUx3S2JuSWRJRFZDTHBoc3VyMmNNMTJSeEF6OGVKMmJJU2t3Rm9TUF9Tbkd4QXNfTTd3?oc=5",
+   "title": "Chelsea vs. Crystal Palace: Predicted Lineups, Team News",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPd1BCUEZjZXVTV3NVVEx5VHJDMXBocXRnYXJjcnJiQmZ4YXhhaUU5bGtmTzJ0Z0dGX2RCX3Y3UXBDeFlHeGVZdFlLZGJnUUkwN1NnSUxMNEw3aWgzVFR5aFphV1RlUjdzSUx3S2JuSWRJRFZDTHBoc3VyMmNNMTJSeEF6OGVKMmJJU2t3Rm9TUF9Tbkd4QXNfTTd3?oc=5",
+   "source": "Forza Football",
+   "group": "영국 언론",
+   "date": 1796040900000,
+   "added": 1796099962319,
+   "cat": "프리뷰",
+   "titleKo": "첼시 vs. 크리스털 팰리스: 예상 선발 명단, 팀 소식"
+  },
+  {
    "id": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNc2dqbnFWRGVEbV9aaTZoMUJWM19RQ1V5Rm1wbWNEd2FDMC01MmJOSk9PdTZUaVRjSW1XamZUOXhTLWpPblkzN0FTZVBMd3RGazRBSGdWd1lBR19MYzVjSzNjMlJ1UHg0T0kyMW9kdzVPd2VHWUhON1QtNThHOUJIV2NHSjZWelJucy1CSXdTQlF1UTE4cWx0b1JYLVFRbHpVNWRPc0swV2liZTFBVzNuNGJfcjhQX1ZPMm9wNjdNWXd0bVkxYmN4bTV0Qm42ZTVFRS01RmhrZzhoQm12Q2pXd1VwSkxQaUFHSVN4a2xSMTQxVklKLS1Bdm1B?oc=5",
    "title": "Students return to Chelsea High School following deadly shooting after Thanksgiving football game",
    "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNc2dqbnFWRGVEbV9aaTZoMUJWM19RQ1V5Rm1wbWNEd2FDMC01MmJOSk9PdTZUaVRjSW1XamZUOXhTLWpPblkzN0FTZVBMd3RGazRBSGdWd1lBR19MYzVjSzNjMlJ1UHg0T0kyMW9kdzVPd2VHWUhON1QtNThHOUJIV2NHSjZWelJucy1CSXdTQlF1UTE4cWx0b1JYLVFRbHpVNWRPc0swV2liZTFBVzNuNGJfcjhQX1ZPMm9wNjdNWXd0bVkxYmN4bTV0Qm42ZTVFRS01RmhrZzhoQm12Q2pXd1VwSkxQaUFHSVN4a2xSMTQxVklKLS1Bdm1B?oc=5",
@@ -1571,7 +1661,8 @@
    "group": "영국 언론",
    "date": 1796039905000,
    "added": 1796085056833,
-   "cat": null
+   "cat": null,
+   "titleKo": "알레한드로 가르나초의 악몽이 계속되는 가운데, 첼시가 그와의 관계를 끊고 놀라운 클럽이 등장했습니다."
   },
   {
    "id": "https://www.thesun.co.uk/sport/41207235/chelsea-brian-brobbey-rio-ngumoha-andrew-pennie/",
@@ -4153,65 +4244,6 @@
    "added": 1795957500312,
    "cat": null,
    "titleKo": "첼시 - 풀럼"
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPUWxoYWduaklfX2h4djhNTWRpYmFVMDVva25CUXU0X2VFNzBjWUZGWExneXpuV3lUOW9WdmNHM244ZGI1QXZOX1dEdXlzYlFpR3VSQllMcHpXTjBHZFR0LVUtYUtUeXI4T3dNSXJMalRMRHNQUWcyYm9OOTNiZ2ZqODNETV9wYXJ0?oc=5",
-   "title": "Chelsea lose 3-2 at Forest, a third straight defeat for Xabi Alonso",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPUWxoYWduaklfX2h4djhNTWRpYmFVMDVva25CUXU0X2VFNzBjWUZGWExneXpuV3lUOW9WdmNHM244ZGI1QXZOX1dEdXlzYlFpR3VSQllMcHpXTjBHZFR0LVUtYUtUeXI4T3dNSXJMalRMRHNQUWcyYm9OOTNiZ2ZqODNETV9wYXJ0?oc=5",
-   "source": "3News",
-   "group": "영국 언론",
-   "date": 1795849637000,
-   "added": 1795852020549,
-   "cat": null,
-   "titleKo": "첼시, 노팅엄 포레스트에 3-2로 패배. 사비 알론소 감독, 3연패 기록"
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQbV9YQU1wTkpMQS1nenRCWGQzMWd5U18zRFFVYkp0QmxXemllbmJFbE9iSjQ1eXdCbWtpbkF4TlhRa0t0Y1B3dm90bXg2RG1OUjlUZ0JUS3IwRXV6UExlWHJhODhkajNCU1RwT3FtX09EZ19UWkt6M2ZJbXJ6NEZmY0VoTy04b05Sd2x2X2FXcVpMcjVBdjFWcHBNSnNPa2NLTmdNOW1ER1FoRW84RlRMS2IzMHd1V2tYYmk3dEU2SU95R0VxRlI4OEtteUlnS3RfWUlzNEM1VUhXWjVtWFFYZ3ROaw?oc=5",
-   "title": "Ref Watch: Chelsea star's screaming and cheating among three Andy Madley blunders in Nottingham Forest clash",
-   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQbV9YQU1wTkpMQS1nenRCWGQzMWd5U18zRFFVYkp0QmxXemllbmJFbE9iSjQ1eXdCbWtpbkF4TlhRa0t0Y1B3dm90bXg2RG1OUjlUZ0JUS3IwRXV6UExlWHJhODhkajNCU1RwT3FtX09EZ19UWkt6M2ZJbXJ6NEZmY0VoTy04b05Sd2x2X2FXcVpMcjVBdjFWcHBNSnNPa2NLTmdNOW1ER1FoRW84RlRMS2IzMHd1V2tYYmk3dEU2SU95R0VxRlI4OEtteUlnS3RfWUlzNEM1VUhXWjVtWFFYZ3ROaw?oc=5",
-   "source": "Football Insider",
-   "group": "영국 언론",
-   "date": 1795849515000,
-   "added": 1795987443523,
-   "cat": null,
-   "titleKo": "심판 관찰: 첼시 스타의 비명과 반칙이 노팅엄 포레스트와의 경기에서 앤디 매들리 심판의 세 가지 실수 중 하나로 꼽힘"
-  },
-  {
-   "id": "https://www.dailymail.com/sport/football/article-16324535/xabi-alonso-wesley-fofana-chelsea.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-   "title": "Cruel Xabi Alonso exposed Wesley Fofana by starting under-fire star: Chelsea boss was as much at fault at his liability of a defender - and he is risking losing the fans with his baffling decisions, writes KIERAN GILL",
-   "link": "https://www.dailymail.com/sport/football/article-16324535/xabi-alonso-wesley-fofana-chelsea.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-   "source": "Daily Mail",
-   "group": "영국 언론",
-   "date": 1795849246000,
-   "image": "https://i.dailymail.com/1s/2026/11/27/23/112774299-0-image-a-37_1795821559558.jpg",
-   "added": 1795852020548,
-   "cat": null,
-   "titleKo": "하비 알론소가 웨슬리 포파나를 무참히 공격하며 비판받는 스타 선수를 선발 출전시켰습니다. 첼시 감독은 수비수로서의 책임에 대해 많은 비난을 받았으며, 당황스러운 결정으로 팬들을 잃을 위험에 처해 있다고 키에란 길 기자가 전합니다."
-  },
-  {
-   "id": "https://www.football.london/chelsea-fc/news/xabi-alonso-blame-chelsea-howler-34979520",
-   "title": "Xabi Alonso to blame for Chelsea howler as furious Wesley Fofana moment leaves easy decision",
-   "link": "https://www.football.london/chelsea-fc/news/xabi-alonso-blame-chelsea-howler-34979520",
-   "source": "football.london",
-   "group": "영국 언론",
-   "date": 1795849200000,
-   "image": "https://i2-prod.football.london/incoming/article34979523.ece/ALTERNATES/s615/0_GettyImages-2306624487.jpg",
-   "added": 1795852020548,
-   "cat": null,
-   "titleKo": "샤비 알론소, 첼시의 실책에 대한 비난을 받다. 분노한 웨슬리 포파나의 순간으로 인해 쉬운 결정이 내려졌다."
-  },
-  {
-   "id": "https://www.interfootball.co.kr/news/articleView.html?idxno=699414",
-   "title": "[PL REVIEW] '알론소 거품이었나'...8위 첼시, 에메하 멀티골에도 노팅엄에 2-3 패! 3연패+5경기 4패",
-   "link": "https://www.interfootball.co.kr/news/articleView.html?idxno=699414",
-   "source": "인터풋볼",
-   "group": "한국 언론",
-   "date": 1795848945000,
-   "added": 1795818338885,
-   "cat": null,
-   "titleKo": "[PL REVIEW] '알론소 거품이었나'...8위 첼시, 에메하 멀티골에도 노팅엄에 2-3 패! 3연패+5경기 4패",
-   "imgTried": true,
-   "image": "https://cdn.interfootball.co.kr/news/thumbnail/202611/699414_833843_539_v150.jpg"
   }
  ]
 }
