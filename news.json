@@ -1,12 +1,12 @@
 {
- "updated": 1796081609213,
+ "updated": 1796085092716,
  "stats": {
   "BBC Sport": 24,
   "Sky Sports": 1,
   "talkSPORT": 7,
   "The Guardian": "실패: 403",
   "football.london": 25,
-  "Evening Standard": 6,
+  "Evening Standard": 7,
   "The Sun": 3,
   "Mirror": 0,
   "Daily Mail": 2,
@@ -17,828 +17,794 @@
   "CaughtOffside": 1,
   "90min": 1,
   "The Athletic": 2,
-  "구글뉴스(영어)": 66,
+  "구글뉴스(영어)": 67,
   "인터풋볼": 1,
   "풋볼리스트": 1,
   "베스트일레븐": 1,
-  "구글뉴스(한국어)": 13,
+  "구글뉴스(한국어)": 11,
   "Talk Chelsea": 10,
   "Chelsea News": 10,
   "The Chelsea Blog": 10,
   "Chelsea Supporters Trust": 10,
   "첼시 공식": 80,
   "FotMob": 10,
-  "이번 상대": "다음 경기를 못 찾음"
+  "이번 상대": "Crystal Palace · 새 기사 138건"
  },
  "match": {
-  "id": "8409236075870545232",
-  "opponent": "Nottingham Forest",
-  "opponentShort": "N Forest",
-  "opponentKo": "노팅엄",
-  "home": false,
+  "id": "8299111091161481232",
+  "opponent": "Crystal Palace",
+  "opponentShort": "C Palace",
+  "opponentKo": "크리스탈 팰리스",
+  "home": true,
   "competition": "Premier League",
-  "kickoff": 1795809600000,
+  "kickoff": 1796239800000,
   "state": "pre",
   "items": [
    {
-    "id": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNbThJV0hVQWFES2ZlTHJ3S1ZVWXFJLUdYOVFMYkFMeXdCTjVXQXI2ZWtWZHZqUGVHVXNaVVFhM2hkbmhPTC0xOXVHUGtXM0NzZlpzNXlWMGdqbGs5WktEdDZOM1p6bUt5UEEycHhWNjBoR3dLRmdVTHQ1VzBlT200TDhkSlBNdWpWLW5vcnNKVk9ZOHlPSWpvLU11OA?oc=5",
-    "title": "Nottingham Forest vs Chelsea LIVE: Fans slam Alonso's line-up for huge fixture",
-    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNbThJV0hVQWFES2ZlTHJ3S1ZVWXFJLUdYOVFMYkFMeXdCTjVXQXI2ZWtWZHZqUGVHVXNaVVFhM2hkbmhPTC0xOXVHUGtXM0NzZlpzNXlWMGdqbGs5WktEdDZOM1p6bUt5UEEycHhWNjBoR3dLRmdVTHQ1VzBlT200TDhkSlBNdWpWLW5vcnNKVk9ZOHlPSWpvLU11OA?oc=5",
-    "source": "The Sun",
-    "date": 1795806360000,
-    "added": 1795807844175,
-    "tag": "라인업·팀뉴스",
-    "titleKo": "노팅엄 포레스트 대 첼시 라이브: 팬들이 중요한 경기를 앞두고 알론소의 선발 명단에 비난을 쏟아냅니다"
+    "id": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBxWENLVVg4SS01NnV5M0I3eVN1ZlBzVXE4eFlUbnp0NU5KbFR1VDNPRDBFdGtRczhsMHNfS2VlZUZlQUZ1OHZOZ21ScnRzVGZLWlJTYi1kOXI0OXh0ckZ0dEU5LXhHX29MdHY5cnpvTzJMTmMzU0VNSQ?oc=5",
+    "title": "Chelsea FC - Crystal Palace, 02/12/2026 - Premier League - Match sheet",
+    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBxWENLVVg4SS01NnV5M0I3eVN1ZlBzVXE4eFlUbnp0NU5KbFR1VDNPRDBFdGtRczhsMHNfS2VlZUZlQUZ1OHZOZ21ScnRzVGZLWlJTYi1kOXI0OXh0ckZ0dEU5LXhHX29MdHY5cnpvTzJMTmMzU0VNSQ?oc=5",
+    "source": "Transfermarkt",
+    "date": 1796084452000,
+    "added": 1796085061101,
+    "tag": "상대 소식",
+    "titleKo": "첼시 FC - 크리스털 팰리스, 2026/02/12 - 프리미어리그 - 경기 기록"
    },
    {
-    "id": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9YQjFOcGRlbFFMVEk2Z2ZMenBSTVR0b0F3SjFqV0NaQ2lOSXIteTZkS3M2M2p0Q1hfVDFLSFo0NlFCQUVFaWIwblVGWXduaTA0V3ZkNGROSW5jNDhLcUFGdkRWT3kwTzJFdEdmM01tYWpYOHVmRmM4LTdHXzM?oc=5",
-    "title": "Nottingham Forest vs Chelsea confirmed line-ups as Welbeck starts and Colwill drops out",
-    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9YQjFOcGRlbFFMVEk2Z2ZMenBSTVR0b0F3SjFqV0NaQ2lOSXIteTZkS3M2M2p0Q1hfVDFLSFo0NlFCQUVFaWIwblVGWXduaTA0V3ZkNGROSW5jNDhLcUFGdkRWT3kwTzJFdEdmM01tYWpYOHVmRmM4LTdHXzM?oc=5",
-    "source": "Dave.Sport",
-    "date": 1795806357000,
-    "added": 1795807844175,
-    "tag": "라인업·팀뉴스",
-    "titleKo": "노팅엄 포레스트 대 첼시 확정 선발 명단: 웰벡 선발, 콜윌 제외"
+    "id": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1zYk1VM2NNUjl5TGp2SUFXTXNGUzFzNUctMm5aeUhaZXEtenNReU5NQm1qNGN3NV9fajNjdjhJQ0N1c1dUaXFVeFRUV3lsWTA?oc=5",
+    "title": "Colwill and Emegha set to start for Chelsea against Crystal Palace",
+    "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1zYk1VM2NNUjl5TGp2SUFXTXNGUzFzNUctMm5aeUhaZXEtenNReU5NQm1qNGN3NV9fajNjdjhJQ0N1c1dUaXFVeFRUV3lsWTA?oc=5",
+    "source": "懂球帝",
+    "date": 1796082420000,
+    "added": 1796085061101,
+    "tag": "상대 소식",
+    "titleKo": "콜윌과 에메가, 첼시의 크리스털 팰리스전 선발 출전 예정"
    },
    {
-    "id": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9qenhNTEF3OFVRT0V2ZVpRZU0xVmRlVG1yM3dSRmd4Qjl0QjA1cWRCdDBDN0M5cG96dTNz?oc=5",
-    "title": "Nottingham Forest vs Chelsea: Confirmed Starting XIs For Premier League Clash",
-    "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9qenhNTEF3OFVRT0V2ZVpRZU0xVmRlVG1yM3dSRmd4Qjl0QjA1cWRCdDBDN0M5cG96dTNz?oc=5",
-    "source": "Howl.Link",
-    "date": 1795806189000,
-    "added": 1795807844175,
-    "tag": "라인업·팀뉴스",
-    "titleKo": "노팅엄 포레스트 vs 첼시: 프리미어리그 맞대결 확정 선발 명단"
+    "id": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5fZmZHR29sYmYyU2hQdVlIRXdXZEJKdGRSUzlldmhMSXYxTFRMcFhEVlNrMnNqeXdhb3lNa0E4Z1pVR2xuYWdlblFld09qOW8?oc=5",
+    "title": "Hull City host Nottingham Forest on Wednesday after 3-2 win at Crystal Palace",
+    "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5fZmZHR29sYmYyU2hQdVlIRXdXZEJKdGRSUzlldmhMSXYxTFRMcFhEVlNrMnNqeXdhb3lNa0E4Z1pVR2xuYWdlblFld09qOW8?oc=5",
+    "source": "懂球帝",
+    "date": 1796082420000,
+    "added": 1796085061101,
+    "tag": "상대 소식",
+    "titleKo": "헐 시티는 크리스털 팰리스를 3-2로 이긴 후 수요일에 노팅엄 포레스트를 홈으로 맞이합니다."
    },
    {
-    "id": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOSk1TWkZaZGRKZi1nbl90S3k3UkJ2QVI3cVNuOV9JTk5rR3I0OEl2b1RnNEpvS0E3azBWTlhia3BxR3lnN1MwWExOTkpKX21OWUJadXRCUExNU2RSZF84bmZCRlhSdUMwcTE1TkJfTVVEd0dhTHhYRHFxSkI5VEFocHBNTmt3VVp1UU9FdFE1U2NNQVRUZXZnMTZiV3NfMWQ0UndRSUFBSmdpTHpkZmZBQXljQmVKZkpnVWlwU0FmMWpOZw?oc=5",
-    "title": "Nottingham Forest vs Chelsea: Confirmed Lineups & Match Prediction",
-    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOSk1TWkZaZGRKZi1nbl90S3k3UkJ2QVI3cVNuOV9JTk5rR3I0OEl2b1RnNEpvS0E3azBWTlhia3BxR3lnN1MwWExOTkpKX21OWUJadXRCUExNU2RSZF84bmZCRlhSdUMwcTE1TkJfTVVEd0dhTHhYRHFxSkI5VEFocHBNTmt3VVp1UU9FdFE1U2NNQVRUZXZnMTZiV3NfMWQ0UndRSUFBSmdpTHpkZmZBQXljQmVKZkpnVWlwU0FmMWpOZw?oc=5",
-    "source": "Oddschecker",
-    "date": 1795805760000,
-    "added": 1795807844175,
-    "tag": "라인업·팀뉴스",
-    "titleKo": "노팅엄 포레스트 vs 첼시: 확정된 선발 명단 및 경기 예측"
+    "id": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9JNW9ibFBaYVdaSUJEak8wM0JOZnZMTzVYLV9NazdBeEx0aktITXdrUl82UjZhQVY1VkZ4LS0zdTV2Q1hxNWlGUmpuVjJpWUE?oc=5",
+    "title": "Xabi Alonso backed by Chelsea board despite 11th place and four losses in five",
+    "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9JNW9ibFBaYVdaSUJEak8wM0JOZnZMTzVYLV9NazdBeEx0aktITXdrUl82UjZhQVY1VkZ4LS0zdTV2Q1hxNWlGUmpuVjJpWUE?oc=5",
+    "source": "懂球帝",
+    "date": 1796082420000,
+    "added": 1796085061101,
+    "tag": "상대 소식",
+    "titleKo": "사비 알론소, 11위 및 5경기 중 4경기 패배에도 불구하고 첼시 이사회의 지지 받아"
    },
    {
-    "id": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOMVV4dlRVeW5Oc1o4YXJ4T2VVVnFyR3BJb2hNbHBoaUZ5LVMyOWV2LVFEamswUVRXaXppMmF1VFVRODRRTHQtV2E5TGpaWjlJTFE3aWJDMkJCWGU2QmZWMUhEOGJHYldGRXFlUGNpRUp5cDhnNE1hZjFnMWtBSHYySDdVbUctLU5kay1KX2dzS3RtVXQ0QUNRTGdQWFYzd1RQLWpKck00Tnc0dUxBeC1DQThZRmlzRWdiR1QwZFNvVEt0Mk1nYW5BaUxzaw?oc=5",
-    "title": "Nottingham Forest vs Chelsea Confirmed Lineups",
-    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOMVV4dlRVeW5Oc1o4YXJ4T2VVVnFyR3BJb2hNbHBoaUZ5LVMyOWV2LVFEamswUVRXaXppMmF1VFVRODRRTHQtV2E5TGpaWjlJTFE3aWJDMkJCWGU2QmZWMUhEOGJHYldGRXFlUGNpRUp5cDhnNE1hZjFnMWtBSHYySDdVbUctLU5kay1KX2dzS3RtVXQ0QUNRTGdQWFYzd1RQLWpKck00Tnc0dUxBeC1DQThZRmlzRWdiR1QwZFNvVEt0Mk1nYW5BaUxzaw?oc=5",
-    "source": "WhoScored.com",
-    "date": 1795805700000,
-    "added": 1795807844175,
-    "tag": "라인업·팀뉴스",
-    "titleKo": "노팅엄 포레스트 vs 첼시 확정 선발 명단"
-   },
-   {
-    "id": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNUXBVbllIS2JBSEVXaDBLVWthRXFuOVZqc2doQWRXYWg4ZVItWnZpNm5lUVd4cTJuR1NRcE5WcGRNOUJ2NlFuUWFJSEdRZGNSODRTSHh1N0ZkNGMtV0wzLU5yYUwxZkl0ZGtYUUJ6T3l3M01RY1pzYnF6WFdfUmNXUmN1bUEtREM4YklJbmZ2Q2pvdHV5VVZnVlhnSkQ2NUxEZjFkZnBvaXhIclM0dE1LZXVabXJjZ1RmS3piR3RpelBpUDRjZmV3ZnN6ZWxwNkRzZnc?oc=5",
-    "title": "Nottingham Forest vs. Chelsea, Premier League: Confirmed lineups; how to watch",
-    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNUXBVbllIS2JBSEVXaDBLVWthRXFuOVZqc2doQWRXYWg4ZVItWnZpNm5lUVd4cTJuR1NRcE5WcGRNOUJ2NlFuUWFJSEdRZGNSODRTSHh1N0ZkNGMtV0wzLU5yYUwxZkl0ZGtYUUJ6T3l3M01RY1pzYnF6WFdfUmNXUmN1bUEtREM4YklJbmZ2Q2pvdHV5VVZnVlhnSkQ2NUxEZjFkZnBvaXhIclM0dE1LZXVabXJjZ1RmS3piR3RpelBpUDRjZmV3ZnN6ZWxwNkRzZnc?oc=5",
-    "source": "We Ain't Got No History",
-    "date": 1795805583000,
-    "added": 1795807844175,
-    "tag": "라인업·팀뉴스",
-    "titleKo": "노팅엄 포레스트 대 첼시, 프리미어리그: 확정된 선발 명단, 시청 방법"
-   },
-   {
-    "id": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOZU5BOVcyM0RDczZiSTBkSWFpT3dfUk42RFVrRXM4bGpnNUZqV0hlNXBIZW14N0tnSVpQVXlxdjZwMV9pYTExMHdmYVNUTjB3OFNOaFVoV1QxNEE3VFBpYVVKbjN4R09rRmNHMl9haThLSmlCdllBRU1yZkZoMWdKdFlHR0dxRHNxVzlLNnFacUxNUHJ6dWFfZWowZjNwenFWd3VYNzlSZTgxdE5tWkJTWGx2azZPUzV5UUZ2dG00MDRSQ2c1RHlkYVhVSGVuMWswSnJGbWl1OHpSd3lUX0QtU3VTLV90WjUwMUFQbkVpa2ZSN2VRNVZ4OTRn?oc=5",
-    "title": "Chelsea XI vs Nottingham Forest: Starting lineup and confirmed team news",
-    "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOZU5BOVcyM0RDczZiSTBkSWFpT3dfUk42RFVrRXM4bGpnNUZqV0hlNXBIZW14N0tnSVpQVXlxdjZwMV9pYTExMHdmYVNUTjB3OFNOaFVoV1QxNEE3VFBpYVVKbjN4R09rRmNHMl9haThLSmlCdllBRU1yZkZoMWdKdFlHR0dxRHNxVzlLNnFacUxNUHJ6dWFfZWowZjNwenFWd3VYNzlSZTgxdE5tWkJTWGx2azZPUzV5UUZ2dG00MDRSQ2c1RHlkYVhVSGVuMWswSnJGbWl1OHpSd3lUX0QtU3VTLV90WjUwMUFQbkVpa2ZSN2VRNVZ4OTRn?oc=5",
+    "id": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNNHZrMllqdUk3Q0hCcm1GdHNtZ3JLSzJDWXhLLThsMEZiZlM1NkdoYWZiYnFWdjNreDM2VG5XeHRnTWlrcW44MC1BeHhYVGZTUUFyVjJFTm5ZUEhnbzEyUzJWQllDdGtQS3FUeG05NWhJdnFCNFF3WlU1cFhzREZpcVZ6VXVLX1FjSFk3aG5SZEtzbzVuMXBNcnprTmJWZUxiQUdQX0ducDBna21WU284TlBiSzBVRjhtWGU0YVoycXhrU0plU1ZjU0FmVjkxTC02QmVpR3Q2LWM2R2NYdjFWMkU3YzNOM3pKbHZRWmJIZw?oc=5",
+    "title": "Chelsea XI vs Crystal Palace: Confirmed team news and predicted lineup",
+    "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNNHZrMllqdUk3Q0hCcm1GdHNtZ3JLSzJDWXhLLThsMEZiZlM1NkdoYWZiYnFWdjNreDM2VG5XeHRnTWlrcW44MC1BeHhYVGZTUUFyVjJFTm5ZUEhnbzEyUzJWQllDdGtQS3FUeG05NWhJdnFCNFF3WlU1cFhzREZpcVZ6VXVLX1FjSFk3aG5SZEtzbzVuMXBNcnprTmJWZUxiQUdQX0ducDBna21WU284TlBiSzBVRjhtWGU0YVoycXhrU0plU1ZjU0FmVjkxTC02QmVpR3Q2LWM2R2NYdjFWMkU3YzNOM3pKbHZRWmJIZw?oc=5",
     "source": "London Evening Standard",
-    "date": 1795805568000,
-    "added": 1795807844175,
+    "date": 1796081974000,
+    "added": 1796085061101,
     "tag": "라인업·팀뉴스",
-    "titleKo": "첼시 XI vs 노팅엄 포레스트: 선발 명단 및 확정된 팀 소식"
+    "titleKo": "첼시 XI vs 크리스털 팰리스: 확정된 팀 소식 및 예상 선발 명단"
    },
    {
-    "id": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOak1vd2w2Z2Q4cll3UWx5OEVRejI5bkh5ellNaWNoZDgwbjhBenV3YUFIWE5pYTBlOFVDMUJ5aUZxMTlFQlRBQWQzSWFURVhqclhJZHFlTklDbW1OX1hrVk85SmRrRERLTExkMnBPci1RWkp6UGItSWxabVNUWWQ1SHVrT1NBS0FuTHlYeUQxNG1BVlN3NG9VQlRKRXo4Z1BNbGo1alZUd1NKM3JNTkV4SHFIMldtczJr?oc=5",
-    "title": "Nottingham Forest v Chelsea confirmed lineups and team news",
-    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOak1vd2w2Z2Q4cll3UWx5OEVRejI5bkh5ellNaWNoZDgwbjhBenV3YUFIWE5pYTBlOFVDMUJ5aUZxMTlFQlRBQWQzSWFURVhqclhJZHFlTklDbW1OX1hrVk85SmRrRERLTExkMnBPci1RWkp6UGItSWxabVNUWWQ1SHVrT1NBS0FuTHlYeUQxNG1BVlN3NG9VQlRKRXo4Z1BNbGo1alZUd1NKM3JNTkV4SHFIMldtczJr?oc=5",
-    "source": "news.bet365.com",
-    "date": 1795805412000,
-    "added": 1795807844175,
-    "tag": "라인업·팀뉴스",
-    "titleKo": "노팅엄 포레스트 대 첼시 확정 선발 명단 및 팀 소식"
-   },
-   {
-    "id": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNM1lSaFdqTDNxMTgxUUpsaUozQV9sZnE2M1ZwRG1STEhSSW9rWmhId1ZjSk5EYzAzMkN3U2RIOEhMajdXUnI2dmhSTzg2YmVSVG1YcFJEbENZNHR3ckhHMFB1OFJCV2YxaXY3Vi1FTnVrY0NKbmZyeWktTGJkSFRIT2FVQ3VjVUVXRWVpczR5Sk9OZEpIa2ZGNjM1cw?oc=5",
-    "title": "Confirmed Chelsea line up vs Nottingham Forest | News | Official Site",
-    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNM1lSaFdqTDNxMTgxUUpsaUozQV9sZnE2M1ZwRG1STEhSSW9rWmhId1ZjSk5EYzAzMkN3U2RIOEhMajdXUnI2dmhSTzg2YmVSVG1YcFJEbENZNHR3ckhHMFB1OFJCV2YxaXY3Vi1FTnVrY0NKbmZyeWktTGJkSFRIT2FVQ3VjVUVXRWVpczR5Sk9OZEpIa2ZGNjM1cw?oc=5",
-    "source": "Chelsea Football Club",
-    "date": 1795805139000,
-    "added": 1795807844175,
-    "tag": "라인업·팀뉴스",
-    "titleKo": "노팅엄 포레스트와의 경기 선발 명단 확정 | 뉴스 | 공식 사이트"
-   },
-   {
-    "id": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPTU1ObWY3T3R4MkUwODFucnRMSndIWEtuenpqUTF2cUVWaXY1UVFQRHd1UVhneTlVY0JCdEgtNVhIY1RKT253eXM2NEN5VkE2My1hVFJUWFhMWTNGQ19Ubms2T21NR3U3VkJ5NDB1bDdjMGd3dXo5YlFhRzNOLXRZNXlVamlsNXUwWjdrWDlidFVCaXhPNHB2Q2ZuQVZHZS0w?oc=5",
-    "title": "Surprising stat shows difference between Chelsea and Nottingham Forest",
-    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPTU1ObWY3T3R4MkUwODFucnRMSndIWEtuenpqUTF2cUVWaXY1UVFQRHd1UVhneTlVY0JCdEgtNVhIY1RKT253eXM2NEN5VkE2My1hVFJUWFhMWTNGQ19Ubms2T21NR3U3VkJ5NDB1bDdjMGd3dXo5YlFhRzNOLXRZNXlVamlsNXUwWjdrWDlidFVCaXhPNHB2Q2ZuQVZHZS0w?oc=5",
-    "source": "The Pride of London",
-    "date": 1795804822000,
-    "added": 1795807844175,
+    "id": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9UVmpKRncwSU03N2FodWxmUlJLU2Q1RmhYSTJLQUZYMWZ1Z0JFMlJpZG9yc1VHWGpmS21KSzQtSlItRng5NWJWb1MwSkQxd0dnaUxFMjRGY1ZwSGZYU1VnTmx0Z3NQNzExbnh0LU8zOEIxSVN4?oc=5",
+    "title": "맨유에 가려져서 그렇지 만만치않다...'최근 5경기 4패' 첼시, 내부 분열까지! \"젊은 선수들이 헨더슨과 웰백 존중 안 해\"",
+    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9UVmpKRncwSU03N2FodWxmUlJLU2Q1RmhYSTJLQUZYMWZ1Z0JFMlJpZG9yc1VHWGpmS21KSzQtSlItRng5NWJWb1MwSkQxd0dnaUxFMjRGY1ZwSGZYU1VnTmx0Z3NQNzExbnh0LU8zOEIxSVN4?oc=5",
+    "source": "인터풋볼",
+    "date": 1796081100000,
+    "added": 1796085061102,
     "tag": "상대 소식",
-    "titleKo": "첼시와 노팅엄 포레스트의 차이를 보여주는 놀라운 통계"
+    "titleKo": "맨유에 가려져서 그렇지 만만치않다...'최근 5경기 4패' 첼시, 내부 분열까지! \"젊은 선수들이 헨더슨과 웰백 존중 안 해\""
    },
    {
-    "id": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOS1haN0tBV084YVZpSm55X2hId2ppN25BdnROMEZnV2JPZzEzTFBUM2g2NTdyV2xCQzhNZHJvZ01SNlk4RTZTWWhsNV9BYmFGeXlwa1pCUzNqbGpLMXBaaThsYlBsZWVmb3N2bzZGaXQ5N3dLbzlKSHFZcFhQVjVqd3NmNnlaZW9pZnMzMTN3czRrdkJpU2RIOTM3RFVmcTc1Z3FrZXJzLThxLVl2WXZ6SWFJTWo0YXp1eWFaa2ZZdnJ0c3Nsc291WlBCQXVVZFBqbkhPVzZoMzNnY3J1MWluOQ?oc=5",
-    "title": "Nottingham Forest vs Chelsea LIVE! Premier League match updates, free highlights, news and score",
-    "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOS1haN0tBV084YVZpSm55X2hId2ppN25BdnROMEZnV2JPZzEzTFBUM2g2NTdyV2xCQzhNZHJvZ01SNlk4RTZTWWhsNV9BYmFGeXlwa1pCUzNqbGpLMXBaaThsYlBsZWVmb3N2bzZGaXQ5N3dLbzlKSHFZcFhQVjVqd3NmNnlaZW9pZnMzMTN3czRrdkJpU2RIOTM3RFVmcTc1Z3FrZXJzLThxLVl2WXZ6SWFJTWo0YXp1eWFaa2ZZdnJ0c3Nsc291WlBCQXVVZFBqbkhPVzZoMzNnY3J1MWluOQ?oc=5",
-    "source": "Sky Sports",
-    "date": 1795804472000,
-    "added": 1795807844175,
-    "tag": "상대 소식",
-    "titleKo": "노팅엄 포레스트 vs 첼시 라이브! 프리미어리그 경기 업데이트, 무료 하이라이트, 뉴스 및 스코어"
-   },
-   {
-    "id": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNdEY1SGJmdHJzYk1Ycl94M2s5S2FwV2p2b2ludTZVTXlBdW40cmZlcUd4cTRONFg1SGptQVZRQWJPRVdmNWhnZmUzYXpOR2Vsb1VOQ3FObWNYYXZlOVBCNkJyLU5UMWpPZ1Y2alN4QXh3bEhJc2VXN0JNZkZnS3h3NGtCSWRUNXN5bkpTTWpqYzVYSzk3NnpoUWMtbmxxV1RaY09kVklvOEdEMEFYb2VTSnNtNGFMd3ZIUlMtZGFOTE5LY1NiSXJHVHNaSQ?oc=5",
-    "title": "Nottingham Forest vs Chelsea live updates: Can Xabi Alonso's Blues stop slide, get back on track?",
-    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNdEY1SGJmdHJzYk1Ycl94M2s5S2FwV2p2b2ludTZVTXlBdW40cmZlcUd4cTRONFg1SGptQVZRQWJPRVdmNWhnZmUzYXpOR2Vsb1VOQ3FObWNYYXZlOVBCNkJyLU5UMWpPZ1Y2alN4QXh3bEhJc2VXN0JNZkZnS3h3NGtCSWRUNXN5bkpTTWpqYzVYSzk3NnpoUWMtbmxxV1RaY09kVklvOEdEMEFYb2VTSnNtNGFMd3ZIUlMtZGFOTE5LY1NiSXJHVHNaSQ?oc=5",
-    "source": "NBC Sports",
-    "date": 1795802400000,
-    "added": 1795804153350,
-    "tag": "상대 소식",
-    "titleKo": "노팅엄 포레스트 대 첼시 실시간 업데이트: 사비 알론소 감독의 첼시가 부진을 멈추고 다시 기세를 탈 수 있을까?"
-   },
-   {
-    "id": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPWENCLVR5c01YTmQ1TG00WE1zNXYwcjNwazZMOTBrOEw0YmZOcWtHd19VcjNVZ1JYZDFSSExuNjJPX2dkdFVkVElIYkhGSDdfaGNkUDJtUFlmVWRhbkpmaXZsRmJpUW5YdjY2NjRUVDlOYXRjZzR4VldrMW9TNmR1Tno5Z0lUR2N3LWo4ZVoxZkJwNzA4V0djcjB6bjNCdk5Kc1Nj?oc=5",
-    "title": "Nottingham Forest vs Chelsea predictions tonight (8pm KO): Points will be shared at the City Ground",
-    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPWENCLVR5c01YTmQ1TG00WE1zNXYwcjNwazZMOTBrOEw0YmZOcWtHd19VcjNVZ1JYZDFSSExuNjJPX2dkdFVkVElIYkhGSDdfaGNkUDJtUFlmVWRhbkpmaXZsRmJpUW5YdjY2NjRUVDlOYXRjZzR4VldrMW9TNmR1Tno5Z0lUR2N3LWo4ZVoxZkJwNzA4V0djcjB6bjNCdk5Kc1Nj?oc=5",
-    "source": "Squawka",
-    "date": 1795801457000,
-    "added": 1795804153350,
-    "tag": "라인업·팀뉴스",
-    "titleKo": "노팅엄 포레스트 vs 첼시 오늘 밤 경기 예상(킥오프 오후 8시): 시티 그라운드에서 승점이 나눠질 것"
-   },
-   {
-    "id": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPaTJfSUVwLXd4V3NuTGdZbU5ZZU8xYm12UGR0TE5LMEpRNFVIM0V2RV9OWnJfSDFmVmwtZEZqcXZNd0huelA4ZTZ1OHUxRk1WSW9haEZkei1kZ0Z4S2R2LUtGVmNoUm9kdjRhRnY4b3lSOFNyZmkxZ1BMLTJwcnBXVUNSMWx4YVU1aTM2Rkk1LVB4d1J5U1QtSzAtLXR1bzVvMzRkMU50QmRiWS05ZkFDOGZiaVFoQQ?oc=5",
-    "title": "How to watch Nottingham Forest vs Chelsea live: Stream, TV, team news, prediction",
-    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPaTJfSUVwLXd4V3NuTGdZbU5ZZU8xYm12UGR0TE5LMEpRNFVIM0V2RV9OWnJfSDFmVmwtZEZqcXZNd0huelA4ZTZ1OHUxRk1WSW9haEZkei1kZ0Z4S2R2LUtGVmNoUm9kdjRhRnY4b3lSOFNyZmkxZ1BMLTJwcnBXVUNSMWx4YVU1aTM2Rkk1LVB4d1J5U1QtSzAtLXR1bzVvMzRkMU50QmRiWS05ZkFDOGZiaVFoQQ?oc=5",
-    "source": "NBC Sports",
-    "date": 1795800093000,
-    "added": 1795801119867,
-    "tag": "라인업·팀뉴스",
-    "titleKo": "노팅엄 포레스트 대 첼시 경기 실시간 시청 방법: 스트리밍, TV, 팀 소식, 예상 결과"
-   },
-   {
-    "id": "https://news.google.com/rss/articles/CBMimgFBVV95cUxONkZGaXVHNlZtZGdxd3c1Mmh2cllWRTJSZURKdm5WUW5kaXI4cHhKOWNxeUZQbGRXN0M2LWVRV0xnNXZyMnpiUVBULTd4Sk04YlZOd0hTaWxKME9IanprVnNPcXAzVUdrT3JNUDBjV0dhM3lSY0xtbmw0YnVldHN0MkMyZWV6d0F4ZzRaNUFraGJtTGxqdExGVEhB?oc=5",
-    "title": "How to watch Nottingham Forest vs Chelsea for FREE: TV info, live stream details and preview for Friday Night Football",
-    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxONkZGaXVHNlZtZGdxd3c1Mmh2cllWRTJSZURKdm5WUW5kaXI4cHhKOWNxeUZQbGRXN0M2LWVRV0xnNXZyMnpiUVBULTd4Sk04YlZOd0hTaWxKME9IanprVnNPcXAzVUdrT3JNUDBjV0dhM3lSY0xtbmw0YnVldHN0MkMyZWV6d0F4ZzRaNUFraGJtTGxqdExGVEhB?oc=5",
-    "source": "FourFourTwo",
-    "date": 1795798800000,
-    "added": 1795801119867,
-    "tag": "라인업·팀뉴스",
-    "titleKo": "노팅엄 포레스트 대 첼시 경기를 무료로 시청하는 방법: TV 정보, 라이브 스트리밍 정보 및 금요일 밤 축구 경기 프리뷰"
-   },
-   {
-    "id": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQcEd4ZEJNUV9NUVFSWjc5YVBEald0WGtSaFNqeEpMQ0dicFB1T00tSzk5bVZxbUJROEk4V25JWEdJa3NJWDJiTnVCR2laMWgtdFhudEpNUURpTEYwUTJUMW1XeXBLYWZ4OHJqbzdWLVJpYTR5N3FmdS1Fd0tMRzN5UHlPcw?oc=5",
-    "title": "노팅엄 대 첼시: 사비 알론소 감독의 자리를 지켜야 할 경기.",
-    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQcEd4ZEJNUV9NUVFSWjc5YVBEald0WGtSaFNqeEpMQ0dicFB1T00tSzk5bVZxbUJROEk4V25JWEdJa3NJWDJiTnVCR2laMWgtdFhudEpNUURpTEYwUTJUMW1XeXBLYWZ4OHJqbzdWLVJpYTR5N3FmdS1Fd0tMRzN5UHlPcw?oc=5",
-    "source": "Vietnam.vn",
-    "date": 1795797012000,
-    "added": 1795797831821,
-    "tag": "상대 소식",
-    "titleKo": "노팅엄 대 첼시: 사비 알론소 감독의 자리를 지켜야 할 경기."
-   },
-   {
-    "id": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQSlI3ZUU3dk9jdExHSDY4aEpUWUgxTUN5WnhJdXl5QnBZb3l4V0hBUWVnWXBEd1NiUTcycy13NHp6WHhzeUstemZUa1E2a19FWUlGbXd3bmV1WWw5Y2JHaXI1NlNzZUl5UFdYSUhOeG1jMHlDVzVlXzZFSkxra3hLUktFZHNPNDhpYU1oMU9mNk9hWUlUZE1ETE9CSGhnLVhHek9iQmV3LV9YMFRMdklkb1E1eklaYzg?oc=5",
-    "title": "Chelsea projected lineup vs Nottingham Forest: Will Moises Caicedo play?",
-    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQSlI3ZUU3dk9jdExHSDY4aEpUWUgxTUN5WnhJdXl5QnBZb3l4V0hBUWVnWXBEd1NiUTcycy13NHp6WHhzeUstemZUa1E2a19FWUlGbXd3bmV1WWw5Y2JHaXI1NlNzZUl5UFdYSUhOeG1jMHlDVzVlXzZFSkxra3hLUktFZHNPNDhpYU1oMU9mNk9hWUlUZE1ETE9CSGhnLVhHek9iQmV3LV9YMFRMdklkb1E1eklaYzg?oc=5",
-    "source": "USA Today",
-    "date": 1795795380000,
-    "added": 1795801119867,
-    "tag": "라인업·팀뉴스",
-    "titleKo": "첼시의 노팅엄 포레스트전 예상 선발 명단: 모이세스 카이세도가 출전할까?"
-   },
-   {
-    "id": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPbjNGVk5zWmQ2bWxYYzg4Y1l1VWF2dlY2Wkg0alFkUlczcWxTOG4yYWJtOW9KNXJCVjJGODlTMWNKajBMVmpUUjVkYjlPY1FNNUZHUVJ2WWlOcTlEZl9uVkgxS2Y3QzFKdkM3Y0NjOHM4eWdNamgzUXpjbWtTd2JyTnZsWG00RmxnNmxsZVF1aS1menFjRVdIT2tCSHE2UlM1dkJRWEp1ZUx5b2k5bTA5V3dRS1pJZw?oc=5",
-    "title": "Nottingham Forest vs Chelsea preview: TV channel, kick-off time and how to watch | News | Official Site",
-    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPbjNGVk5zWmQ2bWxYYzg4Y1l1VWF2dlY2Wkg0alFkUlczcWxTOG4yYWJtOW9KNXJCVjJGODlTMWNKajBMVmpUUjVkYjlPY1FNNUZHUVJ2WWlOcTlEZl9uVkgxS2Y3QzFKdkM3Y0NjOHM4eWdNamgzUXpjbWtTd2JyTnZsWG00RmxnNmxsZVF1aS1menFjRVdIT2tCSHE2UlM1dkJRWEp1ZUx5b2k5bTA5V3dRS1pJZw?oc=5",
-    "source": "Chelsea Football Club",
-    "date": 1795795200000,
-    "added": 1795807844175,
-    "tag": "라인업·팀뉴스",
-    "titleKo": "노팅엄 포레스트 vs 첼시 경기 프리뷰: TV 채널, 킥오프 시간 및 시청 방법 | 뉴스 | 공식 사이트"
-   },
-   {
-    "id": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPZDJPYl8zV0cwWVE0TnZQUlNpYUp6Z2l6VExpbWppd19qaDUtSzMxT0dmMHBnS2ZFWFIwWmh0dkxJUTVIY016RTFKeVI3UzhycU1NbmlUNkFfdzE1OV9PM0gzLWc4UlVSaU5LZElfTzVJS2puVmhZTERoNWlpZlYtOTYzU2JjOGw2aEl5enk4T0pJbms?oc=5",
-    "title": "Chelsea Starting XI vs Nottingham Forest: Confirmed Team News and Predicted Lineup",
-    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPZDJPYl8zV0cwWVE0TnZQUlNpYUp6Z2l6VExpbWppd19qaDUtSzMxT0dmMHBnS2ZFWFIwWmh0dkxJUTVIY016RTFKeVI3UzhycU1NbmlUNkFfdzE1OV9PM0gzLWc4UlVSaU5LZElfTzVJS2puVmhZTERoNWlpZlYtOTYzU2JjOGw2aEl5enk4T0pJbms?oc=5",
-    "source": "Yahoo Sports",
-    "date": 1795794600000,
-    "added": 1795801119867,
-    "tag": "라인업·팀뉴스",
-    "titleKo": "첼시 선발 명단(노팅엄 포레스트전): 확정된 팀 소식 및 예상 선발 명단"
-   },
-   {
-    "id": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNd2VGUUJtTmUzdDJQa25nSFJRcTZ2d2lOcTh0UmV4VkpOV2tjQ1ZSNTREVWdaRjBHTXVzSU5haU5RYmI4aUpJQkYzSERFRlZ2d0o1clJCSWgxakh1bTN1d1ZwZzB5WUY1ZHVJblVCTHlCMGo4VUd3Y1BnZ0xBTjVidlE0YTdfdXZtckU1bERPdDU3X1doTnc?oc=5",
-    "title": "노팅엄 포레스트 vs 첼시 예측: 우승 경쟁의 뜨거운 대결",
-    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNd2VGUUJtTmUzdDJQa25nSFJRcTZ2d2lOcTh0UmV4VkpOV2tjQ1ZSNTREVWdaRjBHTXVzSU5haU5RYmI4aUpJQkYzSERFRlZ2d0o1clJCSWgxakh1bTN1d1ZwZzB5WUY1ZHVJblVCTHlCMGo4VUd3Y1BnZ0xBTjVidlE0YTdfdXZtckU1bERPdDU3X1doTnc?oc=5",
-    "source": "Vietnam.vn",
-    "date": 1795793516000,
-    "added": 1795801119867,
-    "tag": "상대 소식",
-    "titleKo": "노팅엄 포레스트 vs 첼시 예측: 우승 경쟁의 뜨거운 대결"
-   },
-   {
-    "id": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNSWJHU2Q5Rk5WRGtDRzlXZ1VsUGxvOV81SU1GT1pIdXJBQWlWMUl4RWRieEVvcWRRWExlMkhKNzRSSVUxSjhMWjd3ZDBpN2I3dXpORHljSGswenBmNExhREc4TU9DYkFIYXdsQjhiRXRFdkFuQnhCdmozd0RGTll5RFBsMWdDVHB4V1R0ckF3NA?oc=5",
-    "title": "STAR FOOTBALL PREVIEW Fri: Nottingham Forest v Chelsea",
-    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNSWJHU2Q5Rk5WRGtDRzlXZ1VsUGxvOV81SU1GT1pIdXJBQWlWMUl4RWRieEVvcWRRWExlMkhKNzRSSVUxSjhMWjd3ZDBpN2I3dXpORHljSGswenBmNExhREc4TU9DYkFIYXdsQjhiRXRFdkFuQnhCdmozd0RGTll5RFBsMWdDVHB4V1R0ckF3NA?oc=5",
-    "source": "Star Sports",
-    "date": 1795788723000,
-    "added": 1795790331209,
-    "tag": "라인업·팀뉴스",
-    "titleKo": "스타 축구 프리뷰 금요일: 노팅엄 포레스트 vs 첼시"
-   },
-   {
-    "id": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOam9IM3ZNX3k4dmNRaHFGdDNZeHFMT2pfMGEwcTR6V1JjVjBqTmxVLXBjX2lsRDEtZGhlN3FMUGd0TmJHc2puN1pNcEZVYUU2bzA3dTE3Y05jVzQ2QWYzQXRtd05Da3FOS1RJY08yaDNGZ0tUWWo4VUpvVWt2YW9meVZJaExTaFoyTFZLQ1FVQVJBdjkx?oc=5",
-    "title": "Nottingham Forest vs Chelsea: Match Preview, Latest Team News and Score Prediction",
-    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOam9IM3ZNX3k4dmNRaHFGdDNZeHFMT2pfMGEwcTR6V1JjVjBqTmxVLXBjX2lsRDEtZGhlN3FMUGd0TmJHc2puN1pNcEZVYUU2bzA3dTE3Y05jVzQ2QWYzQXRtd05Da3FOS1RJY08yaDNGZ0tUWWo4VUpvVWt2YW9meVZJaExTaFoyTFZLQ1FVQVJBdjkx?oc=5",
-    "source": "Yahoo Sports",
-    "date": 1795787400000,
-    "added": 1795801119867,
-    "tag": "라인업·팀뉴스",
-    "titleKo": "노팅엄 포레스트 vs 첼시: 경기 프리뷰, 최신 팀 소식 및 스코어 예측"
-   },
-   {
-    "id": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNVG9SMFlNazRZbDc1eXd6TDMzbEs5b0ZCVk1EWDN2VzNBN2oxRUF2LXFxSlFiLXl1X2ZNR2dETkFiQmpJc1d3a2NUZGloVS04ZFItMmlBRFFmNDhlQ0hRRE9iZkdrMlJjVkJ1cHBTbU5tU3l6MVpaLXlxVGpPN3F1eFl2eGxvRDlRUVJPd3ZGazA4eTlUMUtFczUxV1JUWUppUUhuenNfcy1mZGQ0eGNr?oc=5",
-    "title": "Nottingham Forest - Chelsea Live - Premier League: Football Scores & Highlights - 27/11/2026",
-    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNVG9SMFlNazRZbDc1eXd6TDMzbEs5b0ZCVk1EWDN2VzNBN2oxRUF2LXFxSlFiLXl1X2ZNR2dETkFiQmpJc1d3a2NUZGloVS04ZFItMmlBRFFmNDhlQ0hRRE9iZkdrMlJjVkJ1cHBTbU5tU3l6MVpaLXlxVGpPN3F1eFl2eGxvRDlRUVJPd3ZGazA4eTlUMUtFczUxV1JUWUppUUhuenNfcy1mZGQ0eGNr?oc=5",
-    "source": "TNT Sports",
-    "date": 1795786632000,
-    "added": 1795790331208,
-    "tag": "상대 소식",
-    "titleKo": "노팅엄 포레스트 - 첼시 실시간 - 프리미어리그: 축구 스코어 및 하이라이트 - 2026년 11월 27일"
-   },
-   {
-    "id": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOM3NYTWZEREVnSUZaa2REX09EVERPREw2NFM2OHJrMnBHcmFEMC16ZXBsZFlDdUJKbmxBd1dyamp2dktsOFE1UVlTV3V3TWpZa1J4S2pZNC05eURzaXhHZ3c5WUtueUpKUmVpQ2pSSzZjVDlQd3JReDJhcjZkTUFDblJIMVFhWjV6NDRyYXZ0OA?oc=5",
-    "title": "Nottingham Forest vs Chelsea - Prediction, where to watch, kick-off time and line-ups 27-11-2026",
-    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOM3NYTWZEREVnSUZaa2REX09EVERPREw2NFM2OHJrMnBHcmFEMC16ZXBsZFlDdUJKbmxBd1dyamp2dktsOFE1UVlTV3V3TWpZa1J4S2pZNC05eURzaXhHZ3c5WUtueUpKUmVpQ2pSSzZjVDlQd3JReDJhcjZkTUFDblJIMVFhWjV6NDRyYXZ0OA?oc=5",
-    "source": "OneFootball",
-    "date": 1795786325000,
-    "added": 1795793903300,
-    "tag": "라인업·팀뉴스",
-    "titleKo": "노팅엄 포레스트 vs 첼시 - 경기 예측, 시청 방법, 킥오프 시간 및 선발 명단 2026년 11월 27일"
-   },
-   {
-    "id": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQZy0xWTZEMUVfaFNUNHVVR3IxRjV1YWpnY3FLeWV5aGgtZk9DRUdWOG1RblZmMFh4OHFocXMxQjFoSGx3RDFPcDBjd1pWb2ZOdjBjXzMxb3hRWGhlaVAwYmtrRTFwV1NHMWM4THFNZFM1QTVqQUZJOWVrQ1RFYzU4VFlJMzFqd0pyUHNkZlRSU3lCdlFnNlViMw?oc=5",
-    "title": "Nottingham Forest vs Chelsea super boost: NOW EVS Palmer 1+ SOT with bet365",
-    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQZy0xWTZEMUVfaFNUNHVVR3IxRjV1YWpnY3FLeWV5aGgtZk9DRUdWOG1RblZmMFh4OHFocXMxQjFoSGx3RDFPcDBjd1pWb2ZOdjBjXzMxb3hRWGhlaVAwYmtrRTFwV1NHMWM4THFNZFM1QTVqQUZJOWVrQ1RFYzU4VFlJMzFqd0pyUHNkZlRSU3lCdlFnNlViMw?oc=5",
-    "source": "talkSPORT",
-    "date": 1795784795000,
-    "added": 1795786921108,
-    "tag": "상대 소식",
-    "titleKo": "노팅엄 포레스트 vs 첼시 슈퍼 부스트: 지금 bet365에서 팔머 1+ 슈팅(SOT) 배당률 2.00"
-   },
-   {
-    "id": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNODlReW45R0ZSYXZxVVJUQk1VZC15bWZWUHFlZXBTMkg0S1ZfaWszZnZyYnl0a2FJR3FCTFFublU4WWFQODJULS0yQW9ZUG5SUzFmYTBfbGY2MDU4Yk5abGppaldsVTI2OFVmNUxDMmVYYldsU1dxUGw4VWZlUFZpdkI5UjBIRDdsVHA2cWlR?oc=5",
-    "title": "Stefan Borson: Nottingham Forest's SCR 'reality' outlined as transfer plan takes shape",
-    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNODlReW45R0ZSYXZxVVJUQk1VZC15bWZWUHFlZXBTMkg0S1ZfaWszZnZyYnl0a2FJR3FCTFFublU4WWFQODJULS0yQW9ZUG5SUzFmYTBfbGY2MDU4Yk5abGppaldsVTI2OFVmNUxDMmVYYldsU1dxUGw4VWZlUFZpdkI5UjBIRDdsVHA2cWlR?oc=5",
-    "source": "Yahoo Sports",
-    "date": 1795783500000,
-    "added": 1795790331209,
-    "tag": "상대 소식",
-    "titleKo": "스테판 보르손: 이적 계획이 구체화됨에 따라 노팅엄 포레스트의 SCR '현실'이 드러나다"
-   },
-   {
-    "id": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNb01xSHkwVlhIS0VJZXk0WkRqUzNVekdqTEU1WVd1azR0eDNsVFFLOU84bVdSYlIxdFJNd050RUdjOVM4ZWhZWjZieTQxa2JNc1pzcGpqazBYc3dJSU5YUzdLZTJ6TWcyRVJLektkUmJtME05akF3VzFON2tVQ1VjamxmWjRjLTBIb29zNmhTTFdGdkFIclRqS1V3MVhsdHRUaERpSG5DNkpuQkZWT3IxY1hrSU1lRjhVODZoUjF30gG-AUFVX3lxTE1vTXFIeTBWWEhLRUlleTRaRGpTM1V6R2pMRTVZV3VrNHR4M2xUUUs5TzhtV1JiUjF0Uk13TnRFR2M5UzhlaFlaNmJ5NDFrYk1zWnNwamprMFhzd0lJTlhTN0tlMnpNZzJFUkt6S2RSYm0wTTlqQXdXMU43a1VDVWNqbGZaNGMtMEhvb3M2aFNMV0Z2QUhyVGpLVXcxWGx0dFRoRGlIbkM2Sm5CRlZPcjFjWGtJTWVGOFU4NmhSMXc?oc=5",
-    "title": "Chelsea to take on Forest “like it’s the last game we play” claims motivated full back",
-    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNb01xSHkwVlhIS0VJZXk0WkRqUzNVekdqTEU1WVd1azR0eDNsVFFLOU84bVdSYlIxdFJNd050RUdjOVM4ZWhZWjZieTQxa2JNc1pzcGpqazBYc3dJSU5YUzdLZTJ6TWcyRVJLektkUmJtME05akF3VzFON2tVQ1VjamxmWjRjLTBIb29zNmhTTFdGdkFIclRqS1V3MVhsdHRUaERpSG5DNkpuQkZWT3IxY1hrSU1lRjhVODZoUjF30gG-AUFVX3lxTE1vTXFIeTBWWEhLRUlleTRaRGpTM1V6R2pMRTVZV3VrNHR4M2xUUUs5TzhtV1JiUjF0Uk13TnRFR2M5UzhlaFlaNmJ5NDFrYk1zWnNwamprMFhzd0lJTlhTN0tlMnpNZzJFUkt6S2RSYm0wTTlqQXdXMU43a1VDVWNqbGZaNGMtMEhvb3M2aFNMV0Z2QUhyVGpLVXcxWGx0dFRoRGlIbkM2Sm5CRlZPcjFjWGtJTWVGOFU4NmhSMXc?oc=5",
-    "source": "Talk Chelsea",
-    "date": 1795782609000,
-    "added": 1795786921108,
-    "tag": "도발·발언",
-    "titleKo": "첼시의 풀백, \"노팅엄 포레스트와의 경기를 마치 마지막 경기인 것처럼 임할 것\"이라고 각오를 다짐"
-   },
-   {
-    "id": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNWkYyNzVWYXVKSW8tMGk1eUp2T3RjbURHTUtjNTNpc21Cc190NmhPaGlhMVNHd2FTVmxtWU9EczBnZFBlT3UzNThrZThXaXdzdDd1X2ViemlTVG5qNHpIc2pBS1BhYXlFa3ljaTliUmRzN2REUk5DamFMdDZma1Z5Y2owR2tVS1pNUnl3?oc=5",
-    "title": "프리미어 리그 12라운드: 첼시와 맨체스터 유나이티드는 위기에서 벗어날 방법을 모색한다.",
-    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNWkYyNzVWYXVKSW8tMGk1eUp2T3RjbURHTUtjNTNpc21Cc190NmhPaGlhMVNHd2FTVmxtWU9EczBnZFBlT3UzNThrZThXaXdzdDd1X2ViemlTVG5qNHpIc2pBS1BhYXlFa3ljaTliUmRzN2REUk5DamFMdDZma1Z5Y2owR2tVS1pNUnl3?oc=5",
-    "source": "Vietnam.vn",
-    "date": 1795779432000,
-    "added": 1795781952758,
-    "tag": "상대 소식",
-    "titleKo": "프리미어 리그 12라운드: 첼시와 맨체스터 유나이티드는 위기에서 벗어날 방법을 모색한다."
-   },
-   {
-    "id": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNaFV6VkJVYnM4Wkh3Q0pQWDZUMGNJNHNVbzVvWUVDYjdNNjgzVDVmYWIwZ003bHVBUTBxQ1pibGlyc0RkQzlhRmt4c3EtV2p5Q0h2aDVPdDJ1bFZUVTVwWWdvNU5ldDZjN1dHM0VfdnJfTTdXeUl6Vjk3NmNINTMyRHpZQzYyZEcyQUNxNE9Vb3VwNHg5RFFIM2hOZVFfUUE3dS1MOUJGVGkta2Vwd1E?oc=5",
-    "title": "‘It wasn’t right’: Chelsea star slams attitude in Leeds thrashing",
-    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNaFV6VkJVYnM4Wkh3Q0pQWDZUMGNJNHNVbzVvWUVDYjdNNjgzVDVmYWIwZ003bHVBUTBxQ1pibGlyc0RkQzlhRmt4c3EtV2p5Q0h2aDVPdDJ1bFZUVTVwWWdvNU5ldDZjN1dHM0VfdnJfTTdXeUl6Vjk3NmNINTMyRHpZQzYyZEcyQUNxNE9Vb3VwNHg5RFFIM2hOZVFfUUE3dS1MOUJGVGkta2Vwd1E?oc=5",
+    "id": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPSmo2VUs2QWsyNWt2aUphbngtY3dnMHV6ZjNHRmhiYkNlaUxTSXJpbWRYREhGRmdXZ3NfeXF0QnVJU1o4a2Q4QWU0RDcwOWNGRzRvQmUyNWJ0R3JRM3I2Zzc4SmdjN0ZralNiemZ5UVpwREdxb0dVeVdvYVE3Ti1rOWJUelRhUnRpd3ZhTVJSaGM3RDJzUm9wdg?oc=5",
+    "title": "Alonso told the one Chelsea player he must play against Crystal Palace or risk sack",
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPSmo2VUs2QWsyNWt2aUphbngtY3dnMHV6ZjNHRmhiYkNlaUxTSXJpbWRYREhGRmdXZ3NfeXF0QnVJU1o4a2Q4QWU0RDcwOWNGRzRvQmUyNWJ0R3JRM3I2Zzc4SmdjN0ZralNiemZ5UVpwREdxb0dVeVdvYVE3Ti1rOWJUelRhUnRpd3ZhTVJSaGM3RDJzUm9wdg?oc=5",
     "source": "London Evening Standard",
-    "date": 1795779157000,
-    "added": 1795781952758,
-    "tag": "도발·발언",
-    "titleKo": "'잘못된 일이었다': 첼시의 스타 선수가 리즈전 대패에 대한 태도를 비난하다"
-   },
-   {
-    "id": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNcDdtZmRERk9xSm00eFU5SUlBek43aXRzaFAyN1VRc1djZDIwRVktVEJBeVJNaXBhXzBNSkpBWW1ISEF4U2JvalZ3OHp3aEl1ejFrWkZ1OUFRSFAwQWl6R2xKdTdKNEhqdzN3TU1zMGlNSnJwVzk3akxSOUEyRFhSZTZueEs0em5tTWxkZ3pxWjRQTG44dWF4cFN6OA?oc=5",
-    "title": "Cobham Unseen: pre-Nottingham Forest (a) | Video | Official Site",
-    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNcDdtZmRERk9xSm00eFU5SUlBek43aXRzaFAyN1VRc1djZDIwRVktVEJBeVJNaXBhXzBNSkpBWW1ISEF4U2JvalZ3OHp3aEl1ejFrWkZ1OUFRSFAwQWl6R2xKdTdKNEhqdzN3TU1zMGlNSnJwVzk3akxSOUEyRFhSZTZueEs0em5tTWxkZ3pxWjRQTG44dWF4cFN6OA?oc=5",
-    "source": "Chelsea Football Club",
-    "date": 1795778121000,
-    "added": 1795778387725,
+    "date": 1796077348000,
+    "added": 1796085061101,
     "tag": "상대 소식",
-    "titleKo": "코범 비하인드: 노팅엄 포레스트 원정 경기 전(a) | 동영상 | 공식 사이트"
+    "titleKo": "알론소 감독, 첼시 선수 한 명에게 크리스털 팰리스와의 경기 출전을 요구하며 그렇지 않으면 경질될 위험이 있다고 말함"
    },
    {
-    "id": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQaUNId19JQ0xHUUJBaC1vckI2UUFaS2FWUHNLUTU4ZkprOGRWMWVhQ3pWbUlSaTlSQjFNR0tvVE1EeTJNLXRld1JqMzBPLVZ3SWxMUG42Si1wYWVnSDdOZVZ4cTRReE5MTEE0Ulh0eGc1MFd4LXRYVU5MTGNuNjdKdF9sc1cxd1JjQjRGdHZJM0U?oc=5",
-    "title": "Nottingham Forest v Chelsea: Key stats and talking points",
-    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQaUNId19JQ0xHUUJBaC1vckI2UUFaS2FWUHNLUTU4ZkprOGRWMWVhQ3pWbUlSaTlSQjFNR0tvVE1EeTJNLXRld1JqMzBPLVZ3SWxMUG42Si1wYWVnSDdOZVZ4cTRReE5MTEE0Ulh0eGc1MFd4LXRYVU5MTGNuNjdKdF9sc1cxd1JjQjRGdHZJM0U?oc=5",
-    "source": "Yahoo Sports",
-    "date": 1795777223000,
-    "added": 1795781952758,
-    "tag": "상대 소식",
-    "titleKo": "노팅엄 포레스트 대 첼시: 주요 통계 및 화제"
-   },
-   {
-    "id": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQenNSNkI1Z3FmaUJ0clJBckVvUnM2Vk1lNm9nWkRoR1JNTmIwdDhMam02TUZWTGdjMkZNVVktMXVLQkd6czZHTmh5THdVX1NUd1BtZnRUdWtOZnQ4WDhIUlNfNEtWX3FqUkUyLUtTZDJTeHN3aEhXajdKRW9TekxobVBuck90d3RvWWF0Zmd1Sko1dw?oc=5",
-    "title": "Where to watch Nottingham Forest vs. Chelsea live stream, TV channel, start time for Premier League match",
-    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQenNSNkI1Z3FmaUJ0clJBckVvUnM2Vk1lNm9nWkRoR1JNTmIwdDhMam02TUZWTGdjMkZNVVktMXVLQkd6czZHTmh5THdVX1NUd1BtZnRUdWtOZnQ4WDhIUlNfNEtWX3FqUkUyLUtTZDJTeHN3aEhXajdKRW9TekxobVBuck90d3RvWWF0Zmd1Sko1dw?oc=5",
-    "source": "Yahoo Sports",
-    "date": 1795777201000,
-    "added": 1795781952758,
-    "tag": "상대 소식",
-    "titleKo": "노팅엄 포레스트 대 첼시 프리미어리그 경기 실시간 스트리밍 시청 방법, TV 채널, 경기 시작 시간"
-   },
-   {
-    "id": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQcjQySWw1ckRzMFFFWVU3dVVjT1VqWkhQbEpXMTZqSzVSNHBabXIwaG1kY19wWnVqOVpIWTNTOXNZLTc3UHNOLU51YUlxblpyQzN0N1pVU1I1b0tRS2c5Mk51c3hsNE9wbG45aU1WZ0huT2d4YzdKTk1uR1N1RzlGck1waUhlR040c1BpamszSQ?oc=5",
-    "title": "Nottingham Forest vs Chelsea | Focused on three points | Video | Official Site",
-    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQcjQySWw1ckRzMFFFWVU3dVVjT1VqWkhQbEpXMTZqSzVSNHBabXIwaG1kY19wWnVqOVpIWTNTOXNZLTc3UHNOLU51YUlxblpyQzN0N1pVU1I1b0tRS2c5Mk51c3hsNE9wbG45aU1WZ0huT2d4YzdKTk1uR1N1RzlGck1waUhlR040c1BpamszSQ?oc=5",
-    "source": "Chelsea Football Club",
-    "date": 1795775721000,
-    "added": 1795778387725,
-    "tag": "상대 소식",
-    "titleKo": "노팅엄 포레스트 vs 첼시 | 승점 3점에 집중 | 동영상 | 공식 사이트"
-   },
-   {
-    "id": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPNGotVXZSTUhOMFkyYmZLZHR5R1dvWTUzYkxwblZhZzZvaHFvenpjemRHTEQxZGFKLUt4cTVuUnNsNnhQZnJ5TGxNMmV0RmxOX2FYZlpKUWU1NzVkSlF3bUZnRHhJbzFZR0pIMmRETExaRnQ5bVRXQ3BzZnFPWnlTTlIyUUVRMFhPVzlVSUZLbmVsOEJkbkppc1FuRkIwODFDVjZXS05xRU1PQVNTcUEtRGI4eHllMGZaX2xnbm9wRDdUWDVBQkE?oc=5",
-    "title": "Nottingham Forest vs. Chelsea: Former Blues eye win",
-    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPNGotVXZSTUhOMFkyYmZLZHR5R1dvWTUzYkxwblZhZzZvaHFvenpjemRHTEQxZGFKLUt4cTVuUnNsNnhQZnJ5TGxNMmV0RmxOX2FYZlpKUWU1NzVkSlF3bUZnRHhJbzFZR0pIMmRETExaRnQ5bVRXQ3BzZnFPWnlTTlIyUUVRMFhPVzlVSUZLbmVsOEJkbkppc1FuRkIwODFDVjZXS05xRU1PQVNTcUEtRGI4eHllMGZaX2xnbm9wRDdUWDVBQkE?oc=5",
-    "source": "DAZN",
-    "date": 1795773600000,
-    "added": 1795775220871,
-    "tag": "상대 소식",
-    "titleKo": "노팅엄 포레스트 vs. 첼시: 전 첼시 선수들의 승리 기대"
-   },
-   {
-    "id": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNbnN1MDZMRHJSNlRremtiNjVkZEJ3UUd4eTZwZFhQYkJfOVliMTI4Q3ZYZk1aMGVxR2taUFpDbUZvRU9kVDN4NU1aWFFRdEJxZ1hfeWZ3TkJFMzJxT2dsaG0yakxBdU11Y0E5Y0VzVUNIOGpTR0dvdzhZNjVRQmpydll3S2tTaVJvb0FCY1ZVc0pCLUZLOWdBanBRUS05Vmh3bktTNjhEM3g1T0pjdGxLamhR?oc=5",
-    "title": "Nottingham Forest v Chelsea Preview: Predictions, Team News & H2H Record",
-    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNbnN1MDZMRHJSNlRremtiNjVkZEJ3UUd4eTZwZFhQYkJfOVliMTI4Q3ZYZk1aMGVxR2taUFpDbUZvRU9kVDN4NU1aWFFRdEJxZ1hfeWZ3TkJFMzJxT2dsaG0yakxBdU11Y0E5Y0VzVUNIOGpTR0dvdzhZNjVRQmpydll3S2tTaVJvb0FCY1ZVc0pCLUZLOWdBanBRUS05Vmh3bktTNjhEM3g1T0pjdGxLamhR?oc=5",
-    "source": "news.bet365.com",
-    "date": 1795773232000,
-    "added": 1795775220871,
-    "tag": "라인업·팀뉴스",
-    "titleKo": "노팅엄 포레스트 대 첼시 경기 프리뷰: 예측, 팀 소식 및 상대 전적"
-   },
-   {
-    "id": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNWTVpUEpOekRkX3RIcGdZc0ItZkpxbnl0TmlVcjIzRW53RlhaSV9oSHduUms4UjNGLTF6UHhIS3FEYXZYMVhSdWo4aVA1Tk9EaTNRRzcyWl9pOF84Z0RldVB2R2wzRm9EaENiZ2xfU3Bad3c4dFYtMGJCOGRFRFNSRnc4UWRFSnI2OWJiZUVMVjJINjJicVVBVm5LVkg2MEs0MjdvLUxucEc4LW4zejBjSFg3MlpTNk1seTlqeF9DaGc3YzV4RXh3RWRRTExUX2Y2ZXNkd2Jydjk4dWVwWW1fSEpSYmZ3QQ?oc=5",
-    "title": "Nottingham Forest vs Chelsea: How to watch, TV channel, live stream, NOW TV, team news and score prediction",
-    "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNWTVpUEpOekRkX3RIcGdZc0ItZkpxbnl0TmlVcjIzRW53RlhaSV9oSHduUms4UjNGLTF6UHhIS3FEYXZYMVhSdWo4aVA1Tk9EaTNRRzcyWl9pOF84Z0RldVB2R2wzRm9EaENiZ2xfU3Bad3c4dFYtMGJCOGRFRFNSRnc4UWRFSnI2OWJiZUVMVjJINjJicVVBVm5LVkg2MEs0MjdvLUxucEc4LW4zejBjSFg3MlpTNk1seTlqeF9DaGc3YzV4RXh3RWRRTExUX2Y2ZXNkd2Jydjk4dWVwWW1fSEpSYmZ3QQ?oc=5",
-    "source": "Sky Sports",
-    "date": 1795771927000,
-    "added": 1795775220871,
-    "tag": "라인업·팀뉴스",
-    "titleKo": "노팅엄 포레스트 대 첼시: 시청 방법, TV 채널, 라이브 스트리밍, NOW TV, 팀 소식 및 예상 점수"
-   },
-   {
-    "id": "https://news.google.com/rss/articles/CBMickFVX3lxTFBTLUpsY25KMTFQRzREWHlFOTN0dFJJdHBKUFdteW9mTjRTZWFXOF95RGN3aGJ4U0xDdF9VOEFjZi12NmZMQ1JQdVl2bG43WlhlZlQ0OU0zdTJGYVpaOWoweUhZUXhVd1N0Z0xtNlJKY0lfUQ?oc=5",
-    "title": "[if.preview] ‘11경기 9골 빈공’ 노팅엄 vs ‘20실점 수비 붕괴’ 첼시, 부진 탈출에 성공할 팀은?",
-    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBTLUpsY25KMTFQRzREWHlFOTN0dFJJdHBKUFdteW9mTjRTZWFXOF95RGN3aGJ4U0xDdF9VOEFjZi12NmZMQ1JQdVl2bG43WlhlZlQ0OU0zdTJGYVpaOWoweUhZUXhVd1N0Z0xtNlJKY0lfUQ?oc=5",
-    "source": "www.fourfourtwo.co.kr",
-    "date": 1795770741000,
-    "added": 1795775220872,
-    "tag": "라인업·팀뉴스",
-    "titleKo": "[if.preview] ‘11경기 9골 빈공’ 노팅엄 vs ‘20실점 수비 붕괴’ 첼시, 부진 탈출에 성공할 팀은?"
-   },
-   {
-    "id": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9JeXUzdGoyTGtBNnBidmNpeEtlWmpjbjhVOERtSWRfTkVtRlRucjdRV1ZkX3FLTldZa05oRTJ1RmN5a19KTG9DVTZ1UUJLQldrWXpwODNURktxbkxPTG1zSEVncUROUQ?oc=5",
-    "title": "\"멋진 슈팅을 골대 위로 날려 보냈다, 내 슈팅을 봤는가?\" 승부차기 실축하고 실없는 농담…첼시 센터백 향한 극대노! 선수단 제외 주장",
-    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9JeXUzdGoyTGtBNnBidmNpeEtlWmpjbjhVOERtSWRfTkVtRlRucjdRV1ZkX3FLTldZa05oRTJ1RmN5a19KTG9DVTZ1UUJLQldrWXpwODNURktxbkxPTG1zSEVncUROUQ?oc=5",
-    "source": "마이데일리",
-    "date": 1795770120000,
-    "added": 1795771205633,
-    "tag": "상대 소식",
-    "titleKo": "\"멋진 슈팅을 골대 위로 날려 보냈다, 내 슈팅을 봤는가?\" 승부차기 실축하고 실없는 농담…첼시 센터백 향한 극대노! 선수단 제외 주장"
-   },
-   {
-    "id": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPbXRWeXE1TUZVal8yUE1Bd0NWYXhfdXZ6Wjh3OEgxd2NWOFczMk9JV3dKTGV6VlNPemJWNEFHZkItUWJ0X0x2Y0FNWEJCX3IzMmxTeDBQTTNZSkRQWERJMWlTVGZUV2tXbVYtblRicFVlMVRrS2VIYzFuWG5jSk5nMjl2YnVxNVE?oc=5",
-    "title": "Nottm Forest vs Chelsea: Get Evens on Delap 1+ SOT and 1+ foul | Betfred",
-    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPbXRWeXE1TUZVal8yUE1Bd0NWYXhfdXZ6Wjh3OEgxd2NWOFczMk9JV3dKTGV6VlNPemJWNEFHZkItUWJ0X0x2Y0FNWEJCX3IzMmxTeDBQTTNZSkRQWERJMWlTVGZUV2tXbVYtblRicFVlMVRrS2VIYzFuWG5jSk5nMjl2YnVxNVE?oc=5",
-    "source": "The Sun",
-    "date": 1795770060000,
-    "added": 1795771205633,
-    "tag": "상대 소식",
-    "titleKo": "노팅엄 포레스트 vs 첼시: 델랍의 슈팅 1회 이상 및 파울 1회 이상에 대한 배당률 2.00 | Betfred"
-   },
-   {
-    "id": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOX1EzYVpoWFB2cHdFaFZMOG53bGFHbnZFdzlzSEVsbWxmOWVnSXVlUXJGVERkcXJlMF9rellQejZUc09oLTh1NVV2V2tvVjBuQWQ1X2wweXpIX3ZlYWhBRTlFREdtcUd4eEJ5V1k3dl9QZUw4SzNFWjZiVklmZ3dlWkZwWnc2TWdQN1Z2TG4wWUp3MVlUa252bDQ3RUZ4RnpleXV1bHEzYVc?oc=5",
-    "title": "Alonso urges focus and concentration ahead of Nottingham Forest | News | Official Site",
-    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOX1EzYVpoWFB2cHdFaFZMOG53bGFHbnZFdzlzSEVsbWxmOWVnSXVlUXJGVERkcXJlMF9rellQejZUc09oLTh1NVV2V2tvVjBuQWQ1X2wweXpIX3ZlYWhBRTlFREdtcUd4eEJ5V1k3dl9QZUw4SzNFWjZiVklmZ3dlWkZwWnc2TWdQN1Z2TG4wWUp3MVlUa252bDQ3RUZ4RnpleXV1bHEzYVc?oc=5",
-    "source": "Chelsea Football Club",
-    "date": 1795770000000,
-    "added": 1795771205633,
-    "tag": "상대 소식",
-    "titleKo": "알론소 감독, 노팅엄 포레스트전을 앞두고 집중력 강조 | 뉴스 | 공식 사이트"
-   },
-   {
-    "id": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQYjRiekgzcGt0ZnU1NDZZV2JKWXVJZ3FoTFhLd0NPYUFBTzRwamtFTnlWVnBUUmdHVW95UE5Yc0dKYWdKcmxlYktkLXN0a2pmeFltcmlBd3R4MTRDTGxjY2NmOHBmWjI4NV9FN3ZxampSR3FoV3dEY05HWGN0cjNKVllqZV83M2hwRDU0VlpGYnp4UQ?oc=5",
-    "title": "Has Liam Delap actually improved after his poor Chelsea spell?",
-    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQYjRiekgzcGt0ZnU1NDZZV2JKWXVJZ3FoTFhLd0NPYUFBTzRwamtFTnlWVnBUUmdHVW95UE5Yc0dKYWdKcmxlYktkLXN0a2pmeFltcmlBd3R4MTRDTGxjY2NmOHBmWjI4NV9FN3ZxampSR3FoV3dEY05HWGN0cjNKVllqZV83M2hwRDU0VlpGYnp4UQ?oc=5",
-    "source": "Squawka",
-    "date": 1795770000000,
-    "added": 1795771205633,
-    "tag": "상대 소식",
-    "titleKo": "리암 델라프는 첼시에서의 부진한 활약 이후 실제로 기량이 향상되었나요?"
-   },
-   {
-    "id": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNa2JXT2JpdUdsbEw1MERJbGJNNDBUMVY5YVRZcWktMzhjNUUyREFJQlVYbEhXOHdWYXFScDBvblRBVW9NQmMycm8zU2hJWTJCVXkxa09QaGV0U3VSaWdTRExXWFYyN2FQMUR0QkNnOUtQUjB0QXJSRXNpVWUtNmxOMzZpVkdTQVp3Y0xKSzJFcWRmbTFPTHE4MnBrZV9kQ195MXNzRVE5LU1FR3FpT3MxZ3NSMk5rX1l0b3Bndm9JMElvRndvbG5HYXg0elpUTExURG82WUh0d1VDdVpQZVN6UzNJczdpanhFRHlxSjJXNlN5c2ZkT1hQYUVSVQ?oc=5",
-    "title": "Chelsea XI vs Nottingham Forest: Predicted lineup and confirmed team news",
-    "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNa2JXT2JpdUdsbEw1MERJbGJNNDBUMVY5YVRZcWktMzhjNUUyREFJQlVYbEhXOHdWYXFScDBvblRBVW9NQmMycm8zU2hJWTJCVXkxa09QaGV0U3VSaWdTRExXWFYyN2FQMUR0QkNnOUtQUjB0QXJSRXNpVWUtNmxOMzZpVkdTQVp3Y0xKSzJFcWRmbTFPTHE4MnBrZV9kQ195MXNzRVE5LU1FR3FpT3MxZ3NSMk5rX1l0b3Bndm9JMElvRndvbG5HYXg0elpUTExURG82WUh0d1VDdVpQZVN6UzNJczdpanhFRHlxSjJXNlN5c2ZkT1hQYUVSVQ?oc=5",
-    "source": "London Evening Standard",
-    "date": 1795769943000,
-    "added": 1795771205633,
-    "tag": "라인업·팀뉴스",
-    "titleKo": "첼시 XI vs 노팅엄 포레스트: 예상 선발 명단 및 확정된 팀 소식"
-   },
-   {
-    "id": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQNUotLWNhWVJIV0NZMFFoVnJDbFJhLU5PZFIxaDR5NGtGc3RFcGd1S0p0SVVNQ1JGbDc2OEY3TklZa0VrZUY0TENJQXlQYzR3bU1EU0JFVy1vZGc5ZGpSUUxPVU5mX0NmNWEwUXNzU3o2U1FZb2hLWmtHc2Z1eEVUTnlYdFBrVTlRUFMxYzk2TndXNjlMdXdpTkNYam01OVIzU0R6YjlSdE9KTjQwN1BIVA?oc=5",
-    "title": "Nottingham Forest vs Chelsea Premier League game preview: Team news and injury latest",
-    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQNUotLWNhWVJIV0NZMFFoVnJDbFJhLU5PZFIxaDR5NGtGc3RFcGd1S0p0SVVNQ1JGbDc2OEY3TklZa0VrZUY0TENJQXlQYzR3bU1EU0JFVy1vZGc5ZGpSUUxPVU5mX0NmNWEwUXNzU3o2U1FZb2hLWmtHc2Z1eEVUTnlYdFBrVTlRUFMxYzk2TndXNjlMdXdpTkNYam01OVIzU0R6YjlSdE9KTjQwN1BIVA?oc=5",
-    "source": "Goal.com",
-    "date": 1795769720000,
-    "added": 1795771205633,
-    "tag": "라인업·팀뉴스",
-    "titleKo": "노팅엄 포레스트 대 첼시 프리미어리그 경기 프리뷰: 팀 소식 및 부상자 최신 소식"
-   },
-   {
-    "id": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQcUY2RjZ0a0Jpd3RCUWEyRG9OaHlWanJyVjRVM2FHX1d2cmZXckVvd2pRVUJTM2lpOUYyYjdwQ0RBTWVud2NzLW94a0dwSjF1MXk5MVc4TVJoN3hYNDlIdnNNT2loMHVmLTY0REt1Wm9mUk5JcGRxdjkyME5UNFZ0SThFZFFzcHB3TzlOQ0tDN1p3SjJzazVXNWdaRQ?oc=5",
-    "title": "Sutton's predictions: Nottingham Forest v Chelsea",
-    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQcUY2RjZ0a0Jpd3RCUWEyRG9OaHlWanJyVjRVM2FHX1d2cmZXckVvd2pRVUJTM2lpOUYyYjdwQ0RBTWVud2NzLW94a0dwSjF1MXk5MVc4TVJoN3hYNDlIdnNNT2loMHVmLTY0REt1Wm9mUk5JcGRxdjkyME5UNFZ0SThFZFFzcHB3TzlOQ0tDN1p3SjJzazVXNWdaRQ?oc=5",
-    "source": "Yahoo Sports",
-    "date": 1795768562000,
-    "added": 1795771205633,
-    "tag": "라인업·팀뉴스",
-    "titleKo": "서튼의 예측: 노팅엄 포레스트 vs 첼시"
-   },
-   {
-    "id": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9GeXlNZFA4TEQtQ0VPaTYwVFlBa0ZLc2lzLTA0UnRZMmpIUmpYN0FrUUFjVjFRa3RoQV9IbldBMkdZT3NGX0ZBdjVhR21RZ2RXS2ZORFJRcm1ESXA1TzVyNE9yVndTZjItR0R3?oc=5",
-    "title": "Nottingham Forest vs Chelsea predictions: Chris Sutton on Premier League game",
-    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9GeXlNZFA4TEQtQ0VPaTYwVFlBa0ZLc2lzLTA0UnRZMmpIUmpYN0FrUUFjVjFRa3RoQV9IbldBMkdZT3NGX0ZBdjVhR21RZ2RXS2ZORFJRcm1ESXA1TzVyNE9yVndTZjItR0R3?oc=5",
-    "source": "BBC",
-    "date": 1795768375000,
-    "added": 1795793903299,
-    "tag": "라인업·팀뉴스",
-    "titleKo": "노팅엄 포레스트 대 첼시 경기 예측: 크리스 서튼이 전망하는 프리미어리그 경기"
-   },
-   {
-    "id": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOSzN3bXlCVU00eTNQOHgwVXBQeGRqTnlNNTZzeWFac0NhTm1kc0g3bFVsejFEa2FVTy1nZThBU3d5V0VqY3lOS2xxdllJWXNrRWNEWnVqLU5rWmUtTmZMenZSdU5PSUN0alhVWnByMEVFLTNSSkhWbHBwRnA5YS04ZVVhYXc3RVpMZUJtLTBiSHktbHZtN053WENLMGxTRVkwVkFRSw?oc=5",
-    "title": "What channel is Nottingham Forest v Chelsea Premier League match on? TV coverage, live stream and kick-off time",
-    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOSzN3bXlCVU00eTNQOHgwVXBQeGRqTnlNNTZzeWFac0NhTm1kc0g3bFVsejFEa2FVTy1nZThBU3d5V0VqY3lOS2xxdllJWXNrRWNEWnVqLU5rWmUtTmZMenZSdU5PSUN0alhVWnByMEVFLTNSSkhWbHBwRnA5YS04ZVVhYXc3RVpMZUJtLTBiSHktbHZtN053WENLMGxTRVkwVkFRSw?oc=5",
-    "source": "Radio Times",
-    "date": 1795766811000,
-    "added": 1795767057631,
-    "tag": "상대 소식",
-    "titleKo": "노팅엄 포레스트와 첼시의 프리미어리그 경기는 어느 채널에서 중계되나요? TV 중계, 라이브 스트리밍 및 킥오프 시간"
-   },
-   {
-    "id": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOX1Y2ZmN1UXhYdHI4QjA2NFF6VTFYNEVBVGlRemtDQVVJa1dCYV92SmRadGVOUkZlZzhmRXhQWTlBNWlvRFhWVHBfTzZudHBhaDh3d3lyVTBIQ09pRlBmQVg0SXJFcGZvajlOckg4c1lmWUJPWTBLSi1Yal9uN0dPMzc2TzUzSFJLbTJwLW02M3dHWUdyV3VEdkVvT2RPbU9VM3NRMHdNRHFnUQ?oc=5",
-    "title": "Where to watch Nottingham Forest today? Live football streams and TV channels for upcoming games",
-    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOX1Y2ZmN1UXhYdHI4QjA2NFF6VTFYNEVBVGlRemtDQVVJa1dCYV92SmRadGVOUkZlZzhmRXhQWTlBNWlvRFhWVHBfTzZudHBhaDh3d3lyVTBIQ09pRlBmQVg0SXJFcGZvajlOckg4c1lmWUJPWTBLSi1Yal9uN0dPMzc2TzUzSFJLbTJwLW02M3dHWUdyV3VEdkVvT2RPbU9VM3NRMHdNRHFnUQ?oc=5",
-    "source": "Goal.com",
-    "date": 1795766807000,
-    "added": 1795801119867,
-    "tag": "상대 소식",
-    "titleKo": "오늘 노팅엄 포레스트 경기는 어디에서 시청할 수 있나요? 다가오는 경기의 실시간 축구 스트리밍 및 TV 채널"
-   },
-   {
-    "id": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQWU5ROENFRWxXbVZNZU1YMXo2dGhoOVpGTGJZT3ZaemJ5T1c0MW9yS1A1SHg4a2JLaEVuMDRlMDVvRUdzUEYwZEs5UG1lUExOVWtqR2UxM0h2elJwU2RGQVoxWHh1VTFvV1FTR2dtOHVOMm5iZ2ViSC1LXzlqdm82YVE3WTdwMnhUT3FLWEJZVTItU1JhYzZGTnFKZDRkLVJxWkY1VXEtUW1qcW9FM19CUWhka1Z2cm1fM2dKMmhvREhwUU9xN2RQb0o2T2kzQnUwNm5uVEYzUDlPckdSTm4wRQ?oc=5",
-    "title": "Chelsea fans’ preferred lineup against Nottingham Forest: How many votes did Fofana get?",
-    "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQWU5ROENFRWxXbVZNZU1YMXo2dGhoOVpGTGJZT3ZaemJ5T1c0MW9yS1A1SHg4a2JLaEVuMDRlMDVvRUdzUEYwZEs5UG1lUExOVWtqR2UxM0h2elJwU2RGQVoxWHh1VTFvV1FTR2dtOHVOMm5iZ2ViSC1LXzlqdm82YVE3WTdwMnhUT3FLWEJZVTItU1JhYzZGTnFKZDRkLVJxWkY1VXEtUW1qcW9FM19CUWhka1Z2cm1fM2dKMmhvREhwUU9xN2RQb0o2T2kzQnUwNm5uVEYzUDlPckdSTm4wRQ?oc=5",
-    "source": "We Ain't Got No History",
-    "date": 1795766460000,
-    "added": 1795767057631,
-    "tag": "라인업·팀뉴스",
-    "titleKo": "노팅엄 포레스트와의 경기를 앞둔 첼시 팬들의 선호 라인업: 포파나는 몇 표를 받았을까요?"
-   },
-   {
-    "id": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPNmw5Tk84ZzdJWjBKTXBYT254dmVwV2dWYk1kMXAtZllYZ3BVanFzem1Oa09qaUxpdnd2VHA2MkVkS2k3bHItQXRveXdnWjFibDY5MG5URzBmRlFvRWdIcWJVN3dVYkRwRHdUSDlHUTllcUdfazM4M3cwamFJZXFOZV9mMGQzRjRNVWRLanpyYThiclBWR1d1UG1BTQ?oc=5",
-    "title": "Nottingham Forest 2027 Transfer DealSheet: What are Glasner’s priorities? Could Kalimuendo leave?",
-    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPNmw5Tk84ZzdJWjBKTXBYT254dmVwV2dWYk1kMXAtZllYZ3BVanFzem1Oa09qaUxpdnd2VHA2MkVkS2k3bHItQXRveXdnWjFibDY5MG5URzBmRlFvRWdIcWJVN3dVYkRwRHdUSDlHUTllcUdfazM4M3cwamFJZXFOZV9mMGQzRjRNVWRLanpyYThiclBWR1d1UG1BTQ?oc=5",
+    "id": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUkIxWkt6TTFSVzZTUXFaR1lIZU5FZnFSVDdiZkN5U0JGNUpIMmRPdWRacU9DTmFKMXh1SEptQjcxWFloTlI2Q21rUThad0xTM2NQUUhDOVlhbWhtemEwalF0UlFUUldpd0VzclVwclJHbDZRVDU0MnZiZkZTQkotWTVoLS1sSko3aUFqb3lrOGZyc2xYX25rdnFBMGtJMGZoc2c?oc=5",
+    "title": "This picture sums up everything that is going wrong for Crystal Palace",
+    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUkIxWkt6TTFSVzZTUXFaR1lIZU5FZnFSVDdiZkN5U0JGNUpIMmRPdWRacU9DTmFKMXh1SEptQjcxWFloTlI2Q21rUThad0xTM2NQUUhDOVlhbWhtemEwalF0UlFUUldpd0VzclVwclJHbDZRVDU0MnZiZkZTQkotWTVoLS1sSko3aUFqb3lrOGZyc2xYX25rdnFBMGtJMGZoc2c?oc=5",
     "source": "The New York Times",
-    "date": 1795765223000,
-    "added": 1795786921108,
+    "date": 1796075405000,
+    "added": 1796085061102,
     "tag": "상대 소식",
-    "titleKo": "노팅엄 포레스트 2027년 이적 협상 시트: 글라스너 감독의 우선순위는 무엇인가? 칼리무엥도가 팀을 떠날 수 있을까?"
+    "titleKo": "이 사진은 크리스털 팰리스에서 잘못되고 있는 모든 것을 요약합니다."
    },
    {
-    "id": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOVWNhR09vVC1lcW80VG1Oa2J3UklUNnFtNHUxbVRyN2o5MndkX0Izb1ZCYWN4RkxlRnpHa01YSkxuQ0lFamlDRnZkUEtKNWpNVGFRTzJsLXZxS2FmWXJQd1lDRmhLNjZ0UGFtSWs4U015OUgxTTBaZXJ0dGZLckV1b191LWdJdHdHVjNYMzJPdU1CZmJKaHlsbWFRNHpoUnVrSmItVUdpR3o?oc=5",
-    "title": "노팅엄 대 첼시 경기 예측, 11월 28일 오전 3시: 어느 팀이 더 깊은 위기에 빠질까요?",
-    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOVWNhR09vVC1lcW80VG1Oa2J3UklUNnFtNHUxbVRyN2o5MndkX0Izb1ZCYWN4RkxlRnpHa01YSkxuQ0lFamlDRnZkUEtKNWpNVGFRTzJsLXZxS2FmWXJQd1lDRmhLNjZ0UGFtSWs4U015OUgxTTBaZXJ0dGZLckV1b191LWdJdHdHVjNYMzJPdU1CZmJKaHlsbWFRNHpoUnVrSmItVUdpR3o?oc=5",
-    "source": "Vietnam.vn",
-    "date": 1795764879000,
-    "added": 1795767057631,
+    "id": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOZnJidVdveHNRZHdEMlZubFdDQkotV0RnQm1naHNiYWVuTlFRbHFVSkx2U1h4amNrczZOV0FYQTRwZ3lwMW1oblE4a2dtelFNQTlGSVBnOXUzVWR5eTQzT0VjT2tRTDNVZlZRQVZUVGd0V3hNUEJ4dmpSRHBXOGdZRzM4dm1PZ0o0VFRMbllsNVgyOUlaTXZyT2FCbUdocjl1OENKb3p0Q0NqYUZuUE1NeXVkOVJOem9ZZkhnTTlURGNrc1pleHloRkRfSXhlZHc?oc=5",
+    "title": "Chelsea news: Xabi Alonso 'stance taken' by BlueCo amid dismal recent form",
+    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOZnJidVdveHNRZHdEMlZubFdDQkotV0RnQm1naHNiYWVuTlFRbHFVSkx2U1h4amNrczZOV0FYQTRwZ3lwMW1oblE4a2dtelFNQTlGSVBnOXUzVWR5eTQzT0VjT2tRTDNVZlZRQVZUVGd0V3hNUEJ4dmpSRHBXOGdZRzM4dm1PZ0o0VFRMbllsNVgyOUlaTXZyT2FCbUdocjl1OENKb3p0Q0NqYUZuUE1NeXVkOVJOem9ZZkhnTTlURGNrc1pleHloRkRfSXhlZHc?oc=5",
+    "source": "Sports Mole",
+    "date": 1796074870000,
+    "added": 1796085061102,
     "tag": "상대 소식",
-    "titleKo": "노팅엄 대 첼시 경기 예측, 11월 28일 오전 3시: 어느 팀이 더 깊은 위기에 빠질까요?"
+    "titleKo": "첼시 뉴스: 최근 부진한 경기력 속에서 BlueCo가 '샤비 알론소 영입에 대한 입장을 정함'"
    },
    {
-    "id": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQdTdjc3VwV0ZCakdocXVnZEI4QkhmbEwzQ0p1N3E3a0xvNHhiWWlwb3NvcThrSkZjNXhpNm9UMnFEYkdFN3Q4T1lfeW1RTkRKcWVvOG1PMmNiU055NmtXX292V1NRQmZ6SWcyenJqS0tYd3V6WlRsRjBmZEtPTWRzQmJmNGxnQnAyOVEyVldtVGFwWElQS0J5RmhR?oc=5",
-    "title": "Nottingham Forest vs Chelsea Prediction: Premier League Preview",
-    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQdTdjc3VwV0ZCakdocXVnZEI4QkhmbEwzQ0p1N3E3a0xvNHhiWWlwb3NvcThrSkZjNXhpNm9UMnFEYkdFN3Q4T1lfeW1RTkRKcWVvOG1PMmNiU055NmtXX292V1NRQmZ6SWcyenJqS0tYd3V6WlRsRjBmZEtPTWRzQmJmNGxnQnAyOVEyVldtVGFwWElQS0J5RmhR?oc=5",
-    "source": "Opta Analyst",
-    "date": 1795763876000,
-    "added": 1795771205633,
-    "tag": "라인업·팀뉴스",
-    "titleKo": "노팅엄 포레스트 대 첼시 경기 예측: 프리미어리그 프리뷰"
-   },
-   {
-    "id": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNa19MRGU3ZDNHdUQ5TGNGYnlTUjk2UGJTN3IxenUtME40S2k0OFlQQl9hTjM2WG14VVk1akhjMXFlbmV3bmxYSzAtaU9td2ZqZGQwc3Y2b1ZHYW1qekJCWUJzaFBXOU5ldXp4Y3gyMWJhbHN4MmI4d1ZMRjFkNXJMX0RnRWgzVlhXN1Jj?oc=5",
-    "title": "Sources: Hudson-Odoi lays groundwork for Nottingham Forest move",
-    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNa19MRGU3ZDNHdUQ5TGNGYnlTUjk2UGJTN3IxenUtME40S2k0OFlQQl9hTjM2WG14VVk1akhjMXFlbmV3bmxYSzAtaU9td2ZqZGQwc3Y2b1ZHYW1qekJCWUJzaFBXOU5ldXp4Y3gyMWJhbHN4MmI4d1ZMRjFkNXJMX0RnRWgzVlhXN1Jj?oc=5",
-    "source": "Yahoo",
-    "date": 1795763700000,
-    "added": 1795767057631,
-    "tag": "상대 소식",
-    "titleKo": "소식통: 허드슨-오도이, 노팅엄 포레스트 이적을 위한 준비 작업 진행"
-   },
-   {
-    "id": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQLXdYTnN4bldKalB1UEtyU3dwVHN2ejZ0MnR1X1ZzWVZjTjJUT29TZlRxdWxrWWxSYm9IOEhEZGZsUTNzR0gtRklEcC1MOTk5eFdmZ05wMWxTanNKV2hBUzdRQkVCOXcwUTRjVjBCLUlONTUyNlFrdElrdHBYVVRpTFlSY19fWjBqOVhfdDhfaDBsbms?oc=5",
-    "title": "Predicted Chelsea team vs Nottingham Forest as Wesley Fofana decision made and Estevao benched",
-    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQLXdYTnN4bldKalB1UEtyU3dwVHN2ejZ0MnR1X1ZzWVZjTjJUT29TZlRxdWxrWWxSYm9IOEhEZGZsUTNzR0gtRklEcC1MOTk5eFdmZ05wMWxTanNKV2hBUzdRQkVCOXcwUTRjVjBCLUlONTUyNlFrdElrdHBYVVRpTFlSY19fWjBqOVhfdDhfaDBsbms?oc=5",
-    "source": "Football London",
-    "date": 1795762863000,
-    "added": 1795767057631,
-    "tag": "라인업·팀뉴스",
-    "titleKo": "웨슬리 포파나에 대한 결정이 내려지고 에스테바오가 벤치에 앉은 가운데, 첼시 팀의 노팅엄 포레스트전 예상 선발 명단"
-   },
-   {
-    "id": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNWU40YTNmLTVlVm1iU1piS1NqUFhBQlFtWm1KQXdxcWszZXZ1T3RLdnFwUHBydGFia2pxUDVkRVhXSmoxUHMyOHpLa2Y4ejJPM3FodTQ4dW1EME0tUU5DUGEyRjJVMG1KMlRpUld4VU8xekJVY3U0Q3g2S1JvMmpoRVpHVHo?oc=5",
-    "title": "Nottm Forest v Chelsea 5/1 bet builder tips",
-    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNWU40YTNmLTVlVm1iU1piS1NqUFhBQlFtWm1KQXdxcWszZXZ1T3RLdnFwUHBydGFia2pxUDVkRVhXSmoxUHMyOHpLa2Y4ejJPM3FodTQ4dW1EME0tUU5DUGEyRjJVMG1KMlRpUld4VU8xekJVY3U0Q3g2S1JvMmpoRVpHVHo?oc=5",
-    "source": "talkSPORT",
-    "date": 1795762800000,
-    "added": 1795767057631,
-    "tag": "상대 소식",
-    "titleKo": "노팅엄 포레스트 vs 첼시 5/1 베팅 빌더 팁"
-   },
-   {
-    "id": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPZF9WMGl4S3BZTFJLcmRxT0FVQzh3OVVJWExYZF9YdGc3UVBDUkVGdlRQcHB6ZHdBYkRqYm1CQkdCODk5X0kzMGY0YUdyMUJZWTBtTnpGQmthb1dZcFBoOUJWQXpnbUxYSWlyYzNXLTNxczM1UGZmdTZ4cFBOWEFFRkxMQ243ODA3VEZCc3dDaEk?oc=5",
-    "title": "Chelsea XI vs Nottingham Forest – Predicted lineup and team news",
-    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPZF9WMGl4S3BZTFJLcmRxT0FVQzh3OVVJWExYZF9YdGc3UVBDUkVGdlRQcHB6ZHdBYkRqYm1CQkdCODk5X0kzMGY0YUdyMUJZWTBtTnpGQmthb1dZcFBoOUJWQXpnbUxYSWlyYzNXLTNxczM1UGZmdTZ4cFBOWEFFRkxMQ243ODA3VEZCc3dDaEk?oc=5",
+    "id": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNbVFMM1ZUQ19FMjdtaE1sSlNFcUJHWksyc0otSEt6MWx1UExIeVpzUElrYjBqOHhneHIwSUJRNEF0VWluV2hzUVJDNm5Ka2tCblFhUUQ4QTAtN0Z4UHk3VmFIMHQ1aXNFVUotNEZCN1BaQzkxR3RfMEFmdHFZR2lYOGpTdGpMX3lsSmtxcEpEM1g2d2kx?oc=5",
+    "title": "Xabi Alonso & Chelsea Under Pressure As Blues Prepare For Big Crystal Palace Clash",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNbVFMM1ZUQ19FMjdtaE1sSlNFcUJHWksyc0otSEt6MWx1UExIeVpzUElrYjBqOHhneHIwSUJRNEF0VWluV2hzUVJDNm5Ka2tCblFhUUQ4QTAtN0Z4UHk3VmFIMHQ1aXNFVUotNEZCN1BaQzkxR3RfMEFmdHFZR2lYOGpTdGpMX3lsSmtxcEpEM1g2d2kx?oc=5",
     "source": "Yahoo Sports",
-    "date": 1795761900000,
-    "added": 1795767057631,
-    "tag": "라인업·팀뉴스",
-    "titleKo": "첼시 베스트 11 vs 노팅엄 포레스트 – 예상 선발 명단 및 팀 소식"
-   },
-   {
-    "id": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNUFZoWnBHWlBIcklseUJtazQ5eGZueHc2M19sejBSNFJFRFBhTFJXc1VCenc3eURrSEh0dXNsaENESnJ0MV9qTGg2dG1hdGVab192VE5RZ0N0MWpoZlhscnlBS2RKVDdjaDRtQmViMzY2clFQcGp3bndlNGU3bHBLY1dyZ0RaVEZ1bVc2ME1GOFVIWlpMbG1Fc2Jn?oc=5",
-    "title": "Nottingham Forest vs Chelsea – Predicted lineup and team news",
-    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNUFZoWnBHWlBIcklseUJtazQ5eGZueHc2M19sejBSNFJFRFBhTFJXc1VCenc3eURrSEh0dXNsaENESnJ0MV9qTGg2dG1hdGVab192VE5RZ0N0MWpoZlhscnlBS2RKVDdjaDRtQmViMzY2clFQcGp3bndlNGU3bHBLY1dyZ0RaVEZ1bVc2ME1GOFVIWlpMbG1Fc2Jn?oc=5",
-    "source": "Yahoo Sports",
-    "date": 1795761720000,
-    "added": 1795767057631,
-    "tag": "라인업·팀뉴스",
-    "titleKo": "노팅엄 포레스트 vs 첼시 – 예상 선발 명단 및 팀 소식"
-   },
-   {
-    "id": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOWl9jaVU2dVdfejM5Snp5b1pJUjFRRUFXdXJ1ZnFPa1Ywa05xMEl0RlZQeElkTUxpejJTZE9xZUxPanRqYV9SM1NjYTl0MEdqR0EyS2JrUXZsTVZTTWNoX3pKUklNS0NOT2NUS1BIemg2bWJTemJzUWJtZWdOY09NQjJDQTRsakdIMGszMjE4bWltSS13UzNfb3pYYUE4V0NPSXMyamJYOHlZODdlYXpRU2oySTZkZFpYTTRVNEhmQUtoMVVOaGI5U0F2SFZLX003d2c?oc=5",
-    "title": "Nottingham Forest vs. Chelsea, Premier League: Preview, team news, how to watch",
-    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOWl9jaVU2dVdfejM5Snp5b1pJUjFRRUFXdXJ1ZnFPa1Ywa05xMEl0RlZQeElkTUxpejJTZE9xZUxPanRqYV9SM1NjYTl0MEdqR0EyS2JrUXZsTVZTTWNoX3pKUklNS0NOT2NUS1BIemg2bWJTemJzUWJtZWdOY09NQjJDQTRsakdIMGszMjE4bWltSS13UzNfb3pYYUE4V0NPSXMyamJYOHlZODdlYXpRU2oySTZkZFpYTTRVNEhmQUtoMVVOaGI5U0F2SFZLX003d2c?oc=5",
-    "source": "We Ain't Got No History",
-    "date": 1795759620000,
-    "added": 1795761869645,
-    "tag": "라인업·팀뉴스",
-    "titleKo": "노팅엄 포레스트 vs 첼시, 프리미어리그: 경기 전, 팀 소식, 시청 방법"
-   },
-   {
-    "id": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNRnVKWXAwZThrMjBwM25ON1NEQjBGX2lVa2V3S2l6QmdZRXV1MFNsSFI2YkFmZTJqRmhOWHJUd0Npc203RnZpNGVXbHNJcWdOUjF1UUpMNDJuazdFcHBWdU1PUTloc0l6b0pxaFJtZGlNWS1FVG5VTXczRjdKdlJFbjdoTkZlekQ5VGgxeVpUQ0hRd3pHT2s4aU1MdzhnR2F5T3JENHVRcDVJMVhYMWNaRERjOFVvMEZiY25uRDFMYVZJSzBiVmNXSjF4eFozQmdBTkNrQXZ3?oc=5",
-    "title": "How to watch Nottm Forest vs Chelsea: TV channel and live stream",
-    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNRnVKWXAwZThrMjBwM25ON1NEQjBGX2lVa2V3S2l6QmdZRXV1MFNsSFI2YkFmZTJqRmhOWHJUd0Npc203RnZpNGVXbHNJcWdOUjF1UUpMNDJuazdFcHBWdU1PUTloc0l6b0pxaFJtZGlNWS1FVG5VTXczRjdKdlJFbjdoTkZlekQ5VGgxeVpUQ0hRd3pHT2s4aU1MdzhnR2F5T3JENHVRcDVJMVhYMWNaRERjOFVvMEZiY25uRDFMYVZJSzBiVmNXSjF4eFozQmdBTkNrQXZ3?oc=5",
-    "source": "London Evening Standard",
-    "date": 1795759330000,
-    "added": 1795767057631,
+    "date": 1796074110000,
+    "added": 1796085061101,
     "tag": "상대 소식",
-    "titleKo": "노팅엄 포레스트 대 첼시 경기 시청 방법: TV 채널 및 실시간 스트리밍"
+    "titleKo": "블루스가 크리스털 팰리스와의 빅매치를 준비하는 가운데, 사비 알론소와 첼시가 압박을 받고 있습니다."
    },
    {
-    "id": "https://news.google.com/rss/articles/CBMingFBVV95cUxPYkVRN2NDcVZIVUdYdHRselF3ZUNNMmZPSDZTMXRsSHVXYVJCYXdKZ1RyRlBuMnF6VG42SThzZVk4SXFsQnQxbl9sMHA2SVNpYlpQRjcxT3pKa1AtTzVBOHkwQTZ5SWJtQjNfTXNQWkFqVWM3SlBGR2haS1czUmVNMWY2dU1RQ0NJVVlvdVNMRU8yU1E4QWk4OV9Vem01dw?oc=5",
-    "title": "Nottingham Forest vs Chelsea: All you need to know | News | Official Site",
-    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPYkVRN2NDcVZIVUdYdHRselF3ZUNNMmZPSDZTMXRsSHVXYVJCYXdKZ1RyRlBuMnF6VG42SThzZVk4SXFsQnQxbl9sMHA2SVNpYlpQRjcxT3pKa1AtTzVBOHkwQTZ5SWJtQjNfTXNQWkFqVWM3SlBGR2haS1czUmVNMWY2dU1RQ0NJVVlvdVNMRU8yU1E4QWk4OV9Vem01dw?oc=5",
-    "source": "Chelsea Football Club",
-    "date": 1795759200000,
-    "added": 1795761869645,
+    "id": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0xR2E3aWZvaVRRN2RBcUJEWTJVUDhoSEpyUkNTOXdhUmpDNzJuNDhXdThUS2hrMlk3dmFWMFIxajJtV3R4OEVMTWt2U1BIUkhvTDkwaEx0NzFQNVVSZ1hKVmp0MGs5VTJfeVE?oc=5",
+    "title": "How To Watch Chelsea vs Crystal Palace",
+    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0xR2E3aWZvaVRRN2RBcUJEWTJVUDhoSEpyUkNTOXdhUmpDNzJuNDhXdThUS2hrMlk3dmFWMFIxajJtV3R4OEVMTWt2U1BIUkhvTDkwaEx0NzFQNVVSZ1hKVmp0MGs5VTJfeVE?oc=5",
+    "source": "Dave.Sport",
+    "date": 1796072664000,
+    "added": 1796085061101,
     "tag": "상대 소식",
-    "titleKo": "노팅엄 포레스트 vs 첼시: 알아두어야 할 모든 것 | 뉴스 | 공식 사이트"
+    "titleKo": "첼시 vs 크리스털 팰리스 경기 시청 방법"
    },
    {
-    "id": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQXzE1MVBkNWtVX1JnMkVsZWJJaklnYU81MEV6OGYzaDIxamktMnFDOWJzT09IdzRMMzEtY0RqV0pwMlIzLU05UnRWME01S3BtLWU2QTBoY3dPcHF0b25UcE42MkkwYTR2dU9DS1lOcmRFd2dIeWhKbU00NjBDU1gyaV94bU9QejBZVERF?oc=5",
-    "title": "How to watch Nottingham Forest vs Chelsea: TV channel and live stream for Premier League today",
-    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQXzE1MVBkNWtVX1JnMkVsZWJJaklnYU81MEV6OGYzaDIxamktMnFDOWJzT09IdzRMMzEtY0RqV0pwMlIzLU05UnRWME01S3BtLWU2QTBoY3dPcHF0b25UcE42MkkwYTR2dU9DS1lOcmRFd2dIeWhKbU00NjBDU1gyaV94bU9QejBZVERF?oc=5",
-    "source": "Yahoo Sports",
-    "date": 1795759200000,
-    "added": 1795761869645,
+    "id": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNNDV1V3pUQ3dlY2xrQzRvZ0FMY25RSklwWTMySWRLbnpLTEdPTTdldmdjRkJjS3o0N2xDd2xyVHNvd2R5Um1qTzFYa0I3YXphUWlzNjU1OHN1VVI4a0Y5R3lmbmdrX3pSSlktazc1dl9BWW5SNUF3bVZIdVVXZEctTERjUmtNS29TODhfX2FQT1hiaWM?oc=5",
+    "title": "Crystal Palace vs Chelsea - Premier League",
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNNDV1V3pUQ3dlY2xrQzRvZ0FMY25RSklwWTMySWRLbnpLTEdPTTdldmdjRkJjS3o0N2xDd2xyVHNvd2R5Um1qTzFYa0I3YXphUWlzNjU1OHN1VVI4a0Y5R3lmbmdrX3pSSlktazc1dl9BWW5SNUF3bVZIdVVXZEctTERjUmtNS29TODhfX2FQT1hiaWM?oc=5",
+    "source": "www.wearepalace.uk",
+    "date": 1796071856000,
+    "added": 1796085061102,
     "tag": "상대 소식",
-    "titleKo": "노팅엄 포레스트 대 첼시 경기 시청 방법: 오늘 프리미어리그 경기 TV 채널 및 라이브 스트리밍"
+    "titleKo": "크리스털 팰리스 vs 첼시 - 프리미어리그"
    },
    {
-    "id": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQZUdVTVdhb2x3RzhqcmFSYW54SUhqbnkzcm1uanQwVl9FVHlsbkRja3B2ZmFEYmhQUmt3clRrZFktOXBzXzF1NU1BenRBZERMUlg2SlNHd2RlZWZlYTlSQThrMEtCc1ZXcFVZYzVwSjdkRXcyN0Q4SmF0SmJjb2FSQV9yUlZnRjBoZklvV1J4TnFSbjAtcDVGQ2hlNmpSRzQzdHlIcmJhX2VGZw?oc=5",
-    "title": "Oliver Glasner reveals Morgan Gibbs-White talks and sets Nottingham Forest challenge",
-    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQZUdVTVdhb2x3RzhqcmFSYW54SUhqbnkzcm1uanQwVl9FVHlsbkRja3B2ZmFEYmhQUmt3clRrZFktOXBzXzF1NU1BenRBZERMUlg2SlNHd2RlZWZlYTlSQThrMEtCc1ZXcFVZYzVwSjdkRXcyN0Q4SmF0SmJjb2FSQV9yUlZnRjBoZklvV1J4TnFSbjAtcDVGQ2hlNmpSRzQzdHlIcmJhX2VGZw?oc=5",
-    "source": "Nottingham Post",
-    "date": 1795759196000,
-    "added": 1795790331209,
-    "tag": "상대 소식",
-    "titleKo": "올리버 글라스너 감독, 모건 깁스-화이트와의 대화 내용 공개 및 노팅엄 포레스트와의 경기 목표 설정"
-   },
-   {
-    "id": "https://news.google.com/rss/articles/CBMigAJBVV95cUxObW1RN2pvd09jb1g0cGN3ZzUtWlR4VnE2WGlZYnhyLVA1Sml3UnZLWmxXVXpiRHBkMW1uSjRXTy1XbXU0X09OaWEwc1VmaHZVVXdSQ3VEV1ptWi1tYUFudDJEcS0tU21ybHhtLUM3UXBoV0Y2NnJiaHJydlF2ZEE3TDg4Zkk0TjJDc2xzQVZlbktTbWF0YXdtZ2IzUFNzbVdfRE9JVHp0OTdwdW5WRFcteWw0LVp4NVppckhwSzcyTnZnSWdWT2hzYXZNZGN6cXY3N3Z5YW1pRFNWckVWNmNKajBvYXBTY3RfU2steUhOU1VrTFVpVUc0by1CSnUxYkJS?oc=5",
-    "title": "Forest won 3-1 at Stamford Bridge in May, and Alonso’s Chelsea go to the City Ground after losing to Sunderland and Leeds",
-    "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxObW1RN2pvd09jb1g0cGN3ZzUtWlR4VnE2WGlZYnhyLVA1Sml3UnZLWmxXVXpiRHBkMW1uSjRXTy1XbXU0X09OaWEwc1VmaHZVVXdSQ3VEV1ptWi1tYUFudDJEcS0tU21ybHhtLUM3UXBoV0Y2NnJiaHJydlF2ZEE3TDg4Zkk0TjJDc2xzQVZlbktTbWF0YXdtZ2IzUFNzbVdfRE9JVHp0OTdwdW5WRFcteWw0LVp4NVppckhwSzcyTnZnSWdWT2hzYXZNZGN6cXY3N3Z5YW1pRFNWckVWNmNKajBvYXBTY3RfU2steUhOU1VrTFVpVUc0by1CSnUxYkJS?oc=5",
-    "source": "SportsAdda",
-    "date": 1795757175000,
-    "added": 1795786921108,
-    "tag": "상대 소식",
-    "titleKo": "노팅엄 포레스트는 5월 스탬퍼드 브리지에서 3-1로 승리했으며, 알론소 감독이 이끄는 첼시는 선덜랜드와 리즈에 패한 후 시티 그라운드로 향합니다."
-   },
-   {
-    "id": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNSS0zQk1BNHdoVjlkRWd1VFpZNUtXU1J2bzk1UTRNTDd6cWtZR2xDV3lLZ0VZSkppcGM0UWNmcnF3M2ptMEtiazQwWlQ0bXJQenQ2SGtkenZ4ZHJ3ZnhYVXBQTUpJcVRjR0hUYnlYYXRPblVvMDRRd0p5V2JnNGstZW8zZEFQTk1BNk5PRmFqeFAyUGZVNFRIbHpOU1BNUFlXQUFsV2s4RFZwQQ?oc=5",
-    "title": "경기 프리뷰: 노팅엄 vs 첼시, 11월 28일 오전 3시: 알론소에게는 힘든 경기가 될 것이다.",
-    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNSS0zQk1BNHdoVjlkRWd1VFpZNUtXU1J2bzk1UTRNTDd6cWtZR2xDV3lLZ0VZSkppcGM0UWNmcnF3M2ptMEtiazQwWlQ0bXJQenQ2SGtkenZ4ZHJ3ZnhYVXBQTUpJcVRjR0hUYnlYYXRPblVvMDRRd0p5V2JnNGstZW8zZEFQTk1BNk5PRmFqeFAyUGZVNFRIbHpOU1BNUFlXQUFsV2s4RFZwQQ?oc=5",
-    "source": "Vietnam.vn",
-    "date": 1795751136000,
-    "added": 1795754673936,
-    "tag": "상대 소식",
-    "titleKo": "경기 프리뷰: 노팅엄 vs 첼시, 11월 28일 오전 3시: 알론소에게는 힘든 경기가 될 것이다."
-   },
-   {
-    "id": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOclhWUEU4TEpTMHRReHplNGhac0pYZlJlVklEcm93aFZqQ0JSYkdqT0hWNEVjV3dOQW1ZNjZsaHNwcmc2SzdxTDhsckxmYnpLdVVKV2QxeUMzMGZxck4tQi1xVTFteE9HeUZIOGk2T3g5eU9GZC1zbnVpU1VwckxTZ2ROOTJRQzd3ZXNyVlpUenYxTTg0UU15cHJib2ZBa0piMDdmUWdiY3RHTndXMkFIR20zODFhUEVuOTdIamJBOFl5cmdZajFEX0FnTERiVWJzbmdfcmIxUEFQMTM1aWpQeUxBSGFRRkFjWmRvVURXRWM5Mm9JZi1VVFR3?oc=5",
-    "title": "Premier League predictions & Jones Knows' best bets: Nottingham Forest vs Chelsea, Arsenal vs Manchester City and more!",
-    "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOclhWUEU4TEpTMHRReHplNGhac0pYZlJlVklEcm93aFZqQ0JSYkdqT0hWNEVjV3dOQW1ZNjZsaHNwcmc2SzdxTDhsckxmYnpLdVVKV2QxeUMzMGZxck4tQi1xVTFteE9HeUZIOGk2T3g5eU9GZC1zbnVpU1VwckxTZ2ROOTJRQzd3ZXNyVlpUenYxTTg0UU15cHJib2ZBa0piMDdmUWdiY3RHTndXMkFIR20zODFhUEVuOTdIamJBOFl5cmdZajFEX0FnTERiVWJzbmdfcmIxUEFQMTM1aWpQeUxBSGFRRkFjWmRvVURXRWM5Mm9JZi1VVFR3?oc=5",
-    "source": "Sky Sports",
-    "date": 1795749800000,
-    "added": 1795797831820,
-    "tag": "라인업·팀뉴스",
-    "titleKo": "프리미어리그 예측 및 존스 노우스(Jones Knows)의 베스트 베팅: 노팅엄 포레스트 vs 첼시, 아스널 vs 맨체스터 시티 등!"
-   },
-   {
-    "id": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPNnhBR3BIUFpackRTWTJhcVBuTU94dHluUDhHbDE5amszcW5kZ0MzUkNOYkNyT1dIV0xwczRSMnNkUVR0bnFySHo3bWJiTWJXSFlRUFljUkh6MEp1MVBqUzRGTktIRWhMaDRtQXAwRkVTVE9uVUxTMmxrYXJCNElaTTMwa196b1p0U0RpbHFNd0FRVGRmb3MxLW53?oc=5",
-    "title": "Nottingham Forest vs. Chelsea Predictions: Crisis Threatens to Worsen for Xabi Alonso",
-    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPNnhBR3BIUFpackRTWTJhcVBuTU94dHluUDhHbDE5amszcW5kZ0MzUkNOYkNyT1dIV0xwczRSMnNkUVR0bnFySHo3bWJiTWJXSFlRUFljUkh6MEp1MVBqUzRGTktIRWhMaDRtQXAwRkVTVE9uVUxTMmxrYXJCNElaTTMwa196b1p0U0RpbHFNd0FRVGRmb3MxLW53?oc=5",
-    "source": "Sports Illustrated",
-    "date": 1795741200000,
-    "added": 1795743729088,
-    "tag": "라인업·팀뉴스",
-    "titleKo": "노팅엄 포레스트 대 첼시 경기 예측: 샤비 알론소 감독, 위기 심화 우려"
-   },
-   {
-    "id": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNdzhZb0ZOOXE5Rl9KdVdBUlEtY2gteE9IX2doZ0RWNEpsV1hhM0V0RzQ0Q0wxTDh4bFRmdnlkY1VOcWhkcW8tbUJlbVpRdzJVbDg4QWRrcDk2blU1cHNfaFJDdHVFVmZieGhmRUF0YzNUbkMzbDl2b29nbzRKSVR3NjcxRDRta1ljRGJpLVRoejg3RmF3NUVHcmRPQldZMlBDUUFuMXJoeW8tdnllSGo0UkNGWi0wMEpEV3lQbVVUSVVFdw?oc=5",
-    "title": "Nottingham Forest v Chelsea LIVE 27/11/2026 | Football",
-    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNdzhZb0ZOOXE5Rl9KdVdBUlEtY2gteE9IX2doZ0RWNEpsV1hhM0V0RzQ0Q0wxTDh4bFRmdnlkY1VOcWhkcW8tbUJlbVpRdzJVbDg4QWRrcDk2blU1cHNfaFJDdHVFVmZieGhmRUF0YzNUbkMzbDl2b29nbzRKSVR3NjcxRDRta1ljRGJpLVRoejg3RmF3NUVHcmRPQldZMlBDUUFuMXJoeW8tdnllSGo0UkNGWi0wMEpEV3lQbVVUSVVFdw?oc=5",
-    "source": "Flashscore UK",
-    "date": 1795740373000,
-    "added": 1795767057631,
-    "tag": "상대 소식",
-    "titleKo": "노팅엄 포레스트 대 첼시 라이브 2026/11/27 | 축구"
-   },
-   {
-    "id": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPOWJlLXM3Y3ZOb0lCd2kwTzFfWW5ka1FYRUNOWG03RFVJbDYyRklMb0traFJZT1NfUHN2MkpadjVGWVhEWWpVYVdlRVRDTkFZYTZLcHo0dkN3eGZCdzB5M3pzRkhjVE9xREtfRlBleXZYaHdkRFhOdHlLaUctWm16M3NTbEdmaGV6ekJGQXdRNzZJU0tHUXZHNGFxTy1JaWZsYzBVcWRnRlhMeWpRTXllV0FjSQ?oc=5",
-    "title": "Nottingham Forest vs Chelsea: Where to Watch, Live Stream, TV Channel and Kick-off Time",
-    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPOWJlLXM3Y3ZOb0lCd2kwTzFfWW5ka1FYRUNOWG03RFVJbDYyRklMb0traFJZT1NfUHN2MkpadjVGWVhEWWpVYVdlRVRDTkFZYTZLcHo0dkN3eGZCdzB5M3pzRkhjVE9xREtfRlBleXZYaHdkRFhOdHlLaUctWm16M3NTbEdmaGV6ekJGQXdRNzZJU0tHUXZHNGFxTy1JaWZsYzBVcWRnRlhMeWpRTXllV0FjSQ?oc=5",
-    "source": "Goal.com",
-    "date": 1795738282000,
-    "added": 1795747310726,
-    "tag": "상대 소식",
-    "titleKo": "노팅엄 포레스트 vs 첼시: 시청 방법, 라이브 스트리밍, TV 채널 및 킥오프 시간"
-   },
-   {
-    "id": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPT2tIbzRXRXdubndhZ0dFaUl3bnI1QzZZOTFkR3hYT2hlWVYwREo0V25KTFI3bktBUjJVQWlrbzd4M1M1M1N5cEp4UHp1SXVvZWhwQWc1Z19XNlQ0ZFFNYWpvdDd1WjdsSHpLSFRadGRFMld5aERVQnN4WHpIeTVuVW9rWk1rSXotT0VqaVRqSHFPUFNv?oc=5",
-    "title": "Delap out to punish Chelsea with Alonso facing growing pressure at Nottingham Forest",
-    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPT2tIbzRXRXdubndhZ0dFaUl3bnI1QzZZOTFkR3hYT2hlWVYwREo0V25KTFI3bktBUjJVQWlrbzd4M1M1M1N5cEp4UHp1SXVvZWhwQWc1Z19XNlQ0ZFFNYWpvdDd1WjdsSHpLSFRadGRFMld5aERVQnN4WHpIeTVuVW9rWk1rSXotT0VqaVRqSHFPUFNv?oc=5",
-    "source": "Yahoo Sports",
-    "date": 1795737600000,
-    "added": 1795771205633,
-    "tag": "상대 소식",
-    "titleKo": "델라프, 첼시를 징벌하기 위해 출격. 알론소는 노팅엄 포레스트에서 점점 커지는 압박에 직면"
-   },
-   {
-    "id": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPYWxpZGNIazI3Yl9UZWZoQ3BPa2lScXMzcTFJcUpPeGZ3NF9uUTIyUmR4Q0pONDh3TXZwanVZWXpXOFhIVmJwMDBCMFlvaGtYdU9yV2d0SmtPZmFGZTVPMUtkN0twQzVvOHpFeXg1elBzZUpXQ1YxWU1qOF93eFNZN2FiZEk0LXlVVWVRUTRsTG8zT1FZRjln?oc=5",
-    "title": "Chelsea predicted XI to face Nottingham Forest as Xabi Alonso looks to end losing run",
-    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPYWxpZGNIazI3Yl9UZWZoQ3BPa2lScXMzcTFJcUpPeGZ3NF9uUTIyUmR4Q0pONDh3TXZwanVZWXpXOFhIVmJwMDBCMFlvaGtYdU9yV2d0SmtPZmFGZTVPMUtkN0twQzVvOHpFeXg1elBzZUpXQ1YxWU1qOF93eFNZN2FiZEk0LXlVVWVRUTRsTG8zT1FZRjln?oc=5",
-    "source": "Yahoo Sports",
-    "date": 1795737600000,
-    "added": 1795771205633,
-    "tag": "라인업·팀뉴스",
-    "titleKo": "사비 알론소가 패배의 고리를 끊고자 하는 가운데, 노팅엄 포레스트와의 경기에 나설 첼시의 예상 선발 명단"
-   },
-   {
-    "id": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPSkJwckhYenVOLVJndHhyclRuY1FUSHNZYVduYVQwckRPbW84UHowZlF6YXMtc19PWUdpX2dnazJvWUhJQUVUUFZQUm1nY2NraXNtQmVrN3dYMW1nZ0t5dVlYMDh4UTllVEZUcllyTVB0blhUOHBETGZNRlFtQXhBMklMSlpuanZaN3dWeTFJR2dVYUI3ODNUSk9WNV9qV2VUMF9FTnI1TzJTaUdPYzRiX19EU0tjVkNWR0Y4dk5JNkxhTG8wSjdGNXZSQ0JVZ2NPVWlSZXRNcHBkS0RQMXNB?oc=5",
-    "title": "Chelsea XI vs Nottm Forest: Confirmed team news and predicted lineup",
-    "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPSkJwckhYenVOLVJndHhyclRuY1FUSHNZYVduYVQwckRPbW84UHowZlF6YXMtc19PWUdpX2dnazJvWUhJQUVUUFZQUm1nY2NraXNtQmVrN3dYMW1nZ0t5dVlYMDh4UTllVEZUcllyTVB0blhUOHBETGZNRlFtQXhBMklMSlpuanZaN3dWeTFJR2dVYUI3ODNUSk9WNV9qV2VUMF9FTnI1TzJTaUdPYzRiX19EU0tjVkNWR0Y4dk5JNkxhTG8wSjdGNXZSQ0JVZ2NPVWlSZXRNcHBkS0RQMXNB?oc=5",
-    "source": "London Evening Standard",
-    "date": 1795734777000,
-    "added": 1795790331208,
-    "tag": "라인업·팀뉴스",
-    "titleKo": "첼시 베스트 11 vs 노팅엄 포레스트: 확정된 팀 소식 및 예상 선발 명단"
-   },
-   {
-    "id": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9VNmcza2kxMl9KTFNSUVQybG5ReFE2LWhJdWE1cEU3QW8yWElGUmFmSFZ5V0I1ZTlkWFpuMWswXzQ3blJ0WnlCczdObEJHZXZWYTZhcGFtTnJlR1NKUWVsZ09WaXJ0X0lZQUgzd2d3?oc=5",
-    "title": "리즈전 1-4 참패 쇼크, 그런데 부상자 복귀도 없다… 위기의 첼시, 주앙 페드루 등 5명 노팅엄전 출전 불발",
-    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9VNmcza2kxMl9KTFNSUVQybG5ReFE2LWhJdWE1cEU3QW8yWElGUmFmSFZ5V0I1ZTlkWFpuMWswXzQ3blJ0WnlCczdObEJHZXZWYTZhcGFtTnJlR1NKUWVsZ09WaXJ0X0lZQUgzd2d3?oc=5",
-    "source": "베스트일레븐",
-    "date": 1795734072000,
-    "added": 1795735193998,
-    "tag": "라인업·팀뉴스",
-    "titleKo": "리즈전 1-4 참패 쇼크, 그런데 부상자 복귀도 없다… 위기의 첼시, 주앙 페드루 등 5명 노팅엄전 출전 불발"
-   },
-   {
-    "id": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOS0Jqcy1VTGZDVm5LYXFrZjNJVk1RSlRfLUIybTJycWFLQ1VQTTdzMEVmQ2xHU0ttRG96RGJHdWJpVnc5MUs1NzFESnVOcXRzSzB2djFxRTFfdFpuOTJ6OEVqcGstT0lkdXg3RGNtVDFKdVhEUThUeGxFWVRTU3laeXAxNE5xRHhRWlE?oc=5",
-    "title": "Xabi Alonso issues new Chelsea injury update as Joao Pedro return timeline revealed",
-    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOS0Jqcy1VTGZDVm5LYXFrZjNJVk1RSlRfLUIybTJycWFLQ1VQTTdzMEVmQ2xHU0ttRG96RGJHdWJpVnc5MUs1NzFESnVOcXRzSzB2djFxRTFfdFpuOTJ6OEVqcGstT0lkdXg3RGNtVDFKdVhEUThUeGxFWVRTU3laeXAxNE5xRHhRWlE?oc=5",
-    "source": "Yahoo Sports",
-    "date": 1795732209000,
-    "added": 1795758204886,
-    "tag": "라인업·팀뉴스",
-    "titleKo": "샤비 알론소, 주앙 페드로의 복귀 시점이 밝혀지면서 첼시 부상자 명단에 대한 새로운 소식을 전했습니다."
-   },
-   {
-    "id": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQR01TZXhpaUY2cFl2RlluODhqaFVCR0RMR3R6c3BNcExoS3cxWUwzNnZVXzA4MklRbTN1bFZyMnpuRHRLNE1NN3lLNkIyck9acE1CSlJ4Y2hXbEpXV3U1SmcwUUQ3RDFuV1dJeGV0cjl5Y180LVQ4UXYybjZ0YUJibzRPQ1FTYm5wTEFHbGZ0Mk1TNVVEdElmei1kRQ?oc=5",
-    "title": "‘Chelsea standards not acceptable’ — but can Xabi Alonso deliver change?",
-    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQR01TZXhpaUY2cFl2RlluODhqaFVCR0RMR3R6c3BNcExoS3cxWUwzNnZVXzA4MklRbTN1bFZyMnpuRHRLNE1NN3lLNkIyck9acE1CSlJ4Y2hXbEpXV3U1SmcwUUQ3RDFuV1dJeGV0cjl5Y180LVQ4UXYybjZ0YUJibzRPQ1FTYm5wTEFHbGZ0Mk1TNVVEdElmei1kRQ?oc=5",
-    "source": "The Times",
-    "date": 1795732200000,
-    "added": 1795747310726,
-    "tag": "상대 소식",
-    "titleKo": "'첼시의 수준은 용납할 수 없다' — 하지만 사비 알론소가 변화를 가져올 수 있을까요?"
-   },
-   {
-    "id": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPMV9RbWlwRS1hem51VFltc1Q5VHJwanhXR2tnLTA2WXdXZk9CWFhuZzh2WGN4UU03SHhMNVMxazI2RHBndEk2UlBkNnFjSGVBZFJMYXVJa3JGYnBMaDhXTkVrNHhuMlJoSk1KNXlLVFpNOFVFb3plM2Q2OEhpbHdDVzRqZ0NUbHl5bjVVRWpuN29BYUVGYjRaNVQ4aU5JTjg4?oc=5",
-    "title": "Forest-Chelsea: Chelsea arrive with five absences and one doubt",
-    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPMV9RbWlwRS1hem51VFltc1Q5VHJwanhXR2tnLTA2WXdXZk9CWFhuZzh2WGN4UU03SHhMNVMxazI2RHBndEk2UlBkNnFjSGVBZFJMYXVJa3JGYnBMaDhXTkVrNHhuMlJoSk1KNXlLVFpNOFVFb3plM2Q2OEhpbHdDVzRqZ0NUbHl5bjVVRWpuN29BYUVGYjRaNVQ4aU5JTjg4?oc=5",
+    "id": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOYy13dWROWnljRl8xNjk5YXd5OWYzRUgzS0xlWDlaYzBIdG9pblJscERjRkZ2TXA4cmVVdnh4QThVeXRvTjNhV3BTX2ZxbVowaGVOSjQwcXU0NjVRc2h1UFJaOTBOY0ZJTThJRnRpWVZaeHd1Y0gyVnBBUHdfUnNYb25oalREMl9Wbi1DLWNfQzNyZHY2eDVvUjFRNm8?oc=5",
+    "title": "Henderson leads Crystal Palace crisis talks after six straight losses",
+    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOYy13dWROWnljRl8xNjk5YXd5OWYzRUgzS0xlWDlaYzBIdG9pblJscERjRkZ2TXA4cmVVdnh4QThVeXRvTjNhV3BTX2ZxbVowaGVOSjQwcXU0NjVRc2h1UFJaOTBOY0ZJTThJRnRpWVZaeHd1Y0gyVnBBUHdfUnNYb25oalREMl9Wbi1DLWNfQzNyZHY2eDVvUjFRNm8?oc=5",
     "source": "Tu Futbolero",
-    "date": 1795731259000,
-    "added": 1795731690554,
-    "tag": "라인업·팀뉴스",
-    "titleKo": "노팅엄 포레스트-첼시: 첼시, 5명의 선수 결장 및 1명의 선수 출전 불확실"
+    "date": 1796071389000,
+    "added": 1796085061101,
+    "tag": "상대 소식",
+    "titleKo": "헨더슨, 6연패 후 크리스털 팰리스 위기 대책 논의 주도"
    },
    {
-    "id": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPbjNNNjcxRmRyTDlMaER0cmd1eHZvS2tPaXhwb3ZvMUlHcFlvcmpTMkx6blkydTBYRi1aUG85RVdKUXQtZ0hVd1RYU3BTOWJlN0xCbFVJVExXUS1PRUpCV01RTDhXN3F1c2ZQM1l2QTAwaG55RmJvOVBRclhnTlRtV3JSRV90MUVJSXYzSVJhdVFqMWxuT0I0bC1WbGZMQUtoRkdsZklFRFF6ek9nWjdhQlV6aXExYXl3SkE?oc=5",
-    "title": "Nottingham Forest vs Chelsea: Kalshi Promo Code & $55 Bonus",
-    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPbjNNNjcxRmRyTDlMaER0cmd1eHZvS2tPaXhwb3ZvMUlHcFlvcmpTMkx6blkydTBYRi1aUG85RVdKUXQtZ0hVd1RYU3BTOWJlN0xCbFVJVExXUS1PRUpCV01RTDhXN3F1c2ZQM1l2QTAwaG55RmJvOVBRclhnTlRtV3JSRV90MUVJSXYzSVJhdVFqMWxuT0I0bC1WbGZMQUtoRkdsZklFRFF6ek9nWjdhQlV6aXExYXl3SkE?oc=5",
+    "id": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBHb0xvLTRESHlNcDBnaVlBc19ENmxzT0VyaU4wcEVDR21NZ1ZJc0xUc2FiUFpNOEoyY0JQMjFBX3pBWHpPTWZFSGRURjV4REItQnBhQ2NKa2FkanhkY04xWWN0S1dqZWtGSk9rS201VQ?oc=5",
+    "title": "Aston Villa vs Crystal Palace TV: 5 December coverage guide",
+    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBHb0xvLTRESHlNcDBnaVlBc19ENmxzT0VyaU4wcEVDR21NZ1ZJc0xUc2FiUFpNOEoyY0JQMjFBX3pBWHpPTWZFSGRURjV4REItQnBhQ2NKa2FkanhkY04xWWN0S1dqZWtGSk9rS201VQ?oc=5",
+    "source": "Dave.Sport",
+    "date": 1796070705000,
+    "added": 1796085061102,
+    "tag": "상대 소식",
+    "titleKo": "애스턴 빌라 vs 크리스털 팰리스 TV 중계: 12월 5일 중계 안내"
+   },
+   {
+    "id": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQazBma2tGNEx5XzE5R1pfY1gwbFVNMkFWR0lXUDl1UnVoVktxSm9JOUZmd0R6TVF1Uno2aXVTNE45Sml0RDVUalFXVHRsT1M3Y0hpS0puSURDWVQzamdUeHEwZ2hhMWlmZjZleHdBZElkblJjZXJ0dGRTQ0xNdDdFanM2WnJZUnB5WFV5VlNqMlZ3anNQaWtFVTBtYTZHTkxUSUd2NTZwOWMxR3JlcHZraTNFWmc?oc=5",
+    "title": "Chelsea vs Crystal Palace prediction: Expect goals galore in London derby",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQazBma2tGNEx5XzE5R1pfY1gwbFVNMkFWR0lXUDl1UnVoVktxSm9JOUZmd0R6TVF1Uno2aXVTNE45Sml0RDVUalFXVHRsT1M3Y0hpS0puSURDWVQzamdUeHEwZ2hhMWlmZjZleHdBZElkblJjZXJ0dGRTQ0xNdDdFanM2WnJZUnB5WFV5VlNqMlZ3anNQaWtFVTBtYTZHTkxUSUd2NTZwOWMxR3JlcHZraTNFWmc?oc=5",
+    "source": "Football365",
+    "date": 1796070192000,
+    "added": 1796085061102,
+    "tag": "라인업·팀뉴스",
+    "titleKo": "첼시 대 크리스털 팰리스 경기 예측: 런던 더비에서 다수의 득점이 예상됩니다."
+   },
+   {
+    "id": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOU1U0ZlZ6a1o2THJ2Y3VBWXNDSWpFb2tzeFlBTzB5dUNQZnJJZmstUHoxcnZWOFdKemQ5SXdVRVlNNW9SVjhPcmk5THBmVUpzVmNNYUdZbEpQWWFOY3VwSkdfV0VBUXFMZFgxWXlCa1g2LXMxdXNXdjFJUGx2WHFnUm5qY0VGbjBJZDZJZ0tobTMza1hHcnJITQ?oc=5",
+    "title": "‘Read the room’: Chelsea told new Xabi Alonso sack verdict ahead of crucial Crystal Palace clash",
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOU1U0ZlZ6a1o2THJ2Y3VBWXNDSWpFb2tzeFlBTzB5dUNQZnJJZmstUHoxcnZWOFdKemQ5SXdVRVlNNW9SVjhPcmk5THBmVUpzVmNNYUdZbEpQWWFOY3VwSkdfV0VBUXFMZFgxWXlCa1g2LXMxdXNXdjFJUGx2WHFnUm5qY0VGbjBJZDZJZ0tobTMza1hHcnJITQ?oc=5",
+    "source": "London Evening Standard",
+    "date": 1796070043000,
+    "added": 1796085061101,
+    "tag": "상대 소식",
+    "titleKo": "'분위기를 읽으세요': 첼시, 중요한 크리스털 팰리스와의 맞대결을 앞두고 새로운 사비 알론소 경질 결정에 대해 통보받음"
+   },
+   {
+    "id": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNeUltWjZKR1R4QThFeWVaOGh6NFJYNVQ0N1I4b25EWEpoVW8wY2NZem1vTlhWYUJNOV9MQlltOHRQMDRfR1F2akhtd3RkRGc2YmZFc25vVE5SU2FUREdkS3lmelFrbkJLV3owMUpuOTY3OFFUcHNXWS1QdkNjZ2lXNW1ITGtwc2toUnF3cGRKbGFTekw1WmFFQ2JGRkdEckU?oc=5",
+    "title": "Chelsea vs Crystal Palace - Premier League",
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNeUltWjZKR1R4QThFeWVaOGh6NFJYNVQ0N1I4b25EWEpoVW8wY2NZem1vTlhWYUJNOV9MQlltOHRQMDRfR1F2akhtd3RkRGc2YmZFc25vVE5SU2FUREdkS3lmelFrbkJLV3owMUpuOTY3OFFUcHNXWS1QdkNjZ2lXNW1ITGtwc2toUnF3cGRKbGFTekw1WmFFQ2JGRkdEckU?oc=5",
+    "source": "The Chelsea Chronicle",
+    "date": 1796068845000,
+    "added": 1796085061102,
+    "tag": "상대 소식",
+    "titleKo": "첼시 vs 크리스털 팰리스 - 프리미어리그"
+   },
+   {
+    "id": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQUDh0X29wMzZJd0NWTjE2ZjF1d3EyQlMyRWtzc1Q5NXpJVGZWR1NVOFdMV3ZxYS1UT2dwaUw1YzdrZWttN1QyV082VHdiTGJ1TF84a05fcVhkazVMdm1PUkw0VjJRbjdQeG5COGJDVEJnMnd4MkdCeGdhV2RFZzE1d1ZmU1lTZmV4MERYdW1JWW5hS2xNZklxOTNTODJGdmUwQXVrLVlPbkxXQkdRNkJXUm0xeUdzd0V1OWc0?oc=5",
+    "title": "The Blues are mid-table in 11th and on a run of three straight defeats. They welcome a Crystal Palace side sitting down in 20th, inside the bottom three in the London derby at 7:30pm on Wednesday. Neither side has won in a while, so can the Blues be the one",
+    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQUDh0X29wMzZJd0NWTjE2ZjF1d3EyQlMyRWtzc1Q5NXpJVGZWR1NVOFdMV3ZxYS1UT2dwaUw1YzdrZWttN1QyV082VHdiTGJ1TF84a05fcVhkazVMdm1PUkw0VjJRbjdQeG5COGJDVEJnMnd4MkdCeGdhV2RFZzE1d1ZmU1lTZmV4MERYdW1JWW5hS2xNZklxOTNTODJGdmUwQXVrLVlPbkxXQkdRNkJXUm0xeUdzd0V1OWc0?oc=5",
+    "source": "The Chelsea Chronicle",
+    "date": 1796068845000,
+    "added": 1796085061102,
+    "tag": "상대 소식",
+    "titleKo": "블루스는 리그 11위로 중위권에 머물고 있으며, 3연패를 기록 중입니다. 그들은 수요일 오후 7시 30분에 열리는 런던 더비에서 하위 3위 안에 드는 20위의 크리스털 팰리스를 맞이합니다. 양 팀 모두 한동안 승리를 거두지 못했는데요, 과연 첼시가 승리를 차지할 수 있을까요?"
+   },
+   {
+    "id": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPaEI4QUc3NU95RVZkLVZPTktvVnBoUjNGQkNGWjBUS01hdnRKNUNkWHctT2tPTXFZamdGQmRBMmJac2xSamQ5WmxHYVFyYjI0ckQ3S21oZnprUU16Nmo4eWpvMkg2c0lBdjJBTnpwbHJZU1FxNWJJcDQ3bUlVYXJrYWFNSXotWF9Id1NvbVYzeGFCMy0tNXQySE1maDVrempOZ1JNQ2ZiOV9ycUJxMWY4RjEyWWJPZ2lBWVJWckd6cw?oc=5",
+    "title": "Richarlison: Crystal Palace and Sunderland eye move for Tottenham striker",
+    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPaEI4QUc3NU95RVZkLVZPTktvVnBoUjNGQkNGWjBUS01hdnRKNUNkWHctT2tPTXFZamdGQmRBMmJac2xSamQ5WmxHYVFyYjI0ckQ3S21oZnprUU16Nmo4eWpvMkg2c0lBdjJBTnpwbHJZU1FxNWJJcDQ3bUlVYXJrYWFNSXotWF9Id1NvbVYzeGFCMy0tNXQySE1maDVrempOZ1JNQ2ZiOV9ycUJxMWY4RjEyWWJPZ2lBWVJWckd6cw?oc=5",
+    "source": "The Times",
+    "date": 1796065411000,
+    "added": 1796085061102,
+    "tag": "상대 소식",
+    "titleKo": "히샤를리송: 크리스털 팰리스와 선덜랜드, 토트넘 스트라이커 영입에 관심"
+   },
+   {
+    "id": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWm5KZjlUTHl5bGIwT1BPX2RRWEhvS1hmMEZONVlEaGNkQ1RtLTc5Q2tKa0pJNGpJdjZHSTUzMDc4YU9udkdtM3pjVElsN1Z3aE1PTEdzd1ZVcHVlc2t5dnhIXy1GODY1YXpTQ0dsTXZVVzI2OV9kMVJCcUFWaXZTNW5oWEUzRm5ldkNCVHFUalNpSmdU?oc=5",
+    "title": "Chelsea v Crystal Palace Match Stats, Hit Rates & Bet Builder Data",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWm5KZjlUTHl5bGIwT1BPX2RRWEhvS1hmMEZONVlEaGNkQ1RtLTc5Q2tKa0pJNGpJdjZHSTUzMDc4YU9udkdtM3pjVElsN1Z3aE1PTEdzd1ZVcHVlc2t5dnhIXy1GODY1YXpTQ0dsTXZVVzI2OV9kMVJCcUFWaXZTNW5oWEUzRm5ldkNCVHFUalNpSmdU?oc=5",
+    "source": "Andy's Bet Club",
+    "date": 1796065363000,
+    "added": 1796085061101,
+    "tag": "상대 소식",
+    "titleKo": "첼시 vs 크리스털 팰리스 경기 통계, 성공률 및 Bet Builder 데이터"
+   },
+   {
+    "id": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQbVZLQ2VnVFZXbXRnb0pKLW5Yb00wR0I5d2l4RXhmZ2p4LVZfWUx6SlVPakppZ3ZmTlJvMUl4MFVmQjNNSmdUVFctWjVnN3g5V0g2c2l4c3pZWHNLdjNrSFlhOUwzR25GVkJkNlZrbjhkMHUwaTBRa3ZTUDc1a1Q2OXdVZkRKNmlUaEtKRk5iSDVJYkFKVnFhRG01NkRJRWo4RlJDT0o4REhmSGhfQjJHel90cUtCUQ?oc=5",
+    "title": "Chelsea vs Crystal Palace: Kalshi Promo Code & $55 Bonus",
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQbVZLQ2VnVFZXbXRnb0pKLW5Yb00wR0I5d2l4RXhmZ2p4LVZfWUx6SlVPakppZ3ZmTlJvMUl4MFVmQjNNSmdUVFctWjVnN3g5V0g2c2l4c3pZWHNLdjNrSFlhOUwzR25GVkJkNlZrbjhkMHUwaTBRa3ZTUDc1a1Q2OXdVZkRKNmlUaEtKRk5iSDVJYkFKVnFhRG01NkRJRWo4RlJDT0o4REhmSGhfQjJHel90cUtCUQ?oc=5",
     "source": "Squawka",
-    "date": 1795730349000,
-    "added": 1795735193998,
+    "date": 1796065109000,
+    "added": 1796085061101,
     "tag": "상대 소식",
-    "titleKo": "노팅엄 포레스트 vs 첼시: Kalshi 프로모션 코드 및 $55 보너스"
+    "titleKo": "첼시 vs 크리스털 팰리스: Kalshi 프로모션 코드 및 $55 보너스"
    },
    {
-    "id": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOQ2RTazV4aDRhckRrQ3pZU0tEb1ZKeUhFOU5SQkxlYUhZYjhKWW4zLW1kcmRMTWNGb1ViRGllWWtaclVMcWk2S1pkT1Y3WWIyLVZKOEozYWFKcFlkZzd3T1NPMDhjN3V1WTNST1ZGVW1Ca1prQWlwMnNBQmlHU1NDTTBoaEJWVkU?oc=5",
-    "title": "Friday football tip - Delap to score against former club Chelsea",
-    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOQ2RTazV4aDRhckRrQ3pZU0tEb1ZKeUhFOU5SQkxlYUhZYjhKWW4zLW1kcmRMTWNGb1ViRGllWWtaclVMcWk2S1pkT1Y3WWIyLVZKOEozYWFKcFlkZzd3T1NPMDhjN3V1WTNST1ZGVW1Ca1prQWlwMnNBQmlHU1NDTTBoaEJWVkU?oc=5",
-    "source": "Ladbrokes",
-    "date": 1795726800000,
-    "added": 1795728140568,
-    "tag": "상대 소식",
-    "titleKo": "금요일 축구 베팅 팁 - 델라프, 전 소속팀 첼시를 상대로 득점할 것"
-   },
-   {
-    "id": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNUmszSFRrQ0QxQ3NiYm9PR3NnTm5MR3dVRWtFd1M2THVQRzVjMGthN1czZlkzNTFpSUl1QV9SS2M2U2c5R3VHZEJsenRaMVgySVRVN25UMHR2cGtQVjZjYUktTUdxd3hOakZ1OVJidEcxQ2VKQ3BKTXpnQWpLWkl2Q09pRnpMLWVaangxRmdaRQ?oc=5",
-    "title": "Three Reasons Why Chelsea Must Beat Nottingham Forest As Pressure Rises On Xabi Alonso",
-    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNUmszSFRrQ0QxQ3NiYm9PR3NnTm5MR3dVRWtFd1M2THVQRzVjMGthN1czZlkzNTFpSUl1QV9SS2M2U2c5R3VHZEJsenRaMVgySVRVN25UMHR2cGtQVjZjYUktTUdxd3hOakZ1OVJidEcxQ2VKQ3BKTXpnQWpLWkl2Q09pRnpMLWVaangxRmdaRQ?oc=5",
-    "source": "Yahoo Sports",
-    "date": 1795726612000,
-    "added": 1795731690554,
-    "tag": "상대 소식",
-    "titleKo": "샤비 알론소 감독에게 가해지는 압박이 커지는 가운데, 첼시가 노팅엄 포레스트를 반드시 이겨야 하는 세 가지 이유"
-   },
-   {
-    "id": "https://news.google.com/rss/articles/CBMitwFBVV95cUxONFowTHg0eENGXzRPcFV1RDJuWkRaeHM2VDFISVJUeGpobHVrRm9tWE1mcjNvZXRZX0pyYlBfcUtQRmxKVndGbmgwN0NwVVJLREdMeTM3enJ2Q3ZoSUQ5SndjY3pTTXlkazZzU1p0aVpqTW9nc2FrcmtqXzY4aTVyOFF3UVBTY29fLWpZSHBBYnVlTW1TNDM5Z2JJejJfTTJPMHo3MEQ3YUdLOTlQYlBmSllHbm4zdk0?oc=5",
-    "title": "Watch Nottingham Forest vs Chelsea live today: Who is broadcasting the match on TV and via live stream?",
-    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxONFowTHg0eENGXzRPcFV1RDJuWkRaeHM2VDFISVJUeGpobHVrRm9tWE1mcjNvZXRZX0pyYlBfcUtQRmxKVndGbmgwN0NwVVJLREdMeTM3enJ2Q3ZoSUQ5SndjY3pTTXlkazZzU1p0aVpqTW9nc2FrcmtqXzY4aTVyOFF3UVBTY29fLWpZSHBBYnVlTW1TNDM5Z2JJejJfTTJPMHo3MEQ3YUdLOTlQYlBmSllHbm4zdk0?oc=5",
-    "source": "Goal.com",
-    "date": 1795726273000,
-    "added": 1795738544725,
-    "tag": "상대 소식",
-    "titleKo": "오늘 노팅엄 포레스트 대 첼시 경기 생중계 시청하기: TV와 라이브 스트리밍으로 경기를 중계하는 곳은 어디인가요?"
-   },
-   {
-    "id": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPZTBhZ25hdlpjTEVtcV9pUENWdjZGaUozN1lvTVNUYTJRVnV4cXlMVjVZNjN3WWgtbUFGRTZiZ2ZfZi1ZYlJ4NldneElLT1N5eWRQWTY2N083b3RIRFRhUTVOeWZfamJ3bXZpLS1veGdmOGNMNUJtN004d0JGWl91eXNET19wZ2RSZWJTakNDaHBFbEFsU3QzM0FpZlhKcVJXdmM5M2JXUGgyUlJtTy12bTYzcm4wUV9QU1ZWWU83NEhZU1dmUXY4MzAxcmVhalZDSjZNWDl3?oc=5",
-    "title": "Caicedo available for Chelsea against Nottingham Forest, but two key players still sidelined",
-    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPZTBhZ25hdlpjTEVtcV9pUENWdjZGaUozN1lvTVNUYTJRVnV4cXlMVjVZNjN3WWgtbUFGRTZiZ2ZfZi1ZYlJ4NldneElLT1N5eWRQWTY2N083b3RIRFRhUTVOeWZfamJ3bXZpLS1veGdmOGNMNUJtN004d0JGWl91eXNET19wZ2RSZWJTakNDaHBFbEFsU3QzM0FpZlhKcVJXdmM5M2JXUGgyUlJtTy12bTYzcm4wUV9QU1ZWWU83NEhZU1dmUXY4MzAxcmVhalZDSjZNWDl3?oc=5",
-    "source": "DAZN",
-    "date": 1795725376000,
-    "added": 1795728140568,
-    "tag": "상대 소식",
-    "titleKo": "카이세도, 노팅엄 포레스트와의 경기에서 첼시 출전 가능. 하지만 두 명의 핵심 선수는 여전히 결장"
-   },
-   {
-    "id": "https://news.google.com/rss/articles/CBMihwFBVV95cUxORDFJSTdySkE0UnJIOHQ2Ni0xaUdUM09PZ01sekpOaDlOd1dtRzJ4SXpCQWstbTVFS1RpNnI5Y0xTQmplWGZVSWR2REk1ZndYcUZiTF96YWg3U3Mwd01PNVJ5OVBCdUxUd3cyQkk3MGYzdW9WOVhGaksyQTBkdlBEWUh5elJIdjg?oc=5",
-    "title": "Henderson And Neto To Start | 4-2-3-1 Chelsea Predicted Lineup Vs Nottingham Forest",
-    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxORDFJSTdySkE0UnJIOHQ2Ni0xaUdUM09PZ01sekpOaDlOd1dtRzJ4SXpCQWstbTVFS1RpNnI5Y0xTQmplWGZVSWR2REk1ZndYcUZiTF96YWg3U3Mwd01PNVJ5OVBCdUxUd3cyQkk3MGYzdW9WOVhGaksyQTBkdlBEWUh5elJIdjg?oc=5",
-    "source": "Yahoo Sports",
-    "date": 1795725000000,
-    "added": 1795728140568,
+    "id": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQUUNqMDU0RFFuUmRvNlJlRVItREdFc2JsdnZoMFhTQ1Y2cFFydWFDZlFfbWstdG9lQ0U4S3NzS1F3RXlldnhUZlh4djFtNWZhU2RhYWdTYkpESEtxMmVpVkl3Y0FLZC1GQ0p2V1U4NWhRd2pGcjZjaHZWS2NkZ01RMUl4Qlo0M0JZM0E3MXdKVDd2ZjJIZTR6QlhHUF9hN1dabmxZd3VuSmZrRldMNzl6YjcxSDAyXzVQX0pfTHlhYlR0TVlzaEVOQ2xnYzg?oc=5",
+    "title": "Chelsea predicted lineup vs. Crystal Palace: Emmanuel Emegha, Levi Colwill decisions made",
+    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQUUNqMDU0RFFuUmRvNlJlRVItREdFc2JsdnZoMFhTQ1Y2cFFydWFDZlFfbWstdG9lQ0U4S3NzS1F3RXlldnhUZlh4djFtNWZhU2RhYWdTYkpESEtxMmVpVkl3Y0FLZC1GQ0p2V1U4NWhRd2pGcjZjaHZWS2NkZ01RMUl4Qlo0M0JZM0E3MXdKVDd2ZjJIZTR6QlhHUF9hN1dabmxZd3VuSmZrRldMNzl6YjcxSDAyXzVQX0pfTHlhYlR0TVlzaEVOQ2xnYzg?oc=5",
+    "source": "Sports Mole",
+    "date": 1796063437000,
+    "added": 1796085061102,
     "tag": "라인업·팀뉴스",
-    "titleKo": "헨더슨과 네투 선발 출전 | 노팅엄 포레스트전 예상 선발 명단(4-2-3-1)"
+    "titleKo": "첼시의 크리스털 팰리스전 예상 선발 명단: 에마뉘엘 에메가, 레비 콜윌 관련 결정 내려짐"
+   },
+   {
+    "id": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPbmlURHZ3SlROaTZvU3drSjg1RHB2eWpySGo2SGVreWFKMGFKY3RNTGEwcHNPUmpSbFF2OGFiOV9SWEl5eV9KaVItYkMyaFBHMkYtRWFlSkpOckowRl9KZGpBWElhazRFcTI2RDM4cmRLMEVTeVFnZVhUUEJDeEdhS25UWWJHMUlzT1BuTXVUTTFTdG8?oc=5",
+    "title": "PREVIEW | Chelsea vs Crystal Palace: team news, lineups, predictions (Premier League 02/12)",
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPbmlURHZ3SlROaTZvU3drSjg1RHB2eWpySGo2SGVreWFKMGFKY3RNTGEwcHNPUmpSbFF2OGFiOV9SWEl5eV9KaVItYkMyaFBHMkYtRWFlSkpOckowRl9KZGpBWElhazRFcTI2RDM4cmRLMEVTeVFnZVhUUEJDeEdhS25UWWJHMUlzT1BuTXVUTTFTdG8?oc=5",
+    "source": "Yahoo Sports",
+    "date": 1796063400000,
+    "added": 1796085061101,
+    "tag": "라인업·팀뉴스",
+    "titleKo": "프리뷰 | 첼시 vs 크리스털 팰리스: 팀 소식, 선발 명단, 예상(프리미어리그 12월 2일)"
+   },
+   {
+    "id": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9ldmZ0ZkFTZkFxb3JmTjNTbkZ0M1VFck1TQXIxVG1KRFI4SGxTM3FtcGtJRDhrTm5qWDhiZ2VNRjR1UEJNVnNXYVJfeHhNNlRnYVhBZFk2Wl8zRWttZHA3M0pjZ2dpTTA4?oc=5",
+    "title": "Thomas Frank press conference: Chelsea vs Crystal Palace",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9ldmZ0ZkFTZkFxb3JmTjNTbkZ0M1VFck1TQXIxVG1KRFI4SGxTM3FtcGtJRDhrTm5qWDhiZ2VNRjR1UEJNVnNXYVJfeHhNNlRnYVhBZFk2Wl8zRWttZHA3M0pjZ2dpTTA4?oc=5",
+    "source": "BBC",
+    "date": 1796063123000,
+    "added": 1796085061101,
+    "tag": "상대 소식",
+    "titleKo": "토마스 프랑크 감독 기자회견: 첼시 vs 크리스털 팰리스"
+   },
+   {
+    "id": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNcFBIeTVweHBweldwUjBXRXFoT1loT3Q4SHpNa2JJdE1GMjZ6X0xMRzJ6dGZLS3I0UURERHZ2Vm5seEFFdFlFSGVlMEJ1Zk1keEUzcExER0dNRU9WVWxMYjNUZWpEMWdmdFlqY0VHVFNXVUZKM3BXUHlTdG9hYWlkd2Z5WFREcmNZUzh4cVBZbWdvMHpJUy1tVU5YMmItTUh3dm5zRXk1d2VUeWNLUUV5cFRVMVAtZ0U?oc=5",
+    "title": "Paul Merson warns Xabi Alonso failure to beat Crystal Palace could lead to Chelsea sack",
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNcFBIeTVweHBweldwUjBXRXFoT1loT3Q4SHpNa2JJdE1GMjZ6X0xMRzJ6dGZLS3I0UURERHZ2Vm5seEFFdFlFSGVlMEJ1Zk1keEUzcExER0dNRU9WVWxMYjNUZWpEMWdmdFlqY0VHVFNXVUZKM3BXUHlTdG9hYWlkd2Z5WFREcmNZUzh4cVBZbWdvMHpJUy1tVU5YMmItTUh3dm5zRXk1d2VUeWNLUUV5cFRVMVAtZ0U?oc=5",
+    "source": "The Pride of London",
+    "date": 1796060762000,
+    "added": 1796085061101,
+    "tag": "도발·발언",
+    "titleKo": "폴 머슨, 샤비 알론소가 크리스털 팰리스를 이기지 못하면 첼시에서 경질될 수 있다고 경고"
+   },
+   {
+    "id": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOLWJmdWZGcTdhVDNLNEhXTDdlOEh4amtEU3NyYVdoTm9LaHpOUkxOYnZCaE9heVNsLVhYUGxCb2QxZjIzYUNaUlVabkdFN0h0RHlyQlhzQW5lVXlLNDFFcXBUWVdMaGZHN3dtMXhCN3IyT1pXWlVNSFdtd0tsWGRaMENPbTRjZk5EeGd6TTVjMkgtV0hUc25MbEk2UDM?oc=5",
+    "title": "Tomiyasu nears return as Mateta is back for Palace at Chelsea",
+    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOLWJmdWZGcTdhVDNLNEhXTDdlOEh4amtEU3NyYVdoTm9LaHpOUkxOYnZCaE9heVNsLVhYUGxCb2QxZjIzYUNaUlVabkdFN0h0RHlyQlhzQW5lVXlLNDFFcXBUWVdMaGZHN3dtMXhCN3IyT1pXWlVNSFdtd0tsWGRaMENPbTRjZk5EeGd6TTVjMkgtV0hUc25MbEk2UDM?oc=5",
+    "source": "Tu Futbolero",
+    "date": 1796060048000,
+    "added": 1796085061101,
+    "tag": "상대 소식",
+    "titleKo": "토미야수가 복귀에 가까워진 가운데, 마테타는 첼시전에서 크리스털 팰리스에 복귀합니다."
+   },
+   {
+    "id": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNcW5xOVVkWmtMYjM3X3hlSV9DRDhIUm1OanNSQVVWR2xsYV9vRGRlQlNJVnFHWkpJcVI2UGEtQURYVVVfSkp6QTc3MGcwVWw3RXZLdi1ZWmU3MnhjRXFkWkRxTTJiaF9lNXhNZUF0RUFfWmlUOXB4VjlNaXBKRXNmUXFNbjlkVHNlLTE4cEJjTnNyRjRxZE9HZUZHZzFJZVhMaWp3NlhRSlNVYzJfWU9hMWNqdjdlNXFYYVJoWmZreV9aek55SDY3ZTZfeURDQ0laMHlWQg?oc=5",
+    "title": "Preview: Chelsea vs. Crystal Palace - prediction, team news, lineups",
+    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNcW5xOVVkWmtMYjM3X3hlSV9DRDhIUm1OanNSQVVWR2xsYV9vRGRlQlNJVnFHWkpJcVI2UGEtQURYVVVfSkp6QTc3MGcwVWw3RXZLdi1ZWmU3MnhjRXFkWkRxTTJiaF9lNXhNZUF0RUFfWmlUOXB4VjlNaXBKRXNmUXFNbjlkVHNlLTE4cEJjTnNyRjRxZE9HZUZHZzFJZVhMaWp3NlhRSlNVYzJfWU9hMWNqdjdlNXFYYVJoWmZreV9aek55SDY3ZTZfeURDQ0laMHlWQg?oc=5",
+    "source": "Sports Mole",
+    "date": 1796059940000,
+    "added": 1796085061102,
+    "tag": "라인업·팀뉴스",
+    "titleKo": "프리뷰: 첼시 vs. 크리스털 팰리스 - 경기 예측, 팀 소식, 선발 명단"
+   },
+   {
+    "id": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQdVhIeFVHd3p3c3hPWDB3UHpHX0VFNDZpWTJwNlBjT0diR2xqSGJlTnNydkY4TGdtSWpLQmJzcjFUeDNxc2Y0TXhreXc1bUExcXdJeEJwcm5KLW9xa0lwOFgwVDlmWnpVbVA1NEYtTkpOckhNUTJPRnlwTG1LemdwNG1NenFmWWFZMGpncGVEdnlxZlk?oc=5",
+    "title": "Crystal Palace squad held players-only meeting to discuss poor form, says Thomas Frank",
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQdVhIeFVHd3p3c3hPWDB3UHpHX0VFNDZpWTJwNlBjT0diR2xqSGJlTnNydkY4TGdtSWpLQmJzcjFUeDNxc2Y0TXhreXc1bUExcXdJeEJwcm5KLW9xa0lwOFgwVDlmWnpVbVA1NEYtTkpOckhNUTJPRnlwTG1LemdwNG1NenFmWWFZMGpncGVEdnlxZlk?oc=5",
+    "source": "The New York Times",
+    "date": 1796058180000,
+    "added": 1796085061102,
+    "tag": "도발·발언",
+    "titleKo": "토마스 프랭크 감독, 크리스털 팰리스 선수단이 부진한 경기력을 논의하기 위해 선수들끼리 회의를 가졌다고 밝혀"
+   },
+   {
+    "id": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBicGpKUlp2QjgwT1VuTVQ5d01QY1JHV196Q1BkZC13RnYzMlBkOEUwTmtfd1JveWVHZTk2NFVVMUlRWThYbnVadDg4WU5kdXBQWTA3dzFIbHlnRENuazZyLXNCSnIydEVZdVpmYjJZRFA1R1F4cEJTdDdXbw?oc=5",
+    "title": "Chelsea v Crystal Palace preview: 2 December team news",
+    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBicGpKUlp2QjgwT1VuTVQ5d01QY1JHV196Q1BkZC13RnYzMlBkOEUwTmtfd1JveWVHZTk2NFVVMUlRWThYbnVadDg4WU5kdXBQWTA3dzFIbHlnRENuazZyLXNCSnIydEVZdVpmYjJZRFA1R1F4cEJTdDdXbw?oc=5",
+    "source": "Dave.Sport",
+    "date": 1796058070000,
+    "added": 1796085061101,
+    "tag": "라인업·팀뉴스",
+    "titleKo": "첼시 vs 크리스털 팰리스 경기 프리뷰: 12월 2일 팀 소식"
+   },
+   {
+    "id": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPWldsNGZPZ19sYXBKeGY4ejBxYXM5MFR6YTRTcDM2ZlRiZVZPQWltSlByckRENEotUmxYUUNVTGpXd2hZZHZPQVhlaWNCX3NDLUloVzdKeXlKbHBmUVMweHVVb2FEblNFdk1nRV9oWkNTMk9hNGIxenBISFFELUNIMw?oc=5",
+    "title": "Chelsea v Crystal Palace injury news: 2 December updates",
+    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPWldsNGZPZ19sYXBKeGY4ejBxYXM5MFR6YTRTcDM2ZlRiZVZPQWltSlByckRENEotUmxYUUNVTGpXd2hZZHZPQVhlaWNCX3NDLUloVzdKeXlKbHBmUVMweHVVb2FEblNFdk1nRV9oWkNTMk9hNGIxenBISFFELUNIMw?oc=5",
+    "source": "Dave.Sport",
+    "date": 1796057774000,
+    "added": 1796085061101,
+    "tag": "라인업·팀뉴스",
+    "titleKo": "첼시 대 크리스털 팰리스 부상 소식: 12월 2일 업데이트"
+   },
+   {
+    "id": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMHVER2lpbXlTTExjeTZJNlRuMzhkeWx4OFdReVFUZ2lXRnZISDJHVU9ycHdRbVlKQ201eGFQelNwUDBvYXdqZk1KU3NLYjJQU3pVVDRvSGtKVWI1dUJxdFlfN3NyTU0xVktqSzN2a1FnS3lUQ0FZT0FleU1kbnFOZ3RiMzlUaEh3MjVDaFhwNFdSSURBR2JDX0R3dUg1eUc5ZV8teW1zUlRyblhY?oc=5",
+    "title": "Pre-match Press Conference | Chelsea (A)",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMHVER2lpbXlTTExjeTZJNlRuMzhkeWx4OFdReVFUZ2lXRnZISDJHVU9ycHdRbVlKQ201eGFQelNwUDBvYXdqZk1KU3NLYjJQU3pVVDRvSGtKVWI1dUJxdFlfN3NyTU0xVktqSzN2a1FnS3lUQ0FZT0FleU1kbnFOZ3RiMzlUaEh3MjVDaFhwNFdSSURBR2JDX0R3dUg1eUc5ZV8teW1zUlRyblhY?oc=5",
+    "source": "Crystal Palace F.C.",
+    "date": 1796057192000,
+    "added": 1796085061101,
+    "tag": "상대 소식",
+    "titleKo": "경기 전 기자회견 | 첼시(원정)"
+   },
+   {
+    "id": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxNU2ZPNnZjUW9aY1pKam1iQ0FsZ1dHS29oeU9tZ0Z4OGt5c1Y5ei05VHRtaHR5VDY2Y0hhQ0ljaWtuekZyanE0WGlHdkt3cHV5MnpNV1N6bUZRZHgxVW9kQm1XWlprRnR1eVRid1dMMDJqUUwtdG9jNzlDVFZPVkdEWkZTM2ZSSVFjTHNCX2pybVI2Q2g2REIzWkZUM0ktNWZ2d2dSd3I2QVFEMkJtUWpFYjFDLV9JOTNjZG80VDZ5UTRLT0VQQXI4LVZPU1pmdDl4dl9Tejk5MWVSeVVQMWJLNUpvVU5HQ2pJNjdZb3Y4ZXkxRndQZWR6VTNMV3dSTkhaY1FpaE9RQzBZX2NEQW5HQ0lfNEQ5UVlqeFhCRGZsZFpKQ0lQWk44TGp4MWVGQmZzQ0hQSk42UEw?oc=5",
+    "title": "'It's a big mess at Chelsea' - Emmanuel Petit claims young Blues players 'don't respect' Jordan Henderson and Danny Welbeck as pressure mounts on Xabi Alonso",
+    "link": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxNU2ZPNnZjUW9aY1pKam1iQ0FsZ1dHS29oeU9tZ0Z4OGt5c1Y5ei05VHRtaHR5VDY2Y0hhQ0ljaWtuekZyanE0WGlHdkt3cHV5MnpNV1N6bUZRZHgxVW9kQm1XWlprRnR1eVRid1dMMDJqUUwtdG9jNzlDVFZPVkdEWkZTM2ZSSVFjTHNCX2pybVI2Q2g2REIzWkZUM0ktNWZ2d2dSd3I2QVFEMkJtUWpFYjFDLV9JOTNjZG80VDZ5UTRLT0VQQXI4LVZPU1pmdDl4dl9Tejk5MWVSeVVQMWJLNUpvVU5HQ2pJNjdZb3Y4ZXkxRndQZWR6VTNMV3dSTkhaY1FpaE9RQzBZX2NEQW5HQ0lfNEQ5UVlqeFhCRGZsZFpKQ0lQWk44TGp4MWVGQmZzQ0hQSk42UEw?oc=5",
+    "source": "LiveScore",
+    "date": 1796056754000,
+    "added": 1796085061101,
+    "tag": "도발·발언",
+    "titleKo": "'첼시, 큰 혼란에 빠져 있다' - 에마뉘엘 프티, 젊은 첼시 선수들이 조던 헨더슨과 대니 웰벡을 '존중하지 않는다'고 주장하며 사비 알론소에 대한 압박이 가중되고 있다고 말함"
+   },
+   {
+    "id": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9TbElyWWNsNmlrdGVhT09KZkltaHYtMGVsT0plMkc5aktlNVFXT1dGaXhLTjJ0STI5STZjMHR5SWtJZ3FKQXpjcXZaYkZvRGM?oc=5",
+    "title": "Chelsea lose third straight Premier League game as Emegha brace fails to save Blues at Forest",
+    "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9TbElyWWNsNmlrdGVhT09KZkltaHYtMGVsT0plMkc5aktlNVFXT1dGaXhLTjJ0STI5STZjMHR5SWtJZ3FKQXpjcXZaYkZvRGM?oc=5",
+    "source": "懂球帝",
+    "date": 1796056380000,
+    "added": 1796085061101,
+    "tag": "상대 소식",
+    "titleKo": "첼시, 에메가의 멀티골에도 불구하고 노팅엄 포레스트와의 경기에서 패배하며 프리미어리그 3연패 기록"
+   },
+   {
+    "id": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNMmtWTWljOU1yY0hheGhWalZYYlhUOEd5WElaMXFLTFBUTmE4Slg2em9yLTRpYjNQV2VoWk1XakZjNlFvekw2a2ZvWUw5N04xekdWeEtCQ0d6clBodFBubUdkb083YUlydXJHSW1DbkxoWk42TkNGSDhDajNLZDcwbFRSbjFlRmlRUjUyb1VvTUhQc3pKcFpza3NhUy01eHNNcGV3Q3EtUE5oUHNEaUxibkJzalpZeDBPcTY3dl92NG9TMDBKUVFQYg?oc=5",
+    "title": "Chelsea vs. Crystal Palace: Xabi Alonso bidding to avoid historic Eagles streak in key Premier League fixture",
+    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNMmtWTWljOU1yY0hheGhWalZYYlhUOEd5WElaMXFLTFBUTmE4Slg2em9yLTRpYjNQV2VoWk1XakZjNlFvekw2a2ZvWUw5N04xekdWeEtCQ0d6clBodFBubUdkb083YUlydXJHSW1DbkxoWk42TkNGSDhDajNLZDcwbFRSbjFlRmlRUjUyb1VvTUhQc3pKcFpza3NhUy01eHNNcGV3Q3EtUE5oUHNEaUxibkJzalpZeDBPcTY3dl92NG9TMDBKUVFQYg?oc=5",
+    "source": "Sports Mole",
+    "date": 1796052814000,
+    "added": 1796085061102,
+    "tag": "상대 소식",
+    "titleKo": "첼시 vs. 크리스털 팰리스: 자비 알론소, 프리미어리그 핵심 경기에서 이글스의 역사적인 연승을 막기 위해 총력을 기울이다"
+   },
+   {
+    "id": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9oR0VnRm9SRVRHTFZCNFJZRTFZVzQtU19EdEtUNUhSWHM2OHNOaXBjTFU3TDVKc3cxYzM5MGxod3E5dXRMV0tzNg?oc=5",
+    "title": "Xbox - Crystal Palace FC x The Outer Worlds 2 — LBB",
+    "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9oR0VnRm9SRVRHTFZCNFJZRTFZVzQtU19EdEtUNUhSWHM2OHNOaXBjTFU3TDVKc3cxYzM5MGxod3E5dXRMV0tzNg?oc=5",
+    "source": "LBB - Little Black Book",
+    "date": 1796049483000,
+    "added": 1796085061102,
+    "tag": "상대 소식",
+    "titleKo": "Xbox - 크리스털 팰리스 FC x The Outer Worlds 2 — LBB"
+   },
+   {
+    "id": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNd3JWYzlTWVhFbm9TeFlrM0h2ak42clVCRGpnM0FCOVc1c0sxbnhpRjBxNFB3TDRXXzBNcDh5ZzZhNWVjTENtZ3p3cHBUUkFpU2tvS0N3VHRBVVpRaVlrU2Z6NDU3a2puSG1vbjJBSmo1ekdMZzNtS2tsNVZkblFPU1Rwd3lzVFhfU09mZE5VUlI5SWo5R2ZiOU5sUUx5cm13M0lv?oc=5",
+    "title": "Classic Match | Chelsea 3-0 Crystal Palace | Video | Official Site",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNd3JWYzlTWVhFbm9TeFlrM0h2ak42clVCRGpnM0FCOVc1c0sxbnhpRjBxNFB3TDRXXzBNcDh5ZzZhNWVjTENtZ3p3cHBUUkFpU2tvS0N3VHRBVVpRaVlrU2Z6NDU3a2puSG1vbjJBSmo1ekdMZzNtS2tsNVZkblFPU1Rwd3lzVFhfU09mZE5VUlI5SWo5R2ZiOU5sUUx5cm13M0lv?oc=5",
+    "source": "Chelsea Football Club",
+    "date": 1796048126000,
+    "added": 1796085061101,
+    "tag": "상대 소식",
+    "titleKo": "클래식 매치 | 첼시 3-0 크리스털 팰리스 | 동영상 | 공식 사이트"
+   },
+   {
+    "id": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNLTJHVE5YMnFDSFgwaUFmYTBPazlvQXF6eFdzYW50SlozLWtUSnhXczN5SzhCZTJZNldOY01ZMjU0R2tBZ21WeTZVbnpwV0JxeXhibExxRTRPRnN3bDB3OGJBOU11WjZSOTg4VUV2ZFlmNmpRSDRsUWxhQndpeEJBeGZRNUdJaVhLb1FsSmd3akhYTi1QVnp6MXFqaG9mUEdvZVd1N3lNYWV0NVBBQ0NUYnE2Z1pTNjN2ODUyXzZyNS1VYU5tMVRNay1wbGJyRURqenNBUTF1Smg?oc=5",
+    "title": "Xabi Alonso receives official Chelsea sack verdict",
+    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNLTJHVE5YMnFDSFgwaUFmYTBPazlvQXF6eFdzYW50SlozLWtUSnhXczN5SzhCZTJZNldOY01ZMjU0R2tBZ21WeTZVbnpwV0JxeXhibExxRTRPRnN3bDB3OGJBOU11WjZSOTg4VUV2ZFlmNmpRSDRsUWxhQndpeEJBeGZRNUdJaVhLb1FsSmd3akhYTi1QVnp6MXFqaG9mUEdvZVd1N3lNYWV0NVBBQ0NUYnE2Z1pTNjN2ODUyXzZyNS1VYU5tMVRNay1wbGJyRURqenNBUTF1Smg?oc=5",
+    "source": "FootballTransfers.com",
+    "date": 1796047080000,
+    "added": 1796085061102,
+    "tag": "상대 소식",
+    "titleKo": "사비 알론소, 첼시로부터 공식 해임 통보 받음"
+   },
+   {
+    "id": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNOHM5ZDNnbmI3N1lOeXpIUkhNdDY1VVhvaUpISXFxV1lQTldRQk5yRDBRUF80MmhyZ3VOTmtWTkZnZnBtb3pXQ2JhR3R3a2s1MWVubVowT3Uycl9PWFBFTHAzWmVISjdQN0kxOEZGUTAxbG5fQjVrbGxVa3dvWDRTb1RUa1RKdUtVZHhDS01nZjhDOURlQ3dhV0VxUGdLWTVENHVUMnlmLWxkSlFmVHdpREdaZGhyaHJfUFE?oc=5",
+    "title": "'Read the room' – Merson urges Alonso to listen to Chelsea fans",
+    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNOHM5ZDNnbmI3N1lOeXpIUkhNdDY1VVhvaUpISXFxV1lQTldRQk5yRDBRUF80MmhyZ3VOTmtWTkZnZnBtb3pXQ2JhR3R3a2s1MWVubVowT3Uycl9PWFBFTHAzWmVISjdQN0kxOEZGUTAxbG5fQjVrbGxVa3dvWDRTb1RUa1RKdUtVZHhDS01nZjhDOURlQ3dhV0VxUGdLWTVENHVUMnlmLWxkSlFmVHdpREdaZGhyaHJfUFE?oc=5",
+    "source": "DAZN",
+    "date": 1796045400000,
+    "added": 1796085061101,
+    "tag": "상대 소식",
+    "titleKo": "'분위기를 읽으세요' – 머슨, 알론소에게 첼시 팬들의 의견을 경청하라고 촉구"
+   },
+   {
+    "id": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBmbDc5T2hmV0drNGhJb3dwR0tkVktTSDB2R3BOd0xSaExCeG1qX0pIVWlMckw2bzU2dExhS0VNRW5DZjB3OEdLRlNfcHoxMXU1d2RCQ0xVWGVES1A0d1RfOFgxOGg4MDdPU0VnekJBcS1qQXdn?oc=5",
+    "title": "Worse than Fofana: 5/10 Chelsea Star Has to Be Dropped vs Crystal Palace",
+    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBmbDc5T2hmV0drNGhJb3dwR0tkVktTSDB2R3BOd0xSaExCeG1qX0pIVWlMckw2bzU2dExhS0VNRW5DZjB3OEdLRlNfcHoxMXU1d2RCQ0xVWGVES1A0d1RfOFgxOGg4MDdPU0VnekJBcS1qQXdn?oc=5",
+    "source": "GiveMeSport",
+    "date": 1796044514000,
+    "added": 1796085061102,
+    "tag": "상대 소식",
+    "titleKo": "포파나보다 더 심함: 크리스털 팰리스와의 경기에서 제외되어야 할 첼시 선수 5/10"
+   },
+   {
+    "id": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOc3owVElPT2lPUkdKY1h5TWtUOUVWbFJoZEx2TDRlVU5NNlN1RnpVVkRtWWQzeEtrWUxLQTk0VGczQUYyTkhxLUxpc0w5ZXBsRDJDNTgwamE2QTNybGJELW8tX0VFZ3N3ZnNyMHVPZXZ5NjhKYVBsa3Q4OGQ5aVA0YmJJcw?oc=5",
+    "title": "Chelsea vs. Crystal Palace Predicted Lineups: Fofana’s Place Under Threat",
+    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOc3owVElPT2lPUkdKY1h5TWtUOUVWbFJoZEx2TDRlVU5NNlN1RnpVVkRtWWQzeEtrWUxLQTk0VGczQUYyTkhxLUxpc0w5ZXBsRDJDNTgwamE2QTNybGJELW8tX0VFZ3N3ZnNyMHVPZXZ5NjhKYVBsa3Q4OGQ5aVA0YmJJcw?oc=5",
+    "source": "Sports Illustrated",
+    "date": 1796040900000,
+    "added": 1796085061101,
+    "tag": "라인업·팀뉴스",
+    "titleKo": "첼시 vs 크리스털 팰리스 예상 선발 명단: 위태로운 포파나의 입지"
+   },
+   {
+    "id": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9VbUxkSk9rY0RmbFJrTTVmYU5DMGNjTkEzQWJqQ1JiQ3BHQ2l5LUUyclBYM3FRaENTQUZxMEFTSFNuSGphdWJGdzdzLW1QaUk?oc=5",
+    "title": "Crystal Palace boss Thomas Frank requests three January signings",
+    "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9VbUxkSk9rY0RmbFJrTTVmYU5DMGNjTkEzQWJqQ1JiQ3BHQ2l5LUUyclBYM3FRaENTQUZxMEFTSFNuSGphdWJGdzdzLW1QaUk?oc=5",
+    "source": "懂球帝",
+    "date": 1796039340000,
+    "added": 1796085061101,
+    "tag": "상대 소식",
+    "titleKo": "크리스털 팰리스의 토마스 프랑크 감독, 1월 이적 시장에서 3명의 선수 영입 요청"
+   },
+   {
+    "id": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1nUV9zU01SdnBIZGlTdzdfSEdzRThxX1hIRnRveTk2aGp2MzRwT1J5d2N2cXdid1AyTGs5c2ppQVFlOWhOd1hoQkR3V3MxZlU?oc=5",
+    "title": "Xabi Alonso set to reshuffle Chelsea for Crystal Palace clash after third straight defeat",
+    "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1nUV9zU01SdnBIZGlTdzdfSEdzRThxX1hIRnRveTk2aGp2MzRwT1J5d2N2cXdid1AyTGs5c2ppQVFlOWhOd1hoQkR3V3MxZlU?oc=5",
+    "source": "懂球帝",
+    "date": 1796038440000,
+    "added": 1796085061102,
+    "tag": "상대 소식"
+   },
+   {
+    "id": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNTWxFM2NrM3o2NHFnVVdoOVQ3RFV0WEswVXhtSkxScVNNeldyUXc4a1pMMzFZazVlSjFqanJMWWN4VGNsM2ZqWFZzZ19lR251Vmw3WWRQQXFZc0gyemp6aTBnSzFmZDVISzNpMWVKaVc0NmZCcllJYVp5b1c4VFdpLWduczBXUXFkWVM3Y1hpdlNkWkhQZS1hdGpUZ21TUVBVVTg5RjNURnZQSWRhMlRCaTNVR0lkcENCTlhVNA?oc=5",
+    "title": "Chelsea vs Crystal Palace predictions: Blues to get back to winning ways in high-scoring Stamford Bridge clash",
+    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNTWxFM2NrM3o2NHFnVVdoOVQ3RFV0WEswVXhtSkxScVNNeldyUXc4a1pMMzFZazVlSjFqanJMWWN4VGNsM2ZqWFZzZ19lR251Vmw3WWRQQXFZc0gyemp6aTBnSzFmZDVISzNpMWVKaVc0NmZCcllJYVp5b1c4VFdpLWduczBXUXFkWVM3Y1hpdlNkWkhQZS1hdGpUZ21TUVBVVTg5RjNURnZQSWRhMlRCaTNVR0lkcENCTlhVNA?oc=5",
+    "source": "LiveScore",
+    "date": 1796037183000,
+    "added": 1796085061101,
+    "tag": "라인업·팀뉴스"
+   },
+   {
+    "id": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQajFqUkRVYzRUOUFuNWl3cVVDNTYwaUk0ZmItclpWWHp1OHJ5VkJvckJhRC0xTWRNRGlSU1BIYWVkTWo3LVZtQ3RYZEVscWZ0MHEwOWl2RWhtTGpZT2M3a281QTMxdURWZXpVbzdLcmJxRFFNOEJNeGJrTGc5bjhWUlRYdnhrRFV5SHYwRnpTTmhiN09TcTNaWGtpajFhcUE4d1hQc0xhX0E?oc=5",
+    "title": "How to Get Crystal Palace vs Chelsea Tickets: Sales Phases & New Rules",
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQajFqUkRVYzRUOUFuNWl3cVVDNTYwaUk0ZmItclpWWHp1OHJ5VkJvckJhRC0xTWRNRGlSU1BIYWVkTWo3LVZtQ3RYZEVscWZ0MHEwOWl2RWhtTGpZT2M3a281QTMxdURWZXpVbzdLcmJxRFFNOEJNeGJrTGc5bjhWUlRYdnhrRFV5SHYwRnpTTmhiN09TcTNaWGtpajFhcUE4d1hQc0xhX0E?oc=5",
+    "source": "Read Crystal Palace",
+    "date": 1796036887000,
+    "added": 1796085061101,
+    "tag": "상대 소식"
+   },
+   {
+    "id": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPY2QzWTNHWXZVU3dBZDNZX1FzMHpGeE5maGRIb0R0VUpCdnVMTnR6ejQwUnBDaHZtLXRzVTdPSzNVRDNhcG5JSlRFN3l4dlNiWENIWGh1Z1Zvc3ItX21PZmNKTi0wZV9OWi1wbzJDX241YWhoOUVkTjZ0OWtkWU1odjJkN201ZUhPcHhUVVlxb3FaTVdraGQ4S2xNNUZjS0hvSl95ZUE3R2lORUx2dWQzQmVocXFHc1lfSlJ1Q214OGtrb19uQUx4aUthNUhFc083?oc=5",
+    "title": "'Alonso in trouble if Chelsea lose to Palace'",
+    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPY2QzWTNHWXZVU3dBZDNZX1FzMHpGeE5maGRIb0R0VUpCdnVMTnR6ejQwUnBDaHZtLXRzVTdPSzNVRDNhcG5JSlRFN3l4dlNiWENIWGh1Z1Zvc3ItX21PZmNKTi0wZV9OWi1wbzJDX241YWhoOUVkTjZ0OWtkWU1odjJkN201ZUhPcHhUVVlxb3FaTVdraGQ4S2xNNUZjS0hvSl95ZUE3R2lORUx2dWQzQmVocXFHc1lfSlJ1Q214OGtrb19uQUx4aUthNUhFc083?oc=5",
+    "source": "Sky Sports",
+    "date": 1796036027000,
+    "added": 1796085061101,
+    "tag": "상대 소식",
+    "titleKo": "폴 머슨, \"첼시가 이번 주 크리스털 팰리스에 패한다면 사비 알론소 감독은 위기에 처할 것\"이라고 말함"
+   },
+   {
+    "id": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPcUJEdEt0TGw0LUhDVXFBYUIwT0hWQlBYdEpYXzZKMGQtNmVidDNlRjBGZ1F3bHFmcWNyeGd0aXI2ZkxhNmUxakpuMW4zNXctLXQ4SnNTdTJFRGtjQTdPR0FZNkQ5Nm1Ba1RDd25kTkFqdTV3UWZSbmMxd2E2OG1VX3pn?oc=5",
+    "title": "Chelsea XI vs Crystal Palace: Confirmed team news, predicted lineup, injury latest for Premier League",
+    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPcUJEdEt0TGw0LUhDVXFBYUIwT0hWQlBYdEpYXzZKMGQtNmVidDNlRjBGZ1F3bHFmcWNyeGd0aXI2ZkxhNmUxakpuMW4zNXctLXQ4SnNTdTJFRGtjQTdPR0FZNkQ5Nm1Ba1RDd25kTkFqdTV3UWZSbmMxd2E2OG1VX3pn?oc=5",
+    "source": "Yahoo",
+    "date": 1796035003000,
+    "added": 1796085061101,
+    "tag": "라인업·팀뉴스"
+   },
+   {
+    "id": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQaGpaODRmSkZqeHBQeUdpNWRCYl9RZzg3Z2s3aHVPd0JkZWd6Sl83TERrbVdTN21OOEY2dVR1N28tX3BUYWtxTTZ5aVpjTnJ4eGxRdlN0TVVMVHpoWEJQR0NFOHFzOURBbUdVYThiSm9KTXdqcTN3dmxSbEsta19CUEVOR3daLVFNUExURlVPbkQxck9mbHdyR2phNUhnUG9oUVA4?oc=5",
+    "title": "Watch Chelsea vs Crystal Palace",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQaGpaODRmSkZqeHBQeUdpNWRCYl9RZzg3Z2s3aHVPd0JkZWd6Sl83TERrbVdTN21OOEY2dVR1N28tX3BUYWtxTTZ5aVpjTnJ4eGxRdlN0TVVMVHpoWEJQR0NFOHFzOURBbUdVYThiSm9KTXdqcTN3dmxSbEsta19CUEVOR3daLVFNUExURlVPbkQxck9mbHdyR2phNUhnUG9oUVA4?oc=5",
+    "source": "TOD",
+    "date": 1796034979000,
+    "added": 1796085061101,
+    "tag": "상대 소식"
+   },
+   {
+    "id": "https://news.google.com/rss/articles/CBMijAFBVV95cUxORFJ5MmlwZ3g1WW5iNU5CQ1gwSWRlejJPeXlKay1oZTZzOU9FSmI1NnZwczgyaElhM3F4OFV1d3FQZEppVVZKSWNkdVhZMWw5UGV1T0gzN21PUWZya0Zlc202LTVFTHRlQ2pvXzkxV2JXZmhfMlJOZDBodDFsOUdDZDJZZU10OVgtelZkVA?oc=5",
+    "title": "Chelsea vs Crystal Palace Preview, prediction, injury news & lineups | Premier League 2026-27",
+    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxORFJ5MmlwZ3g1WW5iNU5CQ1gwSWRlejJPeXlKay1oZTZzOU9FSmI1NnZwczgyaElhM3F4OFV1d3FQZEppVVZKSWNkdVhZMWw5UGV1T0gzN21PUWZya0Zlc202LTVFTHRlQ2pvXzkxV2JXZmhfMlJOZDBodDFsOUdDZDJZZU10OVgtelZkVA?oc=5",
+    "source": "Khel Now",
+    "date": 1796032740000,
+    "added": 1796085061102,
+    "tag": "라인업·팀뉴스",
+    "titleKo": "첼시 vs 크리스털 팰리스 경기 프리뷰, 예측, 부상 소식 및 선발 명단 | 2026-27시즌 프리미어리그"
+   },
+   {
+    "id": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOTXFoMnFWa1R5WmlhOV9qZW5zTS1sWTh0YmNPbFB4RVh1S1ZTUnUtY1dFTHRlX3Vva3drbXhpUmpJNlZiY3BOcmk2aVFEREtQMWJPM0xXSGpsZmZNTTR0TTZtZTktYm5mdERvYThjSGV4bHpiTkI1MmFOYUFVU1lrQnBFTTIzTUFqTm9hQXJUM2ZhTUhLdGlwdg?oc=5",
+    "title": "Chelsea vs Crystal Palace",
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOTXFoMnFWa1R5WmlhOV9qZW5zTS1sWTh0YmNPbFB4RVh1S1ZTUnUtY1dFTHRlX3Vva3drbXhpUmpJNlZiY3BOcmk2aVFEREtQMWJPM0xXSGpsZmZNTTR0TTZtZTktYm5mdERvYThjSGV4bHpiTkI1MmFOYUFVU1lrQnBFTTIzTUFqTm9hQXJUM2ZhTUhLdGlwdg?oc=5",
+    "source": "beIN SPORTS",
+    "date": 1796030688000,
+    "added": 1796085061101,
+    "tag": "상대 소식"
+   },
+   {
+    "id": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxORFc3dTBISzloeGV0aUdlcTlOUjgxRUhNMy1fS0p3ODBiYWdTeEwwNXNqb2U3SE9PNzFLMk9VdGk5amc5VC02R1NSd2xMOHRpRGgySUZyYjJXcEZmZFRfWGhnWGxkQUhaRUpMc01WZlp2LUZLRnhlZHlGZ3JtRFp6UlFvV2trT05ndGhESGxtcnM0V000WUp0cmtpRlpsbzEyOXlLN2dtS1l5M01fU1d3X05VWS0tZGVYcU13RDlhN01fNmMzX0hjeEZ4RHZOMXFwYkFtLXNBdDBjeUhFUFpPNGhURFNjR0o1bWc?oc=5",
+    "title": "Chelsea injury, suspension list and return dates vs. Crystal Palace: Reece James, Joao Pedro, Jorrel Hato latest",
+    "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxORFc3dTBISzloeGV0aUdlcTlOUjgxRUhNMy1fS0p3ODBiYWdTeEwwNXNqb2U3SE9PNzFLMk9VdGk5amc5VC02R1NSd2xMOHRpRGgySUZyYjJXcEZmZFRfWGhnWGxkQUhaRUpMc01WZlp2LUZLRnhlZHlGZ3JtRFp6UlFvV2trT05ndGhESGxtcnM0V000WUp0cmtpRlpsbzEyOXlLN2dtS1l5M01fU1d3X05VWS0tZGVYcU13RDlhN01fNmMzX0hjeEZ4RHZOMXFwYkFtLXNBdDBjeUhFUFpPNGhURFNjR0o1bWc?oc=5",
+    "source": "Sports Mole",
+    "date": 1796030640000,
+    "added": 1796085061102,
+    "tag": "라인업·팀뉴스"
+   },
+   {
+    "id": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdEM1bXJhakJOM0I5WUdYdUFzTHRKV0FzUHowcmZGbThVLVF2N0lnTmgzdzQyWnVneXpDdE5XOVB1WURhRWZiWkVabGotaFZCYVU0MGRHY00zSWs5X19rWmlDT2owZ1AzTWRLS2xUazhaRXJzWk9oTWN0Ql9nQWpnRVRfQUpDckpDRlBIRk5Dc0JfNUNDMVp5bGlmQWcxaHZxdFZjWjQybEtwZjMxOUp0S0l0UExhTVcxS01j?oc=5",
+    "title": "Chelsea predicted XI vs Crystal Palace – frontline reshuffle incoming",
+    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdEM1bXJhakJOM0I5WUdYdUFzTHRKV0FzUHowcmZGbThVLVF2N0lnTmgzdzQyWnVneXpDdE5XOVB1WURhRWZiWkVabGotaFZCYVU0MGRHY00zSWs5X19rWmlDT2owZ1AzTWRLS2xUazhaRXJzWk9oTWN0Ql9nQWpnRVRfQUpDckpDRlBIRk5Dc0JfNUNDMVp5bGlmQWcxaHZxdFZjWjQybEtwZjMxOUp0S0l0UExhTVcxS01j?oc=5",
+    "source": "The Chelsea Chronicle",
+    "date": 1796029200000,
+    "added": 1796085061102,
+    "tag": "라인업·팀뉴스"
+   },
+   {
+    "id": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZWRyWGVjTlp0Znd3ZGVEcnAzck9Ta095NTFvZVpMNDFOZXZ3aTg2Qk1fa1VVX2xHM3luUEFrb2VGcVp6Q2JnbWgxeWpRUlNmcnVjS08xdklfTjdfWVp4LUxYdXZNNjI2bXY3ZE5uNVI5ZlBVYmd0Q1l2VDVtbVVkU3ZmcDhlbWJiNjZsMWlfYUxUekZlVTlvU3B5Um12aEdtc2lkNlNR0gGrAUFVX3lxTFBTVTNtRVprYVp5TGFjSnVHNVNNLTdDcGUzM19HRm15bVE2QmpTYlhwcnZCX2lMTmFzUVg0Tkt0ekRjRk9pd096enBoamxfRFhXUDhZZ2pnZVB3c0ZZU196RXRRUXFOQldPOWZZZmp5cjBRdjlrdHAteXN0SFdPX0dhenFjYWI5LTY5NlN1Y1VJZ2otWVg0MmtCclVxMXV0TnFsV3VacGpMVWhKRQ?oc=5",
+    "title": "Crystal Palace striker makes bold claim about damaging Hull City defeat",
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZWRyWGVjTlp0Znd3ZGVEcnAzck9Ta095NTFvZVpMNDFOZXZ3aTg2Qk1fa1VVX2xHM3luUEFrb2VGcVp6Q2JnbWgxeWpRUlNmcnVjS08xdklfTjdfWVp4LUxYdXZNNjI2bXY3ZE5uNVI5ZlBVYmd0Q1l2VDVtbVVkU3ZmcDhlbWJiNjZsMWlfYUxUekZlVTlvU3B5Um12aEdtc2lkNlNR0gGrAUFVX3lxTFBTVTNtRVprYVp5TGFjSnVHNVNNLTdDcGUzM19HRm15bVE2QmpTYlhwcnZCX2lMTmFzUVg0Tkt0ekRjRk9pd096enBoamxfRFhXUDhZZ2pnZVB3c0ZZU196RXRRUXFOQldPOWZZZmp5cjBRdjlrdHAteXN0SFdPX0dhenFjYWI5LTY5NlN1Y1VJZ2otWVg0MmtCclVxMXV0TnFsV3VacGpMVWhKRQ?oc=5",
+    "source": "Hull Live",
+    "date": 1796029200000,
+    "added": 1796085061102,
+    "tag": "상대 소식"
+   },
+   {
+    "id": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBFby1YcEgxTTV5WGdMSGZQVlFuV2puZHhIQXpiemo5WHNEOUwxa0I5VFlKRXN0bkdRbkhodnpzVHZyczk4eHM5ZVBERXYxMjQ?oc=5",
+    "title": "Crystal Palace lose 2-3 at home to Hull despite stoppage-time goals from Strand Larsen and Wharton",
+    "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBFby1YcEgxTTV5WGdMSGZQVlFuV2puZHhIQXpiemo5WHNEOUwxa0I5VFlKRXN0bkdRbkhodnpzVHZyczk4eHM5ZVBERXYxMjQ?oc=5",
+    "source": "懂球帝",
+    "date": 1796012220000,
+    "added": 1796085061102,
+    "tag": "상대 소식"
+   },
+   {
+    "id": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBOeEt6dXR0bmdObFNkS0w2TUg1NmtOWkRXSmVsLWctLUltRExwbkg4NkFGRTdRUnotSHVValdFenNhckpHZFZmT1Z1UHpvczdCZ00zSEZTYnBGQUJ0RW9PY2ctcll3VE93VWlqaXFkem9tTjBCdUtiSw?oc=5",
+    "title": "Chelsea Team News vs Crystal Palace: Maxence Lacroix, Joao Pedro, Jamie Gittens",
+    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBOeEt6dXR0bmdObFNkS0w2TUg1NmtOWkRXSmVsLWctLUltRExwbkg4NkFGRTdRUnotSHVValdFenNhckpHZFZmT1Z1UHpvczdCZ00zSEZTYnBGQUJ0RW9PY2ctcll3VE93VWlqaXFkem9tTjBCdUtiSw?oc=5",
+    "source": "The Sports Bank",
+    "date": 1796004222000,
+    "added": 1796085061102,
+    "tag": "라인업·팀뉴스"
+   },
+   {
+    "id": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOQ1d1dGQxNFczX0g1MldPQVRVblBBYjBrbUQwWHF3Q1h3RWR2d0s4bjd3clJsX3BsYjlHdkRnN0JsYzc3Y0IyZkk3WFZFMDJqNk5rR1RaM3A5VDJ6c2w5NzVZakoxQUlwWWszWEwwV3JYdENTRmJRSndWZmxhXzI0YUdpRHJEeTN3SU1lajlHb1BWLTFweVo0?oc=5",
+    "title": "Crystal Palace players hold dressing-room meeting in bid to arrest alarming slump",
+    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOQ1d1dGQxNFczX0g1MldPQVRVblBBYjBrbUQwWHF3Q1h3RWR2d0s4bjd3clJsX3BsYjlHdkRnN0JsYzc3Y0IyZkk3WFZFMDJqNk5rR1RaM3A5VDJ6c2w5NzVZakoxQUlwWWszWEwwV3JYdENTRmJRSndWZmxhXzI0YUdpRHJEeTN3SU1lajlHb1BWLTFweVo0?oc=5",
+    "source": "Yahoo Sports",
+    "date": 1795996800000,
+    "added": 1796085061102,
+    "tag": "상대 소식"
+   },
+   {
+    "id": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5Mam0yczluNGJvclZyNzFfZ1hlclVLaXRmRkk4RUZDei1RN2t6SWJmbVU2cXNVLTFuQ1pUTDk0TW5HbTlycnFqbmtuZFg2REpQb2JPSHA5NncxZUFSdHpEQU5OTDdfdTJhdC1UUlBNbHJablJnU0VMdzRCSQ?oc=5",
+    "title": "Prediction: Chelsea vs Crystal Palace",
+    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5Mam0yczluNGJvclZyNzFfZ1hlclVLaXRmRkk4RUZDei1RN2t6SWJmbVU2cXNVLTFuQ1pUTDk0TW5HbTlycnFqbmtuZFg2REpQb2JPSHA5NncxZUFSdHpEQU5OTDdfdTJhdC1UUlBNbHJablJnU0VMdzRCSQ?oc=5",
+    "source": "Soccer News",
+    "date": 1795986265000,
+    "added": 1796085061102,
+    "tag": "라인업·팀뉴스"
+   },
+   {
+    "id": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPa2luLVlkcWJPaWl0MXU5Q0hCTzBVVWo4aGFGdTFWSHFoLVdzOHZjcXlobk1Ycm1Oc3o5TFlkUE1VMEFwdXdzdjQzZGNyblRpT1ZlQUI0MGN5WGtUOG1lR2ROS3BIdWtHUEV0Z24yZ21ZeGFIazdzbWR0ZUtOYXYxeXN6d0tna3UwMlZVdGUyNFRSaU5tRGpDWUNfSVNHQXJlZHRtQTM3NUE0d3Z5RHIxbkU3bEh4MXBnSm5WMjd1LWRPdXN2SUZfVtIBzgFBVV95cUxQci1NQ2xOOWFiMkp4a0JQSlNjMUJRelJSYzV1MWI1bFFWS0FlT2JDWEw5dGt3Vjl2LUNwZVFUQ0V6NU4yVEhIOVpUSDJoYlhBVjV5MlhNX1loR0R0cnczclZjRjIxZVRLaWVPemxtV2RSbU1HdENneFpVMEpiVDhtWUp1b1JFSFo1OWd4RlNPdU5FbW1xUTlQeFhEUUEzVGR4Z05ZWTFjc015dWtWSjlKckxJQVM1U1REYmdZcUI1by02bkxQbEg5OEJ3ZG4yZw?oc=5",
+    "title": "'One of the biggest matches Chelsea have had for a long time': Paul Merson warns Alonso ahead of Crystal Palace clash",
+    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPa2luLVlkcWJPaWl0MXU5Q0hCTzBVVWo4aGFGdTFWSHFoLVdzOHZjcXlobk1Ycm1Oc3o5TFlkUE1VMEFwdXdzdjQzZGNyblRpT1ZlQUI0MGN5WGtUOG1lR2ROS3BIdWtHUEV0Z24yZ21ZeGFIazdzbWR0ZUtOYXYxeXN6d0tna3UwMlZVdGUyNFRSaU5tRGpDWUNfSVNHQXJlZHRtQTM3NUE0d3Z5RHIxbkU3bEh4MXBnSm5WMjd1LWRPdXN2SUZfVtIBzgFBVV95cUxQci1NQ2xOOWFiMkp4a0JQSlNjMUJRelJSYzV1MWI1bFFWS0FlT2JDWEw5dGt3Vjl2LUNwZVFUQ0V6NU4yVEhIOVpUSDJoYlhBVjV5MlhNX1loR0R0cnczclZjRjIxZVRLaWVPemxtV2RSbU1HdENneFpVMEpiVDhtWUp1b1JFSFo1OWd4RlNPdU5FbW1xUTlQeFhEUUEzVGR4Z05ZWTFjc015dWtWSjlKckxJQVM1U1REYmdZcUI1by02bkxQbEg5OEJ3ZG4yZw?oc=5",
+    "source": "Tribuna.com",
+    "date": 1795983420000,
+    "added": 1796085061102,
+    "tag": "도발·발언"
+   },
+   {
+    "id": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1FeUtnMzFobXUwdy1STXliWkJpcFJVSmpnX0JZOTlmRG5GWFAtbFdadWFoencwc1FmWms1Unc0VWFYVXlmbnBzVFFORm8xQ1ZkRm5FVDd5bXdiY0N1a0Nxd3NDb0dJTG1h?oc=5",
+    "title": "Premier League highlights: Crystal Palace 2-3 Hull City",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1FeUtnMzFobXUwdy1STXliWkJpcFJVSmpnX0JZOTlmRG5GWFAtbFdadWFoencwc1FmWms1Unc0VWFYVXlmbnBzVFFORm8xQ1ZkRm5FVDd5bXdiY0N1a0Nxd3NDb0dJTG1h?oc=5",
+    "source": "BBC",
+    "date": 1795982402000,
+    "added": 1796085061102,
+    "tag": "상대 소식"
+   },
+   {
+    "id": "https://news.google.com/rss/articles/CBMicEFVX3lxTE43cmNBYjJFa0s3SnlGTHlfT3dDZ05WSWZ2dm5sR2dUWEFJREJyZlJKcEtaTU5JYWJ1TTEyaEdxempDYmVOZ3ROYm1OMjlEZmI1VkIzVnZpakFGUFd1X1FZXzZmWHZZVHZXNTlGQ1E0OUI?oc=5",
+    "title": "How to watch Crystal Palace vs Man Utd: TV and kick-off",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE43cmNBYjJFa0s3SnlGTHlfT3dDZ05WSWZ2dm5sR2dUWEFJREJyZlJKcEtaTU5JYWJ1TTEyaEdxempDYmVOZ3ROYm1OMjlEZmI1VkIzVnZpakFGUFd1X1FZXzZmWHZZVHZXNTlGQ1E0OUI?oc=5",
+    "source": "Dave.Sport",
+    "date": 1795979255000,
+    "added": 1796085061102,
+    "tag": "상대 소식"
+   },
+   {
+    "id": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOR2dlRzB1alNfOVZHaVlILVloNW5RRC1QUG03Uk4xbzhSTy1RWEhhdlBtVGpJQnNfMGVGc1VXSDFpUTAzUFlpUkxUYWJCNmVWRjd3WjBZQ1Q5Z2tVWG0ycktkX25KaUZSaDctNE9pMlRhYjUyeTl4TnZuelRBNTljUm40Z3RVZGJqVzhhdVg1YTVvT05EM1J3bWlqNTM4ZldHOGNlT2lWOEk1QzFSNHQ2V1hvaWJ3YVdHTkhHbGhXVUlHRkVFS24ydQ?oc=5",
+    "title": "Crystal Palace look destined for drop as old issues persist under Thomas Frank",
+    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOR2dlRzB1alNfOVZHaVlILVloNW5RRC1QUG03Uk4xbzhSTy1RWEhhdlBtVGpJQnNfMGVGc1VXSDFpUTAzUFlpUkxUYWJCNmVWRjd3WjBZQ1Q5Z2tVWG0ycktkX25KaUZSaDctNE9pMlRhYjUyeTl4TnZuelRBNTljUm40Z3RVZGJqVzhhdVg1YTVvT05EM1J3bWlqNTM4ZldHOGNlT2lWOEk1QzFSNHQ2V1hvaWJ3YVdHTkhHbGhXVUlHRkVFS24ydQ?oc=5",
+    "source": "The Times",
+    "date": 1795976592000,
+    "added": 1796085061102,
+    "tag": "상대 소식"
+   },
+   {
+    "id": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPUlRmQU1kcnNmNTNxQkhCLV9HakY4cm9ESjIwM1BHaFZ4Tm1Rc0p2a0lFeWtJWU84QkR0TE04YklvcmFKR2R6czR5NEdnSkN1SVRwclVRbHRnYkhTOUh2Y0swWndiUDNMblR2MlRsdU1xZHNXeVU5bG1MNTJfX21QS3JJQlNKY2NqVFcydVFkRlM0aGRfSlhnRXZpS29ZSW9hYWstc2xmXzRfSk4zRS15NGw2OE45VklFVUtVMVhDZVpfQkM3U2VTMlVmbl9wVFR4QVNqZkZQcjl3b1gyZGxZMk1LSW1HQngyeFE?oc=5",
+    "title": "'Ask me that in 10 games' time' - Thomas Frank bites back over Crystal Palace's defensive problems after Hull defeat leaves them rock bottom",
+    "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPUlRmQU1kcnNmNTNxQkhCLV9HakY4cm9ESjIwM1BHaFZ4Tm1Rc0p2a0lFeWtJWU84QkR0TE04YklvcmFKR2R6czR5NEdnSkN1SVRwclVRbHRnYkhTOUh2Y0swWndiUDNMblR2MlRsdU1xZHNXeVU5bG1MNTJfX21QS3JJQlNKY2NqVFcydVFkRlM0aGRfSlhnRXZpS29ZSW9hYWstc2xmXzRfSk4zRS15NGw2OE45VklFVUtVMVhDZVpfQkM3U2VTMlVmbl9wVFR4QVNqZkZQcjl3b1gyZGxZMk1LSW1HQngyeFE?oc=5",
+    "source": "Goal.com",
+    "date": 1795976110000,
+    "added": 1796085061102,
+    "tag": "상대 소식"
+   },
+   {
+    "id": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1fZFFQVDRQZEx1RTZZMkkxeXhPZlhVbGN0VUE3TzhVZy1ia2p6bVlEZF9xcWNQQjhDUmxqenA3SHRLcFZ4em8tNEJuUEtmQTdseWRZNHpjRGtxOHBIQkZFYXhpRDQwV3hN?oc=5",
+    "title": "Crystal Palace 'embarrassing' in defeat but can they turn it around?",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1fZFFQVDRQZEx1RTZZMkkxeXhPZlhVbGN0VUE3TzhVZy1ia2p6bVlEZF9xcWNQQjhDUmxqenA3SHRLcFZ4em8tNEJuUEtmQTdseWRZNHpjRGtxOHBIQkZFYXhpRDQwV3hN?oc=5",
+    "source": "BBC",
+    "date": 1795975727000,
+    "added": 1796085061102,
+    "tag": "상대 소식"
+   },
+   {
+    "id": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQbHNUMWlTZTUza1k4UVB1N0pUa0dNdDhjWlpYQllvZDJkbXNtMTFZaWtFR0hOdElkRFlsWGhZRG0tT3RWaURVd3Mta19tMkMzZnE1WFFZMjNVamdfYTQyT2FVVlRvdDRMdmN2WW1TM3hPMnp0bTJYM1NqcFVkSVhfeGZ4Qnp6RmdqaU9RbDNIUG45RG8?oc=5",
+    "title": "Crystal Palace remain rock bottom despite grandstand finish against Hull",
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQbHNUMWlTZTUza1k4UVB1N0pUa0dNdDhjWlpYQllvZDJkbXNtMTFZaWtFR0hOdElkRFlsWGhZRG0tT3RWaURVd3Mta19tMkMzZnE1WFFZMjNVamdfYTQyT2FVVlRvdDRMdmN2WW1TM3hPMnp0bTJYM1NqcFVkSVhfeGZ4Qnp6RmdqaU9RbDNIUG45RG8?oc=5",
+    "source": "Yahoo Sports",
+    "date": 1795972622000,
+    "added": 1796085061102,
+    "tag": "상대 소식"
+   },
+   {
+    "id": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQV2syNEVYUGRnT0c1SjJRYkU1bkhtdUdJOWJxVHVvamt1VG53X25Gakt4d2I4eEVuaXdIc2p1MjA3TEk4bFlDVi12RUlWcVZ0aVBYU2h0NnlHQnBBOFhLRGRGNXVuSEc4Z28ycDAzeXdvSXdOOEE2a0hXRzJ6Qmt1YmhkeEZXekFkV2JiTjg1dGIyMFAzLWtYZW9DQ1lHOFRsbU5tT2RJblBkYXA0NGw4VW52UjctVm9W?oc=5",
+    "title": "Chelsea vs Crystal Palace preview: TV channel, kick-off time and how to watch | News | Official Site",
+    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQV2syNEVYUGRnT0c1SjJRYkU1bkhtdUdJOWJxVHVvamt1VG53X25Gakt4d2I4eEVuaXdIc2p1MjA3TEk4bFlDVi12RUlWcVZ0aVBYU2h0NnlHQnBBOFhLRGRGNXVuSEc4Z28ycDAzeXdvSXdOOEE2a0hXRzJ6Qmt1YmhkeEZXekFkV2JiTjg1dGIyMFAzLWtYZW9DQ1lHOFRsbU5tT2RJblBkYXA0NGw4VW52UjctVm9W?oc=5",
+    "source": "Chelsea Football Club",
+    "date": 1795971600000,
+    "added": 1796085061101,
+    "tag": "라인업·팀뉴스",
+    "titleKo": "첼시 vs 크리스털 팰리스 경기 프리뷰: TV 채널, 킥오프 시간 및 시청 방법 | 뉴스 | 공식 사이트"
+   },
+   {
+    "id": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNMjBrWTVxU1FHbEZjbG9mQ19qMlJiak10UGtwdjFIbkhrUjdEZ1liWkpySHFudEdESVpGa2o0M0pBaE9rVEl6Z1NxcjFzTkxoRDZvZTdPVWdudUtxN05WSm5hMnNjb2YxOThySnpMMEhnem1EcTFxRmxuaGdsMVY1QnRRbWNJdw?oc=5",
+    "title": "Crystal Palace 2-3 Hull: What Frank said",
+    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNMjBrWTVxU1FHbEZjbG9mQ19qMlJiak10UGtwdjFIbkhrUjdEZ1liWkpySHFudEdESVpGa2o0M0pBaE9rVEl6Z1NxcjFzTkxoRDZvZTdPVWdudUtxN05WSm5hMnNjb2YxOThySnpMMEhnem1EcTFxRmxuaGdsMVY1QnRRbWNJdw?oc=5",
+    "source": "Yahoo Sports",
+    "date": 1795970929000,
+    "added": 1796085061102,
+    "tag": "상대 소식"
+   },
+   {
+    "id": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPMmpHRDhFaVBaS3p6S09FRE5MSmNqMHZ6QWdSVkJJMjRJZXFiSjU3WVctMHBZY2owT3ZwQmFHdnJzcWE5ekdBaFR4M1JGSTJGNFYtc1pRWDBUa1BTZmJweGJnbGFSMmFjSFQ0N285ZklOWFRGY0NUQzV6Yjk2dVhpWXEtZThaeGw5aEdyM292VmZ2SXdoWHA0Tk5mMTQ0VGMwOHZaWHFNOXE0WEhhWnRVaw?oc=5",
+    "title": "Match Action | Crystal Palace 2-3 Hull City",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPMmpHRDhFaVBaS3p6S09FRE5MSmNqMHZ6QWdSVkJJMjRJZXFiSjU3WVctMHBZY2owT3ZwQmFHdnJzcWE5ekdBaFR4M1JGSTJGNFYtc1pRWDBUa1BTZmJweGJnbGFSMmFjSFQ0N285ZklOWFRGY0NUQzV6Yjk2dVhpWXEtZThaeGw5aEdyM292VmZ2SXdoWHA0Tk5mMTQ0VGMwOHZaWHFNOXE0WEhhWnRVaw?oc=5",
+    "source": "Crystal Palace F.C.",
+    "date": 1795970566000,
+    "added": 1796085061102,
+    "tag": "상대 소식"
+   },
+   {
+    "id": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOWEJSdTlNeE12YjVIZGFKckJjTkctdUtHMWZ6OGZGTXBCT1N3cVB1X0VMZWlaRExBeFN1T205bFV5aXcyN1ZoYkZJOVNCVVdMam9uWTlDS3U5aXBSeDdfVGdNNVhzWFl1UkRKbkZLdkk4dXVkbVQwOHdxVW5qb09OVzlqZTJjdw?oc=5",
+    "title": "Crystal Palace 2-3 Hull: What Jakirovic said",
+    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOWEJSdTlNeE12YjVIZGFKckJjTkctdUtHMWZ6OGZGTXBCT1N3cVB1X0VMZWlaRExBeFN1T205bFV5aXcyN1ZoYkZJOVNCVVdMam9uWTlDS3U5aXBSeDdfVGdNNVhzWFl1UkRKbkZLdkk4dXVkbVQwOHdxVW5qb09OVzlqZTJjdw?oc=5",
+    "source": "Yahoo Sports",
+    "date": 1795970517000,
+    "added": 1796085061102,
+    "tag": "상대 소식"
+   },
+   {
+    "id": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB0b2pfSy1kNnFCZUdWakVIRnZCUmRJazM1UmU0NGlJT2JWajlFTkJ1VWsza2xJZEp2Wjl1UWVZM0R5dHBhOC1KbTNnM3VRc0UwRENPbk5UQUdlT1RXX0YzUnVtUGh4ZnBYZV9QTXowaXZsQkY2V0QzTGEtSS1CVGc?oc=5",
+    "title": "Crystal Palace vs Hull: Hull hold on for 3-2 win",
+    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB0b2pfSy1kNnFCZUdWakVIRnZCUmRJazM1UmU0NGlJT2JWajlFTkJ1VWsza2xJZEp2Wjl1UWVZM0R5dHBhOC1KbTNnM3VRc0UwRENPbk5UQUdlT1RXX0YzUnVtUGh4ZnBYZV9QTXowaXZsQkY2V0QzTGEtSS1CVGc?oc=5",
+    "source": "Dave.Sport",
+    "date": 1795969835000,
+    "added": 1796085061102,
+    "tag": "상대 소식"
+   },
+   {
+    "id": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1tdGJyanQzaEdJN2RneDZ1N0dESWdleW1SRnFBOFdiNHExUG12YV9Ub0VYT1J6R0pTTEh2X25MMjhDTDFmMVI1YzM2cWIzQTVzenNJWEFyUzNPYzE2MDRZN0dBSVQ0RnBXZmN6bEhB?oc=5",
+    "title": "Crystal Palace remain bottom just behind Manchester United after Hull secure back-to-back wins",
+    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1tdGJyanQzaEdJN2RneDZ1N0dESWdleW1SRnFBOFdiNHExUG12YV9Ub0VYT1J6R0pTTEh2X25MMjhDTDFmMVI1YzM2cWIzQTVzenNJWEFyUzNPYzE2MDRZN0dBSVQ0RnBXZmN6bEhB?oc=5",
+    "source": "Irish Examiner",
+    "date": 1795969800000,
+    "added": 1796085061102,
+    "tag": "상대 소식"
+   },
+   {
+    "id": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5JV2lzN1o3cFdsVWxldlVTcXJTSzZIQ0V6V3ZqYWlGMnRiUHlpSHdKa0JXZmp6aDRwczdpLXRWbEVfS0Y5YkVGbUszVk53NXNNTUZwclljNk50cERvMUVTeW9QYWJoMUdZVG8xNzBBaW1hQjQ?oc=5",
+    "title": "Crystal Palace vs Hull player ratings: McBurnie and Slater shine",
+    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5JV2lzN1o3cFdsVWxldlVTcXJTSzZIQ0V6V3ZqYWlGMnRiUHlpSHdKa0JXZmp6aDRwczdpLXRWbEVfS0Y5YkVGbUszVk53NXNNTUZwclljNk50cERvMUVTeW9QYWJoMUdZVG8xNzBBaW1hQjQ?oc=5",
+    "source": "Dave.Sport",
+    "date": 1795969730000,
+    "added": 1796085061102,
+    "tag": "상대 소식"
+   },
+   {
+    "id": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPUUItSWRHLVR0eWx5WHdOcFRLMmhQZHA1WGY5dlUyZ1NLbVphaFkzanJXY2RONnU0NXJVN056VlQ0dFBDa1FjRFJJS0lNVFdKZXo3WkE4dmIweEhscjlvRUZ6YjRYODl0RFRJWDRCVi01MXE2UTluYVZSSF96THBaRGZqbFV5dw?oc=5",
+    "title": "Crystal Palace 2-3 Hull City - send us your thoughts",
+    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPUUItSWRHLVR0eWx5WHdOcFRLMmhQZHA1WGY5dlUyZ1NLbVphaFkzanJXY2RONnU0NXJVN056VlQ0dFBDa1FjRFJJS0lNVFdKZXo3WkE4dmIweEhscjlvRUZ6YjRYODl0RFRJWDRCVi01MXE2UTluYVZSSF96THBaRGZqbFV5dw?oc=5",
+    "source": "Yahoo Sports",
+    "date": 1795968140000,
+    "added": 1796085061102,
+    "tag": "상대 소식"
+   },
+   {
+    "id": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOWmh5TC03a0N4MXdZU01yZlI4SzlzbkRLd0gzZVNBOHViLWhqcXNVX0VmTUpYV1hNZWxZdUt2c21LakRFdElCeHpLbmpLbmlrTlZsUjZjUFZTMTFadXhDeFlsYkE1R2RIUmxOWGJxU1dSRm9IYXQtMkZzQUZ3c3FwRE9GTjU5ZzdhUkRXNjNfWDdhamNTS3I1MUltQnNHS2Y4aEI3RG5MVldMZWFNRDEyaEJ3?oc=5",
+    "title": "Crystal Palace vs Hull City: Where to watch, live stream, TV channel and kick-off time",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOWmh5TC03a0N4MXdZU01yZlI4SzlzbkRLd0gzZVNBOHViLWhqcXNVX0VmTUpYV1hNZWxZdUt2c21LakRFdElCeHpLbmpLbmlrTlZsUjZjUFZTMTFadXhDeFlsYkE1R2RIUmxOWGJxU1dSRm9IYXQtMkZzQUZ3c3FwRE9GTjU5ZzdhUkRXNjNfWDdhamNTS3I1MUltQnNHS2Y4aEI3RG5MVldMZWFNRDEyaEJ3?oc=5",
+    "source": "Goal.com",
+    "date": 1795968104000,
+    "added": 1796085061102,
+    "tag": "상대 소식"
+   },
+   {
+    "id": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOM3h6QTdWX1BIVzNrR3Fnb2Jlcm5DT3dzZTZWWG50dVhobThUZXVSUFY5LXdRbmlQU3JDRjZhamkyQmktaFBaN1MtTi0zVGdudFBsdUNxdng4NjZQRkpPeWphSkFLeVhhODQxNm1uQ0JTQVpnNmwzUGZ3ekVEaGFVU0V5Z080ZmNBVXRScFBmaXhTTzBR?oc=5",
+    "title": "Crystal Palace vs Hull | Regan Slater makes it THREE for the visitors",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOM3h6QTdWX1BIVzNrR3Fnb2Jlcm5DT3dzZTZWWG50dVhobThUZXVSUFY5LXdRbmlQU3JDRjZhamkyQmktaFBaN1MtTi0zVGdudFBsdUNxdng4NjZQRkpPeWphSkFLeVhhODQxNm1uQ0JTQVpnNmwzUGZ3ekVEaGFVU0V5Z080ZmNBVXRScFBmaXhTTzBR?oc=5",
+    "source": "Sky Sports",
+    "date": 1795967717000,
+    "added": 1796085061102,
+    "tag": "상대 소식"
+   },
+   {
+    "id": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQd3g2Ynh2WE41ZW9LVlRQa2c3VlQwUUdwNXJsTzBBa3Zoai1ERk9RRm12QlVCdkFSa2hlM3g1N2RpNlhsX2pvWGtqOUZuZzBYYVQyUjR0c0lFNFJzcmxMTi16bDlSVjE1QnhjZXpjek9iZU5ia1d3ZWVyZ3hSTlRVVDV2bw?oc=5",
+    "title": "Pre-match Chelsea vs Crystal Palace, Premier League Round 13",
+    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQd3g2Ynh2WE41ZW9LVlRQa2c3VlQwUUdwNXJsTzBBa3Zoai1ERk9RRm12QlVCdkFSa2hlM3g1N2RpNlhsX2pvWGtqOUZuZzBYYVQyUjR0c0lFNFJzcmxMTi16bDlSVjE1QnhjZXpjek9iZU5ia1d3ZWVyZ3hSTlRVVDV2bw?oc=5",
+    "source": "BeSoccer Livescore",
+    "date": 1795967360000,
+    "added": 1796085061102,
+    "tag": "상대 소식"
+   },
+   {
+    "id": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNeUhsSGFsTVgwNXQ5V0o5Ynh2RmstdnRGTmVuQzJmeFNwNG5USVBCRENXMG1nQmFubUdGbHdmRU5XN3lHeUtEbmNIZ2pZMjN3Wm53MnVXNXUtUm85RjkxcHVWOWs4blRlTW5DRlVyb0RMZDN5NG1weTRFUXo5OWxWdUU0bTFiMmN0clFESzMwRQ?oc=5",
+    "title": "Football Live Scores: Chelsea vs Crystal Palace, English Premier League, 2026/27 | Nine Wide World of Sports",
+    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNeUhsSGFsTVgwNXQ5V0o5Ynh2RmstdnRGTmVuQzJmeFNwNG5USVBCRENXMG1nQmFubUdGbHdmRU5XN3lHeUtEbmNIZ2pZMjN3Wm53MnVXNXUtUm85RjkxcHVWOWs4blRlTW5DRlVyb0RMZDN5NG1weTRFUXo5OWxWdUU0bTFiMmN0clFESzMwRQ?oc=5",
+    "source": "Nine.com.au",
+    "date": 1795966595000,
+    "added": 1796085061101,
+    "tag": "상대 소식",
+    "titleKo": "축구 실시간 스코어: 첼시 vs 크리스털 팰리스, 잉글랜드 프리미어리그, 2026/27 | Nine Wide World of Sports"
+   },
+   {
+    "id": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNcFpLZmFHMkUwbXFfUlM3bS01UXhjMENuTFJIdjdjX011MHVNcEFhVElteEdiSkJYYUpLeGsydDIxOUZmSWhJYzR3Y2tqRnFNSFRFWUVMZjFFS0VuVHQxY2xvYWRxTGV0SG00NzF2eFJyUjRZMVRNUzFFUnNpd1hyMk9ka1Q0NGRQcGtnV0o2WWhnd1lIN1E?oc=5",
+    "title": "크리스탈 팰리스 vs 헐 시티 생중계: 선발 라인업",
+    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNcFpLZmFHMkUwbXFfUlM3bS01UXhjMENuTFJIdjdjX011MHVNcEFhVElteEdiSkJYYUpLeGsydDIxOUZmSWhJYzR3Y2tqRnFNSFRFWUVMZjFFS0VuVHQxY2xvYWRxTGV0SG00NzF2eFJyUjRZMVRNUzFFUnNpd1hyMk9ka1Q0NGRQcGtnV0o2WWhnd1lIN1E?oc=5",
+    "source": "Vietnam.vn",
+    "date": 1795965337000,
+    "added": 1796085061102,
+    "tag": "라인업·팀뉴스",
+    "titleKo": "크리스탈 팰리스 vs 헐 시티 생중계: 선발 라인업"
+   },
+   {
+    "id": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNRWc4bTVNa0xiNmtKdTVZVk9kZkxzaEtjcElhYlItRjkyYlA0QWNRZ0ZIUmJNU1BSVmpsSFlUZlBqR3N6QUFURlp6Q2piUENVWjB0ajNFQXFYN0lFVGVQWG9ZelNYSE5TU09WWVFoazNTd3NwbWpOdkE0ZUV5MWdHazBwWnY1TV9FcGVjR3VuSFVqZFk?oc=5",
+    "title": "Crystal Palace vs Hull | Oli McBurnie heads Hull ahead at Palace",
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNRWc4bTVNa0xiNmtKdTVZVk9kZkxzaEtjcElhYlItRjkyYlA0QWNRZ0ZIUmJNU1BSVmpsSFlUZlBqR3N6QUFURlp6Q2piUENVWjB0ajNFQXFYN0lFVGVQWG9ZelNYSE5TU09WWVFoazNTd3NwbWpOdkE0ZUV5MWdHazBwWnY1TV9FcGVjR3VuSFVqZFk?oc=5",
+    "source": "Sky Sports",
+    "date": 1795964441000,
+    "added": 1796085061102,
+    "tag": "상대 소식"
+   },
+   {
+    "id": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNV0VaRXhtSF9xNmhoQllJMWd2ekdmWnpTZlZJYzc4a0ZQQ3I0bk9XamQ1RU5GS2s1T0UwTDFBenB0dWE3U2xHQ3o0RjhlaFItR090UThxMXRPenhPcFh0M2xPR3E0ekpnOC1oQXpwWjNNRzlucEV4UVlJdzNHamJQeDlGZmk5OGw5VF9FeUItWVJjVElz?oc=5",
+    "title": "Crystal Palace vs Hull | Dwight McNeil hits the bar for Palace",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNV0VaRXhtSF9xNmhoQllJMWd2ekdmWnpTZlZJYzc4a0ZQQ3I0bk9XamQ1RU5GS2s1T0UwTDFBenB0dWE3U2xHQ3o0RjhlaFItR090UThxMXRPenhPcFh0M2xPR3E0ekpnOC1oQXpwWjNNRzlucEV4UVlJdzNHamJQeDlGZmk5OGw5VF9FeUItWVJjVElz?oc=5",
+    "source": "Sky Sports",
+    "date": 1795963063000,
+    "added": 1796085061102,
+    "tag": "상대 소식"
+   },
+   {
+    "id": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNS1hoYklvYVZlVDduUmp5S3dheWFQdVdyV1ZoTEZheGtTc3djdmlGODZLR3RFaDdTNGZmYkdEdVkzNEwyQ0I4eHhWTEx6bDBQQlRQVW5yYUtCa3c3RlB6Zko1S0EwTnlfam42dm9rR2FrQ24tM3A3QWR0bHBYcks2MkVyTHdJejZmTjNFcVNldjZYRmRoeHBrYV9EZVhOdlk5djlNVkwxME9WNk1jWE5kNXczTzNscEhJTEg2Si1KdF8zeGc0NEpZUHBncm5EY1hnbTFSd2JCUXBfY0h6S3pV?oc=5",
+    "title": "C Palace 2-3 Hull City: Match report, highlights and commentary",
+    "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNS1hoYklvYVZlVDduUmp5S3dheWFQdVdyV1ZoTEZheGtTc3djdmlGODZLR3RFaDdTNGZmYkdEdVkzNEwyQ0I4eHhWTEx6bDBQQlRQVW5yYUtCa3c3RlB6Zko1S0EwTnlfam42dm9rR2FrQ24tM3A3QWR0bHBYcks2MkVyTHdJejZmTjNFcVNldjZYRmRoeHBrYV9EZVhOdlk5djlNVkwxME9WNk1jWE5kNXczTzNscEhJTEg2Si1KdF8zeGc0NEpZUHBncm5EY1hnbTFSd2JCUXBfY0h6S3pV?oc=5",
+    "source": "Sky Sports",
+    "date": 1795962297000,
+    "added": 1796085061102,
+    "tag": "상대 소식"
+   },
+   {
+    "id": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNMF95bGZUSGI1Uzg1UHJYNk9rOC1rV0lDcW5DM0s3NW1kb2U2VndDYk83ZTlYcmw5TjNKbjJWWnhmTzFyYlNrNmdSY3FEbWxUMXdWbFpvelh0SUdjZ1FRYjk0ckc5Qlp2Wl9Dc2Q4bTBGQW54eUtNdjF6ellHZkt1QUh0TlFQMElsd1E?oc=5",
+    "title": "Crystal Palace x Hull City - Highlights, Summary and Match Report",
+    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNMF95bGZUSGI1Uzg1UHJYNk9rOC1rV0lDcW5DM0s3NW1kb2U2VndDYk83ZTlYcmw5TjNKbjJWWnhmTzFyYlNrNmdSY3FEbWxUMXdWbFpvelh0SUdjZ1FRYjk0ckc5Qlp2Wl9Dc2Q4bTBGQW54eUtNdjF6ellHZkt1QUh0TlFQMElsd1E?oc=5",
+    "source": "Yahoo Sports",
+    "date": 1795961700000,
+    "added": 1796085061102,
+    "tag": "상대 소식"
    }
   ]
  },
@@ -855,6 +821,39 @@
    "titleKo": "맨유에 가려져서 그렇지 만만치않다...'최근 5경기 4패' 첼시, 내부 분열까지! \"젊은 선수들이 헨더슨과 웰백 존중 안 해\"",
    "imgTried": true,
    "image": "https://cdn.interfootball.co.kr/news/thumbnail/202612/699642_834349_955_v150.jpg"
+  },
+  {
+   "id": "https://www.standard.co.uk/news/london/stamps-royal-mail-chelsea-arsenal-tottenham-hotspur-b1307086.html",
+   "title": "New stamps celebrate Arsenal, Chelsea and Tottenham Hotspur",
+   "link": "https://www.standard.co.uk/news/london/stamps-royal-mail-chelsea-arsenal-tottenham-hotspur-b1307086.html",
+   "source": "Evening Standard",
+   "group": "영국 언론",
+   "date": 1796083283000,
+   "image": "https://static.standard.co.uk/2026/11/30/16/03/Untitled-Design-(22).png?width=1200&auto=webp&crop=3%3A2",
+   "added": 1796085056833,
+   "cat": null
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1zYk1VM2NNUjl5TGp2SUFXTXNGUzFzNUctMm5aeUhaZXEtenNReU5NQm1qNGN3NV9fajNjdjhJQ0N1c1dUaXFVeFRUV3lsWTA?oc=5",
+   "title": "Colwill and Emegha set to start for Chelsea against Crystal Palace",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1zYk1VM2NNUjl5TGp2SUFXTXNGUzFzNUctMm5aeUhaZXEtenNReU5NQm1qNGN3NV9fajNjdjhJQ0N1c1dUaXFVeFRUV3lsWTA?oc=5",
+   "source": "懂球帝",
+   "group": "영국 언론",
+   "date": 1796082420000,
+   "added": 1796085056833,
+   "cat": null,
+   "titleKo": "콜윌과 에메가, 첼시의 크리스털 팰리스전 선발 출전 예정"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9JNW9ibFBaYVdaSUJEak8wM0JOZnZMTzVYLV9NazdBeEx0aktITXdrUl82UjZhQVY1VkZ4LS0zdTV2Q1hxNWlGUmpuVjJpWUE?oc=5",
+   "title": "Xabi Alonso backed by Chelsea board despite 11th place and four losses in five",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9JNW9ibFBaYVdaSUJEak8wM0JOZnZMTzVYLV9NazdBeEx0aktITXdrUl82UjZhQVY1VkZ4LS0zdTV2Q1hxNWlGUmpuVjJpWUE?oc=5",
+   "source": "懂球帝",
+   "group": "영국 언론",
+   "date": 1796082420000,
+   "added": 1796085056833,
+   "cat": null,
+   "titleKo": "사비 알론소, 11위 및 5경기 중 4경기 패배에도 불구하고 첼시 이사회의 지지 받아"
   },
   {
    "id": "https://www.bbc.co.uk/sport/football/videos/ck8794q2q3qvo?at_medium=RSS&at_campaign=rss",
@@ -1385,6 +1384,16 @@
    "titleKo": "모건 로저스, '강렬한 기억'과 힘든 시기를 헤쳐나가는 법에 대해 이야기하다"
   },
   {
+   "id": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPUzVPMlRnaVJqWGJZWkxpSElWMEdoT3NNaEVMakxBYU1CUlRLLUZpV2huUmVxVDZfalBvUW9qYkRiNGlsZGlUU3BLeHYyN0trNWRXZDFzR2dhSVRwQmcxSmxYcjh6bDdKckNOUDlWR2tETDZWTXpSMlc1QkIzMnpJdXNzcHVhd2VOUmJrS3NCeTlrU0p6QkZIcGoybjBnTXB4bjBlNXZUUndtaW5PMUQyVkZLMFFLUUh3TGlKTTdQNjBDX3BveGtyNWhiZEJkMnpkRGxPaF9qMzZoNGNJVkJWdEM0OFFiWEhrU3Zz?oc=5",
+   "title": "Chelsea Lanyard",
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPUzVPMlRnaVJqWGJZWkxpSElWMEdoT3NNaEVMakxBYU1CUlRLLUZpV2huUmVxVDZfalBvUW9qYkRiNGlsZGlUU3BLeHYyN0trNWRXZDFzR2dhSVRwQmcxSmxYcjh6bDdKckNOUDlWR2tETDZWTXpSMlc1QkIzMnpJdXNzcHVhd2VOUmJrS3NCeTlrU0p6QkZIcGoybjBnTXB4bjBlNXZUUndtaW5PMUQyVkZLMFFLUUh3TGlKTTdQNjBDX3BveGtyNWhiZEJkMnpkRGxPaF9qMzZoNGNJVkJWdEM0OFFiWEhrU3Zz?oc=5",
+   "source": "첼시 공식",
+   "group": "공식·FotMob",
+   "date": 1796045641000,
+   "added": 1796085056835,
+   "cat": null
+  },
+  {
    "id": "https://talksport.com/football/4738391/chelsea-next-cesc-fabregas-charlie-colkett-cobham-next-gen/",
    "title": "Chelsea&#8217;s &#8216;next Cesc Fabregas&#8217; plays first game for Blues in seven-and-a-half years",
    "link": "https://talksport.com/football/4738391/chelsea-next-cesc-fabregas-charlie-colkett-cobham-next-gen/",
@@ -1530,6 +1539,16 @@
    "added": 1796048636898,
    "cat": "오피셜",
    "titleKo": "첼시, 17세 원더키드 페니와 새 계약을 체결하며 응모하의 실수를 피하고자 함"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVmY0SlNlTnEyLWJZQnJVWlJKMjc5cVFFeHc0RGE5TV83cDVLbXpaT1VRM2xncUJKR3RGVl92bUdGb05Ja2ExUmV2RzdDbnRrMEgwMXRDUFhFOTJqUG04QjVQVFZvWWFKLWRGYzlsY0xsdnptSXJLU2s0NWstOWRFaGdXUmF1dlpINURtdHlNVzJyanY3aWVlOTRMR21CZWZEM0tjbXp3T1dQQkxoRGZWa2NR?oc=5",
+   "title": "Alejandro Garnacho's nightmare goes on as Chelsea cut ties and surprise club emerges",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVmY0SlNlTnEyLWJZQnJVWlJKMjc5cVFFeHc0RGE5TV83cDVLbXpaT1VRM2xncUJKR3RGVl92bUdGb05Ja2ExUmV2RzdDbnRrMEgwMXRDUFhFOTJqUG04QjVQVFZvWWFKLWRGYzlsY0xsdnptSXJLU2s0NWstOWRFaGdXUmF1dlpINURtdHlNVzJyanY3aWVlOTRMR21CZWZEM0tjbXp3T1dQQkxoRGZWa2NR?oc=5",
+   "source": "The Pride of London",
+   "group": "영국 언론",
+   "date": 1796039905000,
+   "added": 1796085056833,
+   "cat": null
   },
   {
    "id": "https://www.thesun.co.uk/sport/41207235/chelsea-brian-brobbey-rio-ngumoha-andrew-pennie/",
@@ -1909,6 +1928,16 @@
    "added": 1796043374533,
    "cat": null,
    "titleKo": "사비 알론소, 첼시의 주앙 페드로 공백을 메울 에마뉘엘 에메가 지지"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNYUhvLWlmb3FzOTNoM2ZTNEExQlUtOENPX2NMdkdrOHBCMXJReWhPWXRKanhYNU1uSGtaZEs5ajJVOVdockpTMHQ2UXBBdHM4TTRuc2pWQ2UyQmZZS3dwVHl0VkVIRkFqdVNJVXY1T0JNOGZxbWJNdlhhbXgyOG1NcDBSV3ZHMENpVlpDTXRpSTFfb3pMTTBDUG1wdGxDU29NLVQxdHBtWWFZUFEwRUw5Y2ZqSXFnQlJ6dU5PNmhwQ1VQQXNpOU9xVWRtTHB2Z2diMFZfUDM5OThhWEk2NVFKYzE0SE1uNHQ5YkZfaGZwaXo2bnRtVGVWYnN4LWV0Zw?oc=5",
+   "title": "Chelsea Cup Nike Third Stadium Shirt 2026-27 with Potter 32 printing",
+   "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNYUhvLWlmb3FzOTNoM2ZTNEExQlUtOENPX2NMdkdrOHBCMXJReWhPWXRKanhYNU1uSGtaZEs5ajJVOVdockpTMHQ2UXBBdHM4TTRuc2pWQ2UyQmZZS3dwVHl0VkVIRkFqdVNJVXY1T0JNOGZxbWJNdlhhbXgyOG1NcDBSV3ZHMENpVlpDTXRpSTFfb3pMTTBDUG1wdGxDU29NLVQxdHBtWWFZUFEwRUw5Y2ZqSXFnQlJ6dU5PNmhwQ1VQQXNpOU9xVWRtTHB2Z2diMFZfUDM5OThhWEk2NVFKYzE0SE1uNHQ5YkZfaGZwaXo2bnRtVGVWYnN4LWV0Zw?oc=5",
+   "source": "첼시 공식",
+   "group": "공식·FotMob",
+   "date": 1796004325000,
+   "added": 1796085056835,
+   "cat": null
   },
   {
    "id": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQN2tWRVZ0bUhBcDc5QnRBbTdFMUl1bHJ1aDZ3dnhJanBaSjZ0QWYxVldVUG5rNmg4S1NfOWpfSUVqY2d5endLRV9YeTlDd1dsUlFJblVFYW5TLWlhbU1MbUg3VS05bV9XQXN0cE1zY19la0JGSzVfOGdMd1RBdnpkN0g4cklQWFZUVUZyTVc1eS1iQVhIVFF3UWVjZ0ZsaFlhOV9XR0dGMjFldDZYMzd4cHFTUHphdVd5WHNQZEVRLUg2NHVqMk9LNWdB?oc=5",
@@ -4183,72 +4212,6 @@
    "added": 1795915136686,
    "cat": null,
    "titleKo": "첼시컵 나이키 서드 스타디움 유니폼 상의 2026/27 - 여성용, 에메가 22 프린트"
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMingFBVV95cUxNOVFwczNRVE1OVUwyRHZRSUpVVnAtRlZnUFRpSC1ISjZlWDgteDBFTmxac29HSEc2MWRTUkZHdG94b19xRGVxcnVyY2R6S2cxUWVxa2w0a2ZsN2dlLWwxY1R2cEpIT2RkQ19DellkLWtHNGNYX1g0cDVNdW9GLWFLVEtOeUR5Qjl2ZlI4d2Zzd3RLLXJydGtIOTNVT3oyUQ?oc=5",
-   "title": "Chelsea rocked by Forest as pressure on Alonso mounts",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNOVFwczNRVE1OVUwyRHZRSUpVVnAtRlZnUFRpSC1ISjZlWDgteDBFTmxac29HSEc2MWRTUkZHdG94b19xRGVxcnVyY2R6S2cxUWVxa2w0a2ZsN2dlLWwxY1R2cEpIT2RkQ19DellkLWtHNGNYX1g0cDVNdW9GLWFLVEtOeUR5Qjl2ZlI4d2Zzd3RLLXJydGtIOTNVT3oyUQ?oc=5",
-   "source": "Dhaka Tribune",
-   "group": "영국 언론",
-   "date": 1795847752000,
-   "added": 1795852020549,
-   "cat": null,
-   "titleKo": "알론소 감독에 대한 압박이 커지는 가운데, 첼시가 노팅엄 포레스트에 패배"
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZUx5aFVpYUpLdEc0d1F1RXRXbkx0ZTNkcy1mbTl2RExWU3VPYXlsOGFKYlNaT0JyWm5QSWpQck1wYjgtT2VkRFpGMnFNY3pnM0s5a1gtRWNyaVRJRHdDTUFyY09LaUJlZkNEWjA5bnNFRGlKdUYxRGFrb2NGcTNjSEo4UVdTNUJwRlR2eUk3RXBFb0ljMXBmMFJyZF83YTBjWlE?oc=5",
-   "title": "Henderson: Chelsea must improve quickly after Forest defeat",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZUx5aFVpYUpLdEc0d1F1RXRXbkx0ZTNkcy1mbTl2RExWU3VPYXlsOGFKYlNaT0JyWm5QSWpQck1wYjgtT2VkRFpGMnFNY3pnM0s5a1gtRWNyaVRJRHdDTUFyY09LaUJlZkNEWjA5bnNFRGlKdUYxRGFrb2NGcTNjSEo4UVdTNUJwRlR2eUk3RXBFb0ljMXBmMFJyZF83YTBjWlE?oc=5",
-   "source": "첼시 공식",
-   "group": "공식·FotMob",
-   "date": 1795845600000,
-   "added": 1795852020549,
-   "cat": null,
-   "titleKo": "헨더슨: 첼시는 노팅엄 포레스트에 패한 후 빠르게 개선해야 한다"
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPMWJyTmo4RTd5TVF6cUVJemdraHF2c2pYMTBLeEhsc3pEUlZtLUJtSTJsLWEwUVF1elBtdTFNRmNQVXhleEFMVXNBdWtMRnFRSmtST1FEZFNuR1hwclpJLUdpSHV0QThKeHBHNXJlX3NpSHZjWXlNY3I1cEhaSVV0a19WbDFhcnRNbGE2bndIYmtJekFhREVPeE9QMlJnajB3YnRud1RCeXJEYmdlTUdPUVNKdW9YTVM4TUp3ZkNyVnl2ZDBFQlV6NjkxVEd2cmdYU0NQSTZ2RFNjdk9EeVplaFNqNmVHcVlzR1kxREJSTjU?oc=5",
-   "title": "Nottingham Forest 3-2 Chelsea: Morgan Gibbs-White brace heaps pressure on Xabi Alonso as Wesley Fofana is booed",
-   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPMWJyTmo4RTd5TVF6cUVJemdraHF2c2pYMTBLeEhsc3pEUlZtLUJtSTJsLWEwUVF1elBtdTFNRmNQVXhleEFMVXNBdWtMRnFRSmtST1FEZFNuR1hwclpJLUdpSHV0QThKeHBHNXJlX3NpSHZjWXlNY3I1cEhaSVV0a19WbDFhcnRNbGE2bndIYmtJekFhREVPeE9QMlJnajB3YnRud1RCeXJEYmdlTUdPUVNKdW9YTVM4TUp3ZkNyVnl2ZDBFQlV6NjkxVEd2cmdYU0NQSTZ2RFNjdk9EeVplaFNqNmVHcVlzR1kxREJSTjU?oc=5",
-   "source": "Sky Sports",
-   "group": "영국 언론",
-   "date": 1795844908000,
-   "added": 1795847331580,
-   "cat": null,
-   "titleKo": "노팅엄 포레스트 3-2 첼시: 모건 깁스-화이트의 멀티골로 사비 알론소 감독에게 압박이 가해지고, 웨슬리 포파나는 야유를 받았습니다."
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOU05xNFFjWGdEbVZZZGNoaTFtOV9CRVpOR0JKNjJ2UTRTRTgzcy1pTS1sb2tRV2diRWVvQ0hDQlZnWDY1ZGl6VW94VFRTREVscW82VHFyTFFQbVRIVDBYcHhEeGE0WWNUTHhYRUFfUThfRUphRUp0bDVaOU1OZmYwcXN5NFR2Rl91clhvSkZabzQ2Q3ppZERlNW9tWFJzb3hvaFpLenN3Mkk?oc=5",
-   "title": "PL Extended: Nottingham Forest 3-2 Chelsea | Video",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOU05xNFFjWGdEbVZZZGNoaTFtOV9CRVpOR0JKNjJ2UTRTRTgzcy1pTS1sb2tRV2diRWVvQ0hDQlZnWDY1ZGl6VW94VFRTREVscW82VHFyTFFQbVRIVDBYcHhEeGE0WWNUTHhYRUFfUThfRUphRUp0bDVaOU1OZmYwcXN5NFR2Rl91clhvSkZabzQ2Q3ppZERlNW9tWFJzb3hvaFpLenN3Mkk?oc=5",
-   "source": "첼시 공식",
-   "group": "공식·FotMob",
-   "date": 1795844495000,
-   "added": 1796081604463,
-   "cat": null,
-   "titleKo": "프리미어리그 연장전: 노팅엄 포레스트 3-2 첼시 | 동영상"
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVmR4VVhjQWNYTEZaenRnV3pMTUxTd1F3SzVQLXEyOHdpeG5odGlkX1p3NEZuaW1MMkw0bHRWa2piUHdvMUstZmZHQVg1aFJOc1dHbXpKcEJhOC1qMHkydzFwM0VMcHpFTlhNN21FY2V5TkpzV2FhQTFIMHlCNVNzVHFyVEVYRi1YTWVwMmpUazBEOUdGTE1zVzZtMXo4SFJG?oc=5",
-   "title": "'Not many things are going our way' | Video",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVmR4VVhjQWNYTEZaenRnV3pMTUxTd1F3SzVQLXEyOHdpeG5odGlkX1p3NEZuaW1MMkw0bHRWa2piUHdvMUstZmZHQVg1aFJOc1dHbXpKcEJhOC1qMHkydzFwM0VMcHpFTlhNN21FY2V5TkpzV2FhQTFIMHlCNVNzVHFyVEVYRi1YTWVwMmpUazBEOUdGTE1zVzZtMXo4SFJG?oc=5",
-   "source": "첼시 공식",
-   "group": "공식·FotMob",
-   "date": 1795844495000,
-   "added": 1796073725994,
-   "cat": null,
-   "titleKo": "'우리가 원하는 대로 되는 일이 많지 않아요' | 동영상"
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPUThUX0Z1TlZwZHVyZUw1YUhQMFNwaE83ZHMwa3djdHdlZjhVN3Q0dEoxcTB0aDJRWW9RRGc3UEVjczRERG43Skp3RzRRd0R4Ri1DbnBwdkFoTWJpckg3LU15S1BmOHAwN29vemlCSTBnX3lPcmczMTMtNVB5ckY5M2JqTmtsRUlGUVppcjBXODRBUHFhY2VqYWs5TTBXbFN1RGxHOGNxNDU?oc=5",
-   "title": "Noha named Chelsea’s 2025/26 Premier League Community Captain",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPUThUX0Z1TlZwZHVyZUw1YUhQMFNwaE83ZHMwa3djdHdlZjhVN3Q0dEoxcTB0aDJRWW9RRGc3UEVjczRERG43Skp3RzRRd0R4Ri1DbnBwdkFoTWJpckg3LU15S1BmOHAwN29vemlCSTBnX3lPcmczMTMtNVB5ckY5M2JqTmtsRUlGUVppcjBXODRBUHFhY2VqYWs5TTBXbFN1RGxHOGNxNDU?oc=5",
-   "source": "Premier League",
-   "group": "영국 언론",
-   "date": 1795843753000,
-   "added": 1795855074986,
-   "cat": null,
-   "titleKo": "노하, 첼시의 2025/26 프리미어리그 커뮤니티 주장으로 선정"
   }
  ]
 }
