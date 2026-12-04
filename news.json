@@ -1,5 +1,5 @@
 {
- "updated": 1796361238250,
+ "updated": 1796365033614,
  "stats": {
   "BBC Sport": 24,
   "Sky Sports": 0,
@@ -11,24 +11,24 @@
   "Mirror": 0,
   "Daily Mail": 5,
   "Telegraph": 6,
-  "Independent": 2,
+  "Independent": 3,
   "Express": 0,
   "Sports Mole": 10,
   "CaughtOffside": 2,
   "90min": 1,
-  "The Athletic": 2,
-  "구글뉴스(영어)": "실패: 503",
+  "The Athletic": 3,
+  "구글뉴스(영어)": "실패: 429",
   "인터풋볼": 0,
   "풋볼리스트": 0,
   "베스트일레븐": 3,
-  "구글뉴스(한국어)": "실패: 503",
+  "구글뉴스(한국어)": "실패: 429",
   "Talk Chelsea": 10,
   "Chelsea News": 10,
   "The Chelsea Blog": 10,
   "Chelsea Supporters Trust": 10,
-  "첼시 공식": "실패: 503",
+  "첼시 공식": 80,
   "FotMob": 10,
-  "이번 상대": "Liverpool · 새 기사 0건"
+  "이번 상대": "Liverpool · 새 기사 146건"
  },
  "match": {
   "id": "7350819799654841232",
@@ -40,6 +40,56 @@
   "kickoff": 1796473800000,
   "state": "pre",
   "items": [
+   {
+    "id": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOYkZRbGdxQkZhUlJiWHg1Y19seEgtT2NycVRidTdZeEhlcHRod29XXzBOdjdWWjlDLXhUeFE1UDdQaHgyMWptMmJubzd1c1FtWXVlVno4d3l2YW1DWTIyRzNkRURmLVh0MXgtY2t2X1pwcC1rNFpPZ3N2b1B0ZTlvLU92aFlhNW0xUWk2X09CSUxOY1BuMlBqT3BhUHFzMDU4RXRiRXgxLUdHdTZ3RG4ydFFQbnRYenpFb2dvNjlKeE1wUVFwTlFUb0x5cWVWUmJQb0E?oc=5",
+    "title": "VIRGIL DENIES MOVE CLAIM! SCHADE INTEREST + GRAVENBERCH TO CHELSEA? Liverpool Latest Transfer News",
+    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOYkZRbGdxQkZhUlJiWHg1Y19seEgtT2NycVRidTdZeEhlcHRod29XXzBOdjdWWjlDLXhUeFE1UDdQaHgyMWptMmJubzd1c1FtWXVlVno4d3l2YW1DWTIyRzNkRURmLVh0MXgtY2t2X1pwcC1rNFpPZ3N2b1B0ZTlvLU92aFlhNW0xUWk2X09CSUxOY1BuMlBqT3BhUHFzMDU4RXRiRXgxLUdHdTZ3RG4ydFFQbnRYenpFb2dvNjlKeE1wUVFwTlFUb0x5cWVWUmJQb0E?oc=5",
+    "source": "OneFootball",
+    "date": 1796364310000,
+    "added": 1796365026944,
+    "tag": "상대 소식",
+    "titleKo": "비르힐, 이적설 부인! 샤데 영입 관심 + 그라벤베르흐, 첼시로? 리버풀 최신 이적 소식"
+   },
+   {
+    "id": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOSDZfTTlXMlNhTFFTcmpfbE5vcHNPVVo2MlI5TzZMbnlZczdDc1AwcjNfUFZfay1hNlN1M1REQXdfZEdYVWI2TTFPNnNxQjVwVEI1SjZRUjk0M1p2c2NwWjVMdEY5QjEzOTk4dEJfUnJ2QTRwSExHalRIUkMtRmpfQTBNZkhONER6YUdKdjlDQmJINEFzWTE4Uw?oc=5",
+    "title": "CHELSEA vs LIVERPOOL! Starting XI Prediction & Preview",
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOSDZfTTlXMlNhTFFTcmpfbE5vcHNPVVo2MlI5TzZMbnlZczdDc1AwcjNfUFZfay1hNlN1M1REQXdfZEdYVWI2TTFPNnNxQjVwVEI1SjZRUjk0M1p2c2NwWjVMdEY5QjEzOTk4dEJfUnJ2QTRwSExHalRIUkMtRmpfQTBNZkhONER6YUdKdjlDQmJINEFzWTE4Uw?oc=5",
+    "source": "OneFootball",
+    "date": 1796364183000,
+    "added": 1796365026944,
+    "tag": "라인업·팀뉴스",
+    "titleKo": "첼시 vs 리버풀! 선발 명단 예상 및 경기 프리뷰"
+   },
+   {
+    "id": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQRWZ4aFFrNXlRZTY4WENvY3J6RFc5a3JYVFZFSHVCMmVPSTE3STBUbDlRQVJOazNrRV9vVmZkOUJWbGxwVEJNUUFpcFdVOGVnbW1jRk9xNUtpdlA5LVhGS3hvZkxXZk5hRjZ0ZGV2V1pQZWNhTGltMThkWmJJNGN1ZUJhYw?oc=5",
+    "title": "Predictor Opta - Chelsea vs. Liverpool",
+    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQRWZ4aFFrNXlRZTY4WENvY3J6RFc5a3JYVFZFSHVCMmVPSTE3STBUbDlRQVJOazNrRV9vVmZkOUJWbGxwVEJNUUFpcFdVOGVnbW1jRk9xNUtpdlA5LVhGS3hvZkxXZk5hRjZ0ZGV2V1pQZWNhTGltMThkWmJJNGN1ZUJhYw?oc=5",
+    "source": "OneFootball",
+    "date": 1796362562000,
+    "added": 1796365026944,
+    "tag": "상대 소식",
+    "titleKo": "예측 데이터 제공: Opta - 첼시 vs. 리버풀"
+   },
+   {
+    "id": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQNDF0RU5sd1EwX1BkUkZhdF9YRU1zRC1kdzlRV1VoOE5wOVowOFRELTVmWUQ3NTlhaS1fUng2WDRIbDBGN3E0LWVuQmpMTDdHYmZZNUhUOHRUaTFjZHpGNHF2NDI1Y0Y4YUlCTk5ua0lkVGJ6YmNrcnA5RmFLZ3VzQ0ZmakZFeFluRks2YQ?oc=5",
+    "title": "Premier League predictions: Arsenal vs Tottenham, Chelsea vs Liverpool and the rest of GW14",
+    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQNDF0RU5sd1EwX1BkUkZhdF9YRU1zRC1kdzlRV1VoOE5wOVowOFRELTVmWUQ3NTlhaS1fUng2WDRIbDBGN3E0LWVuQmpMTDdHYmZZNUhUOHRUaTFjZHpGNHF2NDI1Y0Y4YUlCTk5ua0lkVGJ6YmNrcnA5RmFLZ3VzQ0ZmakZFeFluRks2YQ?oc=5",
+    "source": "The New York Times",
+    "date": 1796361190000,
+    "added": 1796365026944,
+    "tag": "라인업·팀뉴스",
+    "titleKo": "프리미어리그 예측: 아스널 vs 토트넘, 첼시 vs 리버풀 및 기타 경기"
+   },
+   {
+    "id": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNaGxUU1JVcUZJUVZoVHhSa01ad29KbnAwbXFjd3I4Sm1iQ1Y5dUNYWlV0RjhON19YSWp2UFNFYVpLYTdDS3lHVmdzU2lhMmlFd1ZXMFZNaDF4YnlmbU9RNVR1U0xERGhDUGxQR1JxU0RPZm92Z1B0M0ctODVZbkc0WFEwNXJvUUYzZlB5Y3ZtdUs4dG1xdVhpQkRVZl83dklzY1p1WC1R?oc=5",
+    "title": "프리미어 리그 첼시 대 리버풀 점수 예측",
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNaGxUU1JVcUZJUVZoVHhSa01ad29KbnAwbXFjd3I4Sm1iQ1Y5dUNYWlV0RjhON19YSWp2UFNFYVpLYTdDS3lHVmdzU2lhMmlFd1ZXMFZNaDF4YnlmbU9RNVR1U0xERGhDUGxQR1JxU0RPZm92Z1B0M0ctODVZbkc0WFEwNXJvUUYzZlB5Y3ZtdUs4dG1xdVhpQkRVZl83dklzY1p1WC1R?oc=5",
+    "source": "Laodong.vn",
+    "date": 1796360261000,
+    "added": 1796365026945,
+    "tag": "상대 소식",
+    "titleKo": "프리미어 리그 첼시 대 리버풀 점수 예측"
+   },
    {
     "id": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNNGZGMENqdy1PXy1OeTd2aEUzNHM2V29mc3BqbXlvWUV4VFNZclBLQjVuTXJ4Zi1jNjR3V2JoVEJ2ay13eEJEWjg3TGwyZjM2Nlh3emVtd2dSWnJOM1BzSkxncTRWTXk2NEhvNlcwUnJWVEpiZXVibllRdHEtbzJLaFdxX01jckFWQ2RkLWNMRDJZS0VRVDctNDlzTmNIbVVMOHc?oc=5",
     "title": "첼시 - 리버풀 빅매치 뒤에 숨겨진 인연",
@@ -59,6 +109,36 @@
     "added": 1796352473667,
     "tag": "상대 소식",
     "titleKo": "첼시, 스탬퍼드 브리지에서 리버풀을 상대로 '색다른 시험'에 직면"
+   },
+   {
+    "id": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOSkdKR3JOcDMyMGQ0QnZiU05yM0t2VTJ3TXMtV3VGc1E0ZGVkX3I3aVV2TS1UVnJsVDhzcWNmRV9HUS1paV8xaGk1Vi15SjktU2g3aXlnVllSekdIRktPbEc4dk9pb3M2cWJHdFkyZnlKbHZPZUljNHdBblNVSWc1X2g3bjRBSjBKcHV6OXRxdFZxOWdQNWxJYXJVOWJtbExRQzA4?oc=5",
+    "title": "Polymarket Promo Code GOAL20 – Get $50 for Chelsea vs Liverpool 12-05",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOSkdKR3JOcDMyMGQ0QnZiU05yM0t2VTJ3TXMtV3VGc1E0ZGVkX3I3aVV2TS1UVnJsVDhzcWNmRV9HUS1paV8xaGk1Vi15SjktU2g3aXlnVllSekdIRktPbEc4dk9pb3M2cWJHdFkyZnlKbHZPZUljNHdBblNVSWc1X2g3bjRBSjBKcHV6OXRxdFZxOWdQNWxJYXJVOWJtbExRQzA4?oc=5",
+    "source": "OneFootball",
+    "date": 1796348734000,
+    "added": 1796365026944,
+    "tag": "상대 소식",
+    "titleKo": "Polymarket 프로모션 코드 GOAL20 – 첼시 vs 리버풀 경기(5월 12일)를 맞아 $50 받기"
+   },
+   {
+    "id": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPVG1IMGRRalpPemZqenBldHFEdkpHU0prTmVYV3J5RF9zSE9makRBT3V1X3JPcVVqOTlUVW5wQWdOSldqeWU2RTVaak5Bd1dFYmdTYWpTcnFVamczUHVrb003M0xtdlM1SXNtemw5S2JpU2lKcTZjbkFzUUxTUUMwWjM4bnN5WDhQUi1EVUpMd24?oc=5",
+    "title": "Chelsea face 'different kind of test' in Liverpool",
+    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPVG1IMGRRalpPemZqenBldHFEdkpHU0prTmVYV3J5RF9zSE9makRBT3V1X3JPcVVqOTlUVW5wQWdOSldqeWU2RTVaak5Bd1dFYmdTYWpTcnFVamczUHVrb003M0xtdlM1SXNtemw5S2JpU2lKcTZjbkFzUUxTUUMwWjM4bnN5WDhQUi1EVUpMd24?oc=5",
+    "source": "Yahoo Sports",
+    "date": 1796345940000,
+    "added": 1796365026944,
+    "tag": "상대 소식",
+    "titleKo": "첼시, 리버풀과의 경기에서 '색다른 시험'에 직면하다"
+   },
+   {
+    "id": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1lWko0djk2OGpoM0kybkxoalZzbGRzYndYa25YUko5eUE1cU5qbXNxaFJzSDVJMEdrUEpiM0U4aVRXZlFSYmlERHRudk9RQ2Z2SGZ3dnhFZDNUcG9HZmZ2ZmZ6cFBrcFItU1E?oc=5",
+    "title": "오피셜: 리버풀, 22세 수비수 루크 체임버스와 2029년까지 계약 연장",
+    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1lWko0djk2OGpoM0kybkxoalZzbGRzYndYa25YUko5eUE1cU5qbXNxaFJzSDVJMEdrUEpiM0U4aVRXZlFSYmlERHRudk9RQ2Z2SGZ3dnhFZDNUcG9HZmZ2ZmZ6cFBrcFItU1E?oc=5",
+    "source": "AllFootball",
+    "date": 1796345018000,
+    "added": 1796365026945,
+    "tag": "상대 소식",
+    "titleKo": "오피셜: 리버풀, 22세 수비수 루크 체임버스와 2029년까지 계약 연장"
    },
    {
     "id": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNeU1mU2pXdFJ5U1BPci01dVMzTFNqSVdoa2VIYTM5N3ZkQzFMdVNWdjY3bHlQd3A0bjRWMVBZcXAzbFE0TVVNLTdQMmRUa0ZoeUdmMkRnYnFfZHBYeW5pQnkwR1dwWm53blV2MWlCbmJwSWtMaEZZZWtrVFA0WUp4cVp6c1dDbDNTNVhSZnkwY2M0c1MzVFFjS3JTLWdDSno4akRJT0FjTFp5Z3puOHo1M2szdGxhSDNueW1jTWxYcWEtWkhVaVppSG5aSTJfWV9GTVB0VENwWjRsU3BfekpYcmVJWGh0YVVQLWFhN3JnVzM?oc=5",
@@ -531,6 +611,16 @@
     "titleKo": "첼시 대 리버풀 경기 예측: 리버풀이 스탬퍼드 브리지에서 짜릿한 승리를 거둘 것"
    },
    {
+    "id": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOcm5fVHJVUkhVbHY0Z09JUU9EUjQ3ckVvM1V6bzd3Q3AzLTJHaURsRTFxSmphMGhnbE5xaEtrVDNvcUUtYUxlNnRrVDc0cWFicDl4bUJQN3V6NnFYN0swWGlRaUw1Nnl5ZExreWtvajRtMUFlLWFfTFhXRXlLTXhwbURCekdTVkFsY3lIdV92dHB3RGpQNjZQcmRWMHpiN3pfOXotR0NSM2xpMmMya0Y5eWFB?oc=5",
+    "title": "Florian Wirtz on his chip against Sunderland, confidence level and Liverpool's 'joy'",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOcm5fVHJVUkhVbHY0Z09JUU9EUjQ3ckVvM1V6bzd3Q3AzLTJHaURsRTFxSmphMGhnbE5xaEtrVDNvcUUtYUxlNnRrVDc0cWFicDl4bUJQN3V6NnFYN0swWGlRaUw1Nnl5ZExreWtvajRtMUFlLWFfTFhXRXlLTXhwbURCekdTVkFsY3lIdV92dHB3RGpQNjZQcmRWMHpiN3pfOXotR0NSM2xpMmMya0Y5eWFB?oc=5",
+    "source": "Liverpool FC",
+    "date": 1796306433000,
+    "added": 1796365026944,
+    "tag": "상대 소식",
+    "titleKo": "플로리안 비르츠가 선덜랜드전에서 보여준 칩슛, 자신감, 그리고 리버풀의 '기쁨'에 대해 이야기합니다."
+   },
+   {
     "id": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNMTM4YnNPakVJTjNwdFdNNEZqQmhNdWhhdmFjTWFBNXlMMjZmOGVaaDlKcDdvT3E0U1E5cEg5SERIUmkxQUc4bm5hWVlZSUhFMUdHWGtKSHgzVzJKNjhQVWlYdGpPRFBDUFN0TjRwU3lLQ3g2MjgzRGdVY2hXSDV5NjZHWC01UmdMZlVkR2dORVhRMEN3cnFKSUltbndEN2M?oc=5",
     "title": "Why Folarin Balogun Is Key to Liverpool, Chelsea’s Chances of Lamine Camara Transfer",
     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNMTM4YnNPakVJTjNwdFdNNEZqQmhNdWhhdmFjTWFBNXlMMjZmOGVaaDlKcDdvT3E0U1E5cEg5SERIUmkxQUc4bm5hWVlZSUhFMUdHWGtKSHgzVzJKNjhQVWlYdGpPRFBDUFN0TjRwU3lLQ3g2MjgzRGdVY2hXSDV5NjZHWC01UmdMZlVkR2dORVhRMEN3cnFKSUltbndEN2M?oc=5",
@@ -749,96 +839,6 @@
     "added": 1796317169003,
     "tag": "상대 소식",
     "titleKo": "리버풀이 첼시를 상대로 우승 경쟁을 이어가기 위해 알아둬야 할 모든 것"
-   },
-   {
-    "id": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9YQnp1eGR1UjE5Y2FxcmhrMUFkakZTdjdOQmZUUXZmbWRxeXlhUmFZRmk4bGkzZTJUTzJ2ZHhYMUw0RkV2bEx5MjVsb21QQQ?oc=5",
-    "title": "Xabi Alonso says 'everything can happen' as Chelsea slide continues before Crystal Palace",
-    "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9YQnp1eGR1UjE5Y2FxcmhrMUFkakZTdjdOQmZUUXZmbWRxeXlhUmFZRmk4bGkzZTJUTzJ2ZHhYMUw0RkV2bEx5MjVsb21QQQ?oc=5",
-    "source": "懂球帝",
-    "date": 1796296080000,
-    "added": 1796337384288,
-    "tag": "도발·발언",
-    "titleKo": "사비 알론소, \"첼시의 부진이 계속되는 가운데 무엇이든 일어날 수 있다\"고 말해"
-   },
-   {
-    "id": "https://news.google.com/rss/articles/CBMingFBVV95cUxPUWpJWDVTQl9ZckZpcXlXcjk5QW9iWElwbFJGWlVjNlJBWGJWUjFmWm03RHhxUFBtRlVCckpqS1djMjFhLWV4QlJTZVZYYkFYak9HTzZja3JKTGd0bnZyTjEtU0lXMWRZWFh2ZWIxN09aOC1naXNQSWJYRV95YlRwOFdiX0pfbHUxb1NXdmF5X3JGRlA0NTNGaVc3SV9LUQ?oc=5",
-    "title": "Chelsea / Liverpool - Premier League - Stamford Bridge, London",
-    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPUWpJWDVTQl9ZckZpcXlXcjk5QW9iWElwbFJGWlVjNlJBWGJWUjFmWm03RHhxUFBtRlVCckpqS1djMjFhLWV4QlJTZVZYYkFYak9HTzZja3JKTGd0bnZyTjEtU0lXMWRZWFh2ZWIxN09aOC1naXNQSWJYRV95YlRwOFdiX0pfbHUxb1NXdmF5X3JGRlA0NTNGaVc3SV9LUQ?oc=5",
-    "source": "Liverpool FC",
-    "date": 1796295963000,
-    "added": 1796310064303,
-    "tag": "상대 소식",
-    "titleKo": "첼시 / 리버풀 - 프리미어리그 - 런던 스탬퍼드 브리지"
-   },
-   {
-    "id": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9KQ3JyajdMdWx5Tmp0cnpQMHNIZU80eTVYcjNaUjI3RVduMEpXV1JPRl83c2VnWXQwN3dfdFhVU2JmSDBVTW5WeVNXa09UUFE?oc=5",
-    "title": "Barcola 늦은 결승골, 리버풀 2-1로 선더랜드 꺾고 선두와 5점 차",
-    "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9KQ3JyajdMdWx5Tmp0cnpQMHNIZU80eTVYcjNaUjI3RVduMEpXV1JPRl83c2VnWXQwN3dfdFhVU2JmSDBVTW5WeVNXa09UUFE?oc=5",
-    "source": "懂球帝",
-    "date": 1796295240000,
-    "added": 1796331435492,
-    "tag": "상대 소식",
-    "titleKo": "Barcola 늦은 결승골, 리버풀 2-1로 선더랜드 꺾고 선두와 5점 차"
-   },
-   {
-    "id": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNWDlCbG1RMFVUWU9mVndTTWFycnZUeGFPaFV5bF90YXZBdmM3bE16OHZGcHhiajU3MmhjQlhkZ0xyYXI4SktXRkV5Q1Atc1JEajQ0Zmd5aXpjTmFPVG55SVpyb3F0dERLc01KRkFlOXZVMVBVRmRKaWRKTHpNYWFmVElCVEI0bnZuTHl4aEEwX0pzTUJDRmhYcnlsTVl5bzdNXzRNTg?oc=5",
-    "title": "Why Liverpool ‘dodged a bullet’ on Xabi Alonso – but it can still work for Chelsea",
-    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNWDlCbG1RMFVUWU9mVndTTWFycnZUeGFPaFV5bF90YXZBdmM3bE16OHZGcHhiajU3MmhjQlhkZ0xyYXI4SktXRkV5Q1Atc1JEajQ0Zmd5aXpjTmFPVG55SVpyb3F0dERLc01KRkFlOXZVMVBVRmRKaWRKTHpNYWFmVElCVEI0bnZuTHl4aEEwX0pzTUJDRmhYcnlsTVl5bzdNXzRNTg?oc=5",
-    "source": "The Independent",
-    "date": 1796292960000,
-    "added": 1796301363795,
-    "tag": "상대 소식",
-    "titleKo": "리버풀이 샤비 알론소 영입을 피한 이유 - 하지만 첼시에는 여전히 적합할 수 있음"
-   },
-   {
-    "id": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNaEZyWlFBRW5IVi1mSmJELV9WelNUdTFLLXkzcUpOU0FCZFdTT1hLb0UxcGZCQ21wWXJseVFVVUQ1b0hWYXhaRVI0Mmp0UDBBU01nNDdrNTJGaGhJWTV1OVVZdm9Md0JKZGMyT0Y0bk0tcXFkM1ZDYmJ3aUMwOVNZT01TQnlfaXg4N2p6dzI5SkJGRE12?oc=5",
-    "title": "Chelsea vs Liverpool predictions: Premier League tips & 4/1 Bet Builder",
-    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNaEZyWlFBRW5IVi1mSmJELV9WelNUdTFLLXkzcUpOU0FCZFdTT1hLb0UxcGZCQ21wWXJseVFVVUQ1b0hWYXhaRVI0Mmp0UDBBU01nNDdrNTJGaGhJWTV1OVVZdm9Md0JKZGMyT0Y0bk0tcXFkM1ZDYmJ3aUMwOVNZT01TQnlfaXg4N2p6dzI5SkJGRE12?oc=5",
-    "source": "Ladbrokes",
-    "date": 1796292380000,
-    "added": 1796356932499,
-    "tag": "라인업·팀뉴스",
-    "titleKo": "첼시 vs 리버풀 경기 예측: 프리미어리그 베팅 팁 및 4/1 베트 빌더"
-   },
-   {
-    "id": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOQXVZWktJWjBHVmMwekNRQ2hYZFZqbG1fUEhFc202SjFaXzFkaG9XY2syWWlXQ1ItUWZMZ2RITUIzM0J2MEVpNVd0Mi05dVRfam0xLWtkd0lTOG1xMFdnbFotRFd4aGV4YUpMQlRPY2dvZTU1VWVUemVxTWtFWDBOTGJoY1hJakZqbFhuX1htZElMd1NjT3U1UW9ybDk5QVlmOVowVmNpVnZFeUVwYWpkczdMeHRtMXFBSWY0NVFPN21pc3JXb0NRNWNaa1hIZEltWXh0blZHMUhDX25LRHVhOVlLVmIydzZhdFZWSQ?oc=5",
-    "title": "Chelsea injury, suspension list and return dates vs. Liverpool: Joao Pedro, Jorrel Hato latest",
-    "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOQXVZWktJWjBHVmMwekNRQ2hYZFZqbG1fUEhFc202SjFaXzFkaG9XY2syWWlXQ1ItUWZMZ2RITUIzM0J2MEVpNVd0Mi05dVRfam0xLWtkd0lTOG1xMFdnbFotRFd4aGV4YUpMQlRPY2dvZTU1VWVUemVxTWtFWDBOTGJoY1hJakZqbFhuX1htZElMd1NjT3U1UW9ybDk5QVlmOVowVmNpVnZFeUVwYWpkczdMeHRtMXFBSWY0NVFPN21pc3JXb0NRNWNaa1hIZEltWXh0blZHMUhDX25LRHVhOVlLVmIydzZhdFZWSQ?oc=5",
-    "source": "Sports Mole",
-    "date": 1796291749000,
-    "added": 1796292931933,
-    "tag": "라인업·팀뉴스",
-    "titleKo": "첼시 부상, 출장 정지 명단 및 리버풀전 복귀 일정: 주앙 페드로, 조렐 하토 최근 소식"
-   },
-   {
-    "id": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNdW9iS2dJSkU2WnMtSDl2QVN4QUxjeXlyTHlLa2Vxd3M3SlQydVlHX1VqZGw3RXZpREE0LXdlMjR4d2QxWWRzb0lXWTJ0VVp6djRZWGdGWGZGeUl4cjhkdDlHS2RXWHRfYjcydnhGSGVMOXBURHVkMEcwVDA3MHRZc3pRbjVPSnJOclVHSkZJbVM0dVFSNmlHaFVwVFJFTnlCTmEzVmJXcW10bEcwYUVDRFJZTll2ODczeC0tNlpYcFZUU3RfVVdGNUNicm9Kb0hHaGRUbE5jZlZ3ekNUeVdPLXJmUlVocDA3blhISzRPMTFROUlUWEViS2V4anpabnNvS3pheGpuSkhzRms?oc=5",
-    "title": "Chelsea and Liverpool transfer news: Three reasons why Lamine Camara may yet stay at Monaco in January",
-    "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNdW9iS2dJSkU2WnMtSDl2QVN4QUxjeXlyTHlLa2Vxd3M3SlQydVlHX1VqZGw3RXZpREE0LXdlMjR4d2QxWWRzb0lXWTJ0VVp6djRZWGdGWGZGeUl4cjhkdDlHS2RXWHRfYjcydnhGSGVMOXBURHVkMEcwVDA3MHRZc3pRbjVPSnJOclVHSkZJbVM0dVFSNmlHaFVwVFJFTnlCTmEzVmJXcW10bEcwYUVDRFJZTll2ODczeC0tNlpYcFZUU3RfVVdGNUNicm9Kb0hHaGRUbE5jZlZ3ekNUeVdPLXJmUlVocDA3blhISzRPMTFROUlUWEViS2V4anpabnNvS3pheGpuSkhzRms?oc=5",
-    "source": "Sports Mole",
-    "date": 1796290728000,
-    "added": 1796292931933,
-    "tag": "상대 소식",
-    "titleKo": "첼시와 리버풀 이적 소식: 라민 카마라가 1월에도 모나코에 남을 수 있는 세 가지 이유"
-   },
-   {
-    "id": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNaDhzTjhVUzRJOVBzdVBRTS1ka2NMLUJPSi1ObVVNeXNIMEFMZlE2Nm41M0NxZ2RaajEwSEsxNkNqUW44dDZRZWpBWTQtVXRWWHNjUVIzQ0ZnUncxZlNMeXMtR19Nb0dURkYtdFRVVzBJd3ZRem5xTTBYOFJCWFptR1R1Z1gzVWFTUmFBSUJ5U0x3M3NNV3BMWm9lLVZpQms3Uk9FRlhKVC1ZazhlNi1mYg?oc=5",
-    "title": "Virgil van Dijk reaction | 'Last-minute winner always a great feeling - now we focus on Chelsea'",
-    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNaDhzTjhVUzRJOVBzdVBRTS1ka2NMLUJPSi1ObVVNeXNIMEFMZlE2Nm41M0NxZ2RaajEwSEsxNkNqUW44dDZRZWpBWTQtVXRWWHNjUVIzQ0ZnUncxZlNMeXMtR19Nb0dURkYtdFRVVzBJd3ZRem5xTTBYOFJCWFptR1R1Z1gzVWFTUmFBSUJ5U0x3M3NNV3BMWm9lLVZpQms3Uk9FRlhKVC1ZazhlNi1mYg?oc=5",
-    "source": "Liverpool FC",
-    "date": 1796290434000,
-    "added": 1796292931933,
-    "tag": "상대 소식",
-    "titleKo": "비르힐 반 다이크의 반응 | '막판에 결승골을 넣는 것은 언제나 기분 좋은 일입니다. 이제 첼시전에 집중하겠습니다.'"
-   },
-   {
-    "id": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOSUxpY3drdGtoeUZ1OXVoYXNHejN3bjFVamFJZFlCMVZiblV6RFNxa0JsOW5JTlc4NUJoZExPSXlUMmJSQkdkNE1SYWZvS3lGajZqWHRSMWtDalFTYldMaXdZb0IyaU9FODk0YnNTcVVFVkJDUnExclVzTHMxbUpBMVRPT29GOXRERml3QTkxbTZ3RV9IZDBF?oc=5",
-    "title": "Chelsea FC - Liverpool FC prediction & tips 05.12.2026",
-    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOSUxpY3drdGtoeUZ1OXVoYXNHejN3bjFVamFJZFlCMVZiblV6RFNxa0JsOW5JTlc4NUJoZExPSXlUMmJSQkdkNE1SYWZvS3lGajZqWHRSMWtDalFTYldMaXdZb0IyaU9FODk0YnNTcVVFVkJDUnExclVzTHMxbUpBMVRPT29GOXRERml3QTkxbTZ3RV9IZDBF?oc=5",
-    "source": "Transfermarkt",
-    "date": 1796289973000,
-    "added": 1796292931933,
-    "tag": "라인업·팀뉴스",
-    "titleKo": "첼시 FC - 리버풀 FC 전력 분석 및 베팅 팁 2026년 12월 5일"
    }
   ]
  },
@@ -855,6 +855,18 @@
    "titleKo": "“솔직히 이기려는 마음이 부족했다”… 첼시 3연패 원인 짚은 카이세도의 자기반성, 극장 역전승 후 “이게 필요했다”",
    "imgTried": true,
    "image": "https://cdn.besteleven.com/news/photo/202612/314604_246203_3222.jpg"
+  },
+  {
+   "id": "https://www.nytimes.com/athletic/7833814/2026/12/04/premier-league-predictions-gw14/",
+   "title": "Premier League predictions: Arsenal vs Tottenham, Chelsea vs Liverpool and the rest of GW14",
+   "link": "https://www.nytimes.com/athletic/7833814/2026/12/04/premier-league-predictions-gw14/",
+   "source": "The Athletic",
+   "group": "영국 언론",
+   "date": 1796361190000,
+   "image": "https://static01.nyt.com/athletic/uploads/wp/2026/12/03171603/gameweek-14-promo-1.png",
+   "added": 1796365026000,
+   "cat": null,
+   "titleKo": "프리미어리그 예측: 아스널 vs 토트넘, 첼시 vs 리버풀 및 나머지 GW14 경기"
   },
   {
    "id": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNNGZGMENqdy1PXy1OeTd2aEUzNHM2V29mc3BqbXlvWUV4VFNZclBLQjVuTXJ4Zi1jNjR3V2JoVEJ2ay13eEJEWjg3TGwyZjM2Nlh3emVtd2dSWnJOM1BzSkxncTRWTXk2NEhvNlcwUnJWVEpiZXVibllRdHEtbzJLaFdxX01jckFWQ2RkLWNMRDJZS0VRVDctNDlzTmNIbVVMOHc?oc=5",
@@ -4246,17 +4258,6 @@
    "added": 1796172781805,
    "cat": null,
    "titleKo": "첼시 - 일종의 불안정함과 안정성을 동시에 지닌 팀."
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOY1VWU3VYWU1JMmZIV2sxNUxCb0xxY3M5dExnNHdOQ2lOakkzTms4d1RBZHV6aWgwcndrd0tSYTFvcnUzbEdkXzh3c2xZdFJHR1RkSjhVcHFJTXh3aUZ4ZU9OLVZEYlVHZ2JtNHJaQ2lvQVk2c2RiRzRLR0tOblVjcG5XQlpSb09PcXdEVGJzWGtZTk0?oc=5",
-   "title": "Xabi Alonso on Chelsea's losing 'habit' and relegation fears as losses pile up",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOY1VWU3VYWU1JMmZIV2sxNUxCb0xxY3M5dExnNHdOQ2lOakkzTms4d1RBZHV6aWgwcndrd0tSYTFvcnUzbEdkXzh3c2xZdFJHR1RkSjhVcHFJTXh3aUZ4ZU9OLVZEYlVHZ2JtNHJaQ2lvQVk2c2RiRzRLR0tOblVjcG5XQlpSb09PcXdEVGJzWGtZTk0?oc=5",
-   "source": "Yahoo Sports",
-   "group": "영국 언론",
-   "date": 1796166472000,
-   "added": 1796222020206,
-   "cat": null,
-   "titleKo": "샤비 알론소, 첼시의 패배 '습관'과 강등 우려에 대해 언급"
   }
  ]
 }
