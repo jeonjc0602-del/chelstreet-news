@@ -1,8 +1,8 @@
 {
- "updated": 1796374529896,
+ "updated": 1796378350140,
  "stats": {
   "BBC Sport": 24,
-  "Sky Sports": 0,
+  "Sky Sports": 1,
   "talkSPORT": 5,
   "The Guardian": "실패: 403",
   "football.london": 25,
@@ -14,21 +14,21 @@
   "Independent": 2,
   "Express": 0,
   "Sports Mole": 12,
-  "CaughtOffside": 0,
+  "CaughtOffside": 1,
   "90min": 1,
   "The Athletic": 3,
   "구글뉴스(영어)": 64,
   "인터풋볼": 1,
   "풋볼리스트": 0,
   "베스트일레븐": 3,
-  "구글뉴스(한국어)": 45,
+  "구글뉴스(한국어)": 43,
   "Talk Chelsea": 10,
   "Chelsea News": 10,
   "The Chelsea Blog": 10,
   "Chelsea Supporters Trust": 10,
   "첼시 공식": 80,
   "FotMob": 10,
-  "이번 상대": "Liverpool · 새 기사 135건"
+  "이번 상대": "Liverpool · 새 기사 129건"
  },
  "match": {
   "id": "7350819799654841232",
@@ -40,6 +40,56 @@
   "kickoff": 1796473800000,
   "state": "pre",
   "items": [
+   {
+    "id": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxORlRPbDJqWUYzNjVKYzJrbmo0RjIyM0RQREstUFNraXBvUHdmSWM0WjdMeUpwTUdzNnJuRnhfZEsxWGtVMDVTbEloSDFYaldUeVphQjRqWUJKeklsaC1nYWgyYWNONTRVb05VcjkxaWlfMHM2RUg0TVdkMkIxVlVsU2k0VUFjM1U4Z3BLX3hYMmRudUpwajBiSm1UWnJNQ3MyeVE1N01xck1RTVRkQmZwV2RKWldzbHhCODdNNzJaWTVpXzlyU2wwd19hV2FDV1M5VE9nQ01pT09wWFpLbktDM0xpQdIB6wFBVV95cUxNNTNSY3hyc3Nqd3RZbE9IWGQxdXZRYmNhLWw5eTF5Q3VxMWp1ZUc5YndfU3JqckJWSW1TYmRfLTlObDFVcGRCYkY3X2hwd0w2V01ZRHg1Z2JUbnZ2N2R3RENqbWFVTE9yeUNpLWp1a3UyeTVfd21uLVpJeFFuQmNHcjNkamlHUG9SS2lodmR4RUYwMkYzdng5N1J4Q1cxRDVfUzNrT3BsMjJyY0JwSUZ6X0lmSGc0aUdaZVdRdER6ZU9XSFZla1QxZjdaODBwUVE1X2FKVS1lXzBZUHJ1RDVwdWtTOTFfaElyelM0?oc=5",
+    "title": "Chelsea v Liverpool: Reds to slip against former favourite",
+    "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxORlRPbDJqWUYzNjVKYzJrbmo0RjIyM0RQREstUFNraXBvUHdmSWM0WjdMeUpwTUdzNnJuRnhfZEsxWGtVMDVTbEloSDFYaldUeVphQjRqWUJKeklsaC1nYWgyYWNONTRVb05VcjkxaWlfMHM2RUg0TVdkMkIxVlVsU2k0VUFjM1U4Z3BLX3hYMmRudUpwajBiSm1UWnJNQ3MyeVE1N01xck1RTVRkQmZwV2RKWldzbHhCODdNNzJaWTVpXzlyU2wwd19hV2FDV1M5VE9nQ01pT09wWFpLbktDM0xpQdIB6wFBVV95cUxNNTNSY3hyc3Nqd3RZbE9IWGQxdXZRYmNhLWw5eTF5Q3VxMWp1ZUc5YndfU3JqckJWSW1TYmRfLTlObDFVcGRCYkY3X2hwd0w2V01ZRHg1Z2JUbnZ2N2R3RENqbWFVTE9yeUNpLWp1a3UyeTVfd21uLVpJeFFuQmNHcjNkamlHUG9SS2lodmR4RUYwMkYzdng5N1J4Q1cxRDVfUzNrT3BsMjJyY0JwSUZ6X0lmSGc0aUdaZVdRdER6ZU9XSFZla1QxZjdaODBwUVE1X2FKVS1lXzBZUHJ1RDVwdWtTOTFfaElyelM0?oc=5",
+    "source": "Betfair",
+    "date": 1796377595000,
+    "added": 1796378330784,
+    "tag": "상대 소식",
+    "titleKo": "첼시 대 리버풀: 전(前) 우승 후보를 상대로 미끄러질 '레즈'"
+   },
+   {
+    "id": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOcVhQWVNOZDVNOXlkNVpQMFdadUhqZUg4VkpHdmZqcWVUcHdYQzdzWVhkOGNfMngyTHdfR1QwZ0J4aVhINjRsOFc3N0ZOdnBLOFFwb3hDa3c5UXR4R0cyNFNrRi1OcXA5eEdpaWFZQ1J4MGpfc1lST01xM0lWWW1aRnJHU0E1YlAtOC0xMG9CT2R1U2PSAZgBQVVfeXFMTnVrTlJTd3gwS0otQ21tbkJSVXRfdWVKdk5BbXh0Unh5UWJtdjVHYXRNejBmYTMySkFaNlJSVVJfWGFtcnE2VVg2Z2g5N3JPekVHd2FrS3Y0ZjZ3d3FQSWdSWmczY3VOMl83a0g0SHVuUXRYaGgyUm9ueThTb243amFoNFdrRVRndE9wX1pONnZ0NlBKVFhJMHQ?oc=5",
+    "title": "The eight players set to miss Chelsea vs Liverpool as Xabi Alonso gets major double boost",
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOcVhQWVNOZDVNOXlkNVpQMFdadUhqZUg4VkpHdmZqcWVUcHdYQzdzWVhkOGNfMngyTHdfR1QwZ0J4aVhINjRsOFc3N0ZOdnBLOFFwb3hDa3c5UXR4R0cyNFNrRi1OcXA5eEdpaWFZQ1J4MGpfc1lST01xM0lWWW1aRnJHU0E1YlAtOC0xMG9CT2R1U2PSAZgBQVVfeXFMTnVrTlJTd3gwS0otQ21tbkJSVXRfdWVKdk5BbXh0Unh5UWJtdjVHYXRNejBmYTMySkFaNlJSVVJfWGFtcnE2VVg2Z2g5N3JPekVHd2FrS3Y0ZjZ3d3FQSWdSWmczY3VOMl83a0g0SHVuUXRYaGgyUm9ueThTb243amFoNFdrRVRndE9wX1pONnZ0NlBKVFhJMHQ?oc=5",
+    "source": "Football London",
+    "date": 1796377077000,
+    "added": 1796378330784,
+    "tag": "상대 소식",
+    "titleKo": "사비 알론소가 큰 두 가지 호재를 맞이한 가운데, 첼시-리버풀전에 결장할 8명의 선수"
+   },
+   {
+    "id": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPZGFzMHBYUXlHWnA2UVBsWU52aG5rQ3VxNVJjdE1JYTZmdk41ekNHMDZOTm1iUFp6LU9iMUJvWkd1RmdiN0hXejI2OTNfZWpJal9NcEctbHkxYXY5REMwM0RXX0t6MG94aWpDZDE4UUZ3MWZFOGd1WE9BbDdVNmlVRFZB?oc=5",
+    "title": "Andoni Iraola's pre-Chelsea press conference",
+    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPZGFzMHBYUXlHWnA2UVBsWU52aG5rQ3VxNVJjdE1JYTZmdk41ekNHMDZOTm1iUFp6LU9iMUJvWkd1RmdiN0hXejI2OTNfZWpJal9NcEctbHkxYXY5REMwM0RXX0t6MG94aWpDZDE4UUZ3MWZFOGd1WE9BbDdVNmlVRFZB?oc=5",
+    "source": "Liverpool FC",
+    "date": 1796375858000,
+    "added": 1796378330784,
+    "tag": "상대 소식",
+    "titleKo": "안도니 이라올라 감독의 첼시전 전 기자회견"
+   },
+   {
+    "id": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNaDhzTjhVUzRJOVBzdVBRTS1ka2NMLUJPSi1ObVVNeXNIMEFMZlE2Nm41M0NxZ2RaajEwSEsxNkNqUW44dDZRZWpBWTQtVXRWWHNjUVIzQ0ZnUncxZlNMeXMtR19Nb0dURkYtdFRVVzBJd3ZRem5xTTBYOFJCWFptR1R1Z1gzVWFTUmFBSUJ5U0x3M3NNV3BMWm9lLVZpQms3Uk9FRlhKVC1ZazhlNi1mYg?oc=5",
+    "title": "Virgil van Dijk reaction | 'Last-minute winner always a great feeling - now we focus on Chelsea'",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNaDhzTjhVUzRJOVBzdVBRTS1ka2NMLUJPSi1ObVVNeXNIMEFMZlE2Nm41M0NxZ2RaajEwSEsxNkNqUW44dDZRZWpBWTQtVXRWWHNjUVIzQ0ZnUncxZlNMeXMtR19Nb0dURkYtdFRVVzBJd3ZRem5xTTBYOFJCWFptR1R1Z1gzVWFTUmFBSUJ5U0x3M3NNV3BMWm9lLVZpQms3Uk9FRlhKVC1ZazhlNi1mYg?oc=5",
+    "source": "Liverpool FC",
+    "date": 1796375083000,
+    "added": 1796378330784,
+    "tag": "상대 소식",
+    "titleKo": "비르힐 판 다이크의 반응 | '막판에 터진 결승골은 언제나 짜릿한 기분을 선사합니다. 이제 첼시전에 집중하겠습니다.'"
+   },
+   {
+    "id": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNX2cweFhxOHYwQW01a2xkZVM1SURMUDdhUTRPOGYzX1BXRXViZWFTdzhFRmNvWWRXcU5CNWJ2eUtzOGxCRk43a2lMR0dRYnR0N1BBRVJULWVJa3M5WDVqbnQ3Z0Y1cGU1SFIyNVdybVNvcFNvZTYxM3gtaEg4cmdnZzgxbXdJRzJLeUF4TTRpT2tsN2NOZjhSeQ?oc=5",
+    "title": "Premier League: 12 statistics to know before Chelsea v Liverpool",
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNX2cweFhxOHYwQW01a2xkZVM1SURMUDdhUTRPOGYzX1BXRXViZWFTdzhFRmNvWWRXcU5CNWJ2eUtzOGxCRk43a2lMR0dRYnR0N1BBRVJULWVJa3M5WDVqbnQ3Z0Y1cGU1SFIyNVdybVNvcFNvZTYxM3gtaEg4cmdnZzgxbXdJRzJLeUF4TTRpT2tsN2NOZjhSeQ?oc=5",
+    "source": "Liverpool FC",
+    "date": 1796374853000,
+    "added": 1796378330784,
+    "tag": "상대 소식",
+    "titleKo": "프리미어리그: 첼시 대 리버풀 경기를 앞두고 알아두어야 할 12가지 통계"
+   },
    {
     "id": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPeGZxcHBBamhpOXdtNVRvRVU4bTBTb0FXdTN1NWVrZHNtUkU5a0JDZGMwSXFiWmRTNnp1enN5c3pnU3czY28zci1vWHhUQ3dwVTkwZWRkNGVkRExLOVRsdXZMeXFXeWtYWlI0TXRVZ3dTWi02cWY3X3ZMLTBxLW9lODFkY2ZNOElUeENEM0RYeGhzRjY4aGYyUzYybkxkaVpnTWRCSkdaYUFiQ0NMbjlFeFNKMDRXNmQ1WFJSTWk1d1FsQkp0ZEE?oc=5",
     "title": "Liverpool, Real Madrid and Barcelona eye cut-price swoop for Bayern Munich star Dayot Upamecano",
@@ -191,6 +241,16 @@
     "titleKo": "프리미어 리그 첼시 대 리버풀 점수 예측"
    },
    {
+    "id": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1UUjRPdTE5WlRkNkVRdVlxSXQ0SlhweF92STRFQVZkSWhJNHRFVG5XMzA5OHc1WG10ekUtZE4xeXhGRWlwMFlsdHBsZDF2U1E?oc=5",
+    "title": "Chelsea host Liverpool, Tottenham face leaders Arsenal in Premier League weekend",
+    "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1UUjRPdTE5WlRkNkVRdVlxSXQ0SlhweF92STRFQVZkSWhJNHRFVG5XMzA5OHc1WG10ekUtZE4xeXhGRWlwMFlsdHBsZDF2U1E?oc=5",
+    "source": "懂球帝",
+    "date": 1796359800000,
+    "added": 1796378330785,
+    "tag": "상대 소식",
+    "titleKo": "프리미어리그 주말 경기에서 첼시가 리버풀을 홈으로 맞이하고, 토트넘이 선두 아스널과 맞붙습니다."
+   },
+   {
     "id": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNNGZGMENqdy1PXy1OeTd2aEUzNHM2V29mc3BqbXlvWUV4VFNZclBLQjVuTXJ4Zi1jNjR3V2JoVEJ2ay13eEJEWjg3TGwyZjM2Nlh3emVtd2dSWnJOM1BzSkxncTRWTXk2NEhvNlcwUnJWVEpiZXVibllRdHEtbzJLaFdxX01jckFWQ2RkLWNMRDJZS0VRVDctNDlzTmNIbVVMOHc?oc=5",
     "title": "첼시 - 리버풀 빅매치 뒤에 숨겨진 인연",
     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNNGZGMENqdy1PXy1OeTd2aEUzNHM2V29mc3BqbXlvWUV4VFNZclBLQjVuTXJ4Zi1jNjR3V2JoVEJ2ay13eEJEWjg3TGwyZjM2Nlh3emVtd2dSWnJOM1BzSkxncTRWTXk2NEhvNlcwUnJWVEpiZXVibllRdHEtbzJLaFdxX01jckFWQ2RkLWNMRDJZS0VRVDctNDlzTmNIbVVMOHc?oc=5",
@@ -309,6 +369,16 @@
     "added": 1796337384288,
     "tag": "상대 소식",
     "titleKo": "경기 보고서: 리버풀, 입스위치와의 경기에서 3-2 승리로 FA 유스컵 여정 시작"
+   },
+   {
+    "id": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQay14ZnA1N3lTekJnLTlnSzdGM3AzYWhVVnNFU00zaXowMjYxSVlSZlJEZEsxN1NOQXBBbmxLMlJvQ1lDTHN5MElDeXpEN3Z6TVJPZlItQkVlUmNPT21vSjFLdnJGSEtVYlIwT3pROFhRcEx0NFNsaHg4VkdiT3EzeFduNW5CWUo3dzR5Y0N6WnQxbXl4eUdwX25YZGVQT29sOEtfQnUwelczQzV2czdhQ1hwaUFkM0RGbmFtTHQzV1FzbnlVQ1U5MGNSTEdRM0cxcjFoM2hVZndPVXZwWTVneWg2dGxXZVFxcjFBWjNWU2FxakE?oc=5",
+    "title": "Sunderland say Pro Ref chief Howard Webb acknowledged 'mistake' in build-up to Florian Wirtz's opener for Liverpool",
+    "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQay14ZnA1N3lTekJnLTlnSzdGM3AzYWhVVnNFU00zaXowMjYxSVlSZlJEZEsxN1NOQXBBbmxLMlJvQ1lDTHN5MElDeXpEN3Z6TVJPZlItQkVlUmNPT21vSjFLdnJGSEtVYlIwT3pROFhRcEx0NFNsaHg4VkdiT3EzeFduNW5CWUo3dzR5Y0N6WnQxbXl4eUdwX25YZGVQT29sOEtfQnUwelczQzV2czdhQ1hwaUFkM0RGbmFtTHQzV1FzbnlVQ1U5MGNSTEdRM0cxcjFoM2hVZndPVXZwWTVneWg2dGxXZVFxcjFBWjNWU2FxakE?oc=5",
+    "source": "Sky Sports",
+    "date": 1796331580000,
+    "added": 1796378330785,
+    "tag": "상대 소식",
+    "titleKo": "선덜랜드, 프로심판기구(PGMOL) 책임자 하워드 웹이 리버풀의 플로리안 비르츠 선제골 과정에서 '실수'를 인정했다고 밝힘"
    },
    {
     "id": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPRzVzT3UzdVp5clBaMnNNSGZnMUdHcm03ci04T2NJMVVzYkE0emdzZ2lqamRsOHJYTnFqUnZxUURHV3podXlmaEhHODFhR2R3ajgzVF92cnNGQjI1NjRGVzhqYkozS21YbXdUV2RxSkN4TldIdzFaWDF4T3hDUHgzVFNOcVNNYThWazJNNlNUdXBjb3Jr?oc=5",
@@ -501,6 +571,16 @@
     "titleKo": "첼시 대 리버풀 경기 관련 팁 및 추천 베팅: 브리지에서 흥미진진한 무승부가 기다리고 있습니다"
    },
    {
+    "id": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB0ZWsxdVhNQzNBNWpQUWRIOXJqREZVZEpzUXRKcFZ6X3VWV29BSGlKcDhSZUZpS21tTExrcE5vUGtfUjZmZHRCc3MzZ0ZkYTg?oc=5",
+    "title": "Van Dijk hails Liverpool's last-minute winner over Sunderland, turns focus to Chelsea",
+    "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB0ZWsxdVhNQzNBNWpQUWRIOXJqREZVZEpzUXRKcFZ6X3VWV29BSGlKcDhSZUZpS21tTExrcE5vUGtfUjZmZHRCc3MzZ0ZkYTg?oc=5",
+    "source": "懂球帝",
+    "date": 1796320140000,
+    "added": 1796378330784,
+    "tag": "상대 소식",
+    "titleKo": "반 다이크, 리버풀의 선덜랜드전 막판 역전승을 찬사하며 첼시전에 집중"
+   },
+   {
     "id": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQblBLVHNhbi1tWUxWczEweUpqVFg2aUVsWm1tNWpFNFNQMDBWeTJsRTZJVnVSVG9RTmlTY2UweXFuYmVnVG5Rd1VoajdnXzc2RVZ1T2ZCbFNzaDZHTmtXclJSdWd5YVg4SmUyenB3dlBnNnJ4bWVwMjRsYWRBYTlSLXMzY0NfN1ltNmJwM3puMA?oc=5",
     "title": "Chelsea vs Liverpool Prediction: Premier League Preview",
     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQblBLVHNhbi1tWUxWczEweUpqVFg2aUVsWm1tNWpFNFNQMDBWeTJsRTZJVnVSVG9RTmlTY2UweXFuYmVnVG5Rd1VoajdnXzc2RVZ1T2ZCbFNzaDZHTmtXclJSdWd5YVg4SmUyenB3dlBnNnJ4bWVwMjRsYWRBYTlSLXMzY0NfN1ltNmJwM3puMA?oc=5",
@@ -519,6 +599,16 @@
     "added": 1796324154476,
     "tag": "상대 소식",
     "titleKo": "이라올라 감독, 리버풀전 이후 선수들의 피로를 인정... 바르콜라의 후반 추가시간 5분 결승골로 선덜랜드 2-1 승리"
+   },
+   {
+    "id": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5PTFp6ZFZwQUI1Q0ljcE1QcXgtYVVDUjFQUThpZ0J1LWR1LWJLeE91RV9tOE83My1PckpwOHE1WkQ4U1BsQ1VzQVQ1YUdwTFU?oc=5",
+    "title": "Chelsea Eye Liverpool's Ryan Gravenberch as Insider Says Reds Won't Sell",
+    "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5PTFp6ZFZwQUI1Q0ljcE1QcXgtYVVDUjFQUThpZ0J1LWR1LWJLeE91RV9tOE83My1PckpwOHE1WkQ4U1BsQ1VzQVQ1YUdwTFU?oc=5",
+    "source": "懂球帝",
+    "date": 1796318280000,
+    "added": 1796378330784,
+    "tag": "도발·발언",
+    "titleKo": "첼시, 리버풀의 라이언 흐라번베르흐 영입 검토 중. 내부 소식통에 따르면 리버풀은 매각하지 않을 것이라고 함"
    },
    {
     "id": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQZjhxVWUwU3FuRUYwMXBOcW5QRW5DbGh6aW1JaXd1Y0pZN1JRZTJXS1k1N256ZDViSnhXM254M0hjdE1jTGpSbms0Vm1ZZk1IMkpzQnV0TVNzTW1SQUcwZ01wVXhITVZPZklzajNWYTJ0YkJpSHFIaWg0WFdyZHBrU2Y2a3JGZ2ZjR3JrMFprZXlXQWE0TFN6YUpTVUpMWHNraEVjTnlUaUJYVUExQjVhbmprN214N2RjX0UySGZ1RXh6anhJQ3ZRYkdYWmIxbUM0dGVyc1RWUHE?oc=5",
@@ -691,6 +781,16 @@
     "titleKo": "리버풀 베스트 11 vs 첼시: 확정된 팀 소식 및 예상 선발 명단"
    },
    {
+    "id": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPSzlJQVhfeU1sSXBvaHN5Q1V0RVNBekVhYWZvMTlVcE9CZjdZQnBBT1g4S1lCYWZSQm9EWXRKQWlUT1dMR0cyOE5DSzZ2RW5XdW02dEloSWFZU3lOVko1bWN4TXVzbEFpMTNEbGh2VEd4bGpXMUE2NzczOWlEYjJUeXIxbzFPYXIzdHc?oc=5",
+    "title": "Liverpool XI vs Chelsea: Confirmed team news, predicted lineup, injury latest for Premier League",
+    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPSzlJQVhfeU1sSXBvaHN5Q1V0RVNBekVhYWZvMTlVcE9CZjdZQnBBT1g4S1lCYWZSQm9EWXRKQWlUT1dMR0cyOE5DSzZ2RW5XdW02dEloSWFZU3lOVko1bWN4TXVzbEFpMTNEbGh2VEd4bGpXMUE2NzczOWlEYjJUeXIxbzFPYXIzdHc?oc=5",
+    "source": "Yahoo Sports",
+    "date": 1796307152000,
+    "added": 1796378330785,
+    "tag": "라인업·팀뉴스",
+    "titleKo": "리버풀 베스트 11 vs 첼시: 확정된 팀 소식, 예상 선발 명단, 프리미어리그 부상자 최신 소식"
+   },
+   {
     "id": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBNdDhIQzdiZjNuQWYyd0NmTXFMd0UteThkQ0RnMFdxNXlBTW5fQ2N6MGJGQkwwU3VEZTZLS3EzSnZUZVhydXV3WmFaamtfUkU?oc=5",
     "title": "Giovanni Leoni Returns for Liverpool U21 After 14-Month ACL Absence",
     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBNdDhIQzdiZjNuQWYyd0NmTXFMd0UteThkQ0RnMFdxNXlBTW5fQ2N6MGJGQkwwU3VEZTZLS3EzSnZUZVhydXV3WmFaamtfUkU?oc=5",
@@ -739,106 +839,6 @@
     "added": 1796365026944,
     "tag": "상대 소식",
     "titleKo": "플로리안 비르츠가 선덜랜드전에서 보여준 칩슛, 자신감, 그리고 리버풀의 '기쁨'에 대해 이야기합니다."
-   },
-   {
-    "id": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNMTM4YnNPakVJTjNwdFdNNEZqQmhNdWhhdmFjTWFBNXlMMjZmOGVaaDlKcDdvT3E0U1E5cEg5SERIUmkxQUc4bm5hWVlZSUhFMUdHWGtKSHgzVzJKNjhQVWlYdGpPRFBDUFN0TjRwU3lLQ3g2MjgzRGdVY2hXSDV5NjZHWC01UmdMZlVkR2dORVhRMEN3cnFKSUltbndEN2M?oc=5",
-    "title": "Why Folarin Balogun Is Key to Liverpool, Chelsea’s Chances of Lamine Camara Transfer",
-    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNMTM4YnNPakVJTjNwdFdNNEZqQmhNdWhhdmFjTWFBNXlMMjZmOGVaaDlKcDdvT3E0U1E5cEg5SERIUmkxQUc4bm5hWVlZSUhFMUdHWGtKSHgzVzJKNjhQVWlYdGpPRFBDUFN0TjRwU3lLQ3g2MjgzRGdVY2hXSDV5NjZHWC01UmdMZlVkR2dORVhRMEN3cnFKSUltbndEN2M?oc=5",
-    "source": "Sports Illustrated",
-    "date": 1796306405000,
-    "added": 1796310064303,
-    "tag": "상대 소식",
-    "titleKo": "폴라린 발로군이 리버풀에 중요한 이유, 첼시의 라민 카마라 영입 가능성"
-   },
-   {
-    "id": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPRFdMYkQ2TUwtVF84WnFJU2hxVGRFd2xUTXJiTVRqSk5Fc1F4NWVLMlp6TER4cW1IUG9kSktyTEVSa1haeUVlRXNmTWp5ZTN1UURwbmhEWjN0UzJ2Qlh4bWFvYzNJeFRtcUVjNUZDZTEzNm5BdW9DbUt5dF94dDJaYjhVQ29nb2cw?oc=5",
-    "title": "Friday | Watch Andoni Iraola's pre-Chelsea press conference live",
-    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPRFdMYkQ2TUwtVF84WnFJU2hxVGRFd2xUTXJiTVRqSk5Fc1F4NWVLMlp6TER4cW1IUG9kSktyTEVSa1haeUVlRXNmTWp5ZTN1UURwbmhEWjN0UzJ2Qlh4bWFvYzNJeFRtcUVjNUZDZTEzNm5BdW9DbUt5dF94dDJaYjhVQ29nb2cw?oc=5",
-    "source": "Liverpool FC",
-    "date": 1796306276000,
-    "added": 1796310064303,
-    "tag": "상대 소식",
-    "titleKo": "금요일 | 안도니 이라올라 감독의 첼시전 전 기자회견을 실시간으로 시청하세요"
-   },
-   {
-    "id": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNVlFiYTI4UHRlYlRCX0hCelBvTXN5OC1tdWxVVUZPYml6MHl0aHkxZkFfR2lPdTdmQm8yakRPeXdKOHU3amczLTVMRkxPUFUwZnV4eWc4LTZ6aXJrTFNxaFpxXzBtclhpcXJHSHNqcEtPU0VJcnppS2gxMzY1RVVvOGRXdWFCNEVMbmxyNC0xUFZPRGR5Mm5LYzlkR1dSTUNWRlJidjEzdk41SHhqUGs0b05vV3d3ZU9aOXEzXzFUMVcwRjNmOWJ6VEF3?oc=5",
-    "title": "Chelsea injury update: Joao Pedro, Lacroix, James latest return dates",
-    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNVlFiYTI4UHRlYlRCX0hCelBvTXN5OC1tdWxVVUZPYml6MHl0aHkxZkFfR2lPdTdmQm8yakRPeXdKOHU3amczLTVMRkxPUFUwZnV4eWc4LTZ6aXJrTFNxaFpxXzBtclhpcXJHSHNqcEtPU0VJcnppS2gxMzY1RVVvOGRXdWFCNEVMbmxyNC0xUFZPRGR5Mm5LYzlkR1dSTUNWRlJidjEzdk41SHhqUGs0b05vV3d3ZU9aOXEzXzFUMVcwRjNmOWJ6VEF3?oc=5",
-    "source": "London Evening Standard",
-    "date": 1796306192000,
-    "added": 1796370638971,
-    "tag": "라인업·팀뉴스",
-    "titleKo": "첼시 부상자 소식: 주앙 페드로, 라크루아, 제임스의 최근 복귀일"
-   },
-   {
-    "id": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVk9yVHdsU0lKMEJveTg0Z2FoZVBpLXE4T1ZUQVdNSW5pVkNiWUFQTUNHWnl0Uy1xWXR4bFU1MFJSX3A2ZWVnQkR4TDVGRWFaN2Q0aUxnQ243MG9RTFBrQXpNb2s2UlJCSFJfTk1zemZ3c2hYMUZtNlN3Y2pzZ2EzOFY5T0NkT2pXai1pS2g5dmc2dTJ5VDRpdEVteFQ0UUdrelU1clRXcVVRa2psSmZaak5IVXk4WkpFQ1JV?oc=5",
-    "title": "Chelsea and Liverpool players at risk of missing Stamford Bridge clash",
-    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVk9yVHdsU0lKMEJveTg0Z2FoZVBpLXE4T1ZUQVdNSW5pVkNiWUFQTUNHWnl0Uy1xWXR4bFU1MFJSX3A2ZWVnQkR4TDVGRWFaN2Q0aUxnQ243MG9RTFBrQXpNb2s2UlJCSFJfTk1zemZ3c2hYMUZtNlN3Y2pzZ2EzOFY5T0NkT2pXai1pS2g5dmc2dTJ5VDRpdEVteFQ0UUdrelU1clRXcVVRa2psSmZaak5IVXk4WkpFQ1JV?oc=5",
-    "source": "London Evening Standard",
-    "date": 1796305755000,
-    "added": 1796352473667,
-    "tag": "상대 소식",
-    "titleKo": "첼시와 리버풀 선수들이 스탬퍼드 브리지 맞대결에 결장할 위험에 처했습니다."
-   },
-   {
-    "id": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQUkVVTk1haEpTSTB6SHBJSFZWVnhRWVpHbWNjRUlOSnp6MnBEYWhJSEJfcmUxT1gwUENhXy11anByNXBQeTh6MTNLZ19sOWFOUWEtOE8tS1NFN1RZbzU2bDB0VExLbXRFRmhmRG5kWWEzekhOMThEeDdnSVVMa00xeGFuVXFrcVZWZVlwUzdwMEx4c0xLaFA5UU1ScTZPam5kVnAwZGR5a3RxUQ?oc=5",
-    "title": "Liverpool reach Premier League milestone of 50 winners in the 90th minute",
-    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQUkVVTk1haEpTSTB6SHBJSFZWVnhRWVpHbWNjRUlOSnp6MnBEYWhJSEJfcmUxT1gwUENhXy11anByNXBQeTh6MTNLZ19sOWFOUWEtOE8tS1NFN1RZbzU2bDB0VExLbXRFRmhmRG5kWWEzekhOMThEeDdnSVVMa00xeGFuVXFrcVZWZVlwUzdwMEx4c0xLaFA5UU1ScTZPam5kVnAwZGR5a3RxUQ?oc=5",
-    "source": "Liverpool FC",
-    "date": 1796305222000,
-    "added": 1796310064303,
-    "tag": "상대 소식",
-    "titleKo": "리버풀, 프리미어리그에서 90분 경기에 50승을 거둔 팀이 되는 기록을 달성했습니다."
-   },
-   {
-    "id": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPRXF0T3Z4Mk1nX1NVb0hoZVV0cG55MVNSbDFPLVctWElYc0JvSzdvTjJPQlU3U1A3V3hjMkRVeXMyNjlmcVZWeGIzNnVFOWFOcHZjczgxQ1luMFBIN1hQY1F3d0JGN0JJMkYxRjNzemY5MXE5WF9sNmRWLUV3Vmg1VEswVGlwekFCRkY0?oc=5",
-    "title": "Xabi Alonso urged to make unthinkable Chelsea decision before next match",
-    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPRXF0T3Z4Mk1nX1NVb0hoZVV0cG55MVNSbDFPLVctWElYc0JvSzdvTjJPQlU3U1A3V3hjMkRVeXMyNjlmcVZWeGIzNnVFOWFOcHZjczgxQ1luMFBIN1hQY1F3d0JGN0JJMkYxRjNzemY5MXE5WF9sNmRWLUV3Vmg1VEswVGlwekFCRkY0?oc=5",
-    "source": "talkSPORT",
-    "date": 1796304510000,
-    "added": 1796352473667,
-    "tag": "상대 소식",
-    "titleKo": "사비 알론소, 다음 경기 전에 상상할 수 없는 첼시 관련 결정을 내리도록 촉구"
-   },
-   {
-    "id": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9xSDE4dXdjX0xYTXhMdERRQkt6bzdUZ2xEY0ZJYU5HRWI5aWlLT1k2c1pTN2YyU09hbkwzUU9icC1GR3pvSTFTbTZ1RnNQN1ZyU0t5M2xtV3NJVUpuYzNQa2I5UQ?oc=5",
-    "title": "Chelsea vs Liverpool: latest after 2-1 win",
-    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9xSDE4dXdjX0xYTXhMdERRQkt6bzdUZ2xEY0ZJYU5HRWI5aWlLT1k2c1pTN2YyU09hbkwzUU9icC1GR3pvSTFTbTZ1RnNQN1ZyU0t5M2xtV3NJVUpuYzNQa2I5UQ?oc=5",
-    "source": "Dave.Sport",
-    "date": 1796303116000,
-    "added": 1796310064303,
-    "tag": "상대 소식",
-    "titleKo": "첼시 vs 리버풀: 2-1 승리 후 최신 소식"
-   },
-   {
-    "id": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1wX1lwNGpUYTBXTGdqR1BhWnJYN1dMZE41a1oweENLVFhNQUVSU0E3dzRKZ2NheFpSLVNfVHlsUU11ZFIxV0xiTjFfNVl0R1U0TDNTQTR2aG01M1FkSE9nOTBObzA?oc=5",
-    "title": "Chelsea vs Liverpool: latest fitness hopes for 5 December",
-    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1wX1lwNGpUYTBXTGdqR1BhWnJYN1dMZE41a1oweENLVFhNQUVSU0E3dzRKZ2NheFpSLVNfVHlsUU11ZFIxV0xiTjFfNVl0R1U0TDNTQTR2aG01M1FkSE9nOTBObzA?oc=5",
-    "source": "Dave.Sport",
-    "date": 1796302974000,
-    "added": 1796317169003,
-    "tag": "라인업·팀뉴스",
-    "titleKo": "첼시 vs 리버풀: 12월 5일 경기를 위한 최신 선수 컨디션 소식"
-   },
-   {
-    "id": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA5amdXTHkzOW8tSXY1eE94WU51c0JwTkI1czl5Z0FCRmFCS21wZ21sc3Jmci1XcmhlYkNjc0dFS2tWeWVwUldYM2Z1bG43b1JLYml1SGdfR041dUo1Y0FSY0dlNElEdTUxcmFVS9IBbEFVX3lxTFA5amdXTHkzOW8tSXY1eE94WU51c0JwTkI1czl5Z0FCRmFCS21wZ21sc3Jmci1XcmhlYkNjc0dFS2tWeWVwUldYM2Z1bG43b1JLYml1SGdfR041dUo1Y0FSY0dlNElEdTUxcmFVSw?oc=5",
-    "title": "GAC AION V, 스탬퍼드 브리지로 첼시 FC 남자팀 버스 리드",
-    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA5amdXTHkzOW8tSXY1eE94WU51c0JwTkI1czl5Z0FCRmFCS21wZ21sc3Jmci1XcmhlYkNjc0dFS2tWeWVwUldYM2Z1bG43b1JLYml1SGdfR041dUo1Y0FSY0dlNElEdTUxcmFVS9IBbEFVX3lxTFA5amdXTHkzOW8tSXY1eE94WU51c0JwTkI1czl5Z0FCRmFCS21wZ21sc3Jmci1XcmhlYkNjc0dFS2tWeWVwUldYM2Z1bG43b1JLYml1SGdfR041dUo1Y0FSY0dlNElEdTUxcmFVSw?oc=5",
-    "source": "KIPOST",
-    "date": 1796302782000,
-    "added": 1796324154476,
-    "tag": "상대 소식",
-    "titleKo": "GAC AION V, 스탬퍼드 브리지로 첼시 FC 남자팀 버스 리드"
-   },
-   {
-    "id": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQbHZEbFJLbm1NWjUya3RFRVBJZEx5ZWxsSlJTeVhIdmdFSmROWHBnb0ZCNXhVSGI5SVhzd2NPTUluT3gycEFUc2JoRnlSY1UxdF9oS0hid1hDVEwzVVR2dnFyZkZSVkxTaGFxaHI4blRTemI1MVFQRXRSSU9hbElDQzZib1JTdnJPT3hyTFRCYUREZUhaYUVLMDdRSHU3TFltQlJlV1F3MTBGZjNKeVcxQUQ3NE53M2NfMlc1SFM4RHB0ZUdoS3ljWG12cV9nZUxuZWd4N2VQVmU5NUIxdXBaSzcwSFJ4U2tV?oc=5",
-    "title": "Chelsea vs. Liverpool: TV channel, kick-off time (Sat Dec 05)",
-    "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQbHZEbFJLbm1NWjUya3RFRVBJZEx5ZWxsSlJTeVhIdmdFSmROWHBnb0ZCNXhVSGI5SVhzd2NPTUluT3gycEFUc2JoRnlSY1UxdF9oS0hid1hDVEwzVVR2dnFyZkZSVkxTaGFxaHI4blRTemI1MVFQRXRSSU9hbElDQzZib1JTdnJPT3hyTFRCYUREZUhaYUVLMDdRSHU3TFltQlJlV1F3MTBGZjNKeVcxQUQ3NE53M2NfMlc1SFM4RHB0ZUdoS3ljWG12cV9nZUxuZWd4N2VQVmU5NUIxdXBaSzcwSFJ4U2tV?oc=5",
-    "source": "ESPN",
-    "date": 1796302606000,
-    "added": 1796310064303,
-    "tag": "상대 소식",
-    "titleKo": "첼시 vs. 리버풀: TV 채널, 킥오프 시간(12월 5일 토요일)"
    }
   ]
  },
@@ -855,6 +855,77 @@
    "titleKo": "中 축구 초대박 호재 터졌다! 역대 최연소 국가대표에 맨유-첼시-토트넘 영입 경쟁…“유럽의 여러 명문 구단들과도 경쟁할 준비 돼 있다”",
    "imgTried": true,
    "image": "https://cdn.interfootball.co.kr/news/thumbnail/202612/699931_834923_3040_v150.jpg"
+  },
+  {
+   "id": "https://chelsea.news/2026/12/enzo-scores-as-manchester-city-end-winless-run-before-chelseas-etihad-visit/",
+   "title": "Enzo scores as Manchester City end winless run before Chelsea’s Etihad visit",
+   "link": "https://chelsea.news/2026/12/enzo-scores-as-manchester-city-end-winless-run-before-chelseas-etihad-visit/",
+   "source": "Chelsea News",
+   "group": "팬 블로그",
+   "date": 1796378310000,
+   "image": "https://chelsea.news/wp-content/uploads/2026/12/city-of-manchester-stadium.jpg",
+   "added": 1796378328815,
+   "cat": null,
+   "titleKo": "엔조, 맨체스터 시티의 무승 행진을 끝내는 득점 성공. 첼시의 에티하드 방문 앞두고"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxORlRPbDJqWUYzNjVKYzJrbmo0RjIyM0RQREstUFNraXBvUHdmSWM0WjdMeUpwTUdzNnJuRnhfZEsxWGtVMDVTbEloSDFYaldUeVphQjRqWUJKeklsaC1nYWgyYWNONTRVb05VcjkxaWlfMHM2RUg0TVdkMkIxVlVsU2k0VUFjM1U4Z3BLX3hYMmRudUpwajBiSm1UWnJNQ3MyeVE1N01xck1RTVRkQmZwV2RKWldzbHhCODdNNzJaWTVpXzlyU2wwd19hV2FDV1M5VE9nQ01pT09wWFpLbktDM0xpQdIB6wFBVV95cUxNNTNSY3hyc3Nqd3RZbE9IWGQxdXZRYmNhLWw5eTF5Q3VxMWp1ZUc5YndfU3JqckJWSW1TYmRfLTlObDFVcGRCYkY3X2hwd0w2V01ZRHg1Z2JUbnZ2N2R3RENqbWFVTE9yeUNpLWp1a3UyeTVfd21uLVpJeFFuQmNHcjNkamlHUG9SS2lodmR4RUYwMkYzdng5N1J4Q1cxRDVfUzNrT3BsMjJyY0JwSUZ6X0lmSGc0aUdaZVdRdER6ZU9XSFZla1QxZjdaODBwUVE1X2FKVS1lXzBZUHJ1RDVwdWtTOTFfaElyelM0?oc=5",
+   "title": "Chelsea v Liverpool: Reds to slip against former favourite",
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxORlRPbDJqWUYzNjVKYzJrbmo0RjIyM0RQREstUFNraXBvUHdmSWM0WjdMeUpwTUdzNnJuRnhfZEsxWGtVMDVTbEloSDFYaldUeVphQjRqWUJKeklsaC1nYWgyYWNONTRVb05VcjkxaWlfMHM2RUg0TVdkMkIxVlVsU2k0VUFjM1U4Z3BLX3hYMmRudUpwajBiSm1UWnJNQ3MyeVE1N01xck1RTVRkQmZwV2RKWldzbHhCODdNNzJaWTVpXzlyU2wwd19hV2FDV1M5VE9nQ01pT09wWFpLbktDM0xpQdIB6wFBVV95cUxNNTNSY3hyc3Nqd3RZbE9IWGQxdXZRYmNhLWw5eTF5Q3VxMWp1ZUc5YndfU3JqckJWSW1TYmRfLTlObDFVcGRCYkY3X2hwd0w2V01ZRHg1Z2JUbnZ2N2R3RENqbWFVTE9yeUNpLWp1a3UyeTVfd21uLVpJeFFuQmNHcjNkamlHUG9SS2lodmR4RUYwMkYzdng5N1J4Q1cxRDVfUzNrT3BsMjJyY0JwSUZ6X0lmSGc0aUdaZVdRdER6ZU9XSFZla1QxZjdaODBwUVE1X2FKVS1lXzBZUHJ1RDVwdWtTOTFfaElyelM0?oc=5",
+   "source": "Betfair",
+   "group": "영국 언론",
+   "date": 1796377595000,
+   "added": 1796378328814,
+   "cat": null,
+   "titleKo": "첼시 대 리버풀: 전(前) 우승 후보팀을 상대로 미끄러질 '레즈'"
+  },
+  {
+   "id": "https://www.football.london/chelsea-fc/news/chelsea-liverpool-injury-news-latest-35008401",
+   "title": "The eight players set to miss Chelsea vs Liverpool as Xabi Alonso gets major double boost",
+   "link": "https://www.football.london/chelsea-fc/news/chelsea-liverpool-injury-news-latest-35008401",
+   "source": "football.london",
+   "group": "영국 언론",
+   "date": 1796376948000,
+   "image": "https://i2-prod.chroniclelive.co.uk/incoming/article35008569.ece/ALTERNATES/s615/0_Chelsea-FC-Training-Session-And-Press-Conference.jpg",
+   "added": 1796378328813,
+   "cat": null,
+   "titleKo": "사비 알론소가 큰 두 가지 호재를 맞이한 가운데, 첼시와 리버풀의 경기에 결장할 8명의 선수"
+  },
+  {
+   "id": "https://latest.fotmob.com/2026/12/04/the-fotmob-totw-for-the-premier-league-md13s-best-xi-includes-wirtz-eze-and-gomes/",
+   "title": "The FotMob TOTW for the Premier League: MD13’s Best XI includes Wirtz, Eze, and Gomes",
+   "link": "https://latest.fotmob.com/2026/12/04/the-fotmob-totw-for-the-premier-league-md13s-best-xi-includes-wirtz-eze-and-gomes/",
+   "source": "FotMob",
+   "group": "공식·FotMob",
+   "date": 1796376018000,
+   "image": "https://latest.fotmob.com/wp-content/uploads/2026/12/Covers_EPL-Redo-0412-1.png",
+   "added": 1796378328815,
+   "cat": "프리뷰",
+   "titleKo": "프리미어리그 FotMob TOTW: MD13 베스트 11에는 비르츠, 에제, 고메스가 포함됩니다."
+  },
+  {
+   "id": "https://www.skysports.com/football/live-blog/11095/13025501/liverpool-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+   "title": "Liverpool latest: Iraola press conference ahead of Chelsea LIVE!",
+   "link": "https://www.skysports.com/football/live-blog/11095/13025501/liverpool-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+   "source": "Sky Sports",
+   "group": "영국 언론",
+   "date": 1796376000000,
+   "image": "https://e0.365dm.com/26/08/1920x1080/skysports-liverpool-club-blog_7326701.jpg?20260820165421",
+   "added": 1796378328813,
+   "cat": "인터뷰",
+   "titleKo": "리버풀 최신 소식: 첼시전을 앞둔 이라올라 감독 기자회견 생중계!"
+  },
+  {
+   "id": "https://www.caughtoffside.com/2026/12/04/man-united-chelsea-scouts-impressed-record-breaking-striker/",
+   "title": "Man United and Chelsea scouts impressed by China’s record-breaking striker",
+   "link": "https://www.caughtoffside.com/2026/12/04/man-united-chelsea-scouts-impressed-record-breaking-striker/",
+   "source": "CaughtOffside",
+   "group": "영국 언론",
+   "date": 1796375098000,
+   "image": "https://icdn.caughtoffside.com/2025/10/COS-FeaturedHero-Image-Templates-11-2.jpg",
+   "added": 1796378328814,
+   "cat": null,
+   "titleKo": "맨유와 첼시의 스카우트, 중국의 기록적인 스트라이커에게 감명받다"
   },
   {
    "id": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQMG1JdXVFZ1NIWnNUbUxiN1dZTVhuY1hrZkw5bXkxdVJveko1Zk83OFZSVlE3Ul8xUWxMVnlGVGJKRmd4alRpSThLQUZSbm82Z29oeXl4S2w4WDR4ZVJsamMtcVc0akVKRFV2Q0VQUE1KNm9jc2tHelhRWWJETXRETTEwNElSZjZqNEtFUE5pZUwyQmRhOTItZnFvcWxHbjBSUXA1YUYwLWlGZ3NqMFBYa3lvdVdzX2NvcTBSemMtY1RWUVk?oc=5",
@@ -889,6 +960,17 @@
    "added": 1796374514386,
    "cat": "이적",
    "titleKo": "이적 시장 뉴스 실시간: 아스널의 입찰, 파즈와의 협상; 맨유, 홀 영입으로 전력 강화; 첼시, 리버풀 최신 소식"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPX0p0eDd0M0FGZ3ptZHpZNVB3SmNOVHNKTU16eFVGWWJTbVZkeDEzbFNtWmV4RFZaWnkzWVVxTWFyazFVSno0VFBsYUctUjNPM2NDTm56amdkelQ3SWt1Qm5mblFLRmNEcDU1N25rXzRTX2ZqRU83UjFYWERrYjU5ZWs1MFM0Z0hwUTBBMm00Z2huY09qaG9TS1VZWWFVUDlDYS1fRWtmN0tRcFNEUTRJ?oc=5",
+   "title": "Chelsea legends on Fabregas’ genius: ‘He saw the game before others did’",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPX0p0eDd0M0FGZ3ptZHpZNVB3SmNOVHNKTU16eFVGWWJTbVZkeDEzbFNtWmV4RFZaWnkzWVVxTWFyazFVSno0VFBsYUctUjNPM2NDTm56amdkelQ3SWt1Qm5mblFLRmNEcDU1N25rXzRTX2ZqRU83UjFYWERrYjU5ZWs1MFM0Z0hwUTBBMm00Z2huY09qaG9TS1VZWWFVUDlDYS1fRWtmN0tRcFNEUTRJ?oc=5",
+   "source": "첼시 공식",
+   "group": "공식·FotMob",
+   "date": 1796371200000,
+   "added": 1796378328815,
+   "cat": null,
+   "titleKo": "첼시의 전설들이 말하는 파브레가스의 천재성: '그는 다른 사람들보다 먼저 경기를 읽었다'"
   },
   {
    "id": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOUV9BYVJZMzU2NzE0Tl9Qc0pEQWJRbVE0RGJleDZzTUd4TGlZNGF5RUxEVGxpNFRDcnZ3bnNwd2dmUV9TWHRLa3hIRm91RmdXTTdIcl9IOXNyYVlfVzgyMm1KZ2Z0NnB1SmFidFZaWVpsS2F6MUtTaUdnamJVblNvakNZQ2duUzhVeDF4SHpoMUhQbHRLODFLYkNCY0lWTnFpVG9vajBGR2J1WFhWdW1vVXRYZWdnUQ?oc=5",
@@ -1111,6 +1193,17 @@
    "titleKo": "토트넘, 리버풀과 첼시의 스타 선수 영입 관심에 대해 \"인지\""
   },
   {
+   "id": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPMWhadE1fUWpFTk5uVHFzdVowclBMX0lXT2RrZ19zS25USWVndDZDeW1XWG1WS09iUlVLcUZfZDVXYlhnbm5uRHdrTWszLXRpclB2ZXlKSmVHVDU5UzNlYzlrZ3F4WS1ITzFEdGJyclB0SE5LMEZQSk9xYlk4Zy1rZURaVlJ5V21NbDd5dXZTR1BfcGZITTlfTWYzblBsSkhXcm9Ra3ZYYmxIZDkxVXhjNTRR?oc=5",
+   "title": "Chelsea are spending £600,000 per year on a 'total waste of money' - expert",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPMWhadE1fUWpFTk5uVHFzdVowclBMX0lXT2RrZ19zS25USWVndDZDeW1XWG1WS09iUlVLcUZfZDVXYlhnbm5uRHdrTWszLXRpclB2ZXlKSmVHVDU5UzNlYzlrZ3F4WS1ITzFEdGJyclB0SE5LMEZQSk9xYlk4Zy1rZURaVlJ5V21NbDd5dXZTR1BfcGZITTlfTWYzblBsSkhXcm9Ra3ZYYmxIZDkxVXhjNTRR?oc=5",
+   "source": "Football Insider",
+   "group": "영국 언론",
+   "date": 1796331900000,
+   "added": 1796378328814,
+   "cat": null,
+   "titleKo": "첼시, '완전한 돈 낭비'에 연간 60만 파운드 지출 - 전문가"
+  },
+  {
    "id": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQNWM2RkxoaVMyWUwxRmtDSTNlVnlOMmVrTmp6bEZoV2Q3THgtYnFFZlNxQWQ0TER2ejYtU3IzOE1ZeVp5a3hfQTRkWFVIVlFPc096WnVZeXZjUHVxa3otVldfdjg0bHJfV1BISkNHemk5QllrUzFsa0JpN1ZwYW51UjJTUWRCRGtrUmhZd1RscVNFaWtYSDllc2dJQ0ljUUE?oc=5",
    "title": "Derby County U18 v Chelsea U18 | Match | Official Site",
    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQNWM2RkxoaVMyWUwxRmtDSTNlVnlOMmVrTmp6bEZoV2Q3THgtYnFFZlNxQWQ0TER2ejYtU3IzOE1ZeVp5a3hfQTRkWFVIVlFPc096WnVZeXZjUHVxa3otVldfdjg0bHJfV1BISkNHemk5QllrUzFsa0JpN1ZwYW51UjJTUWRCRGtrUmhZd1RscVNFaWtYSDllc2dJQ0ljUUE?oc=5",
@@ -1257,6 +1350,17 @@
    "titleKo": "첼시, 리버풀의 라이언 흐라번베르흐 영입 검토 중. 내부 소식통에 따르면 리버풀은 그를 팔지 않을 것이라고 함"
   },
   {
+   "id": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQUFRzTF9adm1oWWxmM21FQmVTd0xIaDd4U05nNVNDRTBJTGxxX2Y1LXhvS2FFbTk3SGFEc2t3S2NwVVZkNU9KSlYyRXBxdVFRR25QaE9FS0wtT0tCT3A0R19iMjVEUFBVT0ZTNExjR2VPd205ZDN3eDd4MkRDZTRvMDh0NVJQSk83WFVpSnd5U0NIalllQXNCRnc5REo0cEpNcEI4T2VSMkFlR2ljSVpHWWxGNW9HZ3Rpa0NKTVZmX3ZURjkzV2NKTlZ3aVZpanZXWjZLd0lB?oc=5",
+   "title": "The Four lineup changes Xabi Alonso MUST make for Chelsea vs Liverpool",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQUFRzTF9adm1oWWxmM21FQmVTd0xIaDd4U05nNVNDRTBJTGxxX2Y1LXhvS2FFbTk3SGFEc2t3S2NwVVZkNU9KSlYyRXBxdVFRR25QaE9FS0wtT0tCT3A0R19iMjVEUFBVT0ZTNExjR2VPd205ZDN3eDd4MkRDZTRvMDh0NVJQSk83WFVpSnd5U0NIalllQXNCRnc5REo0cEpNcEI4T2VSMkFlR2ljSVpHWWxGNW9HZ3Rpa0NKTVZmX3ZURjkzV2NKTlZ3aVZpanZXWjZLd0lB?oc=5",
+   "source": "VAVEL.com",
+   "group": "영국 언론",
+   "date": 1796317412000,
+   "added": 1796378328814,
+   "cat": "프리뷰",
+   "titleKo": "샤비 알론소가 첼시-리버풀전에 반드시 적용해야 할 4가지 라인업 변경 사항"
+  },
+  {
    "id": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPeUY5V2xmdThLekgxRjJIVWRmU2R0TUNoaV81ZzQzVFlnZ3BOVjBSazJfS3I0WDBLUWRpLVVMN2xmSVJfekdwQ1FoRVA1bUtaWXYyemhrSXZTX1BfamNZZzlkc0N5MzRaNGN2U1V5T212QnJlcmsyYlVyaEw4MUMtYm16Rno4c00?oc=5",
    "title": "Training gallery: Straight back to work",
    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPeUY5V2xmdThLekgxRjJIVWRmU2R0TUNoaV81ZzQzVFlnZ3BOVjBSazJfS3I0WDBLUWRpLVVMN2xmSVJfekdwQ1FoRVA1bUtaWXYyemhrSXZTX1BfamNZZzlkc0N5MzRaNGN2U1V5T212QnJlcmsyYlVyaEw4MUMtYm16Rno4c00?oc=5",
@@ -1266,6 +1370,17 @@
    "added": 1796317166552,
    "cat": null,
    "titleKo": "트레이닝 갤러리: 바로 업무 복귀"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZjlaNVM2SXNJRXBiYjlCbzRldHQ5VGV3dkxIeTZNTEFoUXNjZkh1TjJQUmRrUmRXMlJjdldLaFVwMHFrWXFZb0ozdURnSjlQMlNCT09SMGNvNDVieVBTWUpaRnFVRWpLWEppYjJ6Z2dES29KMWxmTS1rLW55US1hUTNFRGJmVWxiek8tTW1Uc1VfRDNFaGhZWnJvQjJCNHU3THFKckI4OHRxdm54WWh4Z1c0NA?oc=5",
+   "title": "Exciting reasons to be there early when CFCW play London City Lionesses",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZjlaNVM2SXNJRXBiYjlCbzRldHQ5VGV3dkxIeTZNTEFoUXNjZkh1TjJQUmRrUmRXMlJjdldLaFVwMHFrWXFZb0ozdURnSjlQMlNCT09SMGNvNDVieVBTWUpaRnFVRWpLWEppYjJ6Z2dES29KMWxmTS1rLW55US1hUTNFRGJmVWxiek8tTW1Uc1VfRDNFaGhZWnJvQjJCNHU3THFKckI4OHRxdm54WWh4Z1c0NA?oc=5",
+   "source": "첼시 공식",
+   "group": "공식·FotMob",
+   "date": 1796315400000,
+   "added": 1796378328815,
+   "cat": null,
+   "titleKo": "CFCW가 런던 시티 라이오네스를 상대로 경기를 펼칠 때 일찍 도착해야 하는 흥미로운 이유"
   },
   {
    "id": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBFUzRLek95d25hYjlMSDF2ck9XYlpicFQxeHdDc0lROXN1c1BvZEk0QnZQUFVwWXFsSFhJX1JzNVJtRkxWR2FZTEpwVE5VUHBZNTkzR29rUG1JWjFVdWxvcVV3?oc=5",
@@ -2585,6 +2700,17 @@
    "added": 1796257455696,
    "cat": null,
    "titleKo": "'바로 우리가 필요로 했던 것' - 알론소, 승리 후 첼시의 정신을 칭찬하다"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNUGFqMmc1cWVSR01ncG52aklNclBteGpkR0NWVklhZ1Vjay1VMFFjY2Y5R3FQcVVhOFVoZjgySmEtcFpxTjNONWVXSlp4bVVnU1hKWE9NOHBHRVBnb2ZhX2NEOEpXVFUxWTJZZTdVR2JzcVllcjkyTHVNWmhMTlNEV0k3VTNjUXpvR2ZYVlNQcDluNE85UjFuODVaaGlRWjh2alFjN2FlNUpyYTQxdi1BaHNVbVVUR1gzWjlXWXljRUxXbHFqZ1loUEFrRS1ROVVmVkE3eVNKdl9Xd2FZX280aUExbDF0ZDZ3SmZ6Ug?oc=5",
+   "title": "Chelsea transfer news, rumours and gossip: Live updates and latest on deals, signings, loans and contracts",
+   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNUGFqMmc1cWVSR01ncG52aklNclBteGpkR0NWVklhZ1Vjay1VMFFjY2Y5R3FQcVVhOFVoZjgySmEtcFpxTjNONWVXSlp4bVVnU1hKWE9NOHBHRVBnb2ZhX2NEOEpXVFUxWTJZZTdVR2JzcVllcjkyTHVNWmhMTlNEV0k3VTNjUXpvR2ZYVlNQcDluNE85UjFuODVaaGlRWjh2alFjN2FlNUpyYTQxdi1BaHNVbVVUR1gzWjlXWXljRUxXbHFqZ1loUEFrRS1ROVVmVkE3eVNKdl9Xd2FZX280aUExbDF0ZDZ3SmZ6Ug?oc=5",
+   "source": "Sky Sports",
+   "group": "영국 언론",
+   "date": 1796253651000,
+   "added": 1796378328814,
+   "cat": "이적",
+   "titleKo": "첼시 이적 소식, 루머 및 가십: 이적, 영입, 임대 및 계약에 대한 실시간 업데이트 및 최신 소식"
   },
   {
    "id": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5LVzQ1N3huYmw2MkZQTTdzeWQtODJhbUUxdmZmRVFNM2VDcXZWQno5MnZHQXVHVzZ0WWpocDhfTHBDclRVbW1qdmM4MEtwa0lLeF9tekRqczM5YXVFZ1Zhc0ZzdEVGZHNPeU1YNjhVSDBqblItUklVRFlpVEI4QQ?oc=5",
@@ -4136,131 +4262,6 @@
    "added": 1796205911258,
    "cat": "오피셜",
    "titleKo": "첼시 XI vs 크리스털 팰리스: 예상 선발 명단, 확정된 팀 소식, 프리미어리그 오늘 경기 부상자 최신 소식"
-  },
-  {
-   "id": "https://www.thesun.co.uk/sport/39471356/chelsea-ticket-deal-price-hotel-premier-league-stamford-bridge/",
-   "title": "Chelsea tickets and VIP hospitality deals for Premier League games at Stamford Bridge from just £155pp",
-   "link": "https://www.thesun.co.uk/sport/39471356/chelsea-ticket-deal-price-hotel-premier-league-stamford-bridge/",
-   "source": "The Sun",
-   "group": "영국 언론",
-   "date": 1796200877000,
-   "image": "https://www.thesun.co.uk/wp-content%2Fuploads%2F2026%2F08%2FDD-SPORT-TRAVEL-TICKETS-12-08_OP-chelsea-1.jpg?quality%3D90%26strip%3Dall",
-   "added": 1796222020206,
-   "cat": null,
-   "titleKo": "스탬퍼드 브리지에서 열리는 프리미어리그 경기의 첼시 티켓 및 VIP 접대 패키지를 1인당 단 £155부터 구매하실 수 있습니다."
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5ENXpmQWR0TGdlUFFHQk5WWE1iQnppVGxkXzFZNU10VDJfTjZ1MGxvelJvSC1qUnVfY1dpcHlFSE9xOWdNdlVkbHVfX1Zoc0dxaTB0Z21LamkxOGRrREtQSGRGZVlXTzVQRTZWTG9xTGYtMXBLb1Jz?oc=5",
-   "title": "사비 알론소는 첼시 때문에 엄청난 압박감을 느끼고 있다.",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5ENXpmQWR0TGdlUFFHQk5WWE1iQnppVGxkXzFZNU10VDJfTjZ1MGxvelJvSC1qUnVfY1dpcHlFSE9xOWdNdlVkbHVfX1Zoc0dxaTB0Z21LamkxOGRrREtQSGRGZVlXTzVQRTZWTG9xTGYtMXBLb1Jz?oc=5",
-   "source": "Vietnam.vn",
-   "group": "한국 언론",
-   "date": 1796198492000,
-   "added": 1796213688797,
-   "cat": null,
-   "titleKo": "사비 알론소는 첼시 때문에 엄청난 압박감을 느끼고 있다."
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOeEk3eXRVcFhGNnV6ZXBZMDByTThCQ3ktWXQzazBRX2dqRFBCRUNjSmxUaUQ1aUMyVjRSY2lBOTBkTlh1WU5RM0c4YnBIMG1VVjQ3VllLR1hjZXdNN3daN21UaEEzN01YcG9Zb202azJzRzRQa3VFeFBtaVE0dVJvLXFhNTRzckZVck5LeHVrRFFIUVVwZERuOXR1a2ptM1V5RXJyZ01BMTM?oc=5",
-   "title": "Frank: Freshness \"important\" as Palace's festive run begins at Chelsea",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOeEk3eXRVcFhGNnV6ZXBZMDByTThCQ3ktWXQzazBRX2dqRFBCRUNjSmxUaUQ1aUMyVjRSY2lBOTBkTlh1WU5RM0c4YnBIMG1VVjQ3VllLR1hjZXdNN3daN21UaEEzN01YcG9Zb202azJzRzRQa3VFeFBtaVE0dVJvLXFhNTRzckZVck5LeHVrRFFIUVVwZERuOXR1a2ptM1V5RXJyZ01BMTM?oc=5",
-   "source": "London Now",
-   "group": "영국 언론",
-   "date": 1796198400000,
-   "added": 1796205911259,
-   "cat": null,
-   "titleKo": "프랭크: 팰리스의 연말연시 일정 시작을 앞두고 '체력'이 중요"
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNQTNCT2NjMW5VdkFDZ25KdDVObkNJSnZGaS1zT3ZsYWhzandxUUlSaGxtb1QzZUc4NHFQUzhjeXliaEtCRUFNYzhHZHBmSHh5ekdPbkdkT0VLVm9JUkg3UWlKM29lVVkzMjNxTTlvc0RWTzlNbkJ6VGxZZlphT3doLTlOdXRSSDRMWE5ZVHNvLTY?oc=5",
-   "title": "‘It’s coming soon!’ - Xabi Alonso demands Chelsea unity as Blues boss issues rallying cry to end nightmare slump",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNQTNCT2NjMW5VdkFDZ25KdDVObkNJSnZGaS1zT3ZsYWhzandxUUlSaGxtb1QzZUc4NHFQUzhjeXliaEtCRUFNYzhHZHBmSHh5ekdPbkdkT0VLVm9JUkg3UWlKM29lVVkzMjNxTTlvc0RWTzlNbkJ6VGxZZlphT3doLTlOdXRSSDRMWE5ZVHNvLTY?oc=5",
-   "source": "Yahoo Sports",
-   "group": "영국 언론",
-   "date": 1796197800000,
-   "added": 1796205911259,
-   "cat": null,
-   "titleKo": "'곧 옵니다!' - 사비 알론소, 첼시의 단합을 촉구. 첼시 감독, 악몽 같은 부진을 끝내기 위한 결집을 호소"
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQLTdzLVBKOUJwMmlCaHNieW83Qm40ZVdsQ1JxVEhQemgwcjlBX3Y4d1VEWExleWw4OWZnNFQ4QWFlQ1pQTlhYOV84eFhpbVZBZmxxVnk4b2dJX194UWlpVlhMbjhOT3ViUEJsbnBIMTZYT2cxV1FHeFdPczNVMzZna3U4Ml9IcWVMQmo5ZWFMTkNBSzk5TWRnN0ZtVjFEVy1xY0Qw?oc=5",
-   "title": "첼시 대 크리스탈 팰리스 경기 예측 (12월 3일): 첼시는 다시 한번 승리를 노릴 것입니다.",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQLTdzLVBKOUJwMmlCaHNieW83Qm40ZVdsQ1JxVEhQemgwcjlBX3Y4d1VEWExleWw4OWZnNFQ4QWFlQ1pQTlhYOV84eFhpbVZBZmxxVnk4b2dJX194UWlpVlhMbjhOT3ViUEJsbnBIMTZYT2cxV1FHeFdPczNVMzZna3U4Ml9IcWVMQmo5ZWFMTkNBSzk5TWRnN0ZtVjFEVy1xY0Qw?oc=5",
-   "source": "Vietnam.vn",
-   "group": "한국 언론",
-   "date": 1796197645000,
-   "added": 1796213688797,
-   "cat": null,
-   "titleKo": "첼시 대 크리스탈 팰리스 경기 예측 (12월 3일): 첼시는 다시 한번 승리를 노릴 것입니다."
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOZUxFT2VhcVpZS09zODRyZTVjY0dMRW5Qand3YTdXMWxpYVBuNWY5UTU5bXBSX0lCTVVhNG1OczZfS2JvV1F6U1VhVW9aN1RNSjZZQVZlZmNadXRYTmt2dzlPMk9SVi1LODF3TnZoTU8xMzViX1piVkZ4QWU5WGc1NTNKUlFUYWVjZFk4U25CSzFRYjRnbWZTN3VLdFh3Q0ktRlJ5ODZiMUhvTG1OZVVneGxQYTkwQ0NNUEFaQ1ZKVUhOVXM4VUZR?oc=5",
-   "title": "Ex-Chelsea star turned Danish coach banned over illegal casino ambassador role - Marketing & affiliates - iGB",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOZUxFT2VhcVpZS09zODRyZTVjY0dMRW5Qand3YTdXMWxpYVBuNWY5UTU5bXBSX0lCTVVhNG1OczZfS2JvV1F6U1VhVW9aN1RNSjZZQVZlZmNadXRYTmt2dzlPMk9SVi1LODF3TnZoTU8xMzViX1piVkZ4QWU5WGc1NTNKUlFUYWVjZFk4U25CSzFRYjRnbWZTN3VLdFh3Q0ktRlJ5ODZiMUhvTG1OZVVneGxQYTkwQ0NNUEFaQ1ZKVUhOVXM4VUZR?oc=5",
-   "source": "iGaming Business",
-   "group": "영국 언론",
-   "date": 1796197316000,
-   "added": 1796205911259,
-   "cat": null,
-   "titleKo": "첼시의 전 스타 선수 출신 덴마크 코치, 불법 카지노 홍보대사 역할로 인해 활동 금지 - 마케팅 및 제휴사 - iGB"
-  },
-  {
-   "id": "https://chelsea.news/2026/12/alonso-will-not-rule-out-relegation-fight-as-chelsea-host-palace-after-three-straight-defeats/",
-   "title": "Alonso will not rule out relegation fight as Chelsea host Palace after three straight defeats",
-   "link": "https://chelsea.news/2026/12/alonso-will-not-rule-out-relegation-fight-as-chelsea-host-palace-after-three-straight-defeats/",
-   "source": "Chelsea News",
-   "group": "팬 블로그",
-   "date": 1796195913000,
-   "image": "https://chelsea.news/wp-content/uploads/2026/12/match-246122.jpg",
-   "added": 1796196824120,
-   "cat": null,
-   "titleKo": "알론소, 첼시가 3연패 후 팰리스를 홈으로 맞이하면서 강등 싸움을 배제하지 않을 것"
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNSWJpcVNVSHoyY09BMlVuck9aZEhITjdmamtJMEZCcTMzNlBwSGF0NWQ4RFdNcGZ1VG12djZWQTJFN3pjUXhQdlFqV2J4YnRldS1YYTc4emFzS0RsdlhOVFdvcTg5eTZja1ZTNDhxVzY0U1JtcDdTZTlNWjM0RGlxRA?oc=5",
-   "title": "Chelsea - Fulham",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNSWJpcVNVSHoyY09BMlVuck9aZEhITjdmamtJMEZCcTMzNlBwSGF0NWQ4RFdNcGZ1VG12djZWQTJFN3pjUXhQdlFqV2J4YnRldS1YYTc4emFzS0RsdlhOVFdvcTg5eTZja1ZTNDhxVzY0U1JtcDdTZTlNWjM0RGlxRA?oc=5",
-   "source": "Flashscore.com",
-   "group": "영국 언론",
-   "date": 1796195577000,
-   "added": 1796310061997,
-   "cat": null,
-   "titleKo": "첼시 - 풀럼"
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOeC1hZnFZTEpDTEg1SWdwYXAydU4yemY4WnZhR0wyMHljS0Y5bHM0LVdYQnZNdy1KVHlHUXZxV0hYS09IZGo1d015SVRTckZKWHNybDN2UThoVkZKMlhETWJtOW43Q0NrRjJxQ3pQREQteVBSSG13STNESm8wdnJidTFDTWpMQ1F3LUE?oc=5",
-   "title": "Chelsea vs Crystal Palace | Lighting up the Bridge | Video",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOeC1hZnFZTEpDTEg1SWdwYXAydU4yemY4WnZhR0wyMHljS0Y5bHM0LVdYQnZNdy1KVHlHUXZxV0hYS09IZGo1d015SVRTckZKWHNybDN2UThoVkZKMlhETWJtOW43Q0NrRjJxQ3pQREQteVBSSG13STNESm8wdnJidTFDTWpMQ1F3LUE?oc=5",
-   "source": "첼시 공식",
-   "group": "공식·FotMob",
-   "date": 1796195127000,
-   "added": 1796196824121,
-   "cat": null,
-   "titleKo": "첼시 vs 크리스털 팰리스 | 브리지에 불을 밝히다 | 동영상"
-  },
-  {
-   "id": "https://www.football.london/chelsea-fc/news/chelsea-star-axed-cole-palmer-34996169",
-   "title": "Chelsea star axed, Cole Palmer decision, Estevao returns - Predicted XI for Crystal Palace",
-   "link": "https://www.football.london/chelsea-fc/news/chelsea-star-axed-cole-palmer-34996169",
-   "source": "football.london",
-   "group": "영국 언론",
-   "date": 1796194800000,
-   "image": "https://i2-prod.football.london/incoming/article34996191.ece/ALTERNATES/s615/0_GettyImages-2307160702.jpg",
-   "added": 1796196824119,
-   "cat": "프리뷰",
-   "titleKo": "첼시의 스타 선수 방출, 콜 파머에 대한 결정, 에스테바오 복귀 - 크리스털 팰리스전 예상 선발 명단"
-  },
-  {
-   "id": "https://www.bbc.co.uk/sport/football/articles/c61k900r0yleo?at_medium=RSS&at_campaign=rss",
-   "title": "Emegha - the poster boy who could save Chelsea",
-   "link": "https://www.bbc.co.uk/sport/football/articles/c61k900r0yleo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "group": "영국 언론",
-   "date": 1796194285000,
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/ee16/live/caa48200-ecc4-11f1-b324-798a232d0975.jpg",
-   "added": 1796196824119,
-   "cat": null,
-   "titleKo": "에메가 - 첼시를 구할 수 있는 포스터 보이"
   }
  ]
 }
