@@ -1,19 +1,19 @@
 {
- "updated": 1796507607279,
+ "updated": 1796510105048,
  "stats": {
   "BBC Sport": 24,
   "Sky Sports": 3,
-  "talkSPORT": 9,
+  "talkSPORT": 10,
   "The Guardian": "실패: 403",
   "football.london": 25,
   "Evening Standard": 10,
   "The Sun": 0,
-  "Mirror": 3,
+  "Mirror": 2,
   "Daily Mail": 5,
   "Telegraph": 7,
   "Independent": 4,
   "Express": 0,
-  "Sports Mole": 19,
+  "Sports Mole": 18,
   "CaughtOffside": 4,
   "90min": 1,
   "The Athletic": 5,
@@ -21,14 +21,14 @@
   "인터풋볼": 3,
   "풋볼리스트": 1,
   "베스트일레븐": 2,
-  "구글뉴스(한국어)": 48,
+  "구글뉴스(한국어)": 52,
   "Talk Chelsea": 10,
   "Chelsea News": 10,
   "The Chelsea Blog": 10,
   "Chelsea Supporters Trust": 10,
   "첼시 공식": 80,
   "FotMob": 10,
-  "이번 상대": "Manchester City · 새 기사 76건"
+  "이번 상대": "Manchester City · 새 기사 85건"
  },
  "match": {
   "id": "6095752177796555232",
@@ -40,6 +40,46 @@
   "kickoff": 1797096600000,
   "state": "pre",
   "items": [
+   {
+    "id": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOQWY5UHRUeTJ5TjhRQ3VTYWM1b1h5WG1TeWo3NDZKVktvUVhZV2dVMGxCZ0Y5YWlYekRSb2MwSWJaUFkydV9aTzllN1Bza1pHTGtqVUFqcFZTclA3U19ZY2ROZGhpUDBtMXduTlZhc1FUZE5Rcy04ZjJNTGJjbHoyRUtLTDh3MkN1RWRKcXcxaHM4cWIzbVRHMVFEX0VXN09KdC1EMi1Qejh0eC1wM0JqUnhZeGFxRXky?oc=5",
+    "title": "Brentford 1 Manchester City 1: Thiago scores on return as Bees leave it late again at the Gtech",
+    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOQWY5UHRUeTJ5TjhRQ3VTYWM1b1h5WG1TeWo3NDZKVktvUVhZV2dVMGxCZ0Y5YWlYekRSb2MwSWJaUFkydV9aTzllN1Bza1pHTGtqVUFqcFZTclA3U19ZY2ROZGhpUDBtMXduTlZhc1FUZE5Rcy04ZjJNTGJjbHoyRUtLTDh3MkN1RWRKcXcxaHM4cWIzbVRHMVFEX0VXN09KdC1EMi1Qejh0eC1wM0JqUnhZeGFxRXky?oc=5",
+    "source": "Brentford FC",
+    "date": 1796509318000,
+    "added": 1796510098912,
+    "tag": "상대 소식",
+    "titleKo": "브렌트퍼드 1 - 맨체스터 시티 1: 티아고가 복귀하자마자 득점, 브렌트퍼드는 다시 한 번 Gtech에서 후반 막판에 동점골을 넣었습니다."
+   },
+   {
+    "id": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZDVJN1dwZFRrU2dEeHR6ZUFRSmdwd0hNdHBCNks5RDVmWHJwQndtM0ZPcXA1SDFsSGxwbXBNQkFsSzJCUEtRY3JaS1hCQWxMWkl4ZW5fR3ZCekRpclhDODQ5N0REOTZKV0RDOFdneVIyLU1ZSzMtMWdPU2pKeUl2eE9MZ2RWQ0ZlVFVOR09YVG1wNFI5NHdvaThOekdQYmlVeVVldUgzZ0I?oc=5",
+    "title": "Brentford 1-1 Manchester City | Premier League highlights",
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZDVJN1dwZFRrU2dEeHR6ZUFRSmdwd0hNdHBCNks5RDVmWHJwQndtM0ZPcXA1SDFsSGxwbXBNQkFsSzJCUEtRY3JaS1hCQWxMWkl4ZW5fR3ZCekRpclhDODQ5N0REOTZKV0RDOFdneVIyLU1ZSzMtMWdPU2pKeUl2eE9MZ2RWQ0ZlVFVOR09YVG1wNFI5NHdvaThOekdQYmlVeVVldUgzZ0I?oc=5",
+    "source": "Sky Sports",
+    "date": 1796509102000,
+    "added": 1796510098912,
+    "tag": "상대 소식",
+    "titleKo": "브렌트퍼드 1-1 맨체스터 시티 | 프리미어리그 하이라이트"
+   },
+   {
+    "id": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBiQ1Z6bUhiV2drckMyUWtzd3Jpak1XZFZkaDZyaWx6ZjFTQTB6aXpPYV9HRDRpS3Y5VHctMDZXZ3FtSVBLV1E1QXhXNFU3WXBRU1o5WDJsRmpXbkhZeTFqMnd4WFEwTWM0Umt3?oc=5",
+    "title": "Anderson shines as Igor Thiago gets reward - player ratings for Brentford v Man City",
+    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBiQ1Z6bUhiV2drckMyUWtzd3Jpak1XZFZkaDZyaWx6ZjFTQTB6aXpPYV9HRDRpS3Y5VHctMDZXZ3FtSVBLV1E1QXhXNFU3WXBRU1o5WDJsRmpXbkhZeTFqMnd4WFEwTWM0Umt3?oc=5",
+    "source": "BBC",
+    "date": 1796507898000,
+    "added": 1796510098912,
+    "tag": "상대 소식",
+    "titleKo": "안데르손이 빛나고 이고르 티아고가 보상을 받다 - 브렌트퍼드 대 맨체스터 시티 선수 평점"
+   },
+   {
+    "id": "https://news.google.com/rss/articles/CBMickFVX3lxTE13Nmd2a3VVSmg3M3FaemhRb3BqVE5TVGd3YUdodkU3dFpjOExHWWoweGNzZ2tjZVFkSDZBNnp6Qkxsb21FLXNDNzlrM3AwNHdoYm1JTXBZZWI4bWNCQjVKbFhlQ0o4cHpoeGRKUlJ3azBVQQ?oc=5",
+    "title": "[pl.review] '다 잡은 승리를 놓쳤다!'…맨시티, 홀란드 선제골에도 88분 동점골 허용→브렌트포드와 1-1 무승부",
+    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE13Nmd2a3VVSmg3M3FaemhRb3BqVE5TVGd3YUdodkU3dFpjOExHWWoweGNzZ2tjZVFkSDZBNnp6Qkxsb21FLXNDNzlrM3AwNHdoYm1JTXBZZWI4bWNCQjVKbFhlQ0o4cHpoeGRKUlJ3azBVQQ?oc=5",
+    "source": "포포투",
+    "date": 1796507647000,
+    "added": 1796510098913,
+    "tag": "상대 소식",
+    "titleKo": "[pl.review] '다 잡은 승리를 놓쳤다!'…맨시티, 홀란드 선제골에도 88분 동점골 허용→브렌트포드와 1-1 무승부"
+   },
    {
     "id": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOYm5oY191MEtKUWtmbjU5azlSRVZjTU4ta0lGMlM2UDI4Sjk0ZmNYRnZIemdvWWRBM0NrVE1DU1FlUDBJSTdHSDdPRVJ0VWVfenhFNGtSQVM5X05oWjQ3VlE3NW1obmxmc3A4X213WnlTQmRWZ29DT1ctZWVDNHhFV05FQXJWajA4dVVMUkd6VC1IRVIxb1hoQXpYTzFKbkk?oc=5",
     "title": "Haaland nets penalty to give Man City lead at Brentford.",
@@ -541,6 +581,16 @@
     "titleKo": "마레스카: 맨체스터 시티, 브렌트포드와의 경기에 모든 선수 출전 가능"
    },
    {
+    "id": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNLURMOFpzSHFNa3dPSmFhcExHenYxdUZqRS1IVUt3cTZXbzhLdFhDSll3SHFSQkhER0tqMDJfR0R5eElaOHVvbDhZUnlfdktXMlBKRmRFVkkwOHdoWFdwU21HMVNueFNfaTlwLWhCbnU1R2F0RmFNblI2NWhQUmdhV2RCYWk?oc=5",
+    "title": "Chelsea - Liverpool 3-0",
+    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNLURMOFpzSHFNa3dPSmFhcExHenYxdUZqRS1IVUt3cTZXbzhLdFhDSll3SHFSQkhER0tqMDJfR0R5eElaOHVvbDhZUnlfdktXMlBKRmRFVkkwOHdoWFdwU21HMVNueFNfaTlwLWhCbnU1R2F0RmFNblI2NWhQUmdhV2RCYWk?oc=5",
+    "source": "Flashscore.com",
+    "date": 1796415560000,
+    "added": 1796510098912,
+    "tag": "상대 소식",
+    "titleKo": "첼시 - 리버풀 3-0"
+   },
+   {
     "id": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOb2xBZkxTYmZEMDlmNnhuenNCQkQ1czFfcm1rT0phQUxQNTJaOUNVRXd4R1hjNjRhYTVMYTRMM2NWX0tRWEpTLUlyMUZBY0M0bHpCcXJXSlFmXzF6dGpWNksxTHZ5SG9RUGRxcVpmM0F4ZmpaNDlPRWRJQTRLZW43NkQ3X25PcklBdVVVX2NXbkhONENYNlphNFZrN0g?oc=5",
     "title": "Match Report. Manchester City Under-18s 3 Newcastle United Under-18s 2",
     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOb2xBZkxTYmZEMDlmNnhuenNCQkQ1czFfcm1rT0phQUxQNTJaOUNVRXd4R1hjNjRhYTVMYTRMM2NWX0tRWEpTLUlyMUZBY0M0bHpCcXJXSlFmXzF6dGpWNksxTHZ5SG9RUGRxcVpmM0F4ZmpaNDlPRWRJQTRLZW43NkQ3X25PcklBdVVVX2NXbkhONENYNlphNFZrN0g?oc=5",
@@ -789,56 +839,6 @@
     "added": 1796478042510,
     "tag": "라인업·팀뉴스",
     "titleKo": "브렌트퍼드 vs 맨체스터 시티: 프리미어리그 프리뷰, 팀 소식, 통계 및 전적"
-   },
-   {
-    "id": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5UOVBCT0hjaWxwLXRZX0dneTVCcF9nWTh5bFBTZzdaalFXSWYzQXNYOVhVMm84TkJvNXp2WF9KSllJWVU0eHRYeUhmNDd0VVhIQ2FPLQ?oc=5",
-    "title": "바르셀로나 야말, 햄스트링 부상으로 연내 복귀 무산…맨시티전 결장",
-    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5UOVBCT0hjaWxwLXRZX0dneTVCcF9nWTh5bFBTZzdaalFXSWYzQXNYOVhVMm84TkJvNXp2WF9KSllJWVU0eHRYeUhmNDd0VVhIQ2FPLQ?oc=5",
-    "source": "이투데이",
-    "date": 1796345880000,
-    "added": 1796478042510,
-    "tag": "라인업·팀뉴스",
-    "titleKo": "바르셀로나 야말, 햄스트링 부상으로 연내 복귀 무산…맨시티전 결장"
-   },
-   {
-    "id": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5FVUc4bWVrakgxeHp4ZDN2VHowbzk4SEFKN0lPLTFWR0FBaFFwQWlrZVd3cU1BN0ZWdG5VY0FBUUhGZjlJMzU0VUNqbUNvd1k?oc=5",
-    "title": "Man City beat Leeds 2-0 as Chelsea stun Crystal Palace with two injury-time goals",
-    "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5FVUc4bWVrakgxeHp4ZDN2VHowbzk4SEFKN0lPLTFWR0FBaFFwQWlrZVd3cU1BN0ZWdG5VY0FBUUhGZjlJMzU0VUNqbUNvd1k?oc=5",
-    "source": "懂球帝",
-    "date": 1796339040000,
-    "added": 1796478042509,
-    "tag": "라인업·팀뉴스",
-    "titleKo": "맨체스터 시티가 리즈를 2-0으로 이기고, 첼시가 크리스털 팰리스를 상대로 후반 추가 시간 두 골을 터뜨리며 승리했습니다."
-   },
-   {
-    "id": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE90WFIyZXA4dlJ2TncxQWhGTFhYSmZiQTMwOEZDWW0zd3kwZ0ZNTEpRYURxX2VqQkplRnZuS0xOMEx5TTJrWktuN0hoaGVQdjVyXzdyTkJRU201SEh6cmw0d3l6R3Y?oc=5",
-    "title": "EPL 순위, 아스널 주춤…맨시티·리버풀 추격",
-    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE90WFIyZXA4dlJ2TncxQWhGTFhYSmZiQTMwOEZDWW0zd3kwZ0ZNTEpRYURxX2VqQkplRnZuS0xOMEx5TTJrWktuN0hoaGVQdjVyXzdyTkJRU201SEh6cmw0d3l6R3Y?oc=5",
-    "source": "bnt뉴스",
-    "date": 1796336987000,
-    "added": 1796478042510,
-    "tag": "상대 소식",
-    "titleKo": "EPL 순위, 아스널 주춤…맨시티·리버풀 추격"
-   },
-   {
-    "id": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1VOXlXMFFzeEY3QjJNeTdYV2wwcVhIbHN2SXFpZ2RFVkhuS1NJTHJvQWp5R0Q0YU9TVldCemtueDlNLXVwLXBkbG1rd2IxM0U?oc=5",
-    "title": "Enzo Fernandez scores in two straight Man City games as Michael Brown says his best role is a No.8",
-    "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1VOXlXMFFzeEY3QjJNeTdYV2wwcVhIbHN2SXFpZ2RFVkhuS1NJTHJvQWp5R0Q0YU9TVldCemtueDlNLXVwLXBkbG1rd2IxM0U?oc=5",
-    "source": "懂球帝",
-    "date": 1796335500000,
-    "added": 1796478042509,
-    "tag": "도발·발언",
-    "titleKo": "엔조 페르난데스가 맨체스터 시티와의 경기에서 2경기 연속 골을 넣자, 마이클 브라운은 그의 최적 포지션이 8번이라고 말했습니다."
-   },
-   {
-    "id": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1LemV2RlNsV1FySjEtU2FOeFJhV1A0OHZxQnd2anZVMWhwNy0xZ1hqLVRZR29fdnFQZ3JNa0gwWDFKN0w3VXRnTWlPUHVIb1E?oc=5",
-    "title": "Manchester City enter 2026/27 FA Cup third round draw on 7 December as holders",
-    "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1LemV2RlNsV1FySjEtU2FOeFJhV1A0OHZxQnd2anZVMWhwNy0xZ1hqLVRZR29fdnFQZ3JNa0gwWDFKN0w3VXRnTWlPUHVIb1E?oc=5",
-    "source": "懂球帝",
-    "date": 1796335380000,
-    "added": 1796478042509,
-    "tag": "상대 소식",
-    "titleKo": "맨체스터 시티, 12월 7일 2026/27 FA컵 3라운드 대진 추첨에 디펜딩 챔피언으로 참가"
    }
   ]
  },
@@ -868,6 +868,41 @@
    "titleKo": "[PL REVIEW] ‘리버풀 레전드’ 알론소, 친정팀에 자비 없었다…첼시, 바르콜라 퇴장 이후 2골 폭발→3-0 완승",
    "imgTried": true,
    "image": "https://cdn.interfootball.co.kr/news/thumbnail/202612/699988_835044_2845_v150.jpg"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5mOTJvX2l4RExCR1lmRE9LWWNrNGx1a09jd1lxbk1YbFJlYmlCakhkWGkxbklOaXVqUU1pVjdaQ1JocEJhT3Q5by1pdw?oc=5",
+   "title": "첼시, 리버풀 3-0 완파…맨유 3-1 승리 : EPL",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5mOTJvX2l4RExCR1lmRE9LWWNrNGx1a09jd1lxbk1YbFJlYmlCakhkWGkxbklOaXVqUU1pVjdaQ1JocEJhT3Q5by1pdw?oc=5",
+   "source": "재경일보",
+   "group": "한국 언론",
+   "date": 1796508600000,
+   "added": 1796510097132,
+   "cat": null,
+   "titleKo": "첼시, 리버풀 3-0 완파…맨유 3-1 승리 : EPL"
+  },
+  {
+   "id": "https://talksport.com/football/4749816/jason-cundy-moises-caicedo-romeo-lavia-chelsea-jamie-ohara/",
+   "title": "Jason Cundy claims Chelsea have best midfield pair in Premier League leaving Jamie O&#8217;Hara baffled",
+   "link": "https://talksport.com/football/4749816/jason-cundy-moises-caicedo-romeo-lavia-chelsea-jamie-ohara/",
+   "source": "talkSPORT",
+   "group": "영국 언론",
+   "date": 1796508141000,
+   "added": 1796510097130,
+   "cat": null,
+   "titleKo": "제이슨 컨디, 첼시가 프리미어리그 최고의 미드필더 듀오를 보유하고 있다고 주장하며 제이미 오하라를 당황하게 만들다",
+   "imgTried": true,
+   "image": "https://talksport.com/wp-content/uploads/2026/12/NINTCHDBPICT001127786387.jpg?strip=all&quality=100&w=1920&h=978&crop=1"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9ENGprdHFaRldUY2ZDcFBtcTMtSUxkTHpya2o5VUdmQlQ2cHJ3VGcwQ1lDMmZMWHdPZldkTUlKR3VTUFNacXRjVTJKYw?oc=5",
+   "title": "10명 된 리버풀 무너뜨린 첼시…첼시, 리버풀 3-0 완파…바르콜라 퇴장 뒤 승부 갈렸다 : 스포츠",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9ENGprdHFaRldUY2ZDcFBtcTMtSUxkTHpya2o5VUdmQlQ2cHJ3VGcwQ1lDMmZMWHdPZldkTUlKR3VTUFNacXRjVTJKYw?oc=5",
+   "source": "재경일보",
+   "group": "한국 언론",
+   "date": 1796506980000,
+   "added": 1796510097132,
+   "cat": null,
+   "titleKo": "10명 된 리버풀 무너뜨린 첼시…첼시, 리버풀 3-0 완파…바르콜라 퇴장 뒤 승부 갈렸다 : 스포츠"
   },
   {
    "id": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPMUxqRm9iMVRsT3czbzZTMlIxTTR3Q3J0cUQzVk92SFA1Z05Wald0YkV0bW1hTGR2WHpMQjFUMDVIaDJfdXZmSEdRSkdkdDBFT2FFSXZjeWxoQm1mcFZKbktZUFdUZ0MxeWIxNzhDTEtOV3JBdVFwdU9uZGdiR285T01vMXo3TW1CMlNyRlN3a2IxZw?oc=5",
@@ -947,6 +982,28 @@
    "added": 1796501831433,
    "cat": null,
    "titleKo": "첼시가 스탬퍼드 브리지에서 리버풀을 3-0으로 꺾었다."
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB0aWNrSTRzUVhVS24xMFJIRy10Q204WmV3NGJWTTZJcUZ1ZGs1Z09KR0hwSGpNRllHcTF2anZIbVJrcnduVno1TWEzODhnX3lFV2pGN21lLUoxakhBRnp1VTNXM3oySk5I?oc=5",
+   "title": "슈팅 32개에도 무득점…첼시 여자축구",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB0aWNrSTRzUVhVS24xMFJIRy10Q204WmV3NGJWTTZJcUZ1ZGs1Z09KR0hwSGpNRllHcTF2anZIbVJrcnduVno1TWEzODhnX3lFV2pGN21lLUoxakhBRnp1VTNXM3oySk5I?oc=5",
+   "source": "이투데이",
+   "group": "한국 언론",
+   "date": 1796494798000,
+   "added": 1796510097132,
+   "cat": null,
+   "titleKo": "슈팅 32개에도 무득점…첼시 여자축구"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNTXpqVGh4bFhQSlp3N3psS2NvU3pSZ0FYQ3o0MVhUMHBHb0E4Z1Yzb1QyQUE1OTBpa29qVjFsQXN6OHZsUVVZX3VPOFljZFV2VTY2VzloMEVSZGxGME5RSnBKWU5tRHc5c1lUcVdsNGFDaldDTkxZcWh6RncxTWdZajVyWGFIQWZxRXpMYm9Nc0pZNGVKYzlNUFpzTnY2YXFzYmc?oc=5",
+   "title": "Match gallery: 35 photos of the Blues dismantling Liverpool",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNTXpqVGh4bFhQSlp3N3psS2NvU3pSZ0FYQ3o0MVhUMHBHb0E4Z1Yzb1QyQUE1OTBpa29qVjFsQXN6OHZsUVVZX3VPOFljZFV2VTY2VzloMEVSZGxGME5RSnBKWU5tRHc5c1lUcVdsNGFDaldDTkxZcWh6RncxTWdZajVyWGFIQWZxRXpMYm9Nc0pZNGVKYzlNUFpzTnY2YXFzYmc?oc=5",
+   "source": "첼시 공식",
+   "group": "공식·FotMob",
+   "date": 1796493600000,
+   "added": 1796510097133,
+   "cat": null,
+   "titleKo": "경기 갤러리: 리버풀을 완파한 블루스의 모습이 담긴 사진 35장"
   },
   {
    "id": "https://www.skysports.com/football/news/11095/13620207/moises-caicedo-energises-chelsea-as-andoni-iraolas-liverpool-stall-amid-squad-depth-issues-premier-league-hits-and-misses",
@@ -2141,6 +2198,39 @@
    "added": 1796478041794,
    "cat": null,
    "titleKo": "첼시 vs 리버풀 | 경기"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMieEFVX3lxTE4tZFc1dVRJZ3RtaHoxWU5EeVIyd2NvX2p3ME96bi05ZDNEXzZDOXJfWnY3NWRkVW84ZWNrREliejBDbktIWEJfQW9CUExuSkNoVVFYU0JXSHRfanlfcEc0RUd4aHNDWGtyVmtEWV9jZTdSUUU3dHRwWA?oc=5",
+   "title": "첼시 3-0 리버풀: 에스테바오의 원더골",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE4tZFc1dVRJZ3RtaHoxWU5EeVIyd2NvX2p3ME96bi05ZDNEXzZDOXJfWnY3NWRkVW84ZWNrREliejBDbktIWEJfQW9CUExuSkNoVVFYU0JXSHRfanlfcEc0RUd4aHNDWGtyVmtEWV9jZTdSUUU3dHRwWA?oc=5",
+   "source": "Vietnam.vn",
+   "group": "한국 언론",
+   "date": 1796472000000,
+   "added": 1796510097132,
+   "cat": null,
+   "titleKo": "첼시 3-0 리버풀: 에스테바오의 원더골"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPUDV3V0FJSEE3M0xnT29uUENBUGN4a2dvVkw4VlhnVlVTYjgxV0RMY2FYZzlBU0haV01SVG13WVI1R2FVbFRRc2lZaUlNOVBfcVJvRklVUEZVeVhHbHVYTkdDX1VvNDdEaUxEVUJMVFJsUUdPX3JJenBZbGxnTHk4M0N6TXVLcjUzdEExUUVlaW9QZw?oc=5",
+   "title": "첼시 1-0 리버풀 (전반전): 모이세스 카이세도 선제골",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPUDV3V0FJSEE3M0xnT29uUENBUGN4a2dvVkw4VlhnVlVTYjgxV0RMY2FYZzlBU0haV01SVG13WVI1R2FVbFRRc2lZaUlNOVBfcVJvRklVUEZVeVhHbHVYTkdDX1VvNDdEaUxEVUJMVFJsUUdPX3JJenBZbGxnTHk4M0N6TXVLcjUzdEExUUVlaW9QZw?oc=5",
+   "source": "Vietnam.vn",
+   "group": "한국 언론",
+   "date": 1796472000000,
+   "added": 1796510097132,
+   "cat": null,
+   "titleKo": "첼시 1-0 리버풀 (전반전): 모이세스 카이세도 선제골"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNOFgtWGxaUmJoWllxampkamdmeHpoMUlaWlZaVklLbmIzaDNYdG5Sa2NNaGp4Q2JsYlBsRlVrUW9JYzBvQ25MMloxbUVTUTVUWXVudGpJS2pXMVNLZ1l1cUFQY1FnUE41Qml5WEZ5QzhfV2l4VC1neXRSeXJ2UGVOMHpjZEhvYmQxajVXYlV0bWdHVkE?oc=5",
+   "title": "첼시 1-0 리버풀 (후반전): 바르콜라 퇴장",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNOFgtWGxaUmJoWllxampkamdmeHpoMUlaWlZaVklLbmIzaDNYdG5Sa2NNaGp4Q2JsYlBsRlVrUW9JYzBvQ25MMloxbUVTUTVUWXVudGpJS2pXMVNLZ1l1cUFQY1FnUE41Qml5WEZ5QzhfV2l4VC1neXRSeXJ2UGVOMHpjZEhvYmQxajVXYlV0bWdHVkE?oc=5",
+   "source": "Vietnam.vn",
+   "group": "한국 언론",
+   "date": 1796472000000,
+   "added": 1796510097132,
+   "cat": null,
+   "titleKo": "첼시 1-0 리버풀 (후반전): 바르콜라 퇴장"
   },
   {
    "id": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNOGhnZ25sa2tWeG5MZE1kNE1OR1RPaUd0clAxVDNRbFAybjIxT3VoY1ZNSXdmamdBaEtESUFhOWRHRDBCLTdtUVpwdjBFb0puMWJsbVBUUko1Z293NXE0NDZ0blJLS0VldU9ad3U0eVNUanFMUU0za1pORUlsb3NSVDJjMnJ1dE5RNzdxWG5ENTVINTVB?oc=5",
@@ -4158,96 +4248,6 @@
    "added": 1796413229655,
    "cat": "부상",
    "titleKo": "이라올라 감독, 리버풀의 첼시 원정 경기를 앞두고 이삭과 케르케즈의 체력 상태에 대한 업데이트 제공"
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMWxGdjJLY08wdzZrQ1RWQmlaMUdSYzF4N3podnZvWnVsMElvdXhoU1BRcnVLUHdVQk9yOWlDRzFDYVY4bl81eFM5ZExrQUNrNEtiOVNMM0tpYlpsY1U5R3htaklFR0dPX0NBQXlvdUt5X0tSWXFMcXI3c0dMMGx6UEtGNVJzLS13MG1DMXpnOU9nWTZQVUZBc2lTSTBvY0J1aV9NajZiY3Q3akhnUEc00gG0AUFVX3lxTE5nYzgwR2FZZDduZG4yZ2VNeXRUdFZJMzhlYU90Zk5zeEREQUVoY2NHdWhxbW9HX1hCSjVFUmFpbU9qQVZMNWE1T0FQOFZJNXNkSUYtaGZqVkFrNmd3TWVQTVVONFE5OVBpbGo5YmxWOHNjM3lqdS15MG9kRXU3NzY3T2RqUF9sR1o1MVNNM0FkbjZJaUFBR3RHYTAwUzFEMnFiWGxsblpSOE9pRlViNFZncVh0Ug?oc=5",
-   "title": "Jamie Carragher urges Xabi Alonso to replace £7.5m Chelsea summer signing",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMWxGdjJLY08wdzZrQ1RWQmlaMUdSYzF4N3podnZvWnVsMElvdXhoU1BRcnVLUHdVQk9yOWlDRzFDYVY4bl81eFM5ZExrQUNrNEtiOVNMM0tpYlpsY1U5R3htaklFR0dPX0NBQXlvdUt5X0tSWXFMcXI3c0dMMGx6UEtGNVJzLS13MG1DMXpnOU9nWTZQVUZBc2lTSTBvY0J1aV9NajZiY3Q3akhnUEc00gG0AUFVX3lxTE5nYzgwR2FZZDduZG4yZ2VNeXRUdFZJMzhlYU90Zk5zeEREQUVoY2NHdWhxbW9HX1hCSjVFUmFpbU9qQVZMNWE1T0FQOFZJNXNkSUYtaGZqVkFrNmd3TWVQTVVONFE5OVBpbGo5YmxWOHNjM3lqdS15MG9kRXU3NzY3T2RqUF9sR1o1MVNNM0FkbjZJaUFBR3RHYTAwUzFEMnFiWGxsblpSOE9pRlViNFZncVh0Ug?oc=5",
-   "source": "Metro.co.uk",
-   "group": "영국 언론",
-   "date": 1796389380000,
-   "added": 1796398430855,
-   "cat": null,
-   "titleKo": "제이미 캐러거, 사비 알론소에게 750만 파운드에 영입한 첼시의 여름 이적 영입 선수를 교체하라고 촉구"
-  },
-  {
-   "id": "https://www.talkchelsea.net/transfers/chelsea-target-alex-scott-tops-premier-league-crucial/",
-   "title": "Chelsea target tops Premier League in crucial stat – instant upgrade for Blues",
-   "link": "https://www.talkchelsea.net/transfers/chelsea-target-alex-scott-tops-premier-league-crucial/",
-   "source": "Talk Chelsea",
-   "group": "팬 블로그",
-   "date": 1796389375000,
-   "image": "https://icdn.talkchelsea.net/wp-content/uploads/2026/11/Getty-Images-10-414x276.jpg",
-   "added": 1796389702951,
-   "cat": "이적",
-   "titleKo": "첼시의 영입 대상이 중요한 통계에서 프리미어리그 1위를 차지했습니다 – 블루스의 즉각적인 전력 강화"
-  },
-  {
-   "id": "https://www.sportsmole.co.uk/football/chelsea/feature/is-cole-palmer-a-one-season-wonder-what-happened-to-the-chelsea-star_610515.html",
-   "title": "Chelsea: Is Cole Palmer a one-season wonder? What happened to the Blues star?",
-   "link": "https://www.sportsmole.co.uk/football/chelsea/feature/is-cole-palmer-a-one-season-wonder-what-happened-to-the-chelsea-star_610515.html",
-   "source": "Sports Mole",
-   "group": "영국 언론",
-   "date": 1796388840000,
-   "image": "https://www.sportsmole.co.uk/thumbor/X0-lXtqOPHJYHHETnxZP26hbRWI=/1200x0/smart/filters:format(webp)/https%3A%2F%2Fsportsmole-media-prod.s3.gra.io.cloud.ovh.net%2Fuploads%2F2026%2F10%2Fcole-palmer-5-6aca3d1f2f073995386622.jpg",
-   "added": 1796389702950,
-   "cat": null,
-   "titleKo": "첼시: 콜 파머는 원 히트 원더일까요? 블루스의 스타에게 무슨 일이 있었나요?"
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPaG5BeUFocTd2V1pDb25sMzdLc1ZTaWYzYWwzMThlS2RWNXdVU0VrbGVEQ0pGd2Q3QzFTQ2g2VkJoNDRIaUZmTnVzZDUyVFdaZUxlQ0xMRGVhV2ZoeU12VjFlSjlrUlZDSjN3QVZEWTg0SEVpbGUzdUp4ME82MW1vSWdQejdsNllSNmV2ZlUwUTBRbDZ5elk1eEVBeHJEbUtFNm9yQThYQQ?oc=5",
-   "title": "Chelsea hold strong interest in signing £63m Tottenham star with same agent as Palmer",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPaG5BeUFocTd2V1pDb25sMzdLc1ZTaWYzYWwzMThlS2RWNXdVU0VrbGVEQ0pGd2Q3QzFTQ2g2VkJoNDRIaUZmTnVzZDUyVFdaZUxlQ0xMRGVhV2ZoeU12VjFlSjlrUlZDSjN3QVZEWTg0SEVpbGUzdUp4ME82MW1vSWdQejdsNllSNmV2ZlUwUTBRbDZ5elk1eEVBeHJEbUtFNm9yQThYQQ?oc=5",
-   "source": "Football FanCast",
-   "group": "영국 언론",
-   "date": 1796388072000,
-   "added": 1796398430855,
-   "cat": "이적",
-   "titleKo": "첼시, 팔머와 같은 에이전트를 둔 토트넘의 6,300만 파운드(약 1,070억 원) 스타 영입에 큰 관심을 보이고 있음"
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1jeUxVei01ZjFyLUk5QXhnVHVTX0o4U1VrWkhsUV90X3ZuZWVBNFhraXBnWUZzd1c0eWZHN01waTVkVF9xaHRwQk5hTjdoX3c?oc=5",
-   "title": "Chelsea host Liverpool at Stamford Bridge seeking third straight home league win",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1jeUxVei01ZjFyLUk5QXhnVHVTX0o4U1VrWkhsUV90X3ZuZWVBNFhraXBnWUZzd1c0eWZHN01waTVkVF9xaHRwQk5hTjdoX3c?oc=5",
-   "source": "懂球帝",
-   "group": "영국 언론",
-   "date": 1796387820000,
-   "added": 1796413229655,
-   "cat": null,
-   "titleKo": "첼시, 스탬퍼드 브리지에서 리버풀을 홈으로 맞아 리그 3연승에 도전"
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE56eEFuOVNnZEFaTXF4Wk5ya0I5UFpFeUFQUUFlazQ3Qy1NZHZQdmJfZE5SOHlJenc1TXl2ejBVaTR5MGJybW12Xzc1S3g2VHc?oc=5",
-   "title": "Xabi Alonso admits Chelsea relegation is possible after five defeats in six",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE56eEFuOVNnZEFaTXF4Wk5ya0I5UFpFeUFQUUFlazQ3Qy1NZHZQdmJfZE5SOHlJenc1TXl2ejBVaTR5MGJybW12Xzc1S3g2VHc?oc=5",
-   "source": "懂球帝",
-   "group": "영국 언론",
-   "date": 1796387820000,
-   "added": 1796413229655,
-   "cat": "인터뷰",
-   "titleKo": "사비 알론소, 6경기에서 5패를 당한 첼시의 강등 가능성을 인정"
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE4xbndOVXdmYXVMREZiRVBodzIzcDhKWTFuclJQMUhZZlJJWW5EYmsycUtzNEgzN1hmeno3a25kRy1VbmJrZ09DalJ6M2g5U0k?oc=5",
-   "title": "Iraola: Milos Kerkez fit for Liverpool's trip to Chelsea, Gakpo and Gravenberch doubtful",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE4xbndOVXdmYXVMREZiRVBodzIzcDhKWTFuclJQMUhZZlJJWW5EYmsycUtzNEgzN1hmeno3a25kRy1VbmJrZ09DalJ6M2g5U0k?oc=5",
-   "source": "懂球帝",
-   "group": "영국 언론",
-   "date": 1796387760000,
-   "added": 1796413229655,
-   "cat": null,
-   "titleKo": "이라올라: 밀로스 케르케즈는 첼시 원정 경기에 출전할 수 있지만, 가크포와 그라벤베르흐의 출전은 불투명"
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBWU0RsWktyTHpqckFEWkFQZDVYVHpfemEyN1dGUXdobzBjWHFKUmtZdlA4MDJjeE5EaHVSTzJGWnduTjBIMENEZTRUUmhZNVU?oc=5",
-   "title": "Emiliano Martínez: Chelsea must be judged on finish, not start",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBWU0RsWktyTHpqckFEWkFQZDVYVHpfemEyN1dGUXdobzBjWHFKUmtZdlA4MDJjeE5EaHVSTzJGWnduTjBIMENEZTRUUmhZNVU?oc=5",
-   "source": "懂球帝",
-   "group": "영국 언론",
-   "date": 1796387760000,
-   "added": 1796413229655,
-   "cat": null,
-   "titleKo": "에밀리아노 마르티네스: 첼시는 시작이 아닌 마무리로 평가받아야 한다"
   }
  ]
 }
