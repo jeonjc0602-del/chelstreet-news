@@ -1,5 +1,5 @@
 {
- "updated": 1796426193542,
+ "updated": 1796429567637,
  "stats": {
   "BBC Sport": 24,
   "Sky Sports": 1,
@@ -9,11 +9,11 @@
   "Evening Standard": 11,
   "The Sun": 1,
   "Mirror": 1,
-  "Daily Mail": 5,
+  "Daily Mail": 4,
   "Telegraph": 6,
   "Independent": 4,
   "Express": 0,
-  "Sports Mole": 19,
+  "Sports Mole": 20,
   "CaughtOffside": 4,
   "90min": 1,
   "The Athletic": 3,
@@ -21,14 +21,14 @@
   "인터풋볼": 2,
   "풋볼리스트": 0,
   "베스트일레븐": 3,
-  "구글뉴스(한국어)": 36,
+  "구글뉴스(한국어)": 33,
   "Talk Chelsea": 10,
   "Chelsea News": 10,
   "The Chelsea Blog": 10,
   "Chelsea Supporters Trust": 10,
   "첼시 공식": 80,
   "FotMob": 10,
-  "이번 상대": "Liverpool · 새 기사 142건"
+  "이번 상대": "Liverpool · 새 기사 140건"
  },
  "match": {
   "id": "7350819799654841232",
@@ -40,6 +40,36 @@
   "kickoff": 1796473800000,
   "state": "pre",
   "items": [
+   {
+    "id": "https://news.google.com/rss/articles/CBMingFBVV95cUxOWWtnTUZfakk2ay1nekRCdEVvVXRuZElKR0pWZjVGSFNUSFVjaWM2eC1IOEFneUtDTjJ3Q0czNTlnZ0dXOVRNQTl2bnlHZFNxa3B5WERfNG8zcEdXeTBsYWJRQU5Qal9iNmZnZFgwdC1ZN0E4YTBrSXBvOWdHeHI5akNZTnNSdzROTlVFZ0hvNFc3ZHR6WDhMdWR3c1Z0dw?oc=5",
+    "title": "Chelsea - Liverpool",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOWWtnTUZfakk2ay1nekRCdEVvVXRuZElKR0pWZjVGSFNUSFVjaWM2eC1IOEFneUtDTjJ3Q0czNTlnZ0dXOVRNQTl2bnlHZFNxa3B5WERfNG8zcEdXeTBsYWJRQU5Qal9iNmZnZFgwdC1ZN0E4YTBrSXBvOWdHeHI5akNZTnNSdzROTlVFZ0hvNFc3ZHR6WDhMdWR3c1Z0dw?oc=5",
+    "source": "Flashscore UK",
+    "date": 1796426734000,
+    "added": 1796429564068,
+    "tag": "상대 소식",
+    "titleKo": "첼시 - 리버풀"
+   },
+   {
+    "id": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQbW50RzBMemFuM19zUGlmUU5WS3U2VFhrNzdlVHFIM191ajFaQmx0bEtfZGNrZ2ctNDhhWklPR1RCTnhpNll6OXpLc0s3SVdsUjdqV2tYV0pjVkxab1ZOUkZKZVp0SHBSN1FJejNqVmpsY3NnclBzSUtrMDZobE9fenNqYXQwQzNPbmx5SGN6Y0dMRDQwdkxqZHR2STlpRTZfZTc1ZHNRaDc2REZ3V1BGY3JzVQ?oc=5",
+    "title": "Andoni Iraola reveals Bournemouth lesson that will make Liverpool stronger",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQbW50RzBMemFuM19zUGlmUU5WS3U2VFhrNzdlVHFIM191ajFaQmx0bEtfZGNrZ2ctNDhhWklPR1RCTnhpNll6OXpLc0s3SVdsUjdqV2tYV0pjVkxab1ZOUkZKZVp0SHBSN1FJejNqVmpsY3NnclBzSUtrMDZobE9fenNqYXQwQzNPbmx5SGN6Y0dMRDQwdkxqZHR2STlpRTZfZTc1ZHNRaDc2REZ3V1BGY3JzVQ?oc=5",
+    "source": "The Independent",
+    "date": 1796423400000,
+    "added": 1796429564068,
+    "tag": "상대 소식",
+    "titleKo": "안도니 이라올라 감독, 본머스전에서 얻은 교훈이 리버풀을 더 강하게 만들 것이라고 밝혀"
+   },
+   {
+    "id": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSVNDZUpPR0hZQzNFTlNyUEpUYTRuZDdoWVJnQjhaS1lzbnNTQlk0WEhfQ3RqdXlaZllES1VFNzVIUVZLYjN2aXhVLWdnY2FJODJMQ1B6NHlKZVU2VjdLTkF6M1BBc3BxM2c0RUpmRXNtTlYxWjZsT0RKUDBCSUdZSzlmVzJYYmJVRWVzQ2pZWXNpTGUxRHZXWlZUcElWVkMtT0k4MWhWVnpGT2piWnhTb3FXeGQxYVR0?oc=5",
+    "title": "Xabi Alonso under pressure at Chelsea before Liverpool",
+    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSVNDZUpPR0hZQzNFTlNyUEpUYTRuZDdoWVJnQjhaS1lzbnNTQlk0WEhfQ3RqdXlaZllES1VFNzVIUVZLYjN2aXhVLWdnY2FJODJMQ1B6NHlKZVU2VjdLTkF6M1BBc3BxM2c0RUpmRXNtTlYxWjZsT0RKUDBCSUdZSzlmVzJYYmJVRWVzQ2pZWXNpTGUxRHZXWlZUcElWVkMtT0k4MWhWVnpGT2piWnhTb3FXeGQxYVR0?oc=5",
+    "source": "KarloBag.eu",
+    "date": 1796423354000,
+    "added": 1796429564068,
+    "tag": "상대 소식",
+    "titleKo": "리버풀 감독 부임 전 첼시에서 압박을 받고 있는 사비 알론소"
+   },
    {
     "id": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNNDJHelpLRWtlYTQ3dHlSakZhN0YyMTNYQU9aYWc0RUwxMWhwTmVHSk1icV95QXpvZzA5Z05RMUpjWkJFNFB1SnpFNnNuOTM3SFljeFA0NzJvSXNCNFV6bG56OExVMTA2UEM3b1NXNGNxNFlLZHNWM0JHSTZKT1BoUFRpOHhsVk9YcnJ4WVdwMFRtNFJxekUycVNNTmRsQk5WZTljSWlYWkFIdnFYYUNXR0o2VG91TzVrTEwtY1NR?oc=5",
     "title": "Miloš Kerkez Looks Forward to the Challenge at Chelsea",
@@ -809,40 +839,22 @@
     "added": 1796389704375,
     "tag": "상대 소식",
     "titleKo": "콜 파머, 주앙 페드로 없이 어려움을 겪는 가운데 에스테바오가 리버풀전 선발 출전을 주장 - The Radar"
-   },
-   {
-    "id": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPSmp5MmJVdXR5SUltYmxlVkdGaktyTzNwdmI4M0xTRmZyazR1T3kxNWJLSjRiUVE4RkgzMXlEaUViUFBJMW5zTWdFSUtSb0UycEh0eENHeGgtcHRiXzIxMjJDLXFkT0JqWE84ZlMydkFqclVZVksxRW4wU2hxMHVPU1VRTl9TQUxNTzZlN1ZzYlBSRXB1?oc=5",
-    "title": "Injury update: Milos Kerkez available for Chelsea clash",
-    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPSmp5MmJVdXR5SUltYmxlVkdGaktyTzNwdmI4M0xTRmZyazR1T3kxNWJLSjRiUVE4RkgzMXlEaUViUFBJMW5zTWdFSUtSb0UycEh0eENHeGgtcHRiXzIxMjJDLXFkT0JqWE84ZlMydkFqclVZVksxRW4wU2hxMHVPU1VRTl9TQUxNTzZlN1ZzYlBSRXB1?oc=5",
-    "source": "Liverpool FC",
-    "date": 1796378813000,
-    "added": 1796381819285,
-    "tag": "라인업·팀뉴스",
-    "titleKo": "부상 소식: 밀로스 케르케즈, 첼시와의 경기 출전 가능"
-   },
-   {
-    "id": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNcXlYbHdEWmdyQTM5WWI2Nl9LaTQ0VUJQdk50VUZwd0g2SHVCVjU3UUpVWGRqbHNHbUFmUWNWN2ktd2c5aTNhVHRfa1FCVm55czdNLUFhVjJ0OTc4NEpmVU1raFIxeWRlLXNVQ1Vqb1FMR04zTGNiUmdWWDE3RkFDWWc3Rzd1Q0xrbkZJNW9iNkd1cUlNRVM0SmU1S2hlaVFtMHJrNmtPWkwwYy01STZnTQ?oc=5",
-    "title": "Andoni Iraola confirms six Liverpool players will not be available vs Chelsea",
-    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNcXlYbHdEWmdyQTM5WWI2Nl9LaTQ0VUJQdk50VUZwd0g2SHVCVjU3UUpVWGRqbHNHbUFmUWNWN2ktd2c5aTNhVHRfa1FCVm55czdNLUFhVjJ0OTc4NEpmVU1raFIxeWRlLXNVQ1Vqb1FMR04zTGNiUmdWWDE3RkFDWWc3Rzd1Q0xrbkZJNW9iNkd1cUlNRVM0SmU1S2hlaVFtMHJrNmtPWkwwYy01STZnTQ?oc=5",
-    "source": "Read Liverpool",
-    "date": 1796378603000,
-    "added": 1796385391996,
-    "tag": "상대 소식",
-    "titleKo": "안도니 이라올라 감독, 리버풀의 6명의 선수가 첼시와의 경기에서 결장할 것이라고 확인"
-   },
-   {
-    "id": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPYVlDZEtqbjVTaHBXZnQ2Qjh3LUg4Z080STdOeFJfeEZEeGhqb2pQQkU4SnNwb1dmV082WjAwUzBYeEVmb3dSTE1XV2swX3dCYUptSjNsQ29nVElZcXE0MWMwVnBJQUNFeEJzdEFrVnB4c3FXYjVHUEVFYTBGQkt4U21lNEhKdGxzTURHR1JBb1NMQTVmYXlnUE1UUFZ0MWFyWkY0cGRWcHRDWV9TT3lJZ0VJRGlIMzh0QVNnaWZGbEVkZ0tBN1pncUNQN3laam9ZZVhXREJnYW1DZUlCMTR4dHJvakZxVXZrX1BnU1E4Y0hGTTc3d18yRzhSWHZEWmJHUlVYSDZINkFjUQ?oc=5",
-    "title": "What do Chelsea, Liverpool need in January? Sign Zubimendi and buy a full-back",
-    "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPYVlDZEtqbjVTaHBXZnQ2Qjh3LUg4Z080STdOeFJfeEZEeGhqb2pQQkU4SnNwb1dmV082WjAwUzBYeEVmb3dSTE1XV2swX3dCYUptSjNsQ29nVElZcXE0MWMwVnBJQUNFeEJzdEFrVnB4c3FXYjVHUEVFYTBGQkt4U21lNEhKdGxzTURHR1JBb1NMQTVmYXlnUE1UUFZ0MWFyWkY0cGRWcHRDWV9TT3lJZ0VJRGlIMzh0QVNnaWZGbEVkZ0tBN1pncUNQN3laam9ZZVhXREJnYW1DZUlCMTR4dHJvakZxVXZrX1BnU1E4Y0hGTTc3d18yRzhSWHZEWmJHUlVYSDZINkFjUQ?oc=5",
-    "source": "TNT Sports",
-    "date": 1796378580000,
-    "added": 1796381819285,
-    "tag": "상대 소식",
-    "titleKo": "첼시와 리버풀은 1월에 무엇이 필요할까요? 수비미엔디를 영입하고 풀백을 영입하세요."
    }
   ]
  },
  "items": [
+  {
+   "id": "https://www.sportsmole.co.uk/football/man-utd/premier-league-predictions/feature/can-coventry-stun-man-utd-saturdays-premier-league-predictions_610544.html",
+   "title": "Saturday's Premier League predictions including Chelsea vs. Liverpool, Man Utd vs. Coventry",
+   "link": "https://www.sportsmole.co.uk/football/man-utd/premier-league-predictions/feature/can-coventry-stun-man-utd-saturdays-premier-league-predictions_610544.html",
+   "source": "Sports Mole",
+   "group": "영국 언론",
+   "date": 1796428800000,
+   "image": "https://www.sportsmole.co.uk/thumbor/99c9t2NSXrffzG1rhYRqM0Z8r2Q=/1200x0/smart/filters:format(webp)/https%3A%2F%2Fsportsmole-media-prod.s3.gra.io.cloud.ovh.net%2Fuploads%2F2026%2F12%2Ficonsport-381053-0084-1-1-6b12fab0c443c327689120.jpg",
+   "added": 1796429562091,
+   "cat": null,
+   "titleKo": "토요일 프리미어리그 예측: 첼시 vs. 리버풀, 맨유 vs. 코번트리"
+  },
   {
    "id": "https://www.standard.co.uk/sport/football/alonso-chelsea-fc-transfer-plan-caicedo-b1307772.html",
    "title": "Xabi Alonso remains tight-lipped on Chelsea transfer plans as Moises Caicedo frustration revealed",
@@ -2474,6 +2486,17 @@
    "added": 1796343767360,
    "cat": "오피셜",
    "titleKo": "FA 유스컵 경기 결과: 첼시 U18 1-5 더비 카운티 | 뉴스 | 공식 사이트"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5rZDBreUUyZGNQdXZ5QTFxZHlhTUEtNGFtb2ZSMWhtdG9teUNDMWg4ZGpxQWU2V192V1NYZ09IY3U2cWJhU1V2RXk2SkpQVFE?oc=5",
+   "title": "Caicedo, 첼시 3연패 원인으로 '승리 욕구 부족' 지적… 극장 역전승 후 \"이게 필요했다\"",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5rZDBreUUyZGNQdXZ5QTFxZHlhTUEtNGFtb2ZSMWhtdG9teUNDMWg4ZGpxQWU2V192V1NYZ09IY3U2cWJhU1V2RXk2SkpQVFE?oc=5",
+   "source": "懂球帝",
+   "group": "한국 언론",
+   "date": 1796331780000,
+   "added": 1796429562092,
+   "cat": null,
+   "titleKo": "Caicedo, 첼시 3연패 원인으로 '승리 욕구 부족' 지적… 극장 역전승 후 \"이게 필요했다\""
   },
   {
    "id": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1ZUW9nUVBlYWwzaEk4Z0lWRVEyeGVEQjVSLWdsdzI2MFUwbzlCVi0tTDNlVkhTQjd2alFIX1VBb0gtTVREOWNpdkpuS2llRDNoUmpJZw?oc=5",
@@ -4235,29 +4258,6 @@
    "added": 1796274490426,
    "cat": null,
    "titleKo": "경기 갤러리: 브리지에서 펼쳐진 놀라운 막판 드라마!"
-  },
-  {
-   "id": "https://www.standard.co.uk/sport/football/chelsea-fc-alonso-leeds-estevao-decision-b1307433.html",
-   "title": "How Chelsea fans played key role in match-winning decision that could save Xabi Alonso his job",
-   "link": "https://www.standard.co.uk/sport/football/chelsea-fc-alonso-leeds-estevao-decision-b1307433.html",
-   "source": "Evening Standard",
-   "group": "영국 언론",
-   "date": 1796249324000,
-   "image": "https://static.standard.co.uk/2026/12/02/22/01M8W8NEV4PAVJR9KSBBKQ4YTH.jpg?width=1200&auto=webp&crop=3%3A2",
-   "added": 1796250348978,
-   "cat": null,
-   "titleKo": "첼시 팬들이 샤비 알론소의 감독직을 구해줄 수 있는 경기 승리 결정에 핵심적인 역할을 한 방법"
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQcjBVNXZqU3VyS1VSZkl1WkIyaTVVZEx1b1FmWlhiZlRiRHRZQ3hwNTZfcnZJbTFSU3g1QmFtS1FTV0ozT2kwYU5PT2JndFB6MXhoTHZxRnNaVmhFMVdUbEU3SzZhc1JHRnQyaTVEREtFX0RpaW9FSFVxZlpOeDlJVWFTUmpHRTNMNHpqNEN5SnkxcHN1THZUcUVMNjk?oc=5",
-   "title": "How Chelsea fans forced match-winning decision that could save Alonso",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQcjBVNXZqU3VyS1VSZkl1WkIyaTVVZEx1b1FmWlhiZlRiRHRZQ3hwNTZfcnZJbTFSU3g1QmFtS1FTV0ozT2kwYU5PT2JndFB6MXhoTHZxRnNaVmhFMVdUbEU3SzZhc1JHRnQyaTVEREtFX0RpaW9FSFVxZlpOeDlJVWFTUmpHRTNMNHpqNEN5SnkxcHN1THZUcUVMNjk?oc=5",
-   "source": "London Evening Standard",
-   "group": "영국 언론",
-   "date": 1796249324000,
-   "added": 1796250348979,
-   "cat": null,
-   "titleKo": "첼시 팬들이 알론소를 구할 수 있는 승리 결정에 영향을 미친 방법"
   }
  ]
 }
