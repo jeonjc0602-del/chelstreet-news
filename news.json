@@ -1,8 +1,8 @@
 {
- "updated": 1796580096708,
+ "updated": 1796583051008,
  "stats": {
   "BBC Sport": 24,
-  "Sky Sports": 1,
+  "Sky Sports": 0,
   "talkSPORT": 10,
   "The Guardian": "실패: 403",
   "football.london": 25,
@@ -11,13 +11,13 @@
   "Mirror": 1,
   "Daily Mail": 7,
   "Telegraph": 7,
-  "Independent": 1,
-  "Express": 0,
+  "Independent": 0,
+  "Express": "실패: 403",
   "Sports Mole": 10,
-  "CaughtOffside": 2,
+  "CaughtOffside": 1,
   "90min": 1,
   "The Athletic": 5,
-  "구글뉴스(영어)": 68,
+  "구글뉴스(영어)": 67,
   "인터풋볼": 3,
   "풋볼리스트": 1,
   "베스트일레븐": 4,
@@ -28,7 +28,7 @@
   "Chelsea Supporters Trust": 10,
   "첼시 공식": 80,
   "FotMob": 10,
-  "이번 상대": "Manchester City · 새 기사 105건"
+  "이번 상대": "Manchester City · 새 기사 107건"
  },
  "match": {
   "id": "6095752177796555232",
@@ -40,6 +40,16 @@
   "kickoff": 1797096600000,
   "state": "pre",
   "items": [
+   {
+    "id": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOWFZuQWpwNndiQlVJMU9YWjgwVUpwZWY3d01DUTZwenlma1Y3d0FsUl9rWFBHd1lPdGNjSVBqOHdxN0Jib0RuQ3UyRjViWnNmNURBS01hUFhVblpyWnpPODFvblgtQ1BNYk5qVS1mWFZnVUxKNV96bzJHVzVpZ0QxZE5yekJrS04tWDVweTl0WGNWMzNkVHpUV0JmcFFmR2RheDFqcjdDVzdnYk8zVnpF?oc=5",
+    "title": "Premier League releases Manchester City guilty verdict in full",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOWFZuQWpwNndiQlVJMU9YWjgwVUpwZWY3d01DUTZwenlma1Y3d0FsUl9rWFBHd1lPdGNjSVBqOHdxN0Jib0RuQ3UyRjViWnNmNURBS01hUFhVblpyWnpPODFvblgtQ1BNYk5qVS1mWFZnVUxKNV96bzJHVzVpZ0QxZE5yekJrS04tWDVweTl0WGNWMzNkVHpUV0JmcFFmR2RheDFqcjdDVzdnYk8zVnpF?oc=5",
+    "source": "The Times",
+    "date": 1796577900000,
+    "added": 1796583044648,
+    "tag": "상대 소식",
+    "titleKo": "프리미어리그, 맨체스터 시티에 대한 유죄 판결문 전문 공개"
+   },
    {
     "id": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNdDJvVWN3VG05RlVDUTVsT3dCdm1tbS1UWEktNDdDS0ZHOF83TllkcTN6Uy0xTkNOOUJjQlgzVkpqMXVBUG5rUE5ENF9GZEV3emZpRUU0V2ZyZ2V1TUtzMFRwTklFamZJRXZsaGdFT2dsV3hOU0xYT09qX25hVkVOWDhuZGNoVDl3a1NibmJHVVhRRnlidzVKMEh6RHJ5TlpCSm5Sa0p4c0pGTUk1U2I5X0d4SUVrOGtBZ0JWNXp3WlRHMmFCRkdYbk9LeDNNQ2lRUU1pcA?oc=5",
     "title": "Premier League releases full written reasons of Man City charges guilty verdict judgement",
@@ -79,6 +89,16 @@
     "added": 1796580092616,
     "tag": "상대 소식",
     "titleKo": "맨체스터 시티 경영진, 958페이지 분량의 혐의 관련 보고서에서 부정행위 혐의로 기소됨"
+   },
+   {
+    "id": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQMUMtMFV4TzdoTVZKdjVBVjhNRjBpWi13N2dvWHk2Ql9adDJsTFNqRWg5bHh4N3hwYXFlM1BtbXlSZzBzdHRzb0VtZTlXa2E4aGNFUHRlUXZ1R2hMbGk3YVBLa0l0UlQwTEoyNlp1WWJWcnVMYnRjcXpZdHQ4WlJ3elgzNlJxTHA2QS0tVTFFTjJ2MU5qdEZnTVh2ZDRiTEpZU24yXw?oc=5",
+    "title": "Premier League document makes Manchester City relegation likely, say lawyers",
+    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQMUMtMFV4TzdoTVZKdjVBVjhNRjBpWi13N2dvWHk2Ql9adDJsTFNqRWg5bHh4N3hwYXFlM1BtbXlSZzBzdHRzb0VtZTlXa2E4aGNFUHRlUXZ1R2hMbGk3YVBLa0l0UlQwTEoyNlp1WWJWcnVMYnRjcXpZdHQ4WlJ3elgzNlJxTHA2QS0tVTFFTjJ2MU5qdEZnTVh2ZDRiTEpZU24yXw?oc=5",
+    "source": "City AM",
+    "date": 1796570096000,
+    "added": 1796583044648,
+    "tag": "상대 소식",
+    "titleKo": "변호사들에 따르면, 프리미어리그 문건이 맨체스터 시티의 강등 가능성을 높인다고 합니다."
    },
    {
     "id": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNTUJsMkkxSEVDMUM2MlllWkE3b29KaUE3dHE2NTJ3UHppcldWYUd0MFctMDZkWGRWZGMzZkdEdmk3TzRwNktBMXg0QlBnWnhBU3psc2tKN0FacTJJR3lyWG50cEN0VGw1dTlpU2xISktDUHIwYXEtR2U0TV9TaGdWbmdXS1p6MWVfNjBCZlhQaUo3bl92cFptTFJTbnFSNHlaNG1WQUFoajM0Q3pqVG02LW5n?oc=5",
@@ -819,30 +839,22 @@
     "added": 1796480966497,
     "tag": "상대 소식",
     "titleKo": "첼시, 오늘 열리는 프리미어리그 7경기에서 리버풀과 맞대결"
-   },
-   {
-    "id": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOVllzRGFQekFzU2ptekdHX2k4ZnN5RnlmbzhLT1RUMGJ2YWRjT2ctb2NKT0xYZkU3SkFEWENKSEtKMmxERUxLMzZxTXpIQjJ4a3YxSkljV1lBaWotQzlxd296UVlpTUZIZWhxU05yelItdnVVUHRrN1pyc1doYzJiV0V1d3NQRGx6Z1c2N3M2aFFnM2hJWDd4c0VOSmpkN3IwT204QXEtU2VKdUFnaVZSd29CakM5ZzY2TVhSZDIxcE1IclhB?oc=5",
-    "title": "Chelsea injury news: Fresh Joao Pedro update provided by Xabi Alonso, return game suggested",
-    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOVllzRGFQekFzU2ptekdHX2k4ZnN5RnlmbzhLT1RUMGJ2YWRjT2ctb2NKT0xYZkU3SkFEWENKSEtKMmxERUxLMzZxTXpIQjJ4a3YxSkljV1lBaWotQzlxd296UVlpTUZIZWhxU05yelItdnVVUHRrN1pyc1doYzJiV0V1d3NQRGx6Z1c2N3M2aFFnM2hJWDd4c0VOSmpkN3IwT204QXEtU2VKdUFnaVZSd29CakM5ZzY2TVhSZDIxcE1IclhB?oc=5",
-    "source": "Sports Mole",
-    "date": 1796462263000,
-    "added": 1796478042509,
-    "tag": "라인업·팀뉴스",
-    "titleKo": "첼시 부상 소식: 사비 알론소가 전한 주앙 페드로의 최근 소식, 복귀 경기 예상"
-   },
-   {
-    "id": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPUzVjV0N2TW5GLUk4ZlJpM3c2SlB2ZEtDeGRFUEJqaHd6N0U0cGllRTN6cTlOWE9fNnp2YnhwTVhhZTZ3dzUtUFNuUnlyRFZhT1dSOG84MV90NlFnN3h4Yjc4eVluMkZjNXUyb3dLR0NxOW1zUTUzMDRRaldMMkJTSVFfRXFaR293UVU4ODg2OGhZLXhDTFZtWThCU3F2ZHJzWUVXa2dtZnVHTENJSlgtbm1ucEdEbFpub2YzTEdTaTJmb3FBVjlfb241b0JTMmtwU1pka2d5ZmpwQV85NkY3Um9mSGdVZGVDWDRkZHVB?oc=5",
-    "title": "Man City XI vs Brentford: Predicted lineup, confirmed team news, injury latest for Premier League today",
-    "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPUzVjV0N2TW5GLUk4ZlJpM3c2SlB2ZEtDeGRFUEJqaHd6N0U0cGllRTN6cTlOWE9fNnp2YnhwTVhhZTZ3dzUtUFNuUnlyRFZhT1dSOG84MV90NlFnN3h4Yjc4eVluMkZjNXUyb3dLR0NxOW1zUTUzMDRRaldMMkJTSVFfRXFaR293UVU4ODg2OGhZLXhDTFZtWThCU3F2ZHJzWUVXa2dtZnVHTENJSlgtbm1ucEdEbFpub2YzTEdTaTJmb3FBVjlfb241b0JTMmtwU1pka2d5ZmpwQV85NkY3Um9mSGdVZGVDWDRkZHVB?oc=5",
-    "source": "London Evening Standard",
-    "date": 1796462210000,
-    "added": 1796478042510,
-    "tag": "라인업·팀뉴스",
-    "titleKo": "맨체스터 시티 베스트 11 vs 브렌트퍼드: 예상 선발 명단, 확정된 팀 소식, 오늘 프리미어리그 부상자 최신 소식"
    }
   ]
  },
  "items": [
+  {
+   "id": "https://www.standard.co.uk/sport/football/rogers-palmer-chelsea-fc-ridiculous-b1307891.html",
+   "title": "Morgan Rogers issues staunch Cole Palmer defence amid Chelsea struggles: ‘Ridiculous’",
+   "link": "https://www.standard.co.uk/sport/football/rogers-palmer-chelsea-fc-ridiculous-b1307891.html",
+   "source": "Evening Standard",
+   "group": "영국 언론",
+   "date": 1796580999000,
+   "image": "https://static.standard.co.uk/2026/12/06/18/2299668511..?width=1200&auto=webp&crop=3%3A2",
+   "added": 1796583043909,
+   "cat": null,
+   "titleKo": "모건 로저스, 첼시의 부진 속에서 콜 파머를 강력히 옹호: '터무니없다'"
+  },
   {
    "id": "https://www.dailymail.com/sport/football/article-16342509/Xabi-Alonso-sackable-backable-Chelsea.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
    "title": "Inside the week that saw Xabi Alonso go from sackable to backable: How Spaniard turned Chelsea's form around, from 'aggression' emphasis to the important role of his substitutes",
@@ -1120,6 +1132,17 @@
    "titleKo": "사비 알론소, 리버풀을 완파한 첼시의 5천만 유로 스타 마르코 팔레스트라의 '최고의 활약'을 칭찬하다"
   },
   {
+   "id": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE52ZUVic2lKSTg0bFlXcTJEbHRvd2drZktZbHNpSlZRT0ExT1dQX1RueW0xYnhwZzEtc2FVU2lsNnMzWHFvdy1PN2VzRVVsa00?oc=5",
+   "title": "Iraola calls Bradley Barcola red card 'not smart' as Liverpool lose 3-0 at Chelsea",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE52ZUVic2lKSTg0bFlXcTJEbHRvd2drZktZbHNpSlZRT0ExT1dQX1RueW0xYnhwZzEtc2FVU2lsNnMzWHFvdy1PN2VzRVVsa00?oc=5",
+   "source": "懂球帝",
+   "group": "영국 언론",
+   "date": 1796559600000,
+   "added": 1796583043909,
+   "cat": null,
+   "titleKo": "이라올라 감독, 리버풀이 첼시에게 3-0으로 패한 경기에서 브래들리 바르콜라의 퇴장에 대해 '현명하지 못했다'고 평가"
+  },
+  {
    "id": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOaHZNaUdNYV8xQTczb3NzMHp3c09SOTNnU0pRQjEtTEp0QW5ZMmRpS1NtYUVwbnFndU94bndlVi1VaWJ6UW1QREp3MXZnU1ZNczhCR2RBVVhYdHl0dmxyODVRdW1kSDNGVHR0SkM3WVFNRk5xbWVHZmR5M1hXTTNkUHlmVGdxQlk?oc=5",
    "title": "Chelsea boss Xabi Alonso insists he feels zero mixed emotions after masterminding 3-0 Premier League rout of former club Liverpool",
    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOaHZNaUdNYV8xQTczb3NzMHp3c09SOTNnU0pRQjEtTEp0QW5ZMmRpS1NtYUVwbnFndU94bndlVi1VaWJ6UW1QREp3MXZnU1ZNczhCR2RBVVhYdHl0dmxyODVRdW1kSDNGVHR0SkM3WVFNRk5xbWVHZmR5M1hXTTNkUHlmVGdxQlk?oc=5",
@@ -1154,6 +1177,17 @@
    "titleKo": "조 콜, 리버풀과의 경기에서 \"경기를 완전히 바꾼\" 첼시 스타를 지목"
   },
   {
+   "id": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5ITGp3T1ZIcm9tWHZ1VlphRlRkUDgyZ1NwSDVNd1RrS3luajFWNE9jT3RJRWwySnR2b1dKbnltY1F6bzBCWjhQM2lHM01PMmc?oc=5",
+   "title": "Liverpool lose 3-0 at Chelsea as Barcola sees red and Iraola admits worst display",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5ITGp3T1ZIcm9tWHZ1VlphRlRkUDgyZ1NwSDVNd1RrS3luajFWNE9jT3RJRWwySnR2b1dKbnltY1F6bzBCWjhQM2lHM01PMmc?oc=5",
+   "source": "懂球帝",
+   "group": "영국 언론",
+   "date": 1796557740000,
+   "added": 1796583043909,
+   "cat": "인터뷰",
+   "titleKo": "리버풀, 첼시에 3-0으로 패배. 바르콜라 퇴장, 이라올라 감독은 최악의 경기력 인정"
+  },
+  {
    "id": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5aU0M0S0lTb2U5LXpJMlNMYzhXcEZqS2dLZ3Q3Y0o5cmI1bjJxYVg2c0xxTVhvNko4SjMtbUNKVUZHQmRDaHR4dEt2d2FNQmM?oc=5",
    "title": "Liverpool track Monaco's Lamine Camara as Iraola doubts Endo after Chelsea loss",
    "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5aU0M0S0lTb2U5LXpJMlNMYzhXcEZqS2dLZ3Q3Y0o5cmI1bjJxYVg2c0xxTVhvNko4SjMtbUNKVUZHQmRDaHR4dEt2d2FNQmM?oc=5",
@@ -1163,6 +1197,17 @@
    "added": 1796577377933,
    "cat": null,
    "titleKo": "첼시전 패배 후 엔도에 대한 이라올라 감독의 의구심으로 리버풀이 AS 모나코의 라민 카마라를 주시"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE81cjVKSl9kSUpMQU03NDY1VE1VQUVmSkxRVTJYVkZoOVVybklEME1JcnUxOFVsZzZPUVJKMm1fakdKY0sxb2tGdkk2MkZqaG8?oc=5",
+   "title": "McManaman says Barcola 'looked like a child' as Liverpool lose 3-0 at Chelsea",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE81cjVKSl9kSUpMQU03NDY1VE1VQUVmSkxRVTJYVkZoOVVybklEME1JcnUxOFVsZzZPUVJKMm1fakdKY0sxb2tGdkk2MkZqaG8?oc=5",
+   "source": "懂球帝",
+   "group": "영국 언론",
+   "date": 1796556840000,
+   "added": 1796583043909,
+   "cat": "인터뷰",
+   "titleKo": "맥마나만, 첼시에게 3-0으로 패한 리버풀에 대해 \"바르콜라가 아이처럼 보였다\"고 말해"
   },
   {
    "id": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE44ZW5VZGoyeHgzWlZLN0RuZWN3RmVycmtmM1BYaHliYzU1T3RENC1YRFpoMHhFdjFqbTU2dHdDYmszWHl4bm40WVVLaXZqVXM?oc=5",
@@ -1299,6 +1344,17 @@
    "added": 1796549339194,
    "cat": null,
    "titleKo": "알론소 감독, 자신이 레알 마드리드에서 지도했던 5천만 유로 가치의 수비수와 첼시에서 재회하고 싶어 해"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5UU3dsRzhYVnZsQjg2VUY0R0thRXdmTVk5azlmN3hYY1lxUWhSaUxkSHl3UUNJY21ya0U3QnlHdnpFMV93SWw0QjE1N051eVk?oc=5",
+   "title": "Szoboszlai: Alisson the only reason Liverpool did not concede three more in 3-0 Chelsea loss",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5UU3dsRzhYVnZsQjg2VUY0R0thRXdmTVk5azlmN3hYY1lxUWhSaUxkSHl3UUNJY21ya0U3QnlHdnpFMV93SWw0QjE1N051eVk?oc=5",
+   "source": "懂球帝",
+   "group": "영국 언론",
+   "date": 1796547000000,
+   "added": 1796583043910,
+   "cat": null,
+   "titleKo": "소보슬라이: 리버풀이 첼시와의 경기에서 3-0으로 패했지만, 알리송이 없었다면 3골을 더 내줄 뻔했다."
   },
   {
    "id": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNajFnS2ZXeFVvVklxYkpuVXExUVdxUzJ5cHdjc0xUTE9oZEZaNVVUUFlRbFJVWUhheE80R0VhVk13RnozVGRfOHptcXJ0UE1zQVcyNWcxbklnclEwV3BlVTROYVlDUVJlTEM4YlFFQVZNeDNHTkNmVmNCY3hiajFpbUdjSkphVlhzbG9ORTBSUmsycTUxeDdJUlZJOVVUNEt1TUdFN1hQUjJLWC1Jb2NnUU9BZmEtRXd1THJPTTBXTEpqTTEt?oc=5",
@@ -4197,63 +4253,6 @@
    "added": 1796460126691,
    "cat": "프리뷰",
    "titleKo": "첼시 대 리버풀 경기 프리뷰 및 예측: 치열한 접전 예상."
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQN0N1NzFnYzhud0VWU1dVWG9NcU9qbkpBOUNTeHZOX1VGVG14SUU5SDFMMzllRDhlbFJ3SFJWbTdCdVNHWTJ4eVpwU1JkenV5RXo1ZzVFeEgyWjBfSi1BQUV1aktRWGVTNnhjclFIVHRLQ1M0RENLNTZ1cVoyOVlxV3FTN25Vdlh2eHhhU1c1M19KX3lVRGtjWllnUWhXNnZ4VVplcy1WNnBteFhTYlE?oc=5",
-   "title": "Most combined appearances for Chelsea & Liverpool",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQN0N1NzFnYzhud0VWU1dVWG9NcU9qbkpBOUNTeHZOX1VGVG14SUU5SDFMMzllRDhlbFJ3SFJWbTdCdVNHWTJ4eVpwU1JkenV5RXo1ZzVFeEgyWjBfSi1BQUV1aktRWGVTNnhjclFIVHRLQ1M0RENLNTZ1cVoyOVlxV3FTN25Vdlh2eHhhU1c1M19KX3lVRGtjWllnUWhXNnZ4VVplcy1WNnBteFhTYlE?oc=5",
-   "source": "news.bet365.com",
-   "group": "영국 언론",
-   "date": 1796451844000,
-   "added": 1796457201980,
-   "cat": null,
-   "titleKo": "첼시와 리버풀 통산 최다 출장 기록"
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMingFBVV95cUxNVHBWOXdiTUtrbGxtV2haQ1RTeFpBYUZEZ1BCelI1UnVSeG1ka1BZRHd6ZG52Y2RvNWZCcHJLWlZEcFRUR2lOSkVIVm05SGxSVDdjMUJydmJSTnIxREEzTnNJb3JGaGVaWHZ3NE5nYm5aMEhhUTFrZkFiWHpYU055a2NRVTNQT25hd0gweUxkZXVDWWhjd1VkYVpWYVFpUQ?oc=5",
-   "title": "경기 프리뷰: 첼시 vs 리버풀, 12월 5일 오후 7시 30분: \"콥\"이 징크스를 깬다.",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNVHBWOXdiTUtrbGxtV2haQ1RTeFpBYUZEZ1BCelI1UnVSeG1ka1BZRHd6ZG52Y2RvNWZCcHJLWlZEcFRUR2lOSkVIVm05SGxSVDdjMUJydmJSTnIxREEzTnNJb3JGaGVaWHZ3NE5nYm5aMEhhUTFrZkFiWHpYU055a2NRVTNQT25hd0gweUxkZXVDWWhjd1VkYVpWYVFpUQ?oc=5",
-   "source": "Vietnam.vn",
-   "group": "한국 언론",
-   "date": 1796451711000,
-   "added": 1796457201980,
-   "cat": "프리뷰",
-   "titleKo": "경기 프리뷰: 첼시 vs 리버풀, 12월 5일 오후 7시 30분: \"콥\"이 징크스를 깬다."
-  },
-  {
-   "id": "https://www.standard.co.uk/sport/football/how-to-watch-chelsea-fc-vs-liverpool-tv-channel-live-stream-premier-league-today-b1307736.html",
-   "title": "How to watch Chelsea vs Liverpool: TV channel and live stream for Premier League today",
-   "link": "https://www.standard.co.uk/sport/football/how-to-watch-chelsea-fc-vs-liverpool-tv-channel-live-stream-premier-league-today-b1307736.html",
-   "source": "Evening Standard",
-   "group": "영국 언론",
-   "date": 1796450436000,
-   "image": "https://static.standard.co.uk/2026/12/04/15/36/Alonso-Iraola-Chelsea-Liverpool.jpeg?width=1200&auto=webp&crop=3%3A2",
-   "added": 1796452583481,
-   "cat": null,
-   "titleKo": "첼시 대 리버풀 경기 시청 방법: 오늘 프리미어리그 TV 채널 및 라이브 스트리밍"
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPU1dHcGxJWndHaEdiNktKbFlaZkc1S2xSTWFJVEZYS0NUd09nQjVSaUpOeVZRd1dONXQzZ3g3N1dnUktDT3lWc1FxWUZ6UTl2M2NpUkRaOG03MTZlUmtXdVZoNjFkNE1LYklmTmpxMFNxTWE3Zzd0UXI5SmFHODdFMll4QjFnZ3ZsZHM1Q0l5Y24zUQ?oc=5",
-   "title": "Where to watch Chelsea vs. Liverpool live stream, TV channel, start time for Premier League match",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPU1dHcGxJWndHaEdiNktKbFlaZkc1S2xSTWFJVEZYS0NUd09nQjVSaUpOeVZRd1dONXQzZ3g3N1dnUktDT3lWc1FxWUZ6UTl2M2NpUkRaOG03MTZlUmtXdVZoNjFkNE1LYklmTmpxMFNxTWE3Zzd0UXI5SmFHODdFMll4QjFnZ3ZsZHM1Q0l5Y24zUQ?oc=5",
-   "source": "Yahoo Sports",
-   "group": "영국 언론",
-   "date": 1796450400000,
-   "added": 1796478041793,
-   "cat": null,
-   "titleKo": "프리미어리그 경기 첼시 대 리버풀 실시간 스트리밍 시청 방법, TV 채널, 경기 시작 시간"
-  },
-  {
-   "id": "https://www.football.london/chelsea-fc/news/predicted-chelsea-xi-vs-liverpool-35013078",
-   "title": "Predicted Chelsea XI vs Liverpool as Emi Martinez decision made and Estevao starts",
-   "link": "https://www.football.london/chelsea-fc/news/predicted-chelsea-xi-vs-liverpool-35013078",
-   "source": "football.london",
-   "group": "영국 언론",
-   "date": 1796450400000,
-   "image": "https://i2-prod.football.london/incoming/article35013108.ece/ALTERNATES/s615/0_GettyImages-2307916803.jpg",
-   "added": 1796452583480,
-   "cat": "프리뷰",
-   "titleKo": "에미 마르티네스에 대한 결정이 내려지고 에스테바오가 선발 출전하는 첼시 XI vs 리버풀 예상 선발 명단"
   }
  ]
 }
