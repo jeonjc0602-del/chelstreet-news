@@ -1,5 +1,5 @@
 {
- "updated": 1796552798716,
+ "updated": 1796555935843,
  "stats": {
   "BBC Sport": 24,
   "Sky Sports": 1,
@@ -14,21 +14,21 @@
   "Independent": 2,
   "Express": 0,
   "Sports Mole": 16,
-  "CaughtOffside": 3,
+  "CaughtOffside": 2,
   "90min": 1,
   "The Athletic": 5,
-  "구글뉴스(영어)": 68,
+  "구글뉴스(영어)": 67,
   "인터풋볼": 5,
   "풋볼리스트": 1,
   "베스트일레븐": 4,
-  "구글뉴스(한국어)": 59,
+  "구글뉴스(한국어)": 60,
   "Talk Chelsea": 10,
   "Chelsea News": 10,
   "The Chelsea Blog": 10,
   "Chelsea Supporters Trust": 10,
   "첼시 공식": 80,
   "FotMob": 10,
-  "이번 상대": "Manchester City · 새 기사 106건"
+  "이번 상대": "Manchester City · 새 기사 104건"
  },
  "match": {
   "id": "6095752177796555232",
@@ -40,6 +40,16 @@
   "kickoff": 1797096600000,
   "state": "pre",
   "items": [
+   {
+    "id": "https://news.google.com/rss/articles/CBMickFVX3lxTE5TZmZIUmtyY3dUQzg4bnhkQUZpaTZsVTdPSktSVWhhNnZhLTQybXVQUnU5eVQ1MzFjc3dHMkRkbHV5bWZjSldxeFNkbzJtZ25KcGZWUmpubTI3aFBXbTZiQVlSempCZVNwQ3pZR0lvbFhBZw?oc=5",
+    "title": "Man City transfer news: Phil Foden facing fight for his future and could leave in January - Paper Talk",
+    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5TZmZIUmtyY3dUQzg4bnhkQUZpaTZsVTdPSktSVWhhNnZhLTQybXVQUnU5eVQ1MzFjc3dHMkRkbHV5bWZjSldxeFNkbzJtZ25KcGZWUmpubTI3aFBXbTZiQVlSempCZVNwQ3pZR0lvbFhBZw?oc=5",
+    "source": "Sky Sports",
+    "date": 1796551491000,
+    "added": 1796555930445,
+    "tag": "상대 소식",
+    "titleKo": "맨체스터 시티 이적 소식: 필 포든, 자신의 미래를 위한 싸움에 직면하고 1월에 팀을 떠날 수도 - 언론 보도"
+   },
    {
     "id": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPazd2RlpZNzUtMld0QzNLbjVhbjJMNGdqUkQxQlZVWGs3QTRVYVRxcHYwaklmZlBfUU5IN1dzTnU0QjMxaVMwT3hJRWFfOFZqOE8tQzJseEVHcHhNZmJQSUlTRC1aZTNYZTFxMF8tUUg1WU1PM3VBLWFqbW5lOG9jZEVtaGNuZTB0WHp5UmJSRFd6WGdjZmR2Y2U0MHRvVXpTM3d6UkZVMUhhRmlQZnV0YVh1aGxXSFZwTFc3cXNhdGJqeUNlY2xMekdCRTBmRl9QWHFUVldETkl3a0lNNXdSeUw2UWRoeTNIM2F2dQ?oc=5",
     "title": "Chelsea’s 3-0 win showed why Alonso should rethink his front line for Man City clash",
@@ -651,6 +661,16 @@
     "titleKo": "엔조 마레스카 감독의 한 수로 맨체스터 시티가 여름 이적 시장에서 대형 선수를 영입할 수 있게 되었습니다."
    },
    {
+    "id": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNbHF2SDJiaENQVEx3ZEtrcGFCODNLa1h0ZnczekhaMkFaTHlBZUtpX2xDRE9vQk5BYW9CMUtNb2VuUndIRmpZUXFYR2xjdi0tV1EwUTFxbnIwUE5ybWFYWGRhNDlOYjF5VUNoV3FfX0h5eThEVklUaWpoOGItZHYxRl85Ukc2eEpuOG9Lbzc5OA?oc=5",
+    "title": "Manchester Utd - Chelsea",
+    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNbHF2SDJiaENQVEx3ZEtrcGFCODNLa1h0ZnczekhaMkFaTHlBZUtpX2xDRE9vQk5BYW9CMUtNb2VuUndIRmpZUXFYR2xjdi0tV1EwUTFxbnIwUE5ybWFYWGRhNDlOYjF5VUNoV3FfX0h5eThEVklUaWpoOGItZHYxRl85Ukc2eEpuOG9Lbzc5OA?oc=5",
+    "source": "Flashscore.com",
+    "date": 1796452974000,
+    "added": 1796555930445,
+    "tag": "상대 소식",
+    "titleKo": "맨체스터 유나이티드 - 첼시"
+   },
+   {
     "id": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNQl9YZXRzM2Q4ckQ5MS1lYzRpY3VHV0R4WVRfekVGeHQ5Z1R1S1U2ZTgxUl9CNFduR29STTFkeXNrcEhVRW85cnBVUU9kY1lzQ1JFZWpsVlJEZVZHOXVJLXpZZnoxZGNlMTUtTi1ra1hYTHpxaTduWnFkc1RsVFV6YjB5czdsOGhsbzh6dDA5aEFuT1k4dkJiUm1lZw?oc=5",
     "title": "브렌트포드 대 맨시티 경기 예측, 12월 6일 오전 3시: '다크호스'를 꺾기 위한 힘겨운 도전.",
     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNQl9YZXRzM2Q4ckQ5MS1lYzRpY3VHV0R4WVRfekVGeHQ5Z1R1S1U2ZTgxUl9CNFduR29STTFkeXNrcEhVRW85cnBVUU9kY1lzQ1JFZWpsVlJEZVZHOXVJLXpZZnoxZGNlMTUtTi1ra1hYTHpxaTduWnFkc1RsVFV6YjB5czdsOGhsbzh6dDA5aEFuT1k4dkJiUm1lZw?oc=5",
@@ -819,26 +839,6 @@
     "added": 1796478042510,
     "tag": "라인업·팀뉴스",
     "titleKo": "19경기 15골 15도움 야말, 햄스트링 부상으로 내년 1월 복귀…맨시티전 포함 12월 5경기 아웃 비상"
-   },
-   {
-    "id": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1hMUI3MVZZQnhIb1RjSlNLcDRiZC1qNGMwdEdGdnJYQi1Fd1RHS2M4bDB4VzJONzktU0xyZFhXWHBGOXVKWW00aXl4cDU0VFU?oc=5",
-    "title": "맨시티 마레스카, Haaland와 대화 공개…\"이제는 팀을 도와야 할 때\"",
-    "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1hMUI3MVZZQnhIb1RjSlNLcDRiZC1qNGMwdEdGdnJYQi1Fd1RHS2M4bDB4VzJONzktU0xyZFhXWHBGOXVKWW00aXl4cDU0VFU?oc=5",
-    "source": "懂球帝",
-    "date": 1796424480000,
-    "added": 1796478042510,
-    "tag": "상대 소식",
-    "titleKo": "맨시티 마레스카, Haaland와 대화 공개…\"이제는 팀을 도와야 할 때\""
-   },
-   {
-    "id": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPT3doT0ZUOUc2dk5XaTZNS0Rmb0l1Y1QwOTJaMTdWVVhZNjFlQzdlZ2I0YzJFYmlNY2lkb0dsWXlCWExtNWRlcm40ZVpZV0k1NHNndVhCZVhKeDUwUEpBdWs5UXVEblpNUDMyWnpNQUQ5VjBYZlFPQ3RjeUd4Zl9HaC1kZWM4N1hsUEtvVGtvNGJtSUlGVHd1NXNaeHRxODdrcFFKaWtVeDFNUTEyOE02UjNicXJrZ0VDalhmVEJfbWpYT2JoVVh5V3ZXdm9EejNwT2tfYmtiaXlHV29mcnRDZ2t3OHRKZw?oc=5",
-    "title": "Man City XI vs Brentford: Predicted lineup and confirmed team news",
-    "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPT3doT0ZUOUc2dk5XaTZNS0Rmb0l1Y1QwOTJaMTdWVVhZNjFlQzdlZ2I0YzJFYmlNY2lkb0dsWXlCWExtNWRlcm40ZVpZV0k1NHNndVhCZVhKeDUwUEpBdWs5UXVEblpNUDMyWnpNQUQ5VjBYZlFPQ3RjeUd4Zl9HaC1kZWM4N1hsUEtvVGtvNGJtSUlGVHd1NXNaeHRxODdrcFFKaWtVeDFNUTEyOE02UjNicXJrZ0VDalhmVEJfbWpYT2JoVVh5V3ZXdm9EejNwT2tfYmtiaXlHV29mcnRDZ2t3OHRKZw?oc=5",
-    "source": "London Evening Standard",
-    "date": 1796423638000,
-    "added": 1796486545877,
-    "tag": "라인업·팀뉴스",
-    "titleKo": "맨체스터 시티 베스트 11 vs 브렌트퍼드: 예상 선발 명단 및 확정된 팀 소식"
    }
   ]
  },
@@ -933,6 +933,29 @@
    "titleKo": "‘계약 만료 앞둔 캡틴, 리버풀과 동행 원한다’ 첼시전 0-3 완패 딛고 결단 내린 반 다이크... 로마노도 못 박았다 \"타 구단 역제안 절대 없어\"",
    "imgTried": true,
    "image": "https://cdn.interfootball.co.kr/news/thumbnail/202612/700016_835136_4456_v150.jpg"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNSEM0TFdEQk54aG9pbVprNno5WXJMMzJIbTA2Q1BqOEtfUUlrUW4weWNPSDRJUnptOVJNZ3JTSmtkS0lFbEt0SVdCcDY2dzNobGNsUWNaaEdJRktuSDJJQ2NKUkdDdGM3ckRLQzdfOXRXcGsxMVRwdzJOQVItUEFCOWdhd0hFS21Mb1RHS0hqWTA2bkY5R09CZy1zTHktcUdJbTdlSXUwZHA?oc=5",
+   "title": "Palestra on the right attitude and his best Chelsea performance | News | Official Site",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNSEM0TFdEQk54aG9pbVprNno5WXJMMzJIbTA2Q1BqOEtfUUlrUW4weWNPSDRJUnptOVJNZ3JTSmtkS0lFbEt0SVdCcDY2dzNobGNsUWNaaEdJRktuSDJJQ2NKUkdDdGM3ckRLQzdfOXRXcGsxMVRwdzJOQVItUEFCOWdhd0hFS21Mb1RHS0hqWTA2bkY5R09CZy1zTHktcUdJbTdlSXUwZHA?oc=5",
+   "source": "Chelsea Football Club",
+   "group": "영국 언론",
+   "date": 1796554805000,
+   "added": 1796555929462,
+   "cat": "오피셜",
+   "titleKo": "올바른 태도와 첼시에서의 최고의 활약에 대한 팔레스트라의 이야기 | 뉴스 | 공식 사이트"
+  },
+  {
+   "id": "https://www.football.london/chelsea-fc/fixtures-results/chelseas-next-five-fixtures-compared-35005943",
+   "title": "Chelsea's next five Premier League fixtures compared with Brighton, Bournemouth and Liverpool",
+   "link": "https://www.football.london/chelsea-fc/fixtures-results/chelseas-next-five-fixtures-compared-35005943",
+   "source": "football.london",
+   "group": "영국 언론",
+   "date": 1796554800000,
+   "image": "https://i2-prod.football.london/incoming/article35001526.ece/ALTERNATES/s615/0_GettyImages-2307349396.jpg",
+   "added": 1796555929462,
+   "cat": null,
+   "titleKo": "브라이턴, 본머스, 리버풀과 비교한 첼시의 다음 5경기 프리미어리그 일정"
   },
   {
    "id": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPRnhpRE1SdXN4NUpzb0ZZTllTNXVvNHJUeXp2Z0FhM3VhelBJTDNnREtLNW1yNF92WXVpLUZoQjIydjFERDE2bHJfVnpmb19OVzUzNDltLXJ0SWRNNUZlZlJ1WTJaekJCZ3VCb3FGSFFEVi1Xc0xhT3dueEpSX2ZXVFJkZkxneHFMZmxWS180QzA3djNwMTJLNWJOMHhRT1BsQ2JPTHlyUGcyOGtPWmZvQ2luVXNrRUpsbklMLUxnNXQ5ZUlwWHR1RnpDSTZkRzNjQVBBdWV0U1JmaGV3TVhQcQ?oc=5",
@@ -1185,6 +1208,17 @@
    "added": 1796534838724,
    "cat": null,
    "titleKo": "에밀리아노 마르티네스, 무실점 경기로 첼시의 리버풀 3-0 승리 이끌어"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE00QWQzTlhOdWdUZU43WEJOZUFrcTV0eDE1cWVBejRXcEt5WnhrZ1JLQ2k1ZUFoemlWSnZRUVJyVUd0VnZqUFJPbERYZXlTbHc?oc=5",
+   "title": "Chelsea beat Liverpool 3-0 at Stamford Bridge for second straight Premier League win",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE00QWQzTlhOdWdUZU43WEJOZUFrcTV0eDE1cWVBejRXcEt5WnhrZ1JLQ2k1ZUFoemlWSnZRUVJyVUd0VnZqUFJPbERYZXlTbHc?oc=5",
+   "source": "懂球帝",
+   "group": "영국 언론",
+   "date": 1796522520000,
+   "added": 1796555929462,
+   "cat": null,
+   "titleKo": "첼시, 스탬퍼드 브리지에서 리버풀을 3-0으로 꺾고 프리미어리그 2연승 달성"
   },
   {
    "id": "https://www.dailymail.com/sport/football/article-16342511/This-worst-afternoon-Andoni-Iraolas-Liverpool-tenure-THREE-main-issues-Reds-boss-solve-brutal-reality-check-Chelsea-writes-LEWIS-STEELE.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
@@ -1722,6 +1756,17 @@
    "added": 1796494970842,
    "cat": null,
    "titleKo": "첼시 3-0 리버풀 | 프리미어리그 하이라이트"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5ZREFFT2VMSG94bGtZX1dXUE5hU2F5REJZTk8tN0ZVS2gzLTd6UW1mX2Z1cHRKc29LaW1TdmlRNHFwY01QbFBaaFFEN0tua0E?oc=5",
+   "title": "Emmanuel Emegha seals Chelsea's 3-0 win over 10-man Liverpool at Stamford Bridge",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5ZREFFT2VMSG94bGtZX1dXUE5hU2F5REJZTk8tN0ZVS2gzLTd6UW1mX2Z1cHRKc29LaW1TdmlRNHFwY01QbFBaaFFEN0tua0E?oc=5",
+   "source": "懂球帝",
+   "group": "영국 언론",
+   "date": 1796490540000,
+   "added": 1796555929463,
+   "cat": null,
+   "titleKo": "에마뉘엘 에메가가 스탬퍼드 브리지에서 10명이 뛴 리버풀을 상대로 첼시의 3-0 승리를 확정지었습니다."
   },
   {
    "id": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE92R2JEUjUxdFd6NkRZSUpHMTJJeTZLNF9idUs2dHBKZXRKTGhzUzBXbWFZTXhxNUExdThxZmlLYmowaHhRYW1HRDgtcjZJTFk?oc=5",
@@ -4203,52 +4248,6 @@
    "added": 1796422670733,
    "cat": "이적",
    "titleKo": "맨유가 중국 초대형 유망주 노린다고? “첼시+토트넘도 관심, 확실히 영입 경쟁에 뛰어든 상태”"
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPVlQyQjd0S0c1eHNaWUdwTzY1YVdBZ2lJVUlMVzQ3UUpMLXhIODF5VElQcm44R29kbXA3cHdIVHhjY1g4Q0dUT1RNdDM5eERLZFNyNEFBSnQ5MktXMm9PRElnMURVNWxJUDFmRDZ3ZDJlTkdfczROTURBSG5rRmlwN09Wd1ZoYWs4VkljR1NoY3prMlc5RWVjRThiZTlrRTFfTm9YcjFhU3RKdGJYNFZ1QmowUDVpQmhDRDVqbDFOblRMOU9sVkZmYkZfVFduRHFtcUtRMVVHdWtBdnlMV3c?oc=5",
-   "title": "Chelsea vs. Liverpool: Prediction, date, venue, and how to watch Premier League match",
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPVlQyQjd0S0c1eHNaWUdwTzY1YVdBZ2lJVUlMVzQ3UUpMLXhIODF5VElQcm44R29kbXA3cHdIVHhjY1g4Q0dUT1RNdDM5eERLZFNyNEFBSnQ5MktXMm9PRElnMURVNWxJUDFmRDZ3ZDJlTkdfczROTURBSG5rRmlwN09Wd1ZoYWs4VkljR1NoY3prMlc5RWVjRThiZTlrRTFfTm9YcjFhU3RKdGJYNFZ1QmowUDVpQmhDRDVqbDFOblRMOU9sVkZmYkZfVFduRHFtcUtRMVVHdWtBdnlMV3c?oc=5",
-   "source": "DAZN",
-   "group": "영국 언론",
-   "date": 1796421316000,
-   "added": 1796449238170,
-   "cat": null,
-   "titleKo": "첼시 vs. 리버풀: 프리미어리그 경기 예측, 날짜, 장소 및 시청 방법"
-  },
-  {
-   "id": "https://www.standard.co.uk/sport/football/frank-chelsea-fc-crystal-palace-b1307767.html",
-   "title": "Thomas Frank reveals impact of Chelsea comeback as Crystal Palace stay bottom",
-   "link": "https://www.standard.co.uk/sport/football/frank-chelsea-fc-crystal-palace-b1307767.html",
-   "source": "Evening Standard",
-   "group": "영국 언론",
-   "date": 1796418771000,
-   "image": "https://static.standard.co.uk/2026/12/04/20/2308037115..?width=1200&auto=webp&crop=3%3A2",
-   "added": 1796419433253,
-   "cat": "인터뷰",
-   "titleKo": "토마스 프랑크 감독, 첼시의 부활과 크리스털 팰리스의 최하위권 머무름이 미치는 영향에 대해 밝혀"
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNYllabXBEZjFWSGlrV3FTOEZXaWh5cEhfZ0d2TmxNX2RleE5kMVBPT0hQWGNyQTJpemdUVzZYdjBaNGlxRW9TUXUxMzRmTThOelh2ZVZ5VGpRVnd5RGY3N2wxYzBNYkFJWDc3Tl9DMUhxZ2VjOVdFcDUtYjA5MzdlelZ6MGEwVGlTWkxsWFA4djY?oc=5",
-   "title": "Frank reveals impact of Chelsea loss as Crystal Palace stay bottom",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNYllabXBEZjFWSGlrV3FTOEZXaWh5cEhfZ0d2TmxNX2RleE5kMVBPT0hQWGNyQTJpemdUVzZYdjBaNGlxRW9TUXUxMzRmTThOelh2ZVZ5VGpRVnd5RGY3N2wxYzBNYkFJWDc3Tl9DMUhxZ2VjOVdFcDUtYjA5MzdlelZ6MGEwVGlTWkxsWFA4djY?oc=5",
-   "source": "London Evening Standard",
-   "group": "영국 언론",
-   "date": 1796418771000,
-   "added": 1796419433253,
-   "cat": "인터뷰",
-   "titleKo": "프랭크 감독, 첼시전 패배의 여파를 밝히다. 크리스털 팰리스는 최하위 유지"
-  },
-  {
-   "id": "https://www.mirror.co.uk/sport/football/news/xabi-alonso-chelsea-sack-speculation-37946908",
-   "title": "Chelsea boss Xabi Alonso brushes off sack talk with blunt two-word response",
-   "link": "https://www.mirror.co.uk/sport/football/news/xabi-alonso-chelsea-sack-speculation-37946908",
-   "source": "Mirror",
-   "group": "영국 언론",
-   "date": 1796418151000,
-   "image": "https://i2-prod.mirror.co.uk/sport/football/news/article37919515.ece/ALTERNATES/s615/0_Chelsea-FC-Training-Session-and-Press-Conference.jpg",
-   "added": 1796419433253,
-   "cat": null,
-   "titleKo": "첼시 감독 사비 알론소, 경질설에 대해 단 두 단어로 단호하게 일축"
   }
  ]
 }
