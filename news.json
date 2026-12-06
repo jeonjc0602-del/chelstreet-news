@@ -1,5 +1,5 @@
 {
- "updated": 1796558894930,
+ "updated": 1796562250620,
  "stats": {
   "BBC Sport": 24,
   "Sky Sports": 1,
@@ -12,8 +12,8 @@
   "Daily Mail": 7,
   "Telegraph": 7,
   "Independent": 2,
-  "Express": 0,
-  "Sports Mole": 14,
+  "Express": "실패: 403",
+  "Sports Mole": 12,
   "CaughtOffside": 3,
   "90min": 1,
   "The Athletic": 5,
@@ -21,14 +21,14 @@
   "인터풋볼": 4,
   "풋볼리스트": 1,
   "베스트일레븐": 4,
-  "구글뉴스(한국어)": 59,
+  "구글뉴스(한국어)": 61,
   "Talk Chelsea": 10,
   "Chelsea News": 10,
   "The Chelsea Blog": 10,
   "Chelsea Supporters Trust": 10,
   "첼시 공식": 80,
   "FotMob": 10,
-  "이번 상대": "Manchester City · 새 기사 105건"
+  "이번 상대": "Manchester City · 새 기사 104건"
  },
  "match": {
   "id": "6095752177796555232",
@@ -40,6 +40,16 @@
   "kickoff": 1797096600000,
   "state": "pre",
   "items": [
+   {
+    "id": "https://news.google.com/rss/articles/CBMivwFBVV95cUxONS1taHFreXVkenJ6QmpBUG50dFBGb0tvbUwwTzRQMFkwOXI3QWtReUVlMmtUNUpVUHd4RDh3c29OZTE3ZTB0VU81Y21aRGVacFQyMGdRT0FxU3pVdEZBWlBiYkptdnFlRjA0N1ZQbUtMWVlPY016RHdMdlRqblJneThOS3Jlb3F5dlpQQ1dobVdYUVpObmRpLXM3RWw2M0tibXFONEhRM2pWbWZFVy1hRVJsb01neDItSW1qNWEwaw?oc=5",
+    "title": "Sources: Man City to walk away from Malo Gusto deal after Chelsea latest",
+    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxONS1taHFreXVkenJ6QmpBUG50dFBGb0tvbUwwTzRQMFkwOXI3QWtReUVlMmtUNUpVUHd4RDh3c29OZTE3ZTB0VU81Y21aRGVacFQyMGdRT0FxU3pVdEZBWlBiYkptdnFlRjA0N1ZQbUtMWVlPY016RHdMdlRqblJneThOS3Jlb3F5dlpQQ1dobVdYUVpObmRpLXM3RWw2M0tibXFONEhRM2pWbWZFVy1hRVJsb01neDItSW1qNWEwaw?oc=5",
+    "source": "Football Insider",
+    "date": 1796560800000,
+    "added": 1796562247061,
+    "tag": "상대 소식",
+    "titleKo": "소식통: 맨체스터 시티, 첼시의 최근 행보 이후 말로 귀스토 영입 협상 중단"
+   },
    {
     "id": "https://news.google.com/rss/articles/CBMickFVX3lxTE5TZmZIUmtyY3dUQzg4bnhkQUZpaTZsVTdPSktSVWhhNnZhLTQybXVQUnU5eVQ1MzFjc3dHMkRkbHV5bWZjSldxeFNkbzJtZ25KcGZWUmpubTI3aFBXbTZiQVlSempCZVNwQ3pZR0lvbFhBZw?oc=5",
     "title": "Man City transfer news: Phil Foden facing fight for his future and could leave in January - Paper Talk",
@@ -829,16 +839,6 @@
     "added": 1796478042509,
     "tag": "라인업·팀뉴스",
     "titleKo": "토요일 프리미어리그 예측: 첼시 vs. 리버풀, 맨유 vs. 코번트리"
-   },
-   {
-    "id": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1lMEo1Y1RqTVAzcjUtS1JZanBYZDlvVlpKUGd2Q1p2U2dDU3NjZklxVWhDWWNHa1N5YTkzOE5fdHNrcWd1VUFObVM3Y2ppRU0?oc=5",
-    "title": "Joao Pedro out of Liverpool clash, Xabi Alonso targets Man City or Aston Villa return",
-    "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1lMEo1Y1RqTVAzcjUtS1JZanBYZDlvVlpKUGd2Q1p2U2dDU3NjZklxVWhDWWNHa1N5YTkzOE5fdHNrcWd1VUFObVM3Y2ppRU0?oc=5",
-    "source": "懂球帝",
-    "date": 1796426280000,
-    "added": 1796478042509,
-    "tag": "상대 소식",
-    "titleKo": "주앙 페드루, 리버풀과의 맞대결 결장. 사비 알론소, 맨체스터 시티 또는 아스톤 빌라 복귀 목표"
    }
   ]
  },
@@ -933,6 +933,39 @@
    "titleKo": "‘계약 만료 앞둔 캡틴, 리버풀과 동행 원한다’ 첼시전 0-3 완패 딛고 결단 내린 반 다이크... 로마노도 못 박았다 \"타 구단 역제안 절대 없어\"",
    "imgTried": true,
    "image": "https://cdn.interfootball.co.kr/news/thumbnail/202612/700016_835136_4456_v150.jpg"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOTkRoQjZRNktuZ2x2OG5WWFE2ZUJjMF8xQ3FZNEpVVmVmQk9jX0hLMjFaRVFzRkFkQ05HdzFMaXVGVTQ3ZDA4d1pfNVI5M3lnZ3dYa2lhV3FLZ3RsTTBFSFhUUEJfN0NiSUstYkJOYk9LbmVQYV9ZZmdCc2JuQ1E3QTNCcjRjNzVHREE?oc=5",
+   "title": "Xabi Alonso hails ‘best performance’ of €50m Chelsea star Marco Palestra after Liverpool destruction",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOTkRoQjZRNktuZ2x2OG5WWFE2ZUJjMF8xQ3FZNEpVVmVmQk9jX0hLMjFaRVFzRkFkQ05HdzFMaXVGVTQ3ZDA4d1pfNVI5M3lnZ3dYa2lhV3FLZ3RsTTBFSFhUUEJfN0NiSUstYkJOYk9LbmVQYV9ZZmdCc2JuQ1E3QTNCcjRjNzVHREE?oc=5",
+   "source": "Yahoo",
+   "group": "영국 언론",
+   "date": 1796559933000,
+   "added": 1796562246209,
+   "cat": null,
+   "titleKo": "사비 알론소, 리버풀을 완파한 첼시의 5천만 유로 스타 마르코 팔레스트라의 '최고의 활약'을 칭찬하다"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOaHZNaUdNYV8xQTczb3NzMHp3c09SOTNnU0pRQjEtTEp0QW5ZMmRpS1NtYUVwbnFndU94bndlVi1VaWJ6UW1QREp3MXZnU1ZNczhCR2RBVVhYdHl0dmxyODVRdW1kSDNGVHR0SkM3WVFNRk5xbWVHZmR5M1hXTTNkUHlmVGdxQlk?oc=5",
+   "title": "Chelsea boss Xabi Alonso insists he feels zero mixed emotions after masterminding 3-0 Premier League rout of former club Liverpool",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOaHZNaUdNYV8xQTczb3NzMHp3c09SOTNnU0pRQjEtTEp0QW5ZMmRpS1NtYUVwbnFndU94bndlVi1VaWJ6UW1QREp3MXZnU1ZNczhCR2RBVVhYdHl0dmxyODVRdW1kSDNGVHR0SkM3WVFNRk5xbWVHZmR5M1hXTTNkUHlmVGdxQlk?oc=5",
+   "source": "Yahoo",
+   "group": "영국 언론",
+   "date": 1796558666000,
+   "added": 1796562246209,
+   "cat": "이적",
+   "titleKo": "첼시의 사비 알론소 감독은 자신이 과거 소속팀이었던 리버풀을 3-0으로 대파한 후에도 전혀 복잡한 감정을 느끼지 않는다고 주장합니다."
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMifkFVX3lxTE04eGdHcTRIZEUtdGdtMFJ4d3N2SjJ2RDVuNjBmSVIwbU5DM094ampuSllXYmk5dmN6V1NHN3VxWkVFejBSYXRNOFNsb0kxOWl6d0VXT2FPLXIxY19qaE93N1ZrUnF0LW93M2plR2dqUlpOaWxMNlh4d1lvVjR6dw?oc=5",
+   "title": "이래서 월드컵서 열심히 해야 하는구나! '1000억 바르셀로나 이적설' 꾸준히 제기…첼시·리버풀까지 영입 희망",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE04eGdHcTRIZEUtdGdtMFJ4d3N2SjJ2RDVuNjBmSVIwbU5DM094ampuSllXYmk5dmN6V1NHN3VxWkVFejBSYXRNOFNsb0kxOWl6d0VXT2FPLXIxY19qaE93N1ZrUnF0LW93M2plR2dqUlpOaWxMNlh4d1lvVjR6dw?oc=5",
+   "source": "스포츠조선",
+   "group": "한국 언론",
+   "date": 1796558557000,
+   "added": 1796562246209,
+   "cat": "이적",
+   "titleKo": "이래서 월드컵서 열심히 해야 하는구나! '1000억 바르셀로나 이적설' 꾸준히 제기…첼시·리버풀까지 영입 희망"
   },
   {
    "id": "https://www.caughtoffside.com/2026/12/06/chelsea-star-moises-caicedo-praised-by-joe-cole/",
@@ -4215,40 +4248,6 @@
    "added": 1796426185761,
    "cat": "이적",
    "titleKo": "모이세스 카이세도가 이적에 대한 불만을 드러낸 가운데, 사비 알론소가 첼시의 이적 계획에 대해 여전히 함구하고 있습니다."
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQTi1USFoxTXJyMmdRWjMwLXB5dFgyWFc2S3dkUG03aG5wdzd3ZlcyLVhaUGRaMDZzT1Z6a2E0VkdDMjc2Uk9iQmJqbTRQa2EwZVVDQWUzVFlvR0J0Q01FSHcwaHBMMDN0Um5lb0xPQ3VKTHA4akdUX2FMUWttTlBRSXRFM0xMX3FRZTBMSHNlYmNOTjVJdEVnNjFaNA?oc=5",
-   "title": "Alonso tight-lipped on Chelsea transfer plan as Caicedo verdict issued",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQTi1USFoxTXJyMmdRWjMwLXB5dFgyWFc2S3dkUG03aG5wdzd3ZlcyLVhaUGRaMDZzT1Z6a2E0VkdDMjc2Uk9iQmJqbTRQa2EwZVVDQWUzVFlvR0J0Q01FSHcwaHBMMDN0Um5lb0xPQ3VKTHA4akdUX2FMUWttTlBRSXRFM0xMX3FRZTBMSHNlYmNOTjVJdEVnNjFaNA?oc=5",
-   "source": "London Evening Standard",
-   "group": "영국 언론",
-   "date": 1796425140000,
-   "added": 1796426185761,
-   "cat": "이적",
-   "titleKo": "카이세도 영입 결정이 내려지자 알론소는 첼시의 이적 계획에 대해 입을 닫았습니다."
-  },
-  {
-   "id": "https://www.standard.co.uk/sport/football/chelsea-fc-joao-pedro-injury-latest-b1307770.html",
-   "title": "Chelsea handed major injury boost as Joao Pedro closes in on return",
-   "link": "https://www.standard.co.uk/sport/football/chelsea-fc-joao-pedro-injury-latest-b1307770.html",
-   "source": "Evening Standard",
-   "group": "영국 언론",
-   "date": 1796423939000,
-   "image": "https://static.standard.co.uk/2026/11/26/20/2299537258..?width=1200&auto=webp&crop=3%3A2",
-   "added": 1796426185761,
-   "cat": "부상",
-   "titleKo": "주앙 페드로가 복귀에 가까워지면서 첼시의 부상자 명단에 큰 변화가 생겼습니다."
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5aWWZXT0xSMlFHaHE5RGFja0s1SzZlTmZEbDBOdldLX0RFUUM0U2FRcXE5bGNxOXptRmxnYmtwSEVhUmd4SDB6YmpxeTFvaVk?oc=5",
-   "title": "Xabi Alonso, Estevao 훈련 태도 극찬…첼시 장기 계획 속한다",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5aWWZXT0xSMlFHaHE5RGFja0s1SzZlTmZEbDBOdldLX0RFUUM0U2FRcXE5bGNxOXptRmxnYmtwSEVhUmd4SDB6YmpxeTFvaVk?oc=5",
-   "source": "懂球帝",
-   "group": "한국 언론",
-   "date": 1796423580000,
-   "added": 1796470215259,
-   "cat": null,
-   "titleKo": "Xabi Alonso, Estevao 훈련 태도 극찬…첼시 장기 계획 속한다"
   }
  ]
 }
