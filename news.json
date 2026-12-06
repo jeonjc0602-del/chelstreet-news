@@ -1,5 +1,5 @@
 {
- "updated": 1796546070642,
+ "updated": 1796549344328,
  "stats": {
   "BBC Sport": 24,
   "Sky Sports": 3,
@@ -11,24 +11,24 @@
   "Mirror": 2,
   "Daily Mail": 7,
   "Telegraph": 7,
-  "Independent": 3,
+  "Independent": 2,
   "Express": 0,
   "Sports Mole": 16,
-  "CaughtOffside": 4,
+  "CaughtOffside": 3,
   "90min": 1,
   "The Athletic": 5,
   "구글뉴스(영어)": 67,
   "인터풋볼": 5,
   "풋볼리스트": 1,
   "베스트일레븐": 4,
-  "구글뉴스(한국어)": 58,
+  "구글뉴스(한국어)": 59,
   "Talk Chelsea": 10,
   "Chelsea News": 10,
-  "The Chelsea Blog": "실패: fetch failed",
+  "The Chelsea Blog": 10,
   "Chelsea Supporters Trust": 10,
   "첼시 공식": 80,
   "FotMob": 10,
-  "이번 상대": "Manchester City · 새 기사 105건"
+  "이번 상대": "Manchester City · 새 기사 103건"
  },
  "match": {
   "id": "6095752177796555232",
@@ -933,6 +933,29 @@
    "titleKo": "‘계약 만료 앞둔 캡틴, 리버풀과 동행 원한다’ 첼시전 0-3 완패 딛고 결단 내린 반 다이크... 로마노도 못 박았다 \"타 구단 역제안 절대 없어\"",
    "imgTried": true,
    "image": "https://cdn.interfootball.co.kr/news/thumbnail/202612/700016_835136_4456_v150.jpg"
+  },
+  {
+   "id": "https://www.caughtoffside.com/2026/12/06/alonso-wants-chelsea-reunion-with-defendere-at-real-madrid/",
+   "title": "Alonso wants Chelsea reunion with €50m-rated defender he coached at Real Madrid",
+   "link": "https://www.caughtoffside.com/2026/12/06/alonso-wants-chelsea-reunion-with-defendere-at-real-madrid/",
+   "source": "CaughtOffside",
+   "group": "영국 언론",
+   "date": 1796547853000,
+   "image": "https://icdn.caughtoffside.com/2026/10/COS-Featured_Hero-Image-Templates-1793254025.jpg",
+   "added": 1796549339194,
+   "cat": null,
+   "titleKo": "알론소 감독, 자신이 레알 마드리드에서 지도했던 5천만 유로 가치의 수비수와 첼시에서 재회하고 싶어 해"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNajFnS2ZXeFVvVklxYkpuVXExUVdxUzJ5cHdjc0xUTE9oZEZaNVVUUFlRbFJVWUhheE80R0VhVk13RnozVGRfOHptcXJ0UE1zQVcyNWcxbklnclEwV3BlVTROYVlDUVJlTEM4YlFFQVZNeDNHTkNmVmNCY3hiajFpbUdjSkphVlhzbG9ORTBSUmsycTUxeDdJUlZJOVVUNEt1TUdFN1hQUjJLWC1Jb2NnUU9BZmEtRXd1THJPTTBXTEpqTTEt?oc=5",
+   "title": "사비 알론소, 리버풀전 승리에서 가장 특별한 첼시 선수 지명",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNajFnS2ZXeFVvVklxYkpuVXExUVdxUzJ5cHdjc0xUTE9oZEZaNVVUUFlRbFJVWUhheE80R0VhVk13RnozVGRfOHptcXJ0UE1zQVcyNWcxbklnclEwV3BlVTROYVlDUVJlTEM4YlFFQVZNeDNHTkNmVmNCY3hiajFpbUdjSkphVlhzbG9ORTBSUmsycTUxeDdJUlZJOVVUNEt1TUdFN1hQUjJLWC1Jb2NnUU9BZmEtRXd1THJPTTBXTEpqTTEt?oc=5",
+   "source": "Laodong.vn",
+   "group": "한국 언론",
+   "date": 1796546693000,
+   "added": 1796549339195,
+   "cat": null,
+   "titleKo": "사비 알론소, 리버풀전 승리에서 가장 특별한 첼시 선수 지명"
   },
   {
    "id": "https://www.talkchelsea.net/news-now/alonso-honest-he-needs-to-develop/",
@@ -2871,6 +2894,17 @@
    "titleKo": "첼시 vs 리버풀 | 경기"
   },
   {
+   "id": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPV1A2M194VUhnMzBoRTduZ25DeG12aE1iY0QyVG1FeER4Q25tNjVpd3RCT0hzdHg1bmlOSEhXbU1GOE83U0JDUnotaHRaMncyaWJKaHJieG5RMzlYUXlValgxRV81ckJjaTZfSGZlb1lzT3UzaWZ3MkpORURUM1VkeWtvZm9sSWhtS1l2Q09jSkZkbl93cjlwX1dCcw?oc=5",
+   "title": "Chelsea FC | Tours",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPV1A2M194VUhnMzBoRTduZ25DeG12aE1iY0QyVG1FeER4Q25tNjVpd3RCT0hzdHg1bmlOSEhXbU1GOE83U0JDUnotaHRaMncyaWJKaHJieG5RMzlYUXlValgxRV81ckJjaTZfSGZlb1lzT3UzaWZ3MkpORURUM1VkeWtvZm9sSWhtS1l2Q09jSkZkbl93cjlwX1dCcw?oc=5",
+   "source": "첼시 공식",
+   "group": "공식·FotMob",
+   "date": 1796472022000,
+   "added": 1796549339196,
+   "cat": null,
+   "titleKo": "첼시 FC | 투어"
+  },
+  {
    "id": "https://news.google.com/rss/articles/CBMieEFVX3lxTE4tZFc1dVRJZ3RtaHoxWU5EeVIyd2NvX2p3ME96bi05ZDNEXzZDOXJfWnY3NWRkVW84ZWNrREliejBDbktIWEJfQW9CUExuSkNoVVFYU0JXSHRfanlfcEc0RUd4aHNDWGtyVmtEWV9jZTdSUUU3dHRwWA?oc=5",
    "title": "첼시 3-0 리버풀: 에스테바오의 원더골",
    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE4tZFc1dVRJZ3RtaHoxWU5EeVIyd2NvX2p3ME96bi05ZDNEXzZDOXJfWnY3NWRkVW84ZWNrREliejBDbktIWEJfQW9CUExuSkNoVVFYU0JXSHRfanlfcEc0RUd4aHNDWGtyVmtEWV9jZTdSUUU3dHRwWA?oc=5",
@@ -4217,40 +4251,6 @@
    "added": 1796478041793,
    "cat": null,
    "titleKo": "출처: 첼시, 알렉스 스콧 영입을 위해 '강력히 추진' 중... 본머스의 입장 공개"
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBWdDJPNWppcm9XMl9ZVHUyYkZlWS13Qkh6WTZuaDdPQzJ2MkZzZ2ItQ0FHSlljS1dSVE1hR19BU0FoU1FJTlJSZks5d3ZHeE0tbUtrNUVR?oc=5",
-   "title": "첼시: 킥오프, 라이브 보기 & 최근 성적 | All Football",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBWdDJPNWppcm9XMl9ZVHUyYkZlWS13Qkh6WTZuaDdPQzJ2MkZzZ2ItQ0FHSlljS1dSVE1hR19BU0FoU1FJTlJSZks5d3ZHeE0tbUtrNUVR?oc=5",
-   "source": "懂球帝",
-   "group": "한국 언론",
-   "date": 1796414443000,
-   "added": 1796486543689,
-   "cat": null,
-   "titleKo": "첼시: 킥오프, 라이브 보기 & 최근 성적 | All Football"
-  },
-  {
-   "id": "https://www.talkchelsea.net/news-now/emi-martinez-mike-penders-clear-on/",
-   "title": "Alonso clear on whether he is considering dropping Emi Martinez for Mike Penders",
-   "link": "https://www.talkchelsea.net/news-now/emi-martinez-mike-penders-clear-on/",
-   "source": "Talk Chelsea",
-   "group": "팬 블로그",
-   "date": 1796414400000,
-   "image": "https://icdn.talkchelsea.net/wp-content/uploads/2026/11/Getty-Images-8-414x262.jpg",
-   "added": 1796416189674,
-   "cat": null,
-   "titleKo": "알론소 감독, 에미 마르티네스를 빼고 마이크 펜더스를 기용할지 여부에 대해 명확한 입장 밝혀"
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNVlFiYTI4UHRlYlRCX0hCelBvTXN5OC1tdWxVVUZPYml6MHl0aHkxZkFfR2lPdTdmQm8yakRPeXdKOHU3amczLTVMRkxPUFUwZnV4eWc4LTZ6aXJrTFNxaFpxXzBtclhpcXJHSHNqcEtPU0VJcnppS2gxMzY1RVVvOGRXdWFCNEVMbmxyNC0xUFZPRGR5Mm5LYzlkR1dSTUNWRlJidjEzdk41SHhqUGs0b05vV3d3ZU9aOXEzXzFUMVcwRjNmOWJ6VEF3?oc=5",
-   "title": "Chelsea injury update: Joao Pedro, Lacroix, James latest return dates",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNVlFiYTI4UHRlYlRCX0hCelBvTXN5OC1tdWxVVUZPYml6MHl0aHkxZkFfR2lPdTdmQm8yakRPeXdKOHU3amczLTVMRkxPUFUwZnV4eWc4LTZ6aXJrTFNxaFpxXzBtclhpcXJHSHNqcEtPU0VJcnppS2gxMzY1RVVvOGRXdWFCNEVMbmxyNC0xUFZPRGR5Mm5LYzlkR1dSTUNWRlJidjEzdk41SHhqUGs0b05vV3d3ZU9aOXEzXzFUMVcwRjNmOWJ6VEF3?oc=5",
-   "source": "London Evening Standard",
-   "group": "영국 언론",
-   "date": 1796414294000,
-   "added": 1796527011483,
-   "cat": "부상",
-   "titleKo": "첼시 부상자 소식: 주앙 페드로, 라크루아, 제임스의 최근 복귀일"
   }
  ]
 }
