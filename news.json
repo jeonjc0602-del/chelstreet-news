@@ -1,5 +1,5 @@
 {
- "updated": 1796598024872,
+ "updated": 1796600633223,
  "stats": {
   "BBC Sport": 24,
   "Sky Sports": 0,
@@ -12,13 +12,13 @@
   "Daily Mail": 7,
   "Telegraph": 7,
   "Independent": 0,
-  "Express": 0,
+  "Express": "실패: 403",
   "Sports Mole": 10,
   "CaughtOffside": 0,
   "90min": 1,
   "The Athletic": 5,
   "구글뉴스(영어)": 67,
-  "인터풋볼": 3,
+  "인터풋볼": 2,
   "풋볼리스트": 1,
   "베스트일레븐": 4,
   "구글뉴스(한국어)": 57,
@@ -28,7 +28,7 @@
   "Chelsea Supporters Trust": 10,
   "첼시 공식": 80,
   "FotMob": 10,
-  "이번 상대": "Manchester City · 새 기사 100건"
+  "이번 상대": "Manchester City · 새 기사 101건"
  },
  "match": {
   "id": "6095752177796555232",
@@ -1140,6 +1140,17 @@
    "added": 1796565894966,
    "cat": null,
    "titleKo": "프리미어리그, 맨체스터 시티 관련 958페이지 분량의 문서 공개. 아스널, 첼시, 토트넘은 다음 단계를 기다리는 중"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5iNnZhQ0tsdHFhX3kxSWwxOXp0X1J6Nk44cUtkSjJQTWRsWk1udm50VE9WbHl3bE9BbUUwQ3dvcFJzUzBwLUxfOHdoNVdPdk0?oc=5",
+   "title": "Iraola calls Liverpool's first half season's worst in 0-3 loss to Chelsea as Barcola sees red",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5iNnZhQ0tsdHFhX3kxSWwxOXp0X1J6Nk44cUtkSjJQTWRsWk1udm50VE9WbHl3bE9BbUUwQ3dvcFJzUzBwLUxfOHdoNVdPdk0?oc=5",
+   "source": "懂球帝",
+   "group": "영국 언론",
+   "date": 1796564100000,
+   "added": 1796600629534,
+   "cat": null,
+   "titleKo": "이라올라 감독, 첼시와의 경기에서 0-3으로 패한 리버풀의 전반전을 시즌 최악이라고 평가. 바르콜라는 퇴장당함."
   },
   {
    "id": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9yM0psVFRhNHFVNDhkclc5SFI5aEE3dUVqSDFXWjlPWlo5ZWZRVXNJbUMzMEVMSkpRaTdjNkZsRDhJUkE1WXZtdmM0WWliQms?oc=5",
@@ -4238,19 +4249,6 @@
    "added": 1796478041793,
    "cat": null,
    "titleKo": "리버풀이 샤비 알론소 영입을 피한 이유 - 하지만 첼시에는 여전히 적합할 수 있음"
-  },
-  {
-   "id": "https://thechelseablog.com/2026/12/05/chelsea-v-liverpool-preview-16/",
-   "title": "CHELSEA v Liverpool: Preview",
-   "link": "https://thechelseablog.com/2026/12/05/chelsea-v-liverpool-preview-16/",
-   "source": "The Chelsea Blog",
-   "group": "팬 블로그",
-   "date": 1796461200000,
-   "added": 1796598019249,
-   "cat": "프리뷰",
-   "titleKo": "첼시 대 리버풀: 경기 전瞻",
-   "imgTried": true,
-   "image": "https://thechelseablog.com/wp-content/uploads/2022/01/8ab80851a3a13b54006145cdccf9b0be-1000x600.jpg"
   }
  ]
 }
