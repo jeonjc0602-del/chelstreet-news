@@ -1,5 +1,5 @@
 {
- "updated": 1796574381904,
+ "updated": 1796577388240,
  "stats": {
   "BBC Sport": 24,
   "Sky Sports": 1,
@@ -8,11 +8,11 @@
   "football.london": 25,
   "Evening Standard": 3,
   "The Sun": 0,
-  "Mirror": 0,
+  "Mirror": 1,
   "Daily Mail": 7,
   "Telegraph": 7,
   "Independent": 1,
-  "Express": "실패: 403",
+  "Express": 0,
   "Sports Mole": 12,
   "CaughtOffside": 2,
   "90min": 1,
@@ -28,7 +28,7 @@
   "Chelsea Supporters Trust": 10,
   "첼시 공식": 80,
   "FotMob": 10,
-  "이번 상대": "Manchester City · 새 기사 111건"
+  "이번 상대": "Manchester City · 새 기사 106건"
  },
  "match": {
   "id": "6095752177796555232",
@@ -40,6 +40,26 @@
   "kickoff": 1797096600000,
   "state": "pre",
   "items": [
+   {
+    "id": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNdDJvVWN3VG05RlVDUTVsT3dCdm1tbS1UWEktNDdDS0ZHOF83TllkcTN6Uy0xTkNOOUJjQlgzVkpqMXVBUG5rUE5ENF9GZEV3emZpRUU0V2ZyZ2V1TUtzMFRwTklFamZJRXZsaGdFT2dsV3hOU0xYT09qX25hVkVOWDhuZGNoVDl3a1NibmJHVVhRRnlidzVKMEh6RHJ5TlpCSm5Sa0p4c0pGTUk1U2I5X0d4SUVrOGtBZ0JWNXp3WlRHMmFCRkdYbk9LeDNNQ2lRUU1pcA?oc=5",
+    "title": "Premier League releases full written reasons of Man City charges guilty verdict judgement",
+    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNdDJvVWN3VG05RlVDUTVsT3dCdm1tbS1UWEktNDdDS0ZHOF83TllkcTN6Uy0xTkNOOUJjQlgzVkpqMXVBUG5rUE5ENF9GZEV3emZpRUU0V2ZyZ2V1TUtzMFRwTklFamZJRXZsaGdFT2dsV3hOU0xYT09qX25hVkVOWDhuZGNoVDl3a1NibmJHVVhRRnlidzVKMEh6RHJ5TlpCSm5Sa0p4c0pGTUk1U2I5X0d4SUVrOGtBZ0JWNXp3WlRHMmFCRkdYbk9LeDNNQ2lRUU1pcA?oc=5",
+    "source": "Sky Sports",
+    "date": 1796576267000,
+    "added": 1796577380213,
+    "tag": "상대 소식",
+    "titleKo": "프리미어리그, 맨체스터 시티에 대한 유죄 판결의 전면적인 서면 이유를 공개"
+   },
+   {
+    "id": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQdm8tOTE3bkRvdmtGcHlhaTR5akpGdGN4eDNLTmZlSTdfTFRtYlhFZER4eUVhSGlGMGNPUklrZjQ2V0Q0Tjczc2JMTjFQODdNR25fQVo1LUk3NnhRaEVWZ0VUQ2FvLVN4eWoxaDczajhGdnhfbUpoSVBfYlBIUW1wRGNBWDM0TnAwbXZsVjJ2bw?oc=5",
+    "title": "Manchester City spent £420m on transfers after receiving draft of commission’s decision, report suggests",
+    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQdm8tOTE3bkRvdmtGcHlhaTR5akpGdGN4eDNLTmZlSTdfTFRtYlhFZER4eUVhSGlGMGNPUklrZjQ2V0Q0Tjczc2JMTjFQODdNR25fQVo1LUk3NnhRaEVWZ0VUQ2FvLVN4eWoxaDczajhGdnhfbUpoSVBfYlBIUW1wRGNBWDM0TnAwbXZsVjJ2bw?oc=5",
+    "source": "The New York Times",
+    "date": 1796574275000,
+    "added": 1796577380213,
+    "tag": "상대 소식",
+    "titleKo": "맨체스터 시티, 위원회 결정 초안을 받은 후 이적에 4억 2천만 파운드를 지출했다는 보도"
+   },
    {
     "id": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNTUJsMkkxSEVDMUM2MlllWkE3b29KaUE3dHE2NTJ3UHppcldWYUd0MFctMDZkWGRWZGMzZkdEdmk3TzRwNktBMXg0QlBnWnhBU3psc2tKN0FacTJJR3lyWG50cEN0VGw1dTlpU2xISktDUHIwYXEtR2U0TV9TaGdWbmdXS1p6MWVfNjBCZlhQaUo3bl92cFptTFJTbnFSNHlaNG1WQUFoajM0Q3pqVG02LW5n?oc=5",
     "title": "Al-Mubarak and Soriano knew about Manchester City sham contracts, says full judgment",
@@ -819,30 +839,58 @@
     "added": 1796478042509,
     "tag": "상대 소식",
     "titleKo": "엔조 마레스카 감독의 한 수로 맨체스터 시티가 여름 이적 시장에서 대형 선수를 영입할 수 있게 되었습니다."
-   },
-   {
-    "id": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNbHF2SDJiaENQVEx3ZEtrcGFCODNLa1h0ZnczekhaMkFaTHlBZUtpX2xDRE9vQk5BYW9CMUtNb2VuUndIRmpZUXFYR2xjdi0tV1EwUTFxbnIwUE5ybWFYWGRhNDlOYjF5VUNoV3FfX0h5eThEVklUaWpoOGItZHYxRl85Ukc2eEpuOG9Lbzc5OA?oc=5",
-    "title": "Manchester Utd - Chelsea",
-    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNbHF2SDJiaENQVEx3ZEtrcGFCODNLa1h0ZnczekhaMkFaTHlBZUtpX2xDRE9vQk5BYW9CMUtNb2VuUndIRmpZUXFYR2xjdi0tV1EwUTFxbnIwUE5ybWFYWGRhNDlOYjF5VUNoV3FfX0h5eThEVklUaWpoOGItZHYxRl85Ukc2eEpuOG9Lbzc5OA?oc=5",
-    "source": "Flashscore.com",
-    "date": 1796452974000,
-    "added": 1796555930445,
-    "tag": "상대 소식",
-    "titleKo": "맨체스터 유나이티드 - 첼시"
-   },
-   {
-    "id": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNQl9YZXRzM2Q4ckQ5MS1lYzRpY3VHV0R4WVRfekVGeHQ5Z1R1S1U2ZTgxUl9CNFduR29STTFkeXNrcEhVRW85cnBVUU9kY1lzQ1JFZWpsVlJEZVZHOXVJLXpZZnoxZGNlMTUtTi1ra1hYTHpxaTduWnFkc1RsVFV6YjB5czdsOGhsbzh6dDA5aEFuT1k4dkJiUm1lZw?oc=5",
-    "title": "브렌트포드 대 맨시티 경기 예측, 12월 6일 오전 3시: '다크호스'를 꺾기 위한 힘겨운 도전.",
-    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNQl9YZXRzM2Q4ckQ5MS1lYzRpY3VHV0R4WVRfekVGeHQ5Z1R1S1U2ZTgxUl9CNFduR29STTFkeXNrcEhVRW85cnBVUU9kY1lzQ1JFZWpsVlJEZVZHOXVJLXpZZnoxZGNlMTUtTi1ra1hYTHpxaTduWnFkc1RsVFV6YjB5czdsOGhsbzh6dDA5aEFuT1k4dkJiUm1lZw?oc=5",
-    "source": "Vietnam.vn",
-    "date": 1796451456000,
-    "added": 1796478042510,
-    "tag": "상대 소식",
-    "titleKo": "브렌트포드 대 맨시티 경기 예측, 12월 6일 오전 3시: '다크호스'를 꺾기 위한 힘겨운 도전."
    }
   ]
  },
  "items": [
+  {
+   "id": "https://www.dailymail.com/sport/football/article-16342509/Xabi-Alonso-sackable-backable-Chelsea.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+   "title": "Inside the week that saw Xabi Alonso go from sackable to backable: How Spaniard turned Chelsea's form around, from 'aggression' emphasis to the important role of his substitutes",
+   "link": "https://www.dailymail.com/sport/football/article-16342509/Xabi-Alonso-sackable-backable-Chelsea.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+   "source": "Daily Mail",
+   "group": "영국 언론",
+   "date": 1796576452000,
+   "image": "https://i.dailymail.com/1s/2026/12/06/12/112930675-0-image-a-57_1796558981189.jpg",
+   "added": 1796577377933,
+   "cat": null,
+   "titleKo": "사임 위기에서 지지를 받는 감독으로 변신한 샤비 알론소의 한 주: 스페인 출신 감독이 '공격성' 강조에서 교체 선수의 중요한 역할로 전환하며 첼시의 경기력을 어떻게 변화시켰는지"
+  },
+  {
+   "id": "https://www.bbc.co.uk/sport/football/articles/cj62pd236rk9o?at_medium=RSS&at_campaign=rss",
+   "title": "Palmer criticism 'ridiculous' says team-mate Rogers",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cj62pd236rk9o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "group": "영국 언론",
+   "date": 1796576414000,
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/a410/live/4b15f7e0-f173-11f1-b77b-cf755c7e0b43.jpg",
+   "added": 1796577377932,
+   "cat": "인터뷰",
+   "titleKo": "팀 동료 로저스, 팔머에 대한 비판은 '터무니없다'고 말해"
+  },
+  {
+   "id": "https://www.football.london/chelsea-fc/news/morgan-rogers-reveals-tough-behind-35018391",
+   "title": "Morgan Rogers reveals 'tough' behind-the-scenes talks as Xabi Alonso agreement reached",
+   "link": "https://www.football.london/chelsea-fc/news/morgan-rogers-reveals-tough-behind-35018391",
+   "source": "football.london",
+   "group": "영국 언론",
+   "date": 1796576400000,
+   "image": "https://i2-prod.football.london/incoming/article35018393.ece/ALTERNATES/s615/0_GettyImages-2307834483.jpg",
+   "added": 1796577377932,
+   "cat": "이적",
+   "titleKo": "모건 로저스, 사비 알론소와의 합의에 이르기까지 '힘든' 비하인드 스토리 공개"
+  },
+  {
+   "id": "https://www.mirror.co.uk/sport/football/news/rogers-palmer-criticism-chelsea-meeting-37949719",
+   "title": "Morgan Rogers slams 'ridiculous' Cole Palmer criticism as he reveals Chelsea crisis meeting",
+   "link": "https://www.mirror.co.uk/sport/football/news/rogers-palmer-criticism-chelsea-meeting-37949719",
+   "source": "Mirror",
+   "group": "영국 언론",
+   "date": 1796576400000,
+   "image": "https://i2-prod.mirror.co.uk/sport/football/news/article37949723.ece/ALTERNATES/s615/0_GettyImages-2307345066.jpg",
+   "added": 1796577377933,
+   "cat": "인터뷰",
+   "titleKo": "모건 로저스, 첼시 위기 회의를 공개하며 '터무니없는' 콜 파머 비판을 비난"
+  },
   {
    "id": "https://www.interfootball.co.kr/news/articleView.html?idxno=700033",
    "title": "‘리버풀·맨유·아스널·첼시 러브콜? 잉글랜드 복귀는 천천히’ 형 주드와 똑같은 성장 길 걷는 조브 벨링엄...”도르트문트 잔류 결심, 코바치 감독 아래 성장 중”",
@@ -1104,6 +1152,28 @@
    "added": 1796558888716,
    "cat": null,
    "titleKo": "조 콜, 리버풀과의 경기에서 \"경기를 완전히 바꾼\" 첼시 스타를 지목"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5aU0M0S0lTb2U5LXpJMlNMYzhXcEZqS2dLZ3Q3Y0o5cmI1bjJxYVg2c0xxTVhvNko4SjMtbUNKVUZHQmRDaHR4dEt2d2FNQmM?oc=5",
+   "title": "Liverpool track Monaco's Lamine Camara as Iraola doubts Endo after Chelsea loss",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5aU0M0S0lTb2U5LXpJMlNMYzhXcEZqS2dLZ3Q3Y0o5cmI1bjJxYVg2c0xxTVhvNko4SjMtbUNKVUZHQmRDaHR4dEt2d2FNQmM?oc=5",
+   "source": "懂球帝",
+   "group": "영국 언론",
+   "date": 1796557740000,
+   "added": 1796577377933,
+   "cat": null,
+   "titleKo": "첼시전 패배 후 엔도에 대한 이라올라 감독의 의구심으로 리버풀이 AS 모나코의 라민 카마라를 주시"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE44ZW5VZGoyeHgzWlZLN0RuZWN3RmVycmtmM1BYaHliYzU1T3RENC1YRFpoMHhFdjFqbTU2dHdDYmszWHl4bm40WVVLaXZqVXM?oc=5",
+   "title": "Romano: Chelsea will not sell Estevao Willian in January, contract talks possible",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE44ZW5VZGoyeHgzWlZLN0RuZWN3RmVycmtmM1BYaHliYzU1T3RENC1YRFpoMHhFdjFqbTU2dHdDYmszWHl4bm40WVVLaXZqVXM?oc=5",
+   "source": "懂球帝",
+   "group": "영국 언론",
+   "date": 1796556840000,
+   "added": 1796577377933,
+   "cat": "이적",
+   "titleKo": "로마노: 첼시, 1월에 에스타우 위리앙을 매각하지 않을 것. 계약 협상 가능성 있음"
   },
   {
    "id": "https://www.caughtoffside.com/2026/12/06/chelsea-transfer-stance-estevao-willian/",
@@ -2306,6 +2376,17 @@
    "added": 1796486543689,
    "cat": null,
    "titleKo": "알론소, 첼시의 선수 선발에 대해 설명하며 리버풀을 제압한 슈퍼 서브에 대해 언급"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1CX3lvMDNxNURUb0FCcVN6THZSUnllaE5TdXlOREc5UURsVVpRd0VuTWJBNkNsRkw0VEN4RTRQaVNnc1NRSm1RdENMYlQ5blZ5SERVa2E5dVFZMGFpMG03X0lyT3NQb1RnVU9nOC1R?oc=5",
+   "title": "[첼시 리버풀] 무뇨스 슛 막아내는 콜윌",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1CX3lvMDNxNURUb0FCcVN6THZSUnllaE5TdXlOREc5UURsVVpRd0VuTWJBNkNsRkw0VEN4RTRQaVNnc1NRSm1RdENMYlQ5blZ5SERVa2E5dVFZMGFpMG03X0lyT3NQb1RnVU9nOC1R?oc=5",
+   "source": "국제뉴스",
+   "group": "한국 언론",
+   "date": 1796485743000,
+   "added": 1796577377934,
+   "cat": null,
+   "titleKo": "[첼시 리버풀] 무뇨스 슛 막아내는 콜윌"
   },
   {
    "id": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPcklhQmJkNXhRN2trdGdraW5STFdiWWgxd0ZwVFpDLVV2Q2F0cWhGVUpsUGhYQ0xQUVI5YTNHMnplbmZ5VkFtMy1vZUc2M2xGQTBud01hUDY4WThzZHhjQzk4TG9FcFNlal81ZUN5bFI0WEhiNmcxU0Q3UWktaXZNMm41ZmYzU3V0UFZZR2xNbEd5YXdwZ3c?oc=5",
@@ -4173,84 +4254,6 @@
    "added": 1796466920463,
    "cat": null,
    "titleKo": "카우아 엘리아스, 브라질 복귀 가능성 배제... 차기 행선지로 레알 마드리드와 첼시 언급"
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPbEF6MGRFSlJJengwenF4M0tSdzVreWdWOC1YWFlqbklHWGlUQTRsWndOTGFyajdGc0ozWnVfWWRXbmhzbERNNm9NZFc3aldNTmZPY0Q4SFFSam1KUlMzTVlwRlpGS3lydWhyUDBXQjdWZXlmaGhnT2hFWENJQlpsby13Tmo?oc=5",
-   "title": "12월 5일 오늘 축구 경기 일정: 하이라이트는 첼시 대 리버풀 경기입니다.",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPbEF6MGRFSlJJengwenF4M0tSdzVreWdWOC1YWFlqbklHWGlUQTRsWndOTGFyajdGc0ozWnVfWWRXbmhzbERNNm9NZFc3aldNTmZPY0Q4SFFSam1KUlMzTVlwRlpGS3lydWhyUDBXQjdWZXlmaGhnT2hFWENJQlpsby13Tmo?oc=5",
-   "source": "Vietnam.vn",
-   "group": "한국 언론",
-   "date": 1796449398000,
-   "added": 1796452583481,
-   "cat": null,
-   "titleKo": "12월 5일 오늘 축구 경기 일정: 하이라이트는 첼시 대 리버풀 경기입니다."
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPckUtd1JsOTE1RmxrZUJiUE9ES3dpQTh5OW1NSzI5R2RzVzdJbmtlV2hSU05lSlVmVzEydnNHWDE3T0cyamcwOFl3Rk52RDJ5eGtXZzcyVkgwcndZRXpRX1RrVHlrc1JIelBteUhKWDR5eVNpdmZQUkZ5bjV1WG5MLXBZVzLSAYoBQVVfeXFMUFVMNV8yLXVRdThuTDRBYmQ5a2o5cjJfZlJZOXNaaWlodkpnWVlGcDdHZzh3UkNrRjNTM0FzOTNXYV8yUmVJM2RGZnMydHFtWjBJbEhVNklEN0F5UlZTVHBVQW1VVzRsSUZ0andzTldkNE9Cb3V2THZZRXZKUnFla0hVZnlKSnNkTDVn?oc=5",
-   "title": "The real reason Liverpool never hired Chelsea boss Xabi Alonso - 'Dodged a bullet'",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPckUtd1JsOTE1RmxrZUJiUE9ES3dpQTh5OW1NSzI5R2RzVzdJbmtlV2hSU05lSlVmVzEydnNHWDE3T0cyamcwOFl3Rk52RDJ5eGtXZzcyVkgwcndZRXpRX1RrVHlrc1JIelBteUhKWDR5eVNpdmZQUkZ5bjV1WG5MLXBZVzLSAYoBQVVfeXFMUFVMNV8yLXVRdThuTDRBYmQ5a2o5cjJfZlJZOXNaaWlodkpnWVlGcDdHZzh3UkNrRjNTM0FzOTNXYV8yUmVJM2RGZnMydHFtWjBJbEhVNklEN0F5UlZTVHBVQW1VVzRsSUZ0andzTldkNE9Cb3V2THZZRXZKUnFla0hVZnlKSnNkTDVn?oc=5",
-   "source": "Daily Express",
-   "group": "영국 언론",
-   "date": 1796448600000,
-   "added": 1796478041793,
-   "cat": null,
-   "titleKo": "리버풀이 첼시 감독 사비 알론소를 영입하지 않은 진짜 이유 - '위기를 모면했다'"
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNcjE5XzYyUUhUVUJ3MW5VSVI3S0ZOMFFpRGNPaENidnMtZ1AwS05QR3pEekdPeDlsNUpPZmJlSExWaUs4UW1tWXpxQlpUMC03QWhxdGdzUE80c2tabkM0MU9KWkFpbEVac0NXV2dudkxrd2kwTExxemNycnl4SXBZWTJTUWlTQlR3SEtZb3hKV1laUTdVZkhDZGstdUNtdV82OGg4NDhpTDhZN3YtUm5MNy1PQmFra1d5NDM0YXZZaGdRanVHZnkzLU9haWNTcmpy?oc=5",
-   "title": "Transfer news LIVE: Arsenal FC bid, Paz talks; Man Utd get Hall boost; Chelsea, Liverpool latest",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNcjE5XzYyUUhUVUJ3MW5VSVI3S0ZOMFFpRGNPaENidnMtZ1AwS05QR3pEekdPeDlsNUpPZmJlSExWaUs4UW1tWXpxQlpUMC03QWhxdGdzUE80c2tabkM0MU9KWkFpbEVac0NXV2dudkxrd2kwTExxemNycnl4SXBZWTJTUWlTQlR3SEtZb3hKV1laUTdVZkhDZGstdUNtdV82OGg4NDhpTDhZN3YtUm5MNy1PQmFra1d5NDM0YXZZaGdRanVHZnkzLU9haWNTcmpy?oc=5",
-   "source": "London Evening Standard",
-   "group": "영국 언론",
-   "date": 1796448479000,
-   "added": 1796466920463,
-   "cat": "이적",
-   "titleKo": "이적 소식 라이브: 아스널 FC의 입찰, 파즈와의 협상; 맨유, 홀 영입으로 전력 강화; 첼시, 리버풀 최신 소식"
-  },
-  {
-   "id": "https://www.nytimes.com/athletic/7836282/2026/12/05/chelsea-liverpool-predictions-palmer-wirtz-analysis/",
-   "title": "Chelsea vs Liverpool: Predictions, expected line-ups, who could prove the difference?",
-   "link": "https://www.nytimes.com/athletic/7836282/2026/12/05/chelsea-liverpool-predictions-palmer-wirtz-analysis/",
-   "source": "The Athletic",
-   "group": "영국 언론",
-   "date": 1796447129000,
-   "image": "https://static01.nyt.com/athletic/uploads/wp/2026/12/04082208/PalmerWirtz.jpg",
-   "added": 1796449238170,
-   "cat": null,
-   "titleKo": "첼시 vs 리버풀: 예상 결과, 예상 선발 명단, 승부를 가를 선수는?"
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQR0c3SjFvTF9aRGhyY1VwOVQ4YTZWSm9SQ0FVNzlRQWFWVjFpMkpJVV8wejlpdVZQcUxGVHYxaWZFRWptR1hiMFAzcnR6T3hmNE1zRXI5NjFZbTVfdlFNYVJZY1RLMHRORUd5MDFiY0EteDhBUXY4cnVCei1EZzF0cG8ydkw0TWZtV3RScnl1akYzTVQtOFdYM0xaaHdwcGd6dF91bGpJX0tIRGZ4VWxwQnZRVQ?oc=5",
-   "title": "모이세스 카이세도, 첼시에서 주 포지션이 아닌 경기를 해야 했을 때 발언",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQR0c3SjFvTF9aRGhyY1VwOVQ4YTZWSm9SQ0FVNzlRQWFWVjFpMkpJVV8wejlpdVZQcUxGVHYxaWZFRWptR1hiMFAzcnR6T3hmNE1zRXI5NjFZbTVfdlFNYVJZY1RLMHRORUd5MDFiY0EteDhBUXY4cnVCei1EZzF0cG8ydkw0TWZtV3RScnl1akYzTVQtOFdYM0xaaHdwcGd6dF91bGpJX0tIRGZ4VWxwQnZRVQ?oc=5",
-   "source": "Laodong.vn",
-   "group": "한국 언론",
-   "date": 1796446283000,
-   "added": 1796449238170,
-   "cat": null,
-   "titleKo": "모이세스 카이세도, 첼시에서 주 포지션이 아닌 경기를 해야 했을 때 발언"
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNU2dRN2d6RHRQWE5BZk85SUxRdHQ5Qkt0N0t0YWMxUHRVeFlKMExWcVJTckJLUXV1REZWWTFCWkJ4d2dsNFJYSXNzMjRTaTBpeVo1YWRTMF95TjgzX09YRlhBOF95TDVlbHNzbEhDWVpMTnpTNUl3OEw4VWpFUDR0M1dFS3B0cnBueG1UM0RjVXBINjYtQ2drRA?oc=5",
-   "title": "Chelsea vs Liverpool: Key statistics and facts | News | Official Site",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNU2dRN2d6RHRQWE5BZk85SUxRdHQ5Qkt0N0t0YWMxUHRVeFlKMExWcVJTckJLUXV1REZWWTFCWkJ4d2dsNFJYSXNzMjRTaTBpeVo1YWRTMF95TjgzX09YRlhBOF95TDVlbHNzbEhDWVpMTnpTNUl3OEw4VWpFUDR0M1dFS3B0cnBueG1UM0RjVXBINjYtQ2drRA?oc=5",
-   "source": "Chelsea Football Club",
-   "group": "영국 언론",
-   "date": 1796443200000,
-   "added": 1796445784434,
-   "cat": "오피셜",
-   "titleKo": "첼시 vs 리버풀: 주요 통계 및 정보 | 뉴스 | 공식 사이트"
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9MUlh1bXVTYkU4NkhJV2Q2aWV2TzkxNHZUdTlwR0toZXEtdlN4TWl1UzBLTXNMbEJhZ3pJS0hZanhUa2VUb1RjUWprUndoeUNqeDRYalFiNW5fVGlUSTI3ajRaMXN0dzZuMmdUVm83ZXYxSTlJaTYtWU9jQy0?oc=5",
-   "title": "첼시 vs 리버풀: 사비 알론소가 제기하는 위험",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9MUlh1bXVTYkU4NkhJV2Q2aWV2TzkxNHZUdTlwR0toZXEtdlN4TWl1UzBLTXNMbEJhZ3pJS0hZanhUa2VUb1RjUWprUndoeUNqeDRYalFiNW5fVGlUSTI3ajRaMXN0dzZuMmdUVm83ZXYxSTlJaTYtWU9jQy0?oc=5",
-   "source": "Vietnam.vn",
-   "group": "한국 언론",
-   "date": 1796442308000,
-   "added": 1796445784435,
-   "cat": null,
-   "titleKo": "첼시 vs 리버풀: 사비 알론소가 제기하는 위험"
   }
  ]
 }
