@@ -1,5 +1,5 @@
 {
- "updated": 1796603350632,
+ "updated": 1796608483234,
  "stats": {
   "BBC Sport": 24,
   "Sky Sports": 0,
@@ -12,7 +12,7 @@
   "Daily Mail": 7,
   "Telegraph": 7,
   "Independent": 0,
-  "Express": 0,
+  "Express": "실패: 403",
   "Sports Mole": 9,
   "CaughtOffside": 0,
   "90min": 1,
@@ -21,14 +21,14 @@
   "인터풋볼": 2,
   "풋볼리스트": 1,
   "베스트일레븐": 4,
-  "구글뉴스(한국어)": 59,
+  "구글뉴스(한국어)": 55,
   "Talk Chelsea": 10,
   "Chelsea News": 10,
   "The Chelsea Blog": 10,
   "Chelsea Supporters Trust": 10,
   "첼시 공식": 80,
   "FotMob": 10,
-  "이번 상대": "Manchester City · 새 기사 99건"
+  "이번 상대": "Manchester City · 새 기사 100건"
  },
  "match": {
   "id": "6095752177796555232",
@@ -199,6 +199,16 @@
     "added": 1796571333772,
     "tag": "도발·발언",
     "titleKo": "판결문 전문에 따르면, 알-무바라크와 소리아노는 맨체스터 시티의 허위 계약에 대해 알고 있었다고 합니다."
+   },
+   {
+    "id": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOaXI1cHVoejJvdDJsdVc4TW1WdzVmbWg4ZmNYVmVXdl93a0hpTnp2T1JuWFBYSDVLeG5hMXdxYktzdHExY3ZJazgtcnI0TDF4dmtUZjNXaTdLem1xVTVrOHA1MWlxZGhTbWdkRlF1OV9kb1JqVHhSNjgxdFlSLTdWR0hOcU56SkxZOU9fUHllRnl6aDBpNzJ6cjJBQW1iSXpNWmRXaFkwZDdyWW55S253U2hXR3IwLVljT2hyWHpDSm9lYkQ3eElIYmx5WW9xSXBMTlhFUE1ZX1IwUVpaMUNhZGNsQ1JUR2ZCbnZNZml3?oc=5",
+    "title": "Barcelona vs. Man City: TV channel, kick-off time (Tue Dec 8)",
+    "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOaXI1cHVoejJvdDJsdVc4TW1WdzVmbWg4ZmNYVmVXdl93a0hpTnp2T1JuWFBYSDVLeG5hMXdxYktzdHExY3ZJazgtcnI0TDF4dmtUZjNXaTdLem1xVTVrOHA1MWlxZGhTbWdkRlF1OV9kb1JqVHhSNjgxdFlSLTdWR0hOcU56SkxZOU9fUHllRnl6aDBpNzJ6cjJBQW1iSXpNWmRXaFkwZDdyWW55S253U2hXR3IwLVljT2hyWHpDSm9lYkQ3eElIYmx5WW9xSXBMTlhFUE1ZX1IwUVpaMUNhZGNsQ1JUR2ZCbnZNZml3?oc=5",
+    "source": "ESPN",
+    "date": 1796568000000,
+    "added": 1796608479717,
+    "tag": "상대 소식",
+    "titleKo": "바르셀로나 vs 맨체스터 시티: TV 채널, 킥오프 시간(12월 8일 화요일)"
    },
    {
     "id": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNNTdKSkpWWGxQUXh5cm45OWU0bjZyY0NFd3o5YnhfNUNodm5xbVpvVzRxQ3J2bDdXTlFXcUM0WmRtVHFVNlh5QkNCakg4c25Oa0Fkb2xKbmdPRUotajNUZUxzVC1wSUowREo0dl94Y2ZNd0xWbE9kX0NMQ3Zic2ZFeEIyR3MwbFlYUjBGOU1qX2h6T1hWWWwzRVNCcw?oc=5",
@@ -829,16 +839,6 @@
     "added": 1796480966497,
     "tag": "상대 소식",
     "titleKo": "알론소, 첼시, 맨체스터 시티, 아스톤 빌라와의 경기에서 주앙 페드로의 복귀를 기대"
-   },
-   {
-    "id": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5nb1FlWk5Wa3FGT3hUOS10MVpGV28zWlpkVld1UENiZkJfQzdaOXdnWEpub0lieGRobVl2UXk0VUdHNi1acE8zYi14clFDODg?oc=5",
-    "title": "Xabi Alonso: João Pedro could return for Chelsea vs Manchester City or Aston Villa",
-    "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5nb1FlWk5Wa3FGT3hUOS10MVpGV28zWlpkVld1UENiZkJfQzdaOXdnWEpub0lieGRobVl2UXk0VUdHNi1acE8zYi14clFDODg?oc=5",
-    "source": "懂球帝",
-    "date": 1796474100000,
-    "added": 1796519439514,
-    "tag": "상대 소식",
-    "titleKo": "사비 알론소: 주앙 페드로는 첼시-맨체스터 시티전 또는 아스톤 빌라전에 복귀할 수 있습니다."
    }
   ]
  },
@@ -923,6 +923,28 @@
    "added": 1796585975059,
    "cat": "오피셜",
    "titleKo": "2026/27 FA컵 3라운드 대진 추첨: 시청 방법, 첼시의 공 번호 및 경기 일정 | 뉴스 | 공식 사이트"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBuLUhLUEZHd1JWdnpGUWZKLTQyZUJxTFQ0QTJWeml4XzVEdVVLcGw1WWJNcjJ5M3Q1RzFpalZzZk1yU1V0YWFWU2wxWGNEWVU?oc=5",
+   "title": "Morgan Rogers calls Cole Palmer criticism 'ridiculous' after Chelsea beat Liverpool 3-0",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBuLUhLUEZHd1JWdnpGUWZKLTQyZUJxTFQ0QTJWeml4XzVEdVVLcGw1WWJNcjJ5M3Q1RzFpalZzZk1yU1V0YWFWU2wxWGNEWVU?oc=5",
+   "source": "懂球帝",
+   "group": "영국 언론",
+   "date": 1796577480000,
+   "added": 1796608478058,
+   "cat": null,
+   "titleKo": "모건 로저스, 첼시가 리버풀을 3-0으로 이긴 후 콜 파머에 대한 비판을 '터무니없다'고 표현"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9OUXNseEZwaFdGazhOb1JYTWlrNUNpN2cxVjVQcEJ1cUI1TWctaW5MVmlEUzVfeXE3bk5QZ1pqUkk1TE5ETVl0bUpaVjFpT0s1enc?oc=5",
+   "title": "Rogers calls criticism of Chelsea team-mate Cole Palmer 'ridiculous'",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9OUXNseEZwaFdGazhOb1JYTWlrNUNpN2cxVjVQcEJ1cUI1TWctaW5MVmlEUzVfeXE3bk5QZ1pqUkk1TE5ETVl0bUpaVjFpT0s1enc?oc=5",
+   "source": "懂球帝",
+   "group": "영국 언론",
+   "date": 1796577120000,
+   "added": 1796608478058,
+   "cat": null,
+   "titleKo": "로저스, 첼시 팀 동료 콜 파머에 대한 비판을 '터무니없다'고 표현"
   },
   {
    "id": "https://www.dailymail.com/sport/football/article-16342509/Xabi-Alonso-sackable-backable-Chelsea.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
@@ -1478,6 +1500,17 @@
    "added": 1796552790563,
    "cat": "이적",
    "titleKo": "이적 시장 뉴스 실시간: 아스널, 니코 파스 영입에 박차를 가하다; 맨유, 벨링엄 영입을 원하다; 첼시, 리버풀 최신 소식"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE01UGlHcExGRXNxb3I4eDh3bHZRdHFjLWgwenY0X0JtMEZ2Z3pYaHJFUkp4NzVnWjliaVVYeGRGLTN6dDdSMWk5dkhsZlZYZTA?oc=5",
+   "title": "Bradley Barcola sent off in Liverpool's 0-3 loss at Chelsea; fan video may bring further FA action",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE01UGlHcExGRXNxb3I4eDh3bHZRdHFjLWgwenY0X0JtMEZ2Z3pYaHJFUkp4NzVnWjliaVVYeGRGLTN6dDdSMWk5dkhsZlZYZTA?oc=5",
+   "source": "懂球帝",
+   "group": "영국 언론",
+   "date": 1796550540000,
+   "added": 1796608478058,
+   "cat": null,
+   "titleKo": "브래들리 바콜라, 첼시와의 경기에서 리버풀이 0-3으로 패한 가운데 퇴장당함. 팬이 촬영한 동영상이 FA의 추가 조치를 불러올 수 있음."
   },
   {
    "id": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB0MUxBTEIwRXBFNk9rMWZ5N2RlTWF2TFF2M2RlcG9zS21iOUU2T0Z0alE1eWo3Vnoza2Z5UTNiSWFnVS15RnNxakdwaUFoeUU?oc=5",
@@ -4214,40 +4247,6 @@
    "added": 1796519438359,
    "cat": "부상",
    "titleKo": "안도니 이라올라 감독, 첼시 원정 경기를 앞두고 리버풀 부상자 명단 발표"
-  },
-  {
-   "id": "https://www.sportsmole.co.uk/football/chelsea/injury-news/news/alonso-provides-new-positive-update-on-pedro-injury_610580.html",
-   "title": "Chelsea injury news: Fresh Joao Pedro update provided by Xabi Alonso, return game suggested",
-   "link": "https://www.sportsmole.co.uk/football/chelsea/injury-news/news/alonso-provides-new-positive-update-on-pedro-injury_610580.html",
-   "source": "Sports Mole",
-   "group": "영국 언론",
-   "date": 1796462263000,
-   "image": "https://www.sportsmole.co.uk/thumbor/GLxPe8Wpipzx5ey_xfFKGXBVlSQ=/1200x0/smart/filters:format(webp)/https%3A%2F%2Fsportsmole-media-prod.s3.gra.io.cloud.ovh.net%2Fuploads%2F2026%2F11%2Ficonsport-373029-0156-1-6b09760a44207807625819.jpg",
-   "added": 1796466920462,
-   "cat": "부상",
-   "titleKo": "첼시 부상 소식: 사비 알론소가 전한 주앙 페드로의 최근 소식, 복귀 경기 예상"
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNNU5id1pYQU1od3pveVh6LTFoXzcxVmRNOC1QdXlhYzJKb3Y4YmRtZFZxTjNFcTRteFlSanNjTnVxbDlidm16QndFNllkSW9mSzNUVUFjRFZLeXZhUWNLU2t2N0ZVblFCNUY1MXVQYUhCMmNTckZsWHlsRTZabi1JZEg4QU9DNnRVM29ISTFmT2F1WjZVeHluZ0hWdU5weE1IdGVrczYtMXdOYUNmUTZ2REZUMkNjZVJfcTc5UmtsMFpjOWNFUnkyWW0xOW9XLWd2dTVxR0FGaUdKejN3eDFGUGxwWlJjS1JyRFVzUmpTMlM?oc=5",
-   "title": "Liverpool XI vs Chelsea: Predicted lineup and confirmed team news",
-   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNNU5id1pYQU1od3pveVh6LTFoXzcxVmRNOC1QdXlhYzJKb3Y4YmRtZFZxTjNFcTRteFlSanNjTnVxbDlidm16QndFNllkSW9mSzNUVUFjRFZLeXZhUWNLU2t2N0ZVblFCNUY1MXVQYUhCMmNTckZsWHlsRTZabi1JZEg4QU9DNnRVM29ISTFmT2F1WjZVeHluZ0hWdU5weE1IdGVrczYtMXdOYUNmUTZ2REZUMkNjZVJfcTc5UmtsMFpjOWNFUnkyWW0xOW9XLWd2dTVxR0FGaUdKejN3eDFGUGxwWlJjS1JyRFVzUmpTMlM?oc=5",
-   "source": "London Evening Standard",
-   "group": "영국 언론",
-   "date": 1796462212000,
-   "added": 1796463414713,
-   "cat": "오피셜",
-   "titleKo": "리버풀 베스트 11 vs 첼시: 예상 선발 명단 및 확정된 팀 소식"
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOUTlsdGRzdVgyekYtWlVxM1BuTHFaT3NUMlJIa0x6MVR2LTY5VDZuckw5VUJiNmwtYThkTlBvVkVWZ3BYZGJEYlVYUzEyWFUtaVZ2ZGFETllBbUNodFBUYzFQekNsYXUzNXk4WE9EQk5haHljaHZwbmx3NkFOMERDVlAzNzZkY3U3QmhjV1hUUU4tY0NnNkFmX3VpSXV5OVE?oc=5",
-   "title": "Liverpool line-ups vs Chelsea as Milos Kerkez and Victor Munoz decisions made",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOUTlsdGRzdVgyekYtWlVxM1BuTHFaT3NUMlJIa0x6MVR2LTY5VDZuckw5VUJiNmwtYThkTlBvVkVWZ3BYZGJEYlVYUzEyWFUtaVZ2ZGFETllBbUNodFBUYzFQekNsYXUzNXk4WE9EQk5haHljaHZwbmx3NkFOMERDVlAzNzZkY3U3QmhjV1hUUU4tY0NnNkFmX3VpSXV5OVE?oc=5",
-   "source": "Liverpool Echo",
-   "group": "영국 언론",
-   "date": 1796461920000,
-   "added": 1796478041793,
-   "cat": null,
-   "titleKo": "밀로스 케르케즈와 빅토르 무뇨스에 대한 결정이 내려진 리버풀의 첼시전 선발 명단"
   }
  ]
 }
