@@ -1,5 +1,5 @@
 {
- "updated": 1796652027986,
+ "updated": 1796655761803,
  "stats": {
   "BBC Sport": 24,
   "Sky Sports": 0,
@@ -7,28 +7,28 @@
   "The Guardian": "실패: 403",
   "football.london": 25,
   "Evening Standard": 6,
-  "The Sun": 2,
+  "The Sun": 1,
   "Mirror": 1,
   "Daily Mail": 5,
   "Telegraph": 7,
   "Independent": 0,
-  "Express": 0,
-  "Sports Mole": 8,
+  "Express": "실패: 403",
+  "Sports Mole": 7,
   "CaughtOffside": 2,
   "90min": 1,
-  "The Athletic": 4,
-  "구글뉴스(영어)": 67,
+  "The Athletic": 3,
+  "구글뉴스(영어)": 68,
   "인터풋볼": 0,
   "풋볼리스트": 0,
   "베스트일레븐": 3,
-  "구글뉴스(한국어)": 41,
+  "구글뉴스(한국어)": 37,
   "Talk Chelsea": 10,
   "Chelsea News": 10,
   "The Chelsea Blog": 10,
   "Chelsea Supporters Trust": 10,
   "첼시 공식": 80,
   "FotMob": 10,
-  "이번 상대": "Manchester City · 새 기사 99건"
+  "이번 상대": "Manchester City · 새 기사 96건"
  },
  "match": {
   "id": "6095752177796555232",
@@ -40,6 +40,36 @@
   "kickoff": 1797096600000,
   "state": "pre",
   "items": [
+   {
+    "id": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOdUgyRnlDWUtxTGlnRTNfTzZkTk1WZl8xY2ZVVjlmSjRYTHMtZE1qN0NUdHlBa0I1T3BtR0Mtd1R4Wmp3b201NGpwOEhkdWFKc2hRXzY5MC1OeThtd25TQm5ucW15YW1hcmUtUWFzNHA0UDZ0S1lZZFZEQ2REYkF1RzRqSE10Rzk0WE5DTmtLMnBhWmpNNW04SkJXYjg2SEZCWTZpRDZNc3NPcVg1aUJ2QXJ1bzlIUUNtd2w5dlpoMTkwMkEyVnpyUFN3SWg3VUJCeFhKNVg3dWRCRko4TXlPWFRadkEtYklmRlg2V3JuYkNTdw?oc=5",
+    "title": "Enzo Maresca press conference: Barcelona vs Manchester City",
+    "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOdUgyRnlDWUtxTGlnRTNfTzZkTk1WZl8xY2ZVVjlmSjRYTHMtZE1qN0NUdHlBa0I1T3BtR0Mtd1R4Wmp3b201NGpwOEhkdWFKc2hRXzY5MC1OeThtd25TQm5ucW15YW1hcmUtUWFzNHA0UDZ0S1lZZFZEQ2REYkF1RzRqSE10Rzk0WE5DTmtLMnBhWmpNNW04SkJXYjg2SEZCWTZpRDZNc3NPcVg1aUJ2QXJ1bzlIUUNtd2w5dlpoMTkwMkEyVnpyUFN3SWg3VUJCeFhKNVg3dWRCRko4TXlPWFRadkEtYklmRlg2V3JuYkNTdw?oc=5",
+    "source": "BBC",
+    "date": 1796654987000,
+    "added": 1796655753219,
+    "tag": "상대 소식",
+    "titleKo": "엔조 마레스카 기자회견: 바르셀로나 vs 맨체스터 시티"
+   },
+   {
+    "id": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPalBQWkdVQzNQd1J1eWZvRmJMVEhKWE5NYTZXazA2Wlp5a0gxZEhuSzQyNm1saVMxWFdVdUw4OWtYQzNHUXFTdUJqWUxWWXFJTEg1clJGVE95WTVyTFRnWlY0TzRHd2trMzhXNUxxV3JJUXpRcWVEN1JFNmVMM2R3c2toOWtjLUdMOWJseUw3Wk03TzV4ZlR6S2pja216bWl0amtESUtwTGxva0NINktLTEFhRkdfUEc2TEpJWi1iOA?oc=5",
+    "title": "Football regulator to assess ‘certain named individuals’ at Manchester City",
+    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPalBQWkdVQzNQd1J1eWZvRmJMVEhKWE5NYTZXazA2Wlp5a0gxZEhuSzQyNm1saVMxWFdVdUw4OWtYQzNHUXFTdUJqWUxWWXFJTEg1clJGVE95WTVyTFRnWlY0TzRHd2trMzhXNUxxV3JJUXpRcWVEN1JFNmVMM2R3c2toOWtjLUdMOWJseUw3Wk03TzV4ZlR6S2pja216bWl0amtESUtwTGxva0NINktLTEFhRkdfUEc2TEpJWi1iOA?oc=5",
+    "source": "The Guardian",
+    "date": 1796653140000,
+    "added": 1796655753219,
+    "tag": "상대 소식",
+    "titleKo": "축구 규제 기관, 맨체스터 시티의 '특정 명명된 개인' 평가 예정"
+   },
+   {
+    "id": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQOWJ5MzJGQWt2WVlJMzU5VzllWnhtMDdDbUJWQXdhUXRkaWwxQkowUS1YWkpRVWNvbWp5Vm5UeFdyUE1uLVJ6aWtoU1RyM1REd0trWE5nbjE3ekFLX2E4bUtGOTFiSlp6ZUZSb3lpdV9vcjFNQzkyV3VNX0hGQzZoSHRZNVVJT2hmei1jSl8xM2FpU29rZFhTbnlBX01odWx4Y1o5WkFVSEN0Rkgw?oc=5",
+    "title": "The Manchester City accused: What full ruling reveals about key figures – from Al Mubarak to Mancini - The Athletic",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQOWJ5MzJGQWt2WVlJMzU5VzllWnhtMDdDbUJWQXdhUXRkaWwxQkowUS1YWkpRVWNvbWp5Vm5UeFdyUE1uLVJ6aWtoU1RyM1REd0trWE5nbjE3ekFLX2E4bUtGOTFiSlp6ZUZSb3lpdV9vcjFNQzkyV3VNX0hGQzZoSHRZNVVJT2hmei1jSl8xM2FpU29rZFhTbnlBX01odWx4Y1o5WkFVSEN0Rkgw?oc=5",
+    "source": "The New York Times",
+    "date": 1796647613000,
+    "added": 1796655753219,
+    "tag": "상대 소식",
+    "titleKo": "맨체스터 시티에 대한 혐의: 알 무바라크에서 만치니에 이르기까지 핵심 인물들에 대한 판결의 전모 - The Athletic"
+   },
    {
     "id": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQNV9Xeld6Znk2dTFTMEtKMEEzcUVvSmpKMHNDdnBUMlB2cllJb2dZVlh3V25UZFlabHJXRHlXbGZFSEQycjlhZlR3LWVGWXRTSWRCX2JsNWZBcnhhUl9ETDdJUEstZUNMamJkSDYtVGQwbFdlVVQxTjNXc1dkdVFQRkRISEk3YW9pMGRjUGdUekxWclJVLWJGVDhwUHFOOGtoYzln?oc=5",
     "title": "Analysis: Thiago keeps pace with Haaland as Brentford impress in Man City draw",
@@ -169,6 +199,16 @@
     "added": 1796595266857,
     "tag": "상대 소식",
     "titleKo": "'위장 자금 조달'과 '신뢰할 수 없는 증인': 맨체스터 시티의 규정 위반에 대한 프리미어리그의 최종 판결"
+   },
+   {
+    "id": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZWtSMFA1cXF3bE12bXFlWk9peVNNNFRKd1plOElXVWNEYXZMc1VVTnhWNG1rSXhsWGZVbjlKaVNRWTNBWnpRdlJyN0xxeXh3eGk3WGhDdDZhak52bVBDb3VVSVpDYUdJcnU4UVRlSTlVLW1rYWRLQm1MMFJDaVZwbmdncXFURW9SSHNfcTcxZEc3aGIwQmU4WDNvLWpndzNrbVZoX1BmUVUtQVB3SkZn?oc=5",
+    "title": "Handy verdict gives Premier League and Manchester City an exit route",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZWtSMFA1cXF3bE12bXFlWk9peVNNNFRKd1plOElXVWNEYXZMc1VVTnhWNG1rSXhsWGZVbjlKaVNRWTNBWnpRdlJyN0xxeXh3eGk3WGhDdDZhak52bVBDb3VVSVpDYUdJcnU4UVRlSTlVLW1rYWRLQm1MMFJDaVZwbmdncXFURW9SSHNfcTcxZEc3aGIwQmU4WDNvLWpndzNrbVZoX1BmUVUtQVB3SkZn?oc=5",
+    "source": "The Times",
+    "date": 1796592852000,
+    "added": 1796655753219,
+    "tag": "상대 소식",
+    "titleKo": "편리한 판결로 프리미어리그와 맨체스터 시티에 탈출구를 제공하다"
    },
    {
     "id": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOTkQ4endxeFE1ekN6SmFHd2lNQm96VVFrSE5sMnRnVVg2dmlIcWZWbXpWTFFMMG5taDhuSVF0RHpUMnRGMXdWN1FuUmJuVnlRX3ZpYVNETjZ6TWRfdDc3b1kxNk1KbTRqeUxqcjNIVmRZS3dtOUpNQ05zUFdVQnQ0cWpWOVMwWUhx?oc=5",
@@ -329,6 +369,16 @@
     "added": 1796580092616,
     "tag": "상대 소식",
     "titleKo": "맨체스터 시티 경영진, 958페이지 분량의 혐의 관련 보고서에서 부정행위 혐의로 기소됨"
+   },
+   {
+    "id": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQNHowYVpSdWtCejh2T1pPSGlLZHZfeFl3ZmFOdmNFVHlETGYzeThzVXh3dGRqTE1GLXJVS0VhVFVIekUwMzZLNlhhTkFzR3N2QnQtMUtQMnpuaFoydGFuVE40S3dUMENjSHBXZTF5OEhzWTR5WFhDNjR0OGZzczA4OUdnQW82VDV1eTB5aGVsYnRIdGEtSENicFlQeGc5aHFxcjF0Wm1fY25xRzlwZktvT2NMZkpYbVd2b1RiRWJWN25tWS1FY1dhb1BXX085S0Nha29qaXFPV1ZsY3pHRFZ3TFNB?oc=5",
+    "title": "Man City end link to Premier League defensive star",
+    "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQNHowYVpSdWtCejh2T1pPSGlLZHZfeFl3ZmFOdmNFVHlETGYzeThzVXh3dGRqTE1GLXJVS0VhVFVIekUwMzZLNlhhTkFzR3N2QnQtMUtQMnpuaFoydGFuVE40S3dUMENjSHBXZTF5OEhzWTR5WFhDNjR0OGZzczA4OUdnQW82VDV1eTB5aGVsYnRIdGEtSENicFlQeGc5aHFxcjF0Wm1fY25xRzlwZktvT2NMZkpYbVd2b1RiRWJWN25tWS1FY1dhb1BXX085S0Nha29qaXFPV1ZsY3pHRFZ3TFNB?oc=5",
+    "source": "TribalFootball",
+    "date": 1796570100000,
+    "added": 1796655753219,
+    "tag": "상대 소식",
+    "titleKo": "맨체스터 시티, 프리미어리그 수비 스타와의 연결 고리 끊어"
    },
    {
     "id": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQMUMtMFV4TzdoTVZKdjVBVjhNRjBpWi13N2dvWHk2Ql9adDJsTFNqRWg5bHh4N3hwYXFlM1BtbXlSZzBzdHRzb0VtZTlXa2E4aGNFUHRlUXZ1R2hMbGk3YVBLa0l0UlQwTEoyNlp1WWJWcnVMYnRjcXpZdHQ4WlJ3elgzNlJxTHA2QS0tVTFFTjJ2MU5qdEZnTVh2ZDRiTEpZU24yXw?oc=5",
@@ -789,60 +839,46 @@
     "added": 1796510098912,
     "tag": "상대 소식",
     "titleKo": "브렌트퍼드 1-1 맨체스터 시티 | 프리미어리그 하이라이트"
-   },
-   {
-    "id": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5mOTJvX2l4RExCR1lmRE9LWWNrNGx1a09jd1lxbk1YbFJlYmlCakhkWGkxbklOaXVqUU1pVjdaQ1JocEJhT3Q5by1pdw?oc=5",
-    "title": "첼시, 리버풀 3-0 완파…맨유 3-1 승리 : EPL",
-    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5mOTJvX2l4RExCR1lmRE9LWWNrNGx1a09jd1lxbk1YbFJlYmlCakhkWGkxbklOaXVqUU1pVjdaQ1JocEJhT3Q5by1pdw?oc=5",
-    "source": "재경일보",
-    "date": 1796508600000,
-    "added": 1796523652310,
-    "tag": "상대 소식",
-    "titleKo": "첼시, 리버풀 3-0 완파…맨유 3-1 승리 : EPL"
-   },
-   {
-    "id": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNT1l1a3dzQjh5am9jS3RZbmt2YXd5dGtBVm82Y0hDUTZMMTkzU3BTTHlOcDZaNGRnUmxFV2xteFNqSjR0MnZRUFRYdzFkWUUySlhjUHo1WlY5NEhXRzB4aFBFRmpVN05PYllGR0xzNEtsUWJKOXpGd0YzUUJITE1fV2lUU0tUa0dTYUFLOVdzRVpiQ2dMSmU2YnNQYzRJX1ZjREJQYWRSb3FDVnM2TEdnU3R4Z3lqR1RkNTZqUEh3YWVTNTlaeUR2cDlWV1NTbFRkaTVQbUV0SFhnMUk?oc=5",
-    "title": "Igor Thiago nets bizzare Brentford equaliser against Manchester City",
-    "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNT1l1a3dzQjh5am9jS3RZbmt2YXd5dGtBVm82Y0hDUTZMMTkzU3BTTHlOcDZaNGRnUmxFV2xteFNqSjR0MnZRUFRYdzFkWUUySlhjUHo1WlY5NEhXRzB4aFBFRmpVN05PYllGR0xzNEtsUWJKOXpGd0YzUUJITE1fV2lUU0tUa0dTYUFLOVdzRVpiQ2dMSmU2YnNQYzRJX1ZjREJQYWRSb3FDVnM2TEdnU3R4Z3lqR1RkNTZqUEh3YWVTNTlaeUR2cDlWV1NTbFRkaTVQbUV0SFhnMUk?oc=5",
-    "source": "Fox Sports",
-    "date": 1796508300000,
-    "added": 1796643540257,
-    "tag": "상대 소식",
-    "titleKo": "이გორ 티아고, 맨체스터 시티를 상대로 한 브렌트퍼드의 bizzare한 동점골을 넣다"
-   },
-   {
-    "id": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPNTFrZzBpd0hKQ1FLZmNtZlM3T0FCQUFKQzlXZjJPcEVxa21UTnJLMzJVOWJQOXIyOUpkQnc5STdYY0c1cjdhMWNCRzBZTHF2RXR6Ul96aFhpTS1WTVhJTkxPNHpOYks4dUFiRG56ZHAtaGRpaWMwSW4yYkJhdWFmRzY3NjdTOGtKcTNVU3dydV9TWC1MbndiM2ZETXNPVDhzQlNhM1F5a9IBrAFBVV95cUxQc3M3SnZJdUxTcVNVS2pmMmp4aFdyYU16bkVYak1YQ2FLZm5SekVRNktiMWlNakktN0xuZENsb25ldWxGaGhTMTVQb3F0Zks4eXZvbGtBWjQxbVNkb1ZCdjM3X1B5X2R2RGxDc0JRVlRtUU41R3NOMTh2ZzVJU2F6RmhCVGVvVGZPQ21HVzNUS2VxbWZYcnRHb2Q1cElRTFdfS2Jya3ZlTTNXTmFm?oc=5",
-    "title": "Man City player ratings vs Brentford with three 8/10s as Antoine Semenyo shines in draw",
-    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPNTFrZzBpd0hKQ1FLZmNtZlM3T0FCQUFKQzlXZjJPcEVxa21UTnJLMzJVOWJQOXIyOUpkQnc5STdYY0c1cjdhMWNCRzBZTHF2RXR6Ul96aFhpTS1WTVhJTkxPNHpOYks4dUFiRG56ZHAtaGRpaWMwSW4yYkJhdWFmRzY3NjdTOGtKcTNVU3dydV9TWC1MbndiM2ZETXNPVDhzQlNhM1F5a9IBrAFBVV95cUxQc3M3SnZJdUxTcVNVS2pmMmp4aFdyYU16bkVYak1YQ2FLZm5SekVRNktiMWlNakktN0xuZENsb25ldWxGaGhTMTVQb3F0Zks4eXZvbGtBWjQxbVNkb1ZCdjM3X1B5X2R2RGxDc0JRVlRtUU41R3NOMTh2ZzVJU2F6RmhCVGVvVGZPQ21HVzNUS2VxbWZYcnRHb2Q1cElRTFdfS2Jya3ZlTTNXTmFm?oc=5",
-    "source": "Manchester Evening News",
-    "date": 1796508000000,
-    "added": 1796634811255,
-    "tag": "상대 소식",
-    "titleKo": "맨체스터 시티 선수 평점(브렌트퍼드전): 앙투안 세메뇨가 빛난 무승부 경기에서 8/10점 3명"
-   },
-   {
-    "id": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBiQ1Z6bUhiV2drckMyUWtzd3Jpak1XZFZkaDZyaWx6ZjFTQTB6aXpPYV9HRDRpS3Y5VHctMDZXZ3FtSVBLV1E1QXhXNFU3WXBRU1o5WDJsRmpXbkhZeTFqMnd4WFEwTWM0Umt3?oc=5",
-    "title": "Anderson shines as Igor Thiago gets reward - player ratings for Brentford v Man City",
-    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBiQ1Z6bUhiV2drckMyUWtzd3Jpak1XZFZkaDZyaWx6ZjFTQTB6aXpPYV9HRDRpS3Y5VHctMDZXZ3FtSVBLV1E1QXhXNFU3WXBRU1o5WDJsRmpXbkhZeTFqMnd4WFEwTWM0Umt3?oc=5",
-    "source": "BBC",
-    "date": 1796507898000,
-    "added": 1796510098912,
-    "tag": "상대 소식",
-    "titleKo": "안데르손이 빛나고 이고르 티아고가 보상을 받다 - 브렌트퍼드 대 맨체스터 시티 선수 평점"
-   },
-   {
-    "id": "https://news.google.com/rss/articles/CBMickFVX3lxTE13Nmd2a3VVSmg3M3FaemhRb3BqVE5TVGd3YUdodkU3dFpjOExHWWoweGNzZ2tjZVFkSDZBNnp6Qkxsb21FLXNDNzlrM3AwNHdoYm1JTXBZZWI4bWNCQjVKbFhlQ0o4cHpoeGRKUlJ3azBVQQ?oc=5",
-    "title": "[pl.review] '다 잡은 승리를 놓쳤다!'…맨시티, 홀란드 선제골에도 88분 동점골 허용→브렌트포드와 1-1 무승부",
-    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE13Nmd2a3VVSmg3M3FaemhRb3BqVE5TVGd3YUdodkU3dFpjOExHWWoweGNzZ2tjZVFkSDZBNnp6Qkxsb21FLXNDNzlrM3AwNHdoYm1JTXBZZWI4bWNCQjVKbFhlQ0o4cHpoeGRKUlJ3azBVQQ?oc=5",
-    "source": "포포투",
-    "date": 1796507647000,
-    "added": 1796510098913,
-    "tag": "상대 소식",
-    "titleKo": "[pl.review] '다 잡은 승리를 놓쳤다!'…맨시티, 홀란드 선제골에도 88분 동점골 허용→브렌트포드와 1-1 무승부"
    }
   ]
  },
  "items": [
+  {
+   "id": "https://www.talkchelsea.net/injury-news/joao-pedro-updates-make-likely-return-date-striker-clear/",
+   "title": "Latest Joao Pedro updates make likely injury return date for striker clear",
+   "link": "https://www.talkchelsea.net/injury-news/joao-pedro-updates-make-likely-return-date-striker-clear/",
+   "source": "Talk Chelsea",
+   "group": "팬 블로그",
+   "date": 1796655600000,
+   "image": "https://icdn.talkchelsea.net/wp-content/uploads/2026/10/COS-FeaturedHero-Image-Templates-2026-10-24T203750.385-414x249.jpg",
+   "added": 1796655750907,
+   "cat": "부상",
+   "titleKo": "최신 주앙 페드로 소식에 따르면 스트라이커의 부상 복귀일이 명확해졌습니다."
+  },
+  {
+   "id": "https://www.football.london/chelsea-fc/news/xabi-alonsos-reaction-cole-palmer-35021708",
+   "title": "Xabi Alonso's reaction to Cole Palmer speaks volumes as Chelsea star defends teammate",
+   "link": "https://www.football.london/chelsea-fc/news/xabi-alonsos-reaction-cole-palmer-35021708",
+   "source": "football.london",
+   "group": "영국 언론",
+   "date": 1796652646000,
+   "image": "https://i2-prod.football.london/incoming/article35021689.ece/ALTERNATES/s615/0_GettyImages-2308531818.jpg",
+   "added": 1796655750906,
+   "cat": "인터뷰",
+   "titleKo": "샤비 알론소, 콜 파머에 대한 반응으로 첼시 스타가 팀 동료를 옹호하는 데 대해 많은 것을 말해줍니다."
+  },
+  {
+   "id": "https://www.talkchelsea.net/news/chelseas-machine-gets-most-passes-tackles/",
+   "title": "Chelsea’s machine gets 2 G/A, most passes and most tackles in world class showing",
+   "link": "https://www.talkchelsea.net/news/chelseas-machine-gets-most-passes-tackles/",
+   "source": "Talk Chelsea",
+   "group": "팬 블로그",
+   "date": 1796652633000,
+   "image": "https://icdn.talkchelsea.net/wp-content/uploads/2026/12/Getty-Images-10-414x276.jpg",
+   "added": 1796655750907,
+   "cat": null,
+   "titleKo": "첼시의 기계는 월드 클래스 경기에서 2개의 도움, 최다 패스, 최다 태클을 기록했습니다."
+  },
   {
    "id": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNemU0ZlNsb3hPalNMcDNyQVBTUW5sM3FnNmVBUThrUG41VFpoM2hjMWhJX0lUekc1MnlGQ1RXQkI1eUFETU81cHNlNDR2QmZwWDZiYkxWU3I2cDNpaDZOaXZNRU01bG9lbk5tUFRqMWMzeG9lNmJVSHBlbGtFbGVaUktNS09WVjBWajUyLXlhc0xkbkhiSG9wazdtRm43RHl6NjhoOGNHV1VlZ05KbGVobS1DVm1Pc3ZfRzdsdzhFR0Vjb0k4cVJoTkRHdEpJazg1ZWwteDhlNjRaa2FiVjdzVThtMDhhQQ?oc=5",
    "title": "Palestra reacts after his ‘best’ Chelsea performance in 3-0 win over Liverpool",
@@ -935,6 +971,17 @@
    "added": 1796643538413,
    "cat": "프리뷰",
    "titleKo": "프리미어리그 FotMob TOTW: MD14 베스트 11에 카이세도, 페르난데스, 로버트슨이 이름을 올렸습니다."
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQY3NKcTc2U2hvTGlSUnY1MlVTSnVNMVF1TkZKVmp0SURSMjRLQWtwemNmOXo1dE5ZUURIWEc1NEpINENiYmRjSGhFTnpYakZBc201dzNYanZQU1VDa040WFV3OGNaWDdfd3cxb2pHLThyNkxILTl4eFFvSm5WT2JSZ2J1Q3pCNXFVR0taTHN5RTI?oc=5",
+   "title": "ALEX CROOK PL TAKEAWAYS: Pochettino, Spurs & Chelsea Shine – Football & Racing News",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQY3NKcTc2U2hvTGlSUnY1MlVTSnVNMVF1TkZKVmp0SURSMjRLQWtwemNmOXo1dE5ZUURIWEc1NEpINENiYmRjSGhFTnpYakZBc201dzNYanZQU1VDa040WFV3OGNaWDdfd3cxb2pHLThyNkxILTl4eFFvSm5WT2JSZ2J1Q3pCNXFVR0taTHN5RTI?oc=5",
+   "source": "Star Sports",
+   "group": "영국 언론",
+   "date": 1796640321000,
+   "added": 1796655750906,
+   "cat": null,
+   "titleKo": "알렉스 크룩 PL 요점 정리: 포체티노, 토트넘, 첼시의 활약 – 축구 및 경마 뉴스"
   },
   {
    "id": "https://www.caughtoffside.com/2026/12/07/estevao-appears-to-troll-van-dijk-with-instagram-post-chelsea/",
@@ -1075,6 +1122,17 @@
    "added": 1796634810641,
    "cat": null,
    "titleKo": "첼시 다이어리: FA컵, 브리지에서의 더비, 맨체스터 시티 원정 경기"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPNnR4THdtZ2pYbUZERVBIeTgzTE05bF9BTGsyS1ZWWHZ5YlpnczBQMGc3NXh1SWRPQ0UwUUpvRzNRQzN4NV9HZTdHRUZNd0E1THhhQnVOSVlzRDdSaHdobXhIMUdFYlJnRlEyTHZ0SmZSa25va1hjSzNfZEZITjZqS1d1aHgyS0RlV1FRMWE5SVlUN3VjZ3Znc2hMdmg2RVlD?oc=5",
+   "title": "MK Dons vs. Chelsea FC - Live Score - December 08, 2026",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPNnR4THdtZ2pYbUZERVBIeTgzTE05bF9BTGsyS1ZWWHZ5YlpnczBQMGc3NXh1SWRPQ0UwUUpvRzNRQzN4NV9HZTdHRUZNd0E1THhhQnVOSVlzRDdSaHdobXhIMUdFYlJnRlEyTHZ0SmZSa25va1hjSzNfZEZITjZqS1d1aHgyS0RlV1FRMWE5SVlUN3VjZ3Znc2hMdmg2RVlD?oc=5",
+   "source": "FOX Sports",
+   "group": "영국 언론",
+   "date": 1796611171000,
+   "added": 1796655750906,
+   "cat": null,
+   "titleKo": "MK 돈스 vs 첼시 FC - 실시간 스코어 - 2026년 12월 8일"
   },
   {
    "id": "https://news.google.com/rss/articles/CBMickFVX3lxTE53U29YYXdRamRCbkI5N3kzZ1JYNy1BUk9nY3RKMDAxcjRBbFRYaEJveGpqOVRrOWZnbEU1cS1kWkJMamxRMlVnalE1VXBDMlJQNGF2NnFpaTdlQVQxdlJVUTBodlEteTQ5bG5zRkk4WlllZw?oc=5",
@@ -4188,62 +4246,6 @@
    "added": 1796486543689,
    "cat": null,
    "titleKo": "첼시 1-0 리버풀 (후반전) 생중계: 흥미진진한 공방전이 펼쳐지고 있습니다."
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMickFVX3lxTE94ZlVuMWY1UHhrUVY3SDdwTldLZHE0R3RaZmZINmpMY1E2TDBpZ1Jadm9yOUJRUzhtVEhwSW1qUFZ0SUliMHlqUE55bkZGMmRibUtVbHFXLTBLdy1kbWNOcXZiNU9PNDkyTkRwUzBZZjFFdw?oc=5",
-   "title": "中 축구 미쳤다...U-17 월드컵서 '대륙의 홀란드' 등장, 바르셀로나가 영입 타진→맨유·첼시·토트넘도 경쟁",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE94ZlVuMWY1UHhrUVY3SDdwTldLZHE0R3RaZmZINmpMY1E2TDBpZ1Jadm9yOUJRUzhtVEhwSW1qUFZ0SUliMHlqUE55bkZGMmRibUtVbHFXLTBLdy1kbWNOcXZiNU9PNDkyTkRwUzBZZjFFdw?oc=5",
-   "source": "포포투",
-   "group": "한국 언론",
-   "date": 1796471700000,
-   "added": 1796473664504,
-   "cat": "이적",
-   "titleKo": "中 축구 미쳤다...U-17 월드컵서 '대륙의 홀란드' 등장, 바르셀로나가 영입 타진→맨유·첼시·토트넘도 경쟁"
-  },
-  {
-   "id": "https://www.standard.co.uk/sport/football/liverpool-fc-frimpong-latest-chelsea-b1307791.html",
-   "title": "Liverpool hit with new fitness worry as surprise absence for Chelsea clash explained",
-   "link": "https://www.standard.co.uk/sport/football/liverpool-fc-frimpong-latest-chelsea-b1307791.html",
-   "source": "Evening Standard",
-   "group": "영국 언론",
-   "date": 1796471211000,
-   "image": "https://static.standard.co.uk/2026/12/05/11/2307495294..?width=1200&auto=webp&crop=3%3A2",
-   "added": 1796473664503,
-   "cat": "부상",
-   "titleKo": "첼시와의 경기에 깜짝 불참한 이유가 밝혀지면서 리버풀에 새로운 부상 우려가 발생했습니다."
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOcnFuQXRNdlpINHVPNmJickFOaTNqVGt5bDA5bUd3Y252Y0F5TDdsZjVsaVdRMmVzOF9vSm1NOU1XQW8tSE9lQTk2eThWcU1LX0NrWS1TdEt6d0YxbGR3THNKcWJpS0hFaE8xQVlrcFQxMV9VaGxqVzgycFV0c3JPUVp2d2c4OVlLVmw4YmNHWGUzbGtfeGM1OGFjSlhyLTZLTzRxR29YQjI1RlM5U1dpTHFPd04tWlh2eE4tSjEwSmdfY291R3NUaHp2QXJzdlltNUJyY2Z1c3h3WDFXWDhQSXJycWFpVzRKWm9ZNkVZSQ?oc=5",
-   "title": "Chelsea XI vs Liverpool: Starting lineup and confirmed team news",
-   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOcnFuQXRNdlpINHVPNmJickFOaTNqVGt5bDA5bUd3Y252Y0F5TDdsZjVsaVdRMmVzOF9vSm1NOU1XQW8tSE9lQTk2eThWcU1LX0NrWS1TdEt6d0YxbGR3THNKcWJpS0hFaE8xQVlrcFQxMV9VaGxqVzgycFV0c3JPUVp2d2c4OVlLVmw4YmNHWGUzbGtfeGM1OGFjSlhyLTZLTzRxR29YQjI1RlM5U1dpTHFPd04tWlh2eE4tSjEwSmdfY291R3NUaHp2QXJzdlltNUJyY2Z1c3h3WDFXWDhQSXJycWFpVzRKWm9ZNkVZSQ?oc=5",
-   "source": "London Evening Standard",
-   "group": "영국 언론",
-   "date": 1796470429000,
-   "added": 1796473664503,
-   "cat": "오피셜",
-   "titleKo": "첼시 XI vs 리버풀: 선발 명단 및 확정된 팀 소식"
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNNFZ5Vk8wbHo4S1hpd2NxVlRjTURjMnN1TEY3TTIyWEhOTEtJbzgwM2dqelAtQS1Md3FtVzVPSmxXcEZORTd0SHl5T2NOay05U0o3MUlWZGxqclNmNUdzOHRsbUdxSFpIVEtYV3F2QVNrczF2LXI4cl9HSUxwMVhscy1jcW5pTHBRYXl3VGVrbDlZTnZETmsxaw?oc=5",
-   "title": "이적 소식 12월 5일: 맨유, 엔드릭 영입 경쟁, 첼시 카마빙가 영입",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNNFZ5Vk8wbHo4S1hpd2NxVlRjTURjMnN1TEY3TTIyWEhOTEtJbzgwM2dqelAtQS1Md3FtVzVPSmxXcEZORTd0SHl5T2NOay05U0o3MUlWZGxqclNmNUdzOHRsbUdxSFpIVEtYV3F2QVNrczF2LXI4cl9HSUxwMVhscy1jcW5pTHBRYXl3VGVrbDlZTnZETmsxaw?oc=5",
-   "source": "Vietnam.vn",
-   "group": "한국 언론",
-   "date": 1796470352000,
-   "added": 1796473664504,
-   "cat": "이적",
-   "titleKo": "이적 소식 12월 5일: 맨유, 엔드릭 영입 경쟁, 첼시 카마빙가 영입"
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQYU00ZEowd3diQVhXSjNmTHk5T1UxNklvay0tdElPdEJTazNOMUhMVVN5NUFVNUNBMFJiLVYwVE15VWl1NTNVRm12cDJwN0ZXWTA5TW94cDN3RXh2N3lBdVQzazFDcU95U2pHbExwNDRPdmpfUXdWS0FmS3VyMFJlLUR2QWZld3NPcXAwcm5NNkt5TVpCQVN4a2Z5RUpjWF92ME1OZ1pOdGt4YjVQWmc?oc=5",
-   "title": "Chelsea - Liverpool Line-up: Premier League Football",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQYU00ZEowd3diQVhXSjNmTHk5T1UxNklvay0tdElPdEJTazNOMUhMVVN5NUFVNUNBMFJiLVYwVE15VWl1NTNVRm12cDJwN0ZXWTA5TW94cDN3RXh2N3lBdVQzazFDcU95U2pHbExwNDRPdmpfUXdWS0FmS3VyMFJlLUR2QWZld3NPcXAwcm5NNkt5TVpCQVN4a2Z5RUpjWF92ME1OZ1pOdGt4YjVQWmc?oc=5",
-   "source": "TNT Sports",
-   "group": "영국 언론",
-   "date": 1796470214000,
-   "added": 1796473664503,
-   "cat": null,
-   "titleKo": "첼시 - 리버풀 선발 명단: 프리미어리그 축구"
   }
  ]
 }
