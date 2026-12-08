@@ -1,5 +1,5 @@
 {
- "updated": 1796722353715,
+ "updated": 1796726066752,
  "stats": {
   "BBC Sport": 24,
   "Sky Sports": 2,
@@ -7,17 +7,17 @@
   "The Guardian": "실패: 403",
   "football.london": 25,
   "Evening Standard": 7,
-  "The Sun": 2,
+  "The Sun": 3,
   "Mirror": 2,
   "Daily Mail": 5,
   "Telegraph": 7,
   "Independent": 2,
-  "Express": "실패: 403",
+  "Express": 0,
   "Sports Mole": 8,
   "CaughtOffside": 0,
   "90min": 1,
   "The Athletic": 4,
-  "구글뉴스(영어)": 68,
+  "구글뉴스(영어)": 67,
   "인터풋볼": 0,
   "풋볼리스트": 0,
   "베스트일레븐": 1,
@@ -28,7 +28,7 @@
   "Chelsea Supporters Trust": 10,
   "첼시 공식": 80,
   "FotMob": 10,
-  "이번 상대": "Manchester City · 새 기사 108건"
+  "이번 상대": "Manchester City · 새 기사 107건"
  },
  "match": {
   "id": "6095752177796555232",
@@ -40,6 +40,16 @@
   "kickoff": 1797096600000,
   "state": "pre",
   "items": [
+   {
+    "id": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNQkhIUTV3LUJRcWs0UEpHZWZQZkRNZkl0RldpVjlaS1d6UUJrODJuY1JhVWFqTXpCOF9TMy1wSFFwWklLZzF1NEwyQk5UZXFoS2FIcV9NRWtJeUZjaWlnZlJVUVNTR05YYVYyOEFtZ2l1OEFzYjNjcjRJYjAtbWpBamJhbmp6X1FYSkxWQVh5eWRDZkVWRDg2cWpzT3BlVkdRSUNRVVU3Rm9Fc0l4blVfbVlaUVNjWDg2UDMtSkk0clNxY1hIeVBDelhZSmI5am5NaEdxb3lycWxTVTRFRTRlYnVhSlI4b190d2NtQlU1OTI5QQ?oc=5",
+    "title": "Manchester City news: Guehi 'really struggling at the moment' - Hart",
+    "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNQkhIUTV3LUJRcWs0UEpHZWZQZkRNZkl0RldpVjlaS1d6UUJrODJuY1JhVWFqTXpCOF9TMy1wSFFwWklLZzF1NEwyQk5UZXFoS2FIcV9NRWtJeUZjaWlnZlJVUVNTR05YYVYyOEFtZ2l1OEFzYjNjcjRJYjAtbWpBamJhbmp6X1FYSkxWQVh5eWRDZkVWRDg2cWpzT3BlVkdRSUNRVVU3Rm9Fc0l4blVfbVlaUVNjWDg2UDMtSkk0clNxY1hIeVBDelhZSmI5am5NaEdxb3lycWxTVTRFRTRlYnVhSlI4b190d2NtQlU1OTI5QQ?oc=5",
+    "source": "BBC",
+    "date": 1796721942000,
+    "added": 1796726062984,
+    "tag": "상대 소식",
+    "titleKo": "맨체스터 시티 뉴스: 하트, \"게히는 현재 정말 어려움을 겪고 있다\""
+   },
    {
     "id": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNQU9HSXJ5ZFotNWFGX0RzbVBoRU5RbXFDN2lZQnZlSGJfWnVvSU9EdF9CS2puZnYzWWY1bHVPTnRPSWpfa0tpMjZLWngtRXY1MnNROHRpUEpKSk9BTFdkWDU1UXZ3YUZIbUh0LS1TMFNRbUlicEhGOVVjMER1Tjh5bG9UVG8tV2F0RFpjblFyNnBsN29hQXlFMV9IbGRQWmpWUG1kOU11anl1UlZ4bEhsMW1OYkdzVVRjRlVhbjNvT2U5bVpJZUVSZWJ1MHJBZGxzUHNvYm5GVHFENWRXN0E?oc=5",
     "title": "Manchester United host Chelsea in the third round of the FA Cup, City have an easy task on paper",
@@ -451,6 +461,16 @@
     "titleKo": "FA컵 3라운드: 포체티노 감독의 첼시 복귀, 웨어-티스 더비 재개, 기타"
    },
    {
+    "id": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOZVJfZFRFTU5sdnBMVUlFRDREdlVoalJWZTF3R0UwSjF0SDN6TElnNUlvZnRQMDg5dThIZlYtSUlHb2lrWkZlYkszV1JMSkVHY1lNcWYzVE5obVEtUVlxZzRITEVaa2p2QTZLa2VPQUhBR0o4T1BIR3pOVG1WdlByV1ZNQ2J0bjFwaDNVYjRueVA0UUhpVGlKcWw2NzNjRnNjZWhwNm9UNFJHM0N3c05SWdIBtgFBVV95cUxOc0lFUFFtX3A0SzJTNVIwX1V6d1ZZLVVWcGxuMEZiS1FackJLaXVwQ0hObE15WG9uMV80d3MwUlc0Xzdkc21qQXNNZTVwcHZ2X3ZWNm1VUTE1OF9XdEdGLTZqRDl2aEJVa3VzbmRFa094c0Y4V0ViR1R6S0VVSmtacDlVdG84YTJlcUdwbkRDRXl6ZFZzcFFhS09jckNleWlHM25xNVJHQ2xDN0JUcnJMby1Gby1Ndw?oc=5",
+    "title": "Barcelona vs Man City: Champions League – Preview, team news, predictions",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOZVJfZFRFTU5sdnBMVUlFRDREdlVoalJWZTF3R0UwSjF0SDN6TElnNUlvZnRQMDg5dThIZlYtSUlHb2lrWkZlYkszV1JMSkVHY1lNcWYzVE5obVEtUVlxZzRITEVaa2p2QTZLa2VPQUhBR0o4T1BIR3pOVG1WdlByV1ZNQ2J0bjFwaDNVYjRueVA0UUhpVGlKcWw2NzNjRnNjZWhwNm9UNFJHM0N3c05SWdIBtgFBVV95cUxOc0lFUFFtX3A0SzJTNVIwX1V6d1ZZLVVWcGxuMEZiS1FackJLaXVwQ0hObE15WG9uMV80d3MwUlc0Xzdkc21qQXNNZTVwcHZ2X3ZWNm1VUTE1OF9XdEdGLTZqRDl2aEJVa3VzbmRFa094c0Y4V0ViR1R6S0VVSmtacDlVdG84YTJlcUdwbkRDRXl6ZFZzcFFhS09jckNleWlHM25xNVJHQ2xDN0JUcnJMby1Gby1Ndw?oc=5",
+    "source": "Al Jazeera",
+    "date": 1796675868000,
+    "added": 1796726062984,
+    "tag": "라인업·팀뉴스",
+    "titleKo": "바르셀로나 vs 맨체스터 시티: 챔피언스리그 – 경기 전, 팀 소식, 예상 결과"
+   },
+   {
     "id": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOOUJIdzlLT0xBZjExTGJWVzZLVlB6ckctS1Z3dmtmZDZ0V0p4RGs3SnNudE82UGplTUNiWlRWUTIxUUM5VFlfaTI3ZW1ZbUJBaU52RXlXYjM2cTNLZzlhQlFWUGxWdVZpTXNfOTRfZ0hqUE9XekZXUjVRMzJPOHU2dHZVUkMwOWJpR3hTNVhROA?oc=5",
     "title": "Chelsea ‘remind’ Man Utd after FA Cup third round draw",
     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOOUJIdzlLT0xBZjExTGJWVzZLVlB6ckctS1Z3dmtmZDZ0V0p4RGs3SnNudE82UGplTUNiWlRWUTIxUUM5VFlfaTI3ZW1ZbUJBaU52RXlXYjM2cTNLZzlhQlFWUGxWdVZpTXNfOTRfZ0hqUE9XekZXUjVRMzJPOHU2dHZVUkMwOWJpR3hTNVhROA?oc=5",
@@ -819,30 +839,22 @@
     "added": 1796667226757,
     "tag": "상대 소식",
     "titleKo": "해외에 있는 이탈리아 선수들: 맨체스터 시티, 첼시, 토트넘, 아스널의 스타 선수들이 프리미어리그 경기에 출전합니다."
-   },
-   {
-    "id": "https://news.google.com/rss/articles/CBMingFBVV95cUxPWW5BUl82VHU0NGRUaUljLTI5T0w5SThkb1lYUzdiM3dFSWNhQm1WSW1wYnA4b3R5T1hzZUZKRWtRSjd6cjF6OHhxbzdQdHFlQl9wNUctc3E2TjhnUGYxS1hLYV9qb0oyMUtpV0dydVptUVhZOVo0SHJEWVBpTnhzZFQtdGE2UVVESlFsYXF6NUxMTmFta1I3X1htNlJFQQ?oc=5",
-    "title": "Man City vs Chelsea Referee: Sam Barrott, Paul Tierney on VAR (7 December)",
-    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPWW5BUl82VHU0NGRUaUljLTI5T0w5SThkb1lYUzdiM3dFSWNhQm1WSW1wYnA4b3R5T1hzZUZKRWtRSjd6cjF6OHhxbzdQdHFlQl9wNUctc3E2TjhnUGYxS1hLYV9qb0oyMUtpV0dydVptUVhZOVo0SHJEWVBpTnhzZFQtdGE2UVVESlFsYXF6NUxMTmFta1I3X1htNlJFQQ?oc=5",
-    "source": "The False 9",
-    "date": 1796662210000,
-    "added": 1796663531361,
-    "tag": "상대 소식",
-    "titleKo": "맨체스터 시티 vs 첼시 주심: 샘 배럿, VAR: 폴 티어니(12월 7일)"
-   },
-   {
-    "id": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQazVEMWU5ZjlyZkQzSUIxNlVWWXRPeFpyU0hNUkRqV1ZHUXc4RzBxQVdEN2ljZDVlZkZOR2xVaFV2S051Sl9OdjlpZ0drckhwcWxiUTBPQ0tET1BhNHRfbGxTd0NMQy1wQUpfb1BiSEtfdGpYTTRuaG1IMlQwTkpCUVFhLUJ2Tk5vVU5VaDM5Z3dUVFoyZnNHVUVldzVvRVJPVDZxUVByLWE4V1Z4elJDbkVB0gG3AUFVX3lxTE5wQld2a2pndU84ZkZsMllzU3lLNGpra1pwZXFua0dKbFc5LUJOd3kzRFRpZDVEU0tKM2xVd0JsUklMZl95RXlHR1FIaG5nNnFNZXlJVFNCQVdUUzNSUnhWbTBDNFBES3hhUXFFR1Rvd1pVejVUTjQ2cHZOSlN3TU1oVDlsUW4wWWJycXdzUUE4ZDBzakZFNi04bHRQSnYtTm82dE1IWHJnRHMyeTVoTXpIeVlMSFRPbw?oc=5",
-    "title": "Full verdict on Man City financial rule breaches: All you need to know",
-    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQazVEMWU5ZjlyZkQzSUIxNlVWWXRPeFpyU0hNUkRqV1ZHUXc4RzBxQVdEN2ljZDVlZkZOR2xVaFV2S051Sl9OdjlpZ0drckhwcWxiUTBPQ0tET1BhNHRfbGxTd0NMQy1wQUpfb1BiSEtfdGpYTTRuaG1IMlQwTkpCUVFhLUJ2Tk5vVU5VaDM5Z3dUVFoyZnNHVUVldzVvRVJPVDZxUVByLWE4V1Z4elJDbkVB0gG3AUFVX3lxTE5wQld2a2pndU84ZkZsMllzU3lLNGpra1pwZXFua0dKbFc5LUJOd3kzRFRpZDVEU0tKM2xVd0JsUklMZl95RXlHR1FIaG5nNnFNZXlJVFNCQVdUUzNSUnhWbTBDNFBES3hhUXFFR1Rvd1pVejVUTjQ2cHZOSlN3TU1oVDlsUW4wWWJycXdzUUE4ZDBzakZFNi04bHRQSnYtTm82dE1IWHJnRHMyeTVoTXpIeVlMSFRPbw?oc=5",
-    "source": "Al Jazeera",
-    "date": 1796656867000,
-    "added": 1796667226757,
-    "tag": "상대 소식",
-    "titleKo": "맨체스터 시티의 재정 규정 위반에 대한 최종 판결: 알아두어야 할 모든 것"
    }
   ]
  },
  "items": [
+  {
+   "id": "https://www.thesun.co.uk/sport/41302193/chelsea-transfer-news-vinny-garcia-thomas-tuchel-stamford-bridge/",
+   "title": "Chelsea ‘set to sign USA prodigy Vinny Garcia’ as ace, 16, watches Liverpool thrashing with England boss Thomas Tuchel",
+   "link": "https://www.thesun.co.uk/sport/41302193/chelsea-transfer-news-vinny-garcia-thomas-tuchel-stamford-bridge/",
+   "source": "The Sun",
+   "group": "영국 언론",
+   "date": 1796723943000,
+   "image": "https://www.thesun.co.uk/wp-content%2Fuploads%2F2026%2F12%2FDF-OP-GARCIA.jpg?quality%3D90%26strip%3Dall",
+   "added": 1796726062195,
+   "cat": null,
+   "titleKo": "첼시, 16세의 천재 선수 비니 가르시아 영입 준비 중. 잉글랜드 대표팀 감독 토마스 투헬과 함께 리버풀의 대승을 지켜본 선수"
+  },
   {
    "id": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPLS1Sc3k5eDhqdXV3b2o4UHlIc3NpSjBTazBYeXJiOTNiRExRTk14SkJjSmpsc3JSUnJ1WjgwY2ZsYnRMTDZBNlNYN0JnS0tmbmNVaWlwc0xsaVowMC1xVWQ0M25tV3VLVzZaMjBTX3hieXNqTkJwRG1UMTJlWDhkTHUxdnhwTlBKVzNJTkNuYTRiV0RCMC0xYkN0UUtkb2hOOWhPSGF2bG9tdVQ0dWtndkxNcWhTUQ?oc=5",
    "title": "Hand-painted or specially printed: Limited-edition Chelsea shirts launched today | News | Official Site",
@@ -889,6 +901,17 @@
    "added": 1796717745977,
    "cat": null,
    "titleKo": "12일간 5경기 '강행군'→충격의 첼시 원정 3연패…결국 고개 숙인 이라올라 \"무슨 일 일어났는지 되짚어 봐야\""
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5BVmgzZWxnMW9SdURSeWpnZlY1QU1XNXkwZ2lzUHRWU3RzSjFMMldoOG5kQTN5aGwyaEU2R0JLWDBSUkJuc2lB?oc=5",
+   "title": "B/R Football: Chelsea draw Manchester United in FA Cup third round",
+   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5BVmgzZWxnMW9SdURSeWpnZlY1QU1XNXkwZ2lzUHRWU3RzSjFMMldoOG5kQTN5aGwyaEU2R0JLWDBSUkJuc2lB?oc=5",
+   "source": "Digg",
+   "group": "영국 언론",
+   "date": 1796713863000,
+   "added": 1796726062195,
+   "cat": null,
+   "titleKo": "B/R 축구: 첼시, FA컵 3라운드에서 맨체스터 유나이티드와 맞대결"
   },
   {
    "id": "https://www.standard.co.uk/sport/football/transfer-news-live-arsenal-fc-chelsea-man-utd-liverpool-cisse-raum-b1303142.html",
@@ -4224,28 +4247,6 @@
    "added": 1796634810641,
    "cat": null,
    "titleKo": "[첼시 리버풀] 레드카드 받는 바르콜라"
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNcmYyMm9CamJTQl9ZWUdBcml0cHg1aFpia1psMUM2emJJbzYyV016T3VUQUEzQUYyWjJYRFZ3a2ZGM08xOWJ1WVFpdmlWMXhRQWUtZFp4UnpVd0hGQms4YTV0VnRNajI5OU5pcmpnN2ZCN3B4VVZiY2pfMkpZZ2xkYjNGbWxackxvOHFRS0RiYUZvMkZDVGFwM3lEZUk?oc=5",
-   "title": "Xabi Alonso: 'The game was the most complete we've played'",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNcmYyMm9CamJTQl9ZWUdBcml0cHg1aFpia1psMUM2emJJbzYyV016T3VUQUEzQUYyWjJYRFZ3a2ZGM08xOWJ1WVFpdmlWMXhRQWUtZFp4UnpVd0hGQms4YTV0VnRNajI5OU5pcmpnN2ZCN3B4VVZiY2pfMkpZZ2xkYjNGbWxackxvOHFRS0RiYUZvMkZDVGFwM3lEZUk?oc=5",
-   "source": "첼시 공식",
-   "group": "공식·FotMob",
-   "date": 1796486400000,
-   "added": 1796494970843,
-   "cat": null,
-   "titleKo": "사비 알론소: '이번 경기는 우리가 치른 경기 중 가장 완벽한 경기였습니다'"
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZEZqNi1VRGpZcUh3NUlDUW5KXzlqVHJweDNqZlVEb1hTNlFJU2tKc0xhVzRmQy1rQnprUDZHTkNaN2ViWGFLeXliOFBBcDhXVkpKOWxCekhQTVozRGE2OUZvdE1sRXhUbWNrbm0tM1JZN3NuUzRoWS1venQ3TmlvQ3YyWEE?oc=5",
-   "title": "'The most complete game we have played!' - Xabi Alonso demands Chelsea consistency after Bradley Barcola red card helps Blues end Liverpool unbeaten away run",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZEZqNi1VRGpZcUh3NUlDUW5KXzlqVHJweDNqZlVEb1hTNlFJU2tKc0xhVzRmQy1rQnprUDZHTkNaN2ViWGFLeXliOFBBcDhXVkpKOWxCekhQTVozRGE2OUZvdE1sRXhUbWNrbm0tM1JZN3NuUzRoWS1venQ3TmlvQ3YyWEE?oc=5",
-   "source": "Yahoo",
-   "group": "영국 언론",
-   "date": 1796486374000,
-   "added": 1796492083263,
-   "cat": null,
-   "titleKo": "'우리가 펼친 경기 중 가장 완벽한 경기였습니다!- 자비 알론소 감독, 브래들리 바르콜라의 퇴장으로 첼시가 리버풀의 원정 무패 행진을 끝내는 데 도움을 준 후 첼시의 일관성을 요구"
   }
  ]
 }
