@@ -1,5 +1,5 @@
 {
- "updated": 1796776362948,
+ "updated": 1796781408555,
  "stats": {
   "BBC Sport": 24,
   "Sky Sports": 0,
@@ -12,7 +12,7 @@
   "Daily Mail": 8,
   "Telegraph": 7,
   "Independent": 0,
-  "Express": "실패: 403",
+  "Express": 0,
   "Sports Mole": 8,
   "CaughtOffside": 0,
   "90min": 1,
@@ -21,12 +21,12 @@
   "인터풋볼": 1,
   "풋볼리스트": 0,
   "베스트일레븐": 2,
-  "구글뉴스(한국어)": 34,
+  "구글뉴스(한국어)": 35,
   "Talk Chelsea": 10,
   "Chelsea News": 10,
   "The Chelsea Blog": 10,
   "Chelsea Supporters Trust": 10,
-  "첼시 공식": "실패: 429",
+  "첼시 공식": 80,
   "FotMob": 10,
   "이번 상대": "Manchester City · 새 기사 112건"
  },
@@ -40,6 +40,26 @@
   "kickoff": 1797096600000,
   "state": "pre",
   "items": [
+   {
+    "id": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOUmNJSkRTTUw4TC1KdmQ0RGxabjNDZHBiZFpQbXlTckJmUHF4bWxRVHFyTnpFMDFzbDVnTnlvS0pBTnktZk1icE1CeVBmaXRDOHpxeW1pRjdiSi1qMEMyODhPXzJ1dTlVVlVHUk1fa0VDcllTMHpuRm5Va0pLZ2VWc2JSemk3b00?oc=5",
+    "title": "라피냐가 바르셀로나의 맨시티전 승리에서 새로운 득점 기록을 세웠다.",
+    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOUmNJSkRTTUw4TC1KdmQ0RGxabjNDZHBiZFpQbXlTckJmUHF4bWxRVHFyTnpFMDFzbDVnTnlvS0pBTnktZk1icE1CeVBmaXRDOHpxeW1pRjdiSi1qMEMyODhPXzJ1dTlVVlVHUk1fa0VDcllTMHpuRm5Va0pLZ2VWc2JSemk3b00?oc=5",
+    "source": "Vietnam.vn",
+    "date": 1796777388000,
+    "added": 1796781401960,
+    "tag": "상대 소식",
+    "titleKo": "라피냐가 바르셀로나의 맨시티전 승리에서 새로운 득점 기록을 세웠다."
+   },
+   {
+    "id": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPanMyaW43RkhRai1fcjNSSWFKbWliZzRzSzIwdFg2YVlFZk5ISTdEWWNDbjh6blluMHpYS3Ntc1B1OW5nMEZMcHNSN2hFTjhrNENaSlZ4MWQtak9GTlFpVTFuTzF4d3FKZXVRbllYNlVQZnR0NjdPbmVlZ1JnRkZvcE5KaUcxZEl3UWdRUWtNNy1yc1dibkR1Sw?oc=5",
+    "title": "Man City's Enzo Fernández: If I score against Chelsea, I won't celebrate",
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPanMyaW43RkhRai1fcjNSSWFKbWliZzRzSzIwdFg2YVlFZk5ISTdEWWNDbjh6blluMHpYS3Ntc1B1OW5nMEZMcHNSN2hFTjhrNENaSlZ4MWQtak9GTlFpVTFuTzF4d3FKZXVRbllYNlVQZnR0NjdPbmVlZ1JnRkZvcE5KaUcxZEl3UWdRUWtNNy1yc1dibkR1Sw?oc=5",
+    "source": "ESPN",
+    "date": 1796771880000,
+    "added": 1796781401959,
+    "tag": "상대 소식",
+    "titleKo": "맨체스터 시티의 엔조 페르난데스: 첼시를 상대로 골을 넣어도 세리머니는 하지 않을 겁니다"
+   },
    {
     "id": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPUVhTbG13dUhWazVrS1ZpempEZm1vcUdXWXk5UFI1VXRkRmhFSzB6ZmFJT3h2Wm1vLXlJY0ZRRzRuUk5jZGMxNVVzTmRGUVFLUzZ4Rmpla1BIWlFPcTBmQWktLVMycXU5b0VEM2tBb0ZxR0tzNW9tb3A4MUVjeWFNY1ZneFQ0ZDRMLVJOUkNsN2dzZUNaYWc?oc=5",
     "title": "Manchester City’s Enzo Fernandez says he won’t celebrate if he scores against former club Chelsea",
@@ -91,6 +111,16 @@
     "titleKo": "바르셀로나 챔피언스리그 선두…맨시티 11위 추락"
    },
    {
+    "id": "https://news.google.com/rss/articles/CBMikAJBVV95cUxOSG44WFQ4UkZsYWJBenlQV2htX2ZvUGk3eU1OaFlYWnhOa2FnQUFTY2lsSHpiZmF3UGs4LWQxLUFWaFhPS0Zsd21XWFd5LVFSZHA0UWdxOUNSMmFlYS12R29IZFJuT0xZY1NxYlFRMDdmWE5vcTg5UDd0VWREalJ6eXRQcWhvV3VINjF6ekxTMFlWUkZVdzljLVdpV3RvSFZxVlJYeGQ1c1B4N3JCQlZIQzQzcFhOeFNPWXN6cmR2MkM5T2JCTUh4dGtidFhPUkJfSzd3aUkwaFljTURLOGV0YU13SUVJWHZYb2NHb3NYRkdYY3BvekF3STVCbWhNYXlhdTRFUDR1TFdrT0xUV3AwWA?oc=5",
+    "title": "Former Chelsea director emerges as Manchester United contender",
+    "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxOSG44WFQ4UkZsYWJBenlQV2htX2ZvUGk3eU1OaFlYWnhOa2FnQUFTY2lsSHpiZmF3UGs4LWQxLUFWaFhPS0Zsd21XWFd5LVFSZHA0UWdxOUNSMmFlYS12R29IZFJuT0xZY1NxYlFRMDdmWE5vcTg5UDd0VWREalJ6eXRQcWhvV3VINjF6ekxTMFlWUkZVdzljLVdpV3RvSFZxVlJYeGQ1c1B4N3JCQlZIQzQzcFhOeFNPWXN6cmR2MkM5T2JCTUh4dGtidFhPUkJfSzd3aUkwaFljTURLOGV0YU13SUVJWHZYb2NHb3NYRkdYY3BvekF3STVCbWhNYXlhdTRFUDR1TFdrT0xUV3AwWA?oc=5",
+    "source": "TribalFootball",
+    "date": 1796765584000,
+    "added": 1796781401960,
+    "tag": "상대 소식",
+    "titleKo": "전 첼시 이사가 맨체스터 유나이티드 감독 후보로 부상"
+   },
+   {
     "id": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNdUQySGRfZXVYeDFLUXM4ZWpFMGpnQUZjN2dvcGU1Smd6VXk0eU92VjM0WkRWY291WjBlLW9ncld5c0RVVjJGMEVMUGpsN3RZUUxUSTAxb2lpcFVfQ2NEM0tFOTdzYi1YLXh1ODAwZ0lGOG15aTI4eUhfVWRpUlhQeEhZX0xxMFdMajR3Q3kwLXhsa09IdXBNcTVCejdwU0JOd0FsYmJHOA?oc=5",
     "title": "Raphinha sinks Manchester City after Haaland makes impression at Barcelona",
     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNdUQySGRfZXVYeDFLUXM4ZWpFMGpnQUZjN2dvcGU1Smd6VXk0eU92VjM0WkRWY291WjBlLW9ncld5c0RVVjJGMEVMUGpsN3RZUUxUSTAxb2lpcFVfQ2NEM0tFOTdzYi1YLXh1ODAwZ0lGOG15aTI4eUhfVWRpUlhQeEhZX0xxMFdMajR3Q3kwLXhsa09IdXBNcTVCejdwU0JOd0FsYmJHOA?oc=5",
@@ -139,6 +169,16 @@
     "added": 1796755834023,
     "tag": "상대 소식",
     "titleKo": "첼시, 훈련에 불참한 미드필더로 인해 전력이 약화된 맨체스터 시티와 맞붙을 수 있어"
+   },
+   {
+    "id": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNRWU1QUJBZXpnQmxNakx4dS1NSXBRQkctUmgwSkRHOGc4U1FISzVEUmp0YjVsZDd2c1hUTUtCWHBJMWpNQUlBemJ6MHMzb0k5NEFXTnVfV2RSNlF6OHFGSFRlN1lQZm5RWmk2N3pKM3VQai0xZU11cnY2N0poR044ZVFNMHJrY19RNWtueHphYnlXaUdsNUFVOEhnek1TeXhGTDd5LVpsdWh1T01TdE9Pbk9aQUlCbkNhR3ppM1VVa2toWHFjRjFvYlNucDVTc2g1cUJta2tOejQ1b3c?oc=5",
+    "title": "Barcelona vs Man City LIVE! Champions League lineups, match updates, news, score and analysis",
+    "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNRWU1QUJBZXpnQmxNakx4dS1NSXBRQkctUmgwSkRHOGc4U1FISzVEUmp0YjVsZDd2c1hUTUtCWHBJMWpNQUlBemJ6MHMzb0k5NEFXTnVfV2RSNlF6OHFGSFRlN1lQZm5RWmk2N3pKM3VQai0xZU11cnY2N0poR044ZVFNMHJrY19RNWtueHphYnlXaUdsNUFVOEhnek1TeXhGTDd5LVpsdWh1T01TdE9Pbk9aQUlCbkNhR3ppM1VVa2toWHFjRjFvYlNucDVTc2g1cUJta2tOejQ1b3c?oc=5",
+    "source": "Sky Sports",
+    "date": 1796754462000,
+    "added": 1796781401960,
+    "tag": "라인업·팀뉴스",
+    "titleKo": "바르셀로나 vs 맨체스터 시티 라이브! 챔피언스리그 선발 명단, 경기 업데이트, 뉴스, 스코어 및 분석"
    },
    {
     "id": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPRmYyQ3l0Z244MGRvTm9MSkUtQU9NNmJNX0ptOVRCU1ZIV0FRTmxtNzZraEpjYkJjdXd6QTFTMFNsbUNkVGxGZDRLWElaR3owQ3ZiWEljV0owZ204SFBiY3VXQ2NKTVdZXzY5c1E2X2Z4VndnYk1aTTQ1SkFUUnRZNDJhX3JzcXpfTHk3M1VBWVdqcllKcEN1TnpKQkluVVgzcTVVSFRtVy1MUHNBTHFLUlMxYWpneURvNEh2SWxFVkR1MHBUQm5iOUg2OVhFUGV1ZkI4dW9wVFdCZzR5b3FEeA?oc=5",
@@ -309,6 +349,16 @@
     "added": 1796733641677,
     "tag": "라인업·팀뉴스",
     "titleKo": "사비 알론소, 맨체스터 시티와의 경기를 앞두고 첼시에 중요한 부상 소식 전해... 하지만 6명의 주전 선수는 훈련에 불참"
+   },
+   {
+    "id": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAtUHdPcWJWODdpMU9RUU9GNmFDYnBDZEZhX3poeUo5ZjI2aFFwMXlQUnVWTzdqTlFyU0phTUFTVHE5ME81STJ6VmpycGUwb3dibXlmUFBWanBVMFBZbk9ucW1fR1B1X0lJSTA2WFZKb3hEUzhaWFE?oc=5",
+    "title": "Rapist ex-Man City star Robinho to be allowed out of prison during the day after judge praised 'excellent' behaviour",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAtUHdPcWJWODdpMU9RUU9GNmFDYnBDZEZhX3poeUo5ZjI2aFFwMXlQUnVWTzdqTlFyU0phTUFTVHE5ME81STJ6VmpycGUwb3dibXlmUFBWanBVMFBZbk9ucW1fR1B1X0lJSTA2WFZKb3hEUzhaWFE?oc=5",
+    "source": "The Sun",
+    "date": 1796732280000,
+    "added": 1796781401960,
+    "tag": "상대 소식",
+    "titleKo": "강간범인 맨체스터 시티의 전 스타 선수 호비뉴, 판사가 '훌륭한' 행동을 칭찬한 후 낮에는 교도소 밖으로 나갈 수 있게 됨"
    },
    {
     "id": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQUjBtajI2UUthNFhjY2ZjNDVkOFI1eG5rUndnLTIyM19IWVhZQnBaeGJuU3NBWGlrN2JNTzM5RjNlNnBMYk1TQ3k2RmZwXzVuRFZMdV9oY1BZdUNYVGZ5TS04Z1pvRWNydkFNdjlNYl9TaENheGFzX3QyUmpSSGo4Ny1ubw?oc=5",
@@ -789,56 +839,6 @@
     "added": 1796694977840,
     "tag": "상대 소식",
     "titleKo": "첼시, 스탬퍼드 브리지에서 리버풀에 3-0 승리. 바르콜라 퇴장당해"
-   },
-   {
-    "id": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1zNGtWLVpIVEYxZkdqckxVeXNfc19PcnFmUlNwQUpNbjlaM2xMWFNydmU5MTd4U2xIc09mc3k3akt4ZTA5Q2QtT0NIbXZlX2s?oc=5",
-    "title": "Chelsea draw Manchester United in FA Cup third round, post 2-0 reminder",
-    "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1zNGtWLVpIVEYxZkdqckxVeXNfc19PcnFmUlNwQUpNbjlaM2xMWFNydmU5MTd4U2xIc09mc3k3akt4ZTA5Q2QtT0NIbXZlX2s?oc=5",
-    "source": "懂球帝",
-    "date": 1796682720000,
-    "added": 1796708846121,
-    "tag": "상대 소식",
-    "titleKo": "첼시, FA컵 3라운드에서 맨체스터 유나이티드와 맞붙게 되며 2-0 승리 재현을 예고"
-   },
-   {
-    "id": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOYUcyZEgweGIyVWp0cy1QbjN0RU40dm1oV3NsdWp3b2RMam0tX2hSeE92eDVLamtPR1FXZkp3Nl9yblNvWF9OMUtpUjQ2Rm9ZekE5aHdKYjRYWjVOQ0ZJZ09sbEs2SU95M2QwRHFtNExhU1NhZ05PU3psWXJzZ2Z6SC03U2pRV05yaTdZbkJGZkxNSVd4c2JQRWNUZmVGckdGMFRNZlBud2s5UlJPUkE?oc=5",
-    "title": "FA Cup sends Man Utd to Chelsea, Man City to Exeter",
-    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOYUcyZEgweGIyVWp0cy1QbjN0RU40dm1oV3NsdWp3b2RMam0tX2hSeE92eDVLamtPR1FXZkp3Nl9yblNvWF9OMUtpUjQ2Rm9ZekE5aHdKYjRYWjVOQ0ZJZ09sbEs2SU95M2QwRHFtNExhU1NhZ05PU3psWXJzZ2Z6SC03U2pRV05yaTdZbkJGZkxNSVd4c2JQRWNUZmVGckdGMFRNZlBud2s5UlJPUkE?oc=5",
-    "source": "Eastern Riverina Chronicle",
-    "date": 1796682091000,
-    "added": 1796686767774,
-    "tag": "상대 소식",
-    "titleKo": "FA컵, 맨유를 첼시로, 맨시티를 엑서터로 보내다"
-   },
-   {
-    "id": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUlZzQnEtdngwUDVwbXZ3WWQ4Z1NLZ0VfU2pSNFFlaFRVMjFFS1E4aTUxdWFDRlBTakh0N2tYUXpta0xfS3VVTy1tUVR4TmtwTnBXS1ZBSk5BNVdKd2dEUEpTNUFKU2FFS1hzYkhrUDFud3hsRlBGeFBObjR0UkNHUnUzcENQWFliM0xxSkxxNEJnS3ljZEFNeXJleGRzU21COVh0NlNXczlEeW9NYkc3OUNEY3h6S2tB?oc=5",
-    "title": "FA Cup third-round draw: Chelsea vs Manchester United",
-    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUlZzQnEtdngwUDVwbXZ3WWQ4Z1NLZ0VfU2pSNFFlaFRVMjFFS1E4aTUxdWFDRlBTakh0N2tYUXpta0xfS3VVTy1tUVR4TmtwTnBXS1ZBSk5BNVdKd2dEUEpTNUFKU2FFS1hzYkhrUDFud3hsRlBGeFBObjR0UkNHUnUzcENQWFliM0xxSkxxNEJnS3ljZEFNeXJleGRzU21COVh0NlNXczlEeW9NYkc3OUNEY3h6S2tB?oc=5",
-    "source": "KarloBag.eu",
-    "date": 1796681597000,
-    "added": 1796694977840,
-    "tag": "상대 소식",
-    "titleKo": "FA컵 3라운드 대진 추첨: 첼시 vs 맨체스터 유나이티드"
-   },
-   {
-    "id": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQckhOVU52a01tRDE1OGdGMWwzckEwNDdnMHVjTWQ1NTRPWm50c2I0ODhQb3VxaXVDS09CZWI2VXVnc0NCWXRPcm80T3JPdTE0UWVBSjUyUnh0d19yYUtJbWFRdVVVdU51eEJwNXZ3NXp0WEpUUnZwSXBrVGtaUDZYaHdEWWNidk9ZU3BXQWVtMkk4U0ZGVHB3NlVkQlk2WWRwZGRKU1ZUenp0UEhVUlE4dEx4X0VKUlhyb1J2ZjFycTdRUmpjSEE3dTJKaXdSakpkWWVCdnN3SElpZl9QMVM5MVdPUjhIV2ZyN1ZqSWctSnQ3RmM?oc=5",
-    "title": "Chelsea to play Man Utd in FA Cup third round as Nottingham Forest drawn to face Liverpool",
-    "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQckhOVU52a01tRDE1OGdGMWwzckEwNDdnMHVjTWQ1NTRPWm50c2I0ODhQb3VxaXVDS09CZWI2VXVnc0NCWXRPcm80T3JPdTE0UWVBSjUyUnh0d19yYUtJbWFRdVVVdU51eEJwNXZ3NXp0WEpUUnZwSXBrVGtaUDZYaHdEWWNidk9ZU3BXQWVtMkk4U0ZGVHB3NlVkQlk2WWRwZGRKU1ZUenp0UEhVUlE4dEx4X0VKUlhyb1J2ZjFycTdRUmpjSEE3dTJKaXdSakpkWWVCdnN3SElpZl9QMVM5MVdPUjhIV2ZyN1ZqSWctSnQ3RmM?oc=5",
-    "source": "TNT Sports",
-    "date": 1796681460000,
-    "added": 1796686767774,
-    "tag": "상대 소식",
-    "titleKo": "첼시, FA컵 3라운드에서 맨유와 맞대결... 노팅엄 포레스트는 리버풀과 대결"
-   },
-   {
-    "id": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPZHZnT1k4bFhYWTdNTGJnanJVRTdTdTBfWlZ2UkYwT0p5dENycDBtWkdUeV9mQ2VtMy15U3hQekc2RVp5VXpSMDd1N2VBUWJUbGxid1Q2NkJ5ZXFPX003bGhDaGZqWENONkV0SEs5bW5RaUczZmp2aXh3MlBUTEx5RXNVN1l3MHZuNmlYTEFYMWsxekkyTXJsSDVPZ3VLQndPem8zd3kzNlphYVhlV1d1LXhvT2hxcVZ4Y2RnLUpIRDFhSkhmQ1AwckFR?oc=5",
-    "title": "FA Cup third round draw: Chelsea host Man Utd in box-office clash as Man City face Exeter",
-    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPZHZnT1k4bFhYWTdNTGJnanJVRTdTdTBfWlZ2UkYwT0p5dENycDBtWkdUeV9mQ2VtMy15U3hQekc2RVp5VXpSMDd1N2VBUWJUbGxid1Q2NkJ5ZXFPX003bGhDaGZqWENONkV0SEs5bW5RaUczZmp2aXh3MlBUTEx5RXNVN1l3MHZuNmlYTEFYMWsxekkyTXJsSDVPZ3VLQndPem8zd3kzNlphYVhlV1d1LXhvT2hxcVZ4Y2RnLUpIRDFhSkhmQ1AwckFR?oc=5",
-    "source": "Flashscore.com",
-    "date": 1796679879000,
-    "added": 1796694977840,
-    "tag": "상대 소식",
-    "titleKo": "FA컵 3라운드 대진 추첨: 첼시, 맨유와 홈경기에서 맞붙고, 맨시티는 엑서터와 대결"
    }
   ]
  },
@@ -868,6 +868,17 @@
    "titleKo": "“빌라가 돈 더 준다는데도 첼시 왔다”… 이적 이유 솔직히 고백한 마르티네스, 하지만 계약 끝나면 영국 뜬다?",
    "imgTried": true,
    "image": "https://cdn.besteleven.com/news/photo/202612/314757_246649_3047.jpg"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9YWDNqeXNJUzU3UEZwOW5GdXdHUkRqR1BHaWFIdlpEVk5GU01yNzFEVXg0YktLWXZMXy14S1hoZlNRV2pKNFB2SEF0VWtCWjZzVnNESlczc3JqQmtTUHZyMjJWZDJ3U2lKNHBuUFZCLWFLQl9sUzZmWTQyR1ZLZw?oc=5",
+   "title": "첼시 '최악의 스캔들 터졌다' 콜 팔머→모건 로저스, 여성 12명 동반 '1박 1만5000파운드' 투숙하려다 경찰까지 출동",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9YWDNqeXNJUzU3UEZwOW5GdXdHUkRqR1BHaWFIdlpEVk5GU01yNzFEVXg0YktLWXZMXy14S1hoZlNRV2pKNFB2SEF0VWtCWjZzVnNESlczc3JqQmtTUHZyMjJWZDJ3U2lKNHBuUFZCLWFLQl9sUzZmWTQyR1ZLZw?oc=5",
+   "source": "스포츠조선",
+   "group": "한국 언론",
+   "date": 1796777220000,
+   "added": 1796781400259,
+   "cat": null,
+   "titleKo": "첼시 '최악의 스캔들 터졌다' 콜 팔머→모건 로저스, 여성 12명 동반 '1박 1만5000파운드' 투숙하려다 경찰까지 출동"
   },
   {
    "id": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1PUW5DMVdXX0t2VVQ2TkFmanUyRGlrNG16aTdnNm02WllRM0RlakJ3RW1DQ3ZJRVdNX19nbVRuUGVKa0FaS29IS3ozMU1PSG9PNDdXTkZqVk9Ga0Q4QkHSAWNBVV95cUxNZ1VhRzVDTW5hOW9VNHozZFE2eDVzMEI0WmUwSkpTOGFKNld1OGxsb2hOdEx6RmtRemZiWWVmTlV2SmlFdng2ZU9rTzgxa3NnOUcwZmpLbm54VTd5QjVJejBMc1E?oc=5",
@@ -914,6 +925,17 @@
    "added": 1796776354370,
    "cat": null,
    "titleKo": "英 축구계 발칵! 첼시 선수, 여성 12명 데리고 새벽 호텔행…경찰 출동, 프론트와 실랑이→결국 쫓겨나"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBqV2E1cUoxbHF4YVI4aDRfX21FbUItajJQTW1nTXlmd0ZaWGhIQ3R5NmFmN3FzVUkyaTVoUGd5aDNHam5wa25ITG9ETnZiX2NsaWJv?oc=5",
+   "title": "Milton Keynes Dons – Chelsea FC Reserves final (4-1): score · stats · lineups | EFL Trophy",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBqV2E1cUoxbHF4YVI4aDRfX21FbUItajJQTW1nTXlmd0ZaWGhIQ3R5NmFmN3FzVUkyaTVoUGd5aDNHam5wa25ITG9ETnZiX2NsaWJv?oc=5",
+   "source": "懂球帝",
+   "group": "영국 언론",
+   "date": 1796771785000,
+   "added": 1796781400259,
+   "cat": "프리뷰",
+   "titleKo": "밀턴 케인스 돈스 – 첼시 FC 리저브 최종전 (4-1): 스코어 · 기록 · 선발 명단 | EFL 트로피"
   },
   {
    "id": "https://news.google.com/rss/articles/CBMickFVX3lxTE1yNzZvNUZMUTg1amUxc3ptRmc5X0RLSkNGRkdzN2tEOWJ1dUNmam95RURBQ1RiRm5vSlpEbUxFNkQtaE5zeW9nS2pjRHRLVFlzYmdaUVNNeUg5OXJFSlRLWkt4SldHT0JFT09SaEI0T0tQUQ?oc=5",
@@ -971,6 +993,17 @@
    "added": 1796765734088,
    "cat": "이적",
    "titleKo": "마우리시오 포체티노 감독, 첼시가 아스널의 8,300만 파운드(약 1,430억 원) 이적 대상 선수에 관심을 보이고 있다고 밝힘"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBXaDdqSDBlT0VWc3V3ZVpRb0NvUEc3ejZ3SFhJeVdYZWpoRjBUWFVneld0S0c2TzB6dUo3RXJwTVBLcmhQQWNwN0dvWjZBNFE?oc=5",
+   "title": "Alyssa Thompson says Chelsea move made her 'grow up so much'",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBXaDdqSDBlT0VWc3V3ZVpRb0NvUEc3ejZ3SFhJeVdYZWpoRjBUWFVneld0S0c2TzB6dUo3RXJwTVBLcmhQQWNwN0dvWjZBNFE?oc=5",
+   "source": "懂球帝",
+   "group": "영국 언론",
+   "date": 1796761980000,
+   "added": 1796781400259,
+   "cat": "인터뷰",
+   "titleKo": "알리사 톰프슨, 첼시 이적이 자신을 '정말 많이 성장'시켰다고 말해"
   },
   {
    "id": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1pYlJLQWQ4bUdHek9VOWR1S0p4d01YU0VCYnFRS1luTVlnVHFOUmJxMjdoaUhTODluQzZTRHRMVVh2TFJTb0xyN2V2eGZ1eXc?oc=5",
@@ -2331,6 +2364,17 @@
    "added": 1796722345758,
    "cat": null,
    "titleKo": "맨유, FA컵 3라운드에서 첼시와 원정 경기 예정"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBqM1F6R2ZFNjg3aWtCS2lNQ3prQmQ0R1VRdGFTai1jVl9xTGVMV21PcDFjRlBfSFNZN3VOenJoaUxfTEJXeUxIdHQ5Nm4tajM2UEVnakZxbzBGTEJ3eHFEYlYyR3VjbUJvS3h5aXVuVGpqSFVGek56WkJB?oc=5",
+   "title": "- Chelsea Football Club",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBqM1F6R2ZFNjg3aWtCS2lNQ3prQmQ0R1VRdGFTai1jVl9xTGVMV21PcDFjRlBfSFNZN3VOenJoaUxfTEJXeUxIdHQ5Nm4tajM2UEVnakZxbzBGTEJ3eHFEYlYyR3VjbUJvS3h5aXVuVGpqSFVGek56WkJB?oc=5",
+   "source": "첼시 공식",
+   "group": "공식·FotMob",
+   "date": 1796671518000,
+   "added": 1796781400260,
+   "cat": null,
+   "titleKo": "- 첼시 축구 클럽"
   },
   {
    "id": "https://www.independent.co.uk/sport/football/fa-cup-third-round-draw-results-chelsea-man-utd-b3098283.html",
@@ -4217,50 +4261,6 @@
    "added": 1796530922275,
    "cat": null,
    "titleKo": "첼시가 리버풀을 대파했고, 사비 알론소 감독은 옛 소속팀을 상대로 강렬한 인상을 남겼다."
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9Bb2ZyQnBjTUU2MXd3a19hR1hJS3ZjREVkWVMwSEl1d0dYeWZRT3M3RHc0ajZjRGt5TFpiZXVGbXl3S3NtRUJ3eXAxR011QU0?oc=5",
-   "title": "Iraola questions Barcola's first yellow after Liverpool lose 3-0 at Chelsea",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9Bb2ZyQnBjTUU2MXd3a19hR1hJS3ZjREVkWVMwSEl1d0dYeWZRT3M3RHc0ajZjRGt5TFpiZXVGbXl3S3NtRUJ3eXAxR011QU0?oc=5",
-   "source": "懂球帝",
-   "group": "영국 언론",
-   "date": 1796524320000,
-   "added": 1796542912844,
-   "cat": null,
-   "titleKo": "이라올라 감독, 리버풀이 첼시에게 3-0으로 패한 후 바르콜라의 첫 번째 옐로 카드에 의문을 제기"
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMitgFBVV95cUxONlB2YTZMejJGZnd0YlJHUk9SUkFlVEFuaXNyZ09wbVgtVW9KbG56VzhwSXZyNjVJYzRTZEU4Qy1iUHcyb01PN1J2dDRfcVpqUTNqRTlfc1lkUnZuaTdWYnVQSlZBeHpFNUNGbE1QQTdVajJJSVMwTS1WeTJpQ0lsQTlkZ1REZXBDeURwUnFMZ0o4Z09Oa1ZnQ1hVdjFTYXI1UUh2MGF0RUlGc0lfSzU0WVExRURxZw?oc=5",
-   "title": "스탬포드 브리지에서 첼시와 리버풀의 두 극단을 바라보다",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxONlB2YTZMejJGZnd0YlJHUk9SUkFlVEFuaXNyZ09wbVgtVW9KbG56VzhwSXZyNjVJYzRTZEU4Qy1iUHcyb01PN1J2dDRfcVpqUTNqRTlfc1lkUnZuaTdWYnVQSlZBeHpFNUNGbE1QQTdVajJJSVMwTS1WeTJpQ0lsQTlkZ1REZXBDeURwUnFMZ0o4Z09Oa1ZnQ1hVdjFTYXI1UUh2MGF0RUlGc0lfSzU0WVExRURxZw?oc=5",
-   "source": "Laodong.vn",
-   "group": "한국 언론",
-   "date": 1796523896000,
-   "added": 1796527011483,
-   "cat": null,
-   "titleKo": "스탬포드 브리지에서 첼시와 리버풀의 두 극단을 바라보다"
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1zRFBJM1gtQWQ0RnR6U245S2c4dl9RQzdHczBUZXVpRWVlZnJHTVNNeVVEZGs4SXF4V09OR1UyS1dZVWsxdWpQeld0SnF6VW8?oc=5",
-   "title": "Iraola's worst Liverpool afternoon: Chelsea humbling exposes three issues",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1zRFBJM1gtQWQ0RnR6U245S2c4dl9RQzdHczBUZXVpRWVlZnJHTVNNeVVEZGs4SXF4V09OR1UyS1dZVWsxdWpQeld0SnF6VW8?oc=5",
-   "source": "懂球帝",
-   "group": "영국 언론",
-   "date": 1796523420000,
-   "added": 1796534838724,
-   "cat": null,
-   "titleKo": "이라올라 감독에게 최악의 리버풀전: 첼시전 대패로 드러난 세 가지 문제점"
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE0zSUJPSUU0WEJxaXRjUENNY09MMHhxbmZZcWtOYjFURUtIMnQ1UWRGUnk5Wm1kX2xEMFR6aWRsUXoyb0x4Y255ZzNITjdSb0U?oc=5",
-   "title": "Emiliano Martínez keeps clean sheet as Chelsea beat Liverpool 3-0",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE0zSUJPSUU0WEJxaXRjUENNY09MMHhxbmZZcWtOYjFURUtIMnQ1UWRGUnk5Wm1kX2xEMFR6aWRsUXoyb0x4Y255ZzNITjdSb0U?oc=5",
-   "source": "懂球帝",
-   "group": "영국 언론",
-   "date": 1796523420000,
-   "added": 1796534838724,
-   "cat": null,
-   "titleKo": "에밀리아노 마르티네스, 무실점 경기로 첼시의 리버풀 3-0 승리 이끌어"
   }
  ]
 }
