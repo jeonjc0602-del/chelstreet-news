@@ -1,24 +1,24 @@
 {
- "updated": 1796821161108,
+ "updated": 1796828069457,
  "stats": {
   "BBC Sport": 24,
   "Sky Sports": 0,
   "talkSPORT": 4,
   "The Guardian": "실패: 403",
   "football.london": 25,
-  "Evening Standard": 4,
-  "The Sun": 2,
+  "Evening Standard": 5,
+  "The Sun": 3,
   "Mirror": 1,
-  "Daily Mail": 9,
+  "Daily Mail": 11,
   "Telegraph": 7,
-  "Independent": 0,
+  "Independent": 1,
   "Express": 0,
   "Sports Mole": 8,
   "CaughtOffside": 2,
   "90min": 1,
   "The Athletic": 4,
-  "구글뉴스(영어)": 62,
-  "인터풋볼": 0,
+  "구글뉴스(영어)": 61,
+  "인터풋볼": 1,
   "풋볼리스트": 0,
   "베스트일레븐": 1,
   "구글뉴스(한국어)": 41,
@@ -28,7 +28,7 @@
   "Chelsea Supporters Trust": 10,
   "첼시 공식": 80,
   "FotMob": 10,
-  "이번 상대": "Manchester City · 새 기사 113건"
+  "이번 상대": "Manchester City · 새 기사 116건"
  },
  "match": {
   "id": "6095752177796555232",
@@ -40,6 +40,26 @@
   "kickoff": 1797096600000,
   "state": "pre",
   "items": [
+   {
+    "id": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOdVFWYnlpU0VlSUpSZHdMX1dHblhuVm5KbXBQMGowZmVmcnNFbmVreVlFZkNjckZ3R1RybGo5UldwY3U5ZU5MX1JncjJTVjN3TFJJMnJiSUpKeldQdTIyR2xkeEU2SF9kdlZSY1ZrSk1OSFduQ0liVUtyQTdweTIzQmRrbnAxZldqWUZnenB0VGZlYVFuc0YtR2VBWXY1bkhseTdhYW5R?oc=5",
+    "title": "Man City vs Chelsea: Premier League goal kings go head-to-head | News | Official Site",
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOdVFWYnlpU0VlSUpSZHdMX1dHblhuVm5KbXBQMGowZmVmcnNFbmVreVlFZkNjckZ3R1RybGo5UldwY3U5ZU5MX1JncjJTVjN3TFJJMnJiSUpKeldQdTIyR2xkeEU2SF9kdlZSY1ZrSk1OSFduQ0liVUtyQTdweTIzQmRrbnAxZldqWUZnenB0VGZlYVFuc0YtR2VBWXY1bkhseTdhYW5R?oc=5",
+    "source": "Chelsea official site",
+    "date": 1796825700000,
+    "added": 1796828051446,
+    "tag": "상대 소식",
+    "titleKo": "맨체스터 시티 vs 첼시: 프리미어리그 득점왕들의 맞대결 | 뉴스 | 공식 사이트"
+   },
+   {
+    "id": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1jZkxWZW9zNm93Y0NBOFZkUmc4bFdORW1RWE9ZY3R3d0h4MVBCRjFKelV5R0FyREE0NWR4RlhKTHJSOFRvZFpiY3JjUXBZeEkwV2ZkUzU3aTR6dWVpb05xZDF2NmlibU9DbGRJ?oc=5",
+    "title": "Man City charges: What do fans think of Premier League report?",
+    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1jZkxWZW9zNm93Y0NBOFZkUmc4bFdORW1RWE9ZY3R3d0h4MVBCRjFKelV5R0FyREE0NWR4RlhKTHJSOFRvZFpiY3JjUXBZeEkwV2ZkUzU3aTR6dWVpb05xZDF2NmlibU9DbGRJ?oc=5",
+    "source": "BBC",
+    "date": 1796823371000,
+    "added": 1796828051446,
+    "tag": "상대 소식",
+    "titleKo": "맨체스터 시티에 대한 혐의: 프리미어리그 보고서에 대해 팬들은 어떻게 생각할까요?"
+   },
    {
     "id": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSHNzTDNiVGk1c2U3U2Z0SWJTMGtIbi0xbFRuRkVGOXhydE9JNG1UeGo3NHpVVHJCY2VYb1lQbWdlTGtDM2pOc0lsMGg3TXpEMVVRZU81YkpDTWR0a3Vtb0l1c2tMUFJnTmZNS01zZkQzSWtTS1M1eXVJU1J0c0J5MzNBVk8wdHhCOEh2S3VabUdtelg5NGo2dmgycXc4M3k3YklubmNYZ3Q?oc=5",
     "title": "엔조 페르난데스, 첼시에 특별한 약속",
@@ -69,6 +89,16 @@
     "added": 1796821151241,
     "tag": "상대 소식",
     "titleKo": "전 세계 어디에서나 TV로 맨체스터 시티와 첼시의 경기를 시청하려면 어떻게 해야 하나요?"
+   },
+   {
+    "id": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNT2xzM3I5SnBJM3pxV3BZblhIakJ4dlRVWUhCWmVXYzBaUjh1b2trd3NtVzRuTzhPQTNwOWFzdk1kemJQbGlVbWpQOC1zaVI1V0ctZG44Qng3SzIyM1ZRSDZHNGZwQktNcDVDN1NNc1hhb0JQdDVQQTZ6a2hwRnJxaGowTUI4azZaNlBGUE1ENC1OdWgyakVmNkpPYkhvUHAtdFdTLXFHZHpYX0Z3dG84ZmhvQkZnUFd3VndhekJrTzRBdnh0R0ZxQ0tKbGJwZW9fekh3ZXdJcUhZVURGT1ZsX3M5WVZvZzFvd2c?oc=5",
+    "title": "Man City attacking stats have dropped off and cost them in recent Premier League and Champions League run",
+    "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNT2xzM3I5SnBJM3pxV3BZblhIakJ4dlRVWUhCWmVXYzBaUjh1b2trd3NtVzRuTzhPQTNwOWFzdk1kemJQbGlVbWpQOC1zaVI1V0ctZG44Qng3SzIyM1ZRSDZHNGZwQktNcDVDN1NNc1hhb0JQdDVQQTZ6a2hwRnJxaGowTUI4azZaNlBGUE1ENC1OdWgyakVmNkpPYkhvUHAtdFdTLXFHZHpYX0Z3dG84ZmhvQkZnUFd3VndhekJrTzRBdnh0R0ZxQ0tKbGJwZW9fekh3ZXdJcUhZVURGT1ZsX3M5WVZvZzFvd2c?oc=5",
+    "source": "Sky Sports",
+    "date": 1796811624000,
+    "added": 1796828051446,
+    "tag": "상대 소식",
+    "titleKo": "맨체스터 시티의 공격 지표는 하락했으며, 이는 최근 프리미어리그와 챔피언스리그 경기에서 팀에 불리하게 작용했습니다."
    },
    {
     "id": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPSExndVVXTFlLa1hfOU5CNHpsNGUxWFpQX0hNa2tLM0kwWnBkOVdGM0RTRFo2Qy1rckxwaXlTczJpREs2YkVyaFlKQmZzWlo5V3h6ZFI4UnRtcE1EemVaQVliYVNSbUVvZlpGZWNSSndrVG9Ra1dWcVZPZnB3SHRJYzhSamFkV0lqaHBib0l0QTZYLW53a1FFbkpjUGdCNmxmQjNKSkNBRVJiV2FfeU5uSFdfVDJxamxGMEtxZUppMUtGNHZfTy03SWp6cTNSREVTaEY5eDlEakJxQ2dwYW95S2lJUVhjeFZoa2M1T2F4cw?oc=5",
@@ -809,40 +839,160 @@
     "added": 1796712563496,
     "tag": "라인업·팀뉴스",
     "titleKo": "바르셀로나 vs 맨시티 프리뷰: 야말이 결장한 가운데, 홀란드가 깜짝 활약을 펼칠 수 있을까?"
-   },
-   {
-    "id": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9ZTGpTYjlsQ2t1YzlfeVViUW5MNTRMU3Z0V0RROEZkdF8wTklaSzRka3M1LTJrRXphbjBZZ28zQVFkZWRDeXI1TFJxTmpvekNOX2xHOW9naUIzcXBFaVljdFNrQzJ5RTZ2VU8weXcxcG8?oc=5",
-    "title": "[공식발표] 64강부터 맨유vs첼시라니! FA컵 대진 추첨부터 빅매치 성사…아스널·토트넘은 3부리그 팀과 격돌",
-    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9ZTGpTYjlsQ2t1YzlfeVViUW5MNTRMU3Z0V0RROEZkdF8wTklaSzRka3M1LTJrRXphbjBZZ28zQVFkZWRDeXI1TFJxTmpvekNOX2xHOW9naUIzcXBFaVljdFNrQzJ5RTZ2VU8weXcxcG8?oc=5",
-    "source": "SPOTV NEWS",
-    "date": 1796708700000,
-    "added": 1796708846121,
-    "tag": "상대 소식",
-    "titleKo": "[공식발표] 64강부터 맨유vs첼시라니! FA컵 대진 추첨부터 빅매치 성사…아스널·토트넘은 3부리그 팀과 격돌"
-   },
-   {
-    "id": "https://news.google.com/rss/articles/CBMifkFVX3lxTE8zZ2dzMVc5MFVadXNBMGdfREJORzczS25DQlRyS0pOb0djMFhPWkNGWDZva2p2SS1RbTZrQ09WQ25wbVMybDVyQUdRQWs4REE4NFZISlR5Q2tENGtWUkZRLVBOZ3dkNE5tbUhZOXpLbTRVRG5xX1c2OGdXb002QQ?oc=5",
-    "title": "Chelsea draw Manchester United at Stamford Bridge in FA Cup third round",
-    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE8zZ2dzMVc5MFVadXNBMGdfREJORzczS25DQlRyS0pOb0djMFhPWkNGWDZva2p2SS1RbTZrQ09WQ25wbVMybDVyQUdRQWs4REE4NFZISlR5Q2tENGtWUkZRLVBOZ3dkNE5tbUhZOXpLbTRVRG5xX1c2OGdXb002QQ?oc=5",
-    "source": "3News",
-    "date": 1796708605000,
-    "added": 1796708846121,
-    "tag": "상대 소식",
-    "titleKo": "첼시, FA컵 3라운드에서 스탬퍼드 브리지에서 맨체스터 유나이티드와 맞대결"
-   },
-   {
-    "id": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9RdzdqdDRRWWIwOHkyYVpGS3FOTmlZWExPelE1Rk1ZQmFreEg4M1dMSEFiNEdqdlJORTV0YWFkQ2djcFpmNmhYeWt2aXJSd3NoNkx3?oc=5",
-    "title": "‘맨시티 강등 위기’ 충격 사실, 조사 결정문에서 이름 언급 무려 325건...“나랑 왜 얘기해? 할 말 없어”",
-    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9RdzdqdDRRWWIwOHkyYVpGS3FOTmlZWExPelE1Rk1ZQmFreEg4M1dMSEFiNEdqdlJORTV0YWFkQ2djcFpmNmhYeWt2aXJSd3NoNkx3?oc=5",
-    "source": "شبكة تواصل الإخبارية",
-    "date": 1796707566000,
-    "added": 1796708846121,
-    "tag": "상대 소식",
-    "titleKo": "‘맨시티 강등 위기’ 충격 사실, 조사 결정문에서 이름 언급 무려 325건...“나랑 왜 얘기해? 할 말 없어”"
    }
   ]
  },
  "items": [
+  {
+   "id": "https://www.interfootball.co.kr/news/articleView.html?idxno=700342",
+   "title": "‘빌라 팬들 뒷목 잡을 폭탄 발언 터졌다!’ 첼시로 떠난 마르티네스, 6년 정든 빌라 저격...“공동묘지처럼 끔찍해, 런던행 확정되자 아내와 샴페인 땄다”",
+   "link": "https://www.interfootball.co.kr/news/articleView.html?idxno=700342",
+   "source": "인터풋볼",
+   "group": "한국 언론",
+   "date": 1796857200000,
+   "added": 1796828048681,
+   "cat": null,
+   "titleKo": "‘빌라 팬들 뒷목 잡을 폭탄 발언 터졌다!’ 첼시로 떠난 마르티네스, 6년 정든 빌라 저격...“공동묘지처럼 끔찍해, 런던행 확정되자 아내와 샴페인 땄다”",
+   "imgTried": true,
+   "image": "https://cdn.interfootball.co.kr/news/thumbnail/202612/700342_835825_4616_v150.jpg"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNaUxvLXhaQlEyYjEtM0xBYmtXQ0NoTHZhYkxhb1kzeENFMHp5T1R0TlZ0VTdTQ0VQajYzZEZvOHFaclhZTlNvOUQxUm5EcDJFOFcwUV9ZSEozRDdZX2xHN2dJb3hCb291cmZqSU5nRDMtVlkyUUNDR1N1enJ2TVlQcHFZZC1nWmpVS1lKaTJ2V1VUaWh5?oc=5",
+   "title": "Woman, 18, faces arraignment for allegedly shooting man to death after high school football game in Chelsea",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNaUxvLXhaQlEyYjEtM0xBYmtXQ0NoTHZhYkxhb1kzeENFMHp5T1R0TlZ0VTdTQ0VQajYzZEZvOHFaclhZTlNvOUQxUm5EcDJFOFcwUV9ZSEozRDdZX2xHN2dJb3hCb291cmZqSU5nRDMtVlkyUUNDR1N1enJ2TVlQcHFZZC1nWmpVS1lKaTJ2V1VUaWh5?oc=5",
+   "source": "The Boston Globe",
+   "group": "영국 언론",
+   "date": 1796826391000,
+   "added": 1796828048681,
+   "cat": null,
+   "titleKo": "18세 여성이 첼시에서 열린 고등학교 미식축구 경기 후 남성을 총격 살해한 혐의로 기소될 위기에 처했습니다."
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOdVFWYnlpU0VlSUpSZHdMX1dHblhuVm5KbXBQMGowZmVmcnNFbmVreVlFZkNjckZ3R1RybGo5UldwY3U5ZU5MX1JncjJTVjN3TFJJMnJiSUpKeldQdTIyR2xkeEU2SF9kdlZSY1ZrSk1OSFduQ0liVUtyQTdweTIzQmRrbnAxZldqWUZnenB0VGZlYVFuc0YtR2VBWXY1bkhseTdhYW5R?oc=5",
+   "title": "Man City vs Chelsea: Premier League goal kings go head-to-head | News | Official Site",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOdVFWYnlpU0VlSUpSZHdMX1dHblhuVm5KbXBQMGowZmVmcnNFbmVreVlFZkNjckZ3R1RybGo5UldwY3U5ZU5MX1JncjJTVjN3TFJJMnJiSUpKeldQdTIyR2xkeEU2SF9kdlZSY1ZrSk1OSFduQ0liVUtyQTdweTIzQmRrbnAxZldqWUZnenB0VGZlYVFuc0YtR2VBWXY1bkhseTdhYW5R?oc=5",
+   "source": "Chelsea official site",
+   "group": "영국 언론",
+   "date": 1796825700000,
+   "added": 1796828048680,
+   "cat": "오피셜",
+   "titleKo": "맨체스터 시티 vs 첼시: 프리미어리그 득점왕들의 맞대결 | 뉴스 | 공식 사이트"
+  },
+  {
+   "id": "https://www.caughtoffside.com/2026/12/09/chelseas-emiliano-martinez-makes-comments-about-birmingham/",
+   "title": "Chelsea star will anger fans of his former club with “very ugly” comments",
+   "link": "https://www.caughtoffside.com/2026/12/09/chelseas-emiliano-martinez-makes-comments-about-birmingham/",
+   "source": "CaughtOffside",
+   "group": "영국 언론",
+   "date": 1796825556000,
+   "image": "https://icdn.caughtoffside.com/2026/12/COS-FeaturedHero-Image-Templates-48.jpg",
+   "added": 1796828048680,
+   "cat": null,
+   "titleKo": "첼시의 스타 선수가 \"매우 불쾌한\" 발언으로 전 소속팀 팬들의 분노를 자아낼 전망입니다."
+  },
+  {
+   "id": "https://www.standard.co.uk/sport/football/chelsea-fc-palmer-rogers-punishment-london-hotel-b1308302.html",
+   "title": "Chelsea unlikely to punish Cole Palmer and Morgan Rogers over 5am London hotel incident",
+   "link": "https://www.standard.co.uk/sport/football/chelsea-fc-palmer-rogers-punishment-london-hotel-b1308302.html",
+   "source": "Evening Standard",
+   "group": "영국 언론",
+   "date": 1796825255000,
+   "image": "https://static.standard.co.uk/2026/12/09/10/51/FotoJet-(37).jpeg?width=1200&auto=webp&crop=3%3A2",
+   "added": 1796828048679,
+   "cat": null,
+   "titleKo": "첼시, 런던 호텔에서 오전 5시 이후 발생한 사건과 관련해 콜 파머와 모건 로저스에 대한 징계 가능성 낮음"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPVjB4dG1DUHB3S2hUcTRkZmJzRDZ5VnZOSEd5UnMzTldwWldONkt3WWM2VXA2LVM5SDFOUFBJQW9TWlJGZ0hwZDRTYVI4QjVlTUM5bmswTEpfSnQwakhETDZ1RjN6a1FvWk55R18zQi1TUGJXSlpQVUIyTWVRR2NaeFFLbVNCN0RvWDlZQk1CTE5uVWxCX0pkQURDWUhBcDZScUV4V3pB?oc=5",
+   "title": "18-year-old woman arrested in deadly Chelsea High Thanksgiving football game shooting",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPVjB4dG1DUHB3S2hUcTRkZmJzRDZ5VnZOSEd5UnMzTldwWldONkt3WWM2VXA2LVM5SDFOUFBJQW9TWlJGZ0hwZDRTYVI4QjVlTUM5bmswTEpfSnQwakhETDZ1RjN6a1FvWk55R18zQi1TUGJXSlpQVUIyTWVRR2NaeFFLbVNCN0RvWDlZQk1CTE5uVWxCX0pkQURDWUhBcDZScUV4V3pB?oc=5",
+   "source": "CBS News",
+   "group": "영국 언론",
+   "date": 1796825225000,
+   "added": 1796828048680,
+   "cat": null,
+   "titleKo": "첼시 고등학교 추수감사절 미식축구 경기 총격 사건으로 18세 여성 체포"
+  },
+  {
+   "id": "https://www.independent.co.uk/sport/football/emi-martinez-birmingham-horrible-chelsea-aston-villa-b3099634.html",
+   "title": "Chelsea goalkeeper Emi Martinez dismisses Birmingham as ‘horrible’ and ‘like a cemetery’",
+   "link": "https://www.independent.co.uk/sport/football/emi-martinez-birmingham-horrible-chelsea-aston-villa-b3099634.html",
+   "source": "Independent",
+   "group": "영국 언론",
+   "date": 1796825030000,
+   "image": "https://static.independent.co.uk/2026/12/09/13/2308415758..?width=1200&auto=webp&trim=1%2C0%2C1%2C0",
+   "added": 1796828048680,
+   "cat": null,
+   "titleKo": "첼시 골키퍼 에미 마르티네스, 버밍엄을 '끔찍한 곳'이자 '묘지와 같은 곳'이라고 평가"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZ2RBVlJtdjhUbWFqT2ZOTk9TQzdkblNTNk1ERGExVGN1eE04WTA2UGN2Ym11aVllaEN2RHRaT0M5cUdlVUd4dTR2LTZyRkJlenBNa25ucFEyeklJRXYyLXVvUC0wQllvVktwMk5nckNILWV2djY3R2VhaEpqOTZmc1hFcnJ1S2g5ak81RnNIM3dzcnBIM0hxVG5uTzV1Ml9jV3lN?oc=5",
+   "title": "18-year-old to face charges in connection with deadly shooting after Thanksgiving Eve football game in Chelsea",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZ2RBVlJtdjhUbWFqT2ZOTk9TQzdkblNTNk1ERGExVGN1eE04WTA2UGN2Ym11aVllaEN2RHRaT0M5cUdlVUd4dTR2LTZyRkJlenBNa25ucFEyeklJRXYyLXVvUC0wQllvVktwMk5nckNILWV2djY3R2VhaEpqOTZmc1hFcnJ1S2g5ak81RnNIM3dzcnBIM0hxVG5uTzV1Ml9jV3lN?oc=5",
+   "source": "WCVB",
+   "group": "영국 언론",
+   "date": 1796824800000,
+   "added": 1796828048680,
+   "cat": null,
+   "titleKo": "18세 청소년, 첼시에서 열린 추수감사절 전날 미식축구 경기 후 발생한 치명적인 총격 사건과 관련해 기소될 예정"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOcnVDcjlqUDRSTXUxZFN3SXJaZ3BGbkJua1VuUG9DQUtobWIxaVFNSWVvcHJ0Nlk2b2kwWkRqQ1haSnpISndzcnV5Nmk2bFJSdDIwODA5VnF2Z281ZkJKazRoSjVZNXFiN1pDc090ZTBGM1hnSzBKTHJsLTlJWmVFcUY1STlpSFNDWjdMSW4wbGJjTUxpUFlEaC1GbDNZaERyY1VXU3JlUzRCVE5QeTFXZHZjbXBtNmlvS2NYN21OTUNRN2hHWEQwMy1n?oc=5",
+   "title": "Woman, 18, arrested in connection with fatal Chelsea High School football game shooting",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOcnVDcjlqUDRSTXUxZFN3SXJaZ3BGbkJua1VuUG9DQUtobWIxaVFNSWVvcHJ0Nlk2b2kwWkRqQ1haSnpISndzcnV5Nmk2bFJSdDIwODA5VnF2Z281ZkJKazRoSjVZNXFiN1pDc090ZTBGM1hnSzBKTHJsLTlJWmVFcUY1STlpSFNDWjdMSW4wbGJjTUxpUFlEaC1GbDNZaERyY1VXU3JlUzRCVE5QeTFXZHZjbXBtNmlvS2NYN21OTUNRN2hHWEQwMy1n?oc=5",
+   "source": "MassLive",
+   "group": "영국 언론",
+   "date": 1796824560000,
+   "added": 1796828048680,
+   "cat": null,
+   "titleKo": "첼시 고등학교 미식축구 경기 총격 사건과 관련해 18세 여성이 체포되었습니다."
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPYzdWZVdhaWtpZTVhTEFYZmVJRmViMzQ5ZmlybFIyRHFYeGUtcHB0R2J6N0g0ZkZHVFc4WGFSZXhEZkNNc0NmUFZiUnFkWU5Dd04zTFliNG9ZUjdMUXdRZEFmYlMzZC1RT0gySHlDbjhxNlhaRnJFMmtaUV85Z3Ffblkxc01zcWtSUGtnbTVqcWl2Yl9WdklVcUFEQUVuRGRSaWtNUWR5U1Q3YmNVeGxrSQ?oc=5",
+   "title": "Chelsea stars Cole Palmer and Morgan Rogers kicked out of Mayfair hotel by police after 5am row",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPYzdWZVdhaWtpZTVhTEFYZmVJRmViMzQ5ZmlybFIyRHFYeGUtcHB0R2J6N0g0ZkZHVFc4WGFSZXhEZkNNc0NmUFZiUnFkWU5Dd04zTFliNG9ZUjdMUXdRZEFmYlMzZC1RT0gySHlDbjhxNlhaRnJFMmtaUV85Z3Ffblkxc01zcWtSUGtnbTVqcWl2Yl9WdklVcUFEQUVuRGRSaWtNUWR5U1Q3YmNVeGxrSQ?oc=5",
+   "source": "Goal.com",
+   "group": "영국 언론",
+   "date": 1796822466000,
+   "added": 1796828048680,
+   "cat": null,
+   "titleKo": "첼시의 스타 선수 콜 파머와 모건 로저스, 새벽 5시 이후 소란으로 경찰에 의해 메이페어 호텔에서 퇴거당해"
+  },
+  {
+   "id": "https://www.bbc.co.uk/sport/football/articles/cqj3kpp0p32ko?at_medium=RSS&at_campaign=rss",
+   "title": "Martinez says Birmingham is 'ugly' and like a 'cemetery'",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cqj3kpp0p32ko?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "group": "영국 언론",
+   "date": 1796822272000,
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/809f/live/23a6ee20-f3c7-11f1-b69c-7967aa6eaa8e.jpg",
+   "added": 1796828048679,
+   "cat": "인터뷰",
+   "titleKo": "마르티네스 감독, 버밍엄을 '못생긴 도시'이자 '묘지'에 비유"
+  },
+  {
+   "id": "https://www.thesun.co.uk/sport/41322396/gary-neville-palmer-rogers-chelsea-liverpool-hotel-alonso/",
+   "title": "Did Gary Neville predict Palmer and Rogers’ wild night out before Chelsea stars were kicked out of hotel with 12 women?",
+   "link": "https://www.thesun.co.uk/sport/41322396/gary-neville-palmer-rogers-chelsea-liverpool-hotel-alonso/",
+   "source": "The Sun",
+   "group": "영국 언론",
+   "date": 1796822001000,
+   "image": "https://www.thesun.co.uk/wp-content%2Fuploads%2F2026%2F12%2FDF-OP-NEVILLE.jpg?quality%3D90%26strip%3Dall",
+   "added": 1796828048680,
+   "cat": null,
+   "titleKo": "게리 네빌이 첼시 스타들이 12명의 여성과 함께 호텔에서 쫓겨나기 전에 팔머와 로저스의 화끈한 밤을 예측했나요?"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPMVhBVlJsdE1MLTd4QVFJV0kxYlcxdmlYVEtGUVI5SXFFT1NRc3cta1huNnpidjFHWG9RM1drb1I1UUNlZU4yNDVxc3hoUGNkM21MTkVYRlQ5WjdPWW5YNXBNMnZ5cG5rRWxhRDVXWWdLb0ptXzJyVVFZVlFRVG04clRFSldGQ1JrbmhyZ0duTW4zemFidDZBdHFlbHlEXzRLTFQyb0lVTQ?oc=5",
+   "title": "Chelsea make decision over Palmer and Rogers punishment for 5am London hotel incident",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPMVhBVlJsdE1MLTd4QVFJV0kxYlcxdmlYVEtGUVI5SXFFT1NRc3cta1huNnpidjFHWG9RM1drb1I1UUNlZU4yNDVxc3hoUGNkM21MTkVYRlQ5WjdPWW5YNXBNMnZ5cG5rRWxhRDVXWWdLb0ptXzJyVVFZVlFRVG04clRFSldGQ1JrbmhyZ0duTW4zemFidDZBdHFlbHlEXzRLTFQyb0lVTQ?oc=5",
+   "source": "London Evening Standard",
+   "group": "영국 언론",
+   "date": 1796821248000,
+   "added": 1796828048680,
+   "cat": null,
+   "titleKo": "첼시, 런던 호텔에서 새벽 5시에 발생한 사건으로 팔머와 로저스에 대한 징계 결정"
+  },
   {
    "id": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSHNzTDNiVGk1c2U3U2Z0SWJTMGtIbi0xbFRuRkVGOXhydE9JNG1UeGo3NHpVVHJCY2VYb1lQbWdlTGtDM2pOc0lsMGg3TXpEMVVRZU81YkpDTWR0a3Vtb0l1c2tMUFJnTmZNS01zZkQzSWtTS1M1eXVJU1J0c0J5MzNBVk8wdHhCOEh2S3VabUdtelg5NGo2dmgycXc4M3k3YklubmNYZ3Q?oc=5",
    "title": "엔조 페르난데스, 첼시에 특별한 약속",
@@ -853,6 +1003,17 @@
    "added": 1796821149343,
    "cat": null,
    "titleKo": "엔조 페르난데스, 첼시에 특별한 약속"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNUWlQdFd4UXVvdGtOa3hHdzc2TUtPanptZ1ZRUXZvZ2RVZjFhTVBmSTR6QVJwNkxKWW9UYkh6UmphWWVEbWdVZ2wtazczUHMwV21laWJRTGZlcm5GQ3hVYjFFd2JpbENsclQxeXdSaTdDTlVTaGZCb1BZWFF2RmJSMFFtaWh1OGl4VHpTZmlxdGU4alo0d1Vv?oc=5",
+   "title": "Chelsea HS ramping up security after deadly shooting at football game",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNUWlQdFd4UXVvdGtOa3hHdzc2TUtPanptZ1ZRUXZvZ2RVZjFhTVBmSTR6QVJwNkxKWW9UYkh6UmphWWVEbWdVZ2wtazczUHMwV21laWJRTGZlcm5GQ3hVYjFFd2JpbENsclQxeXdSaTdDTlVTaGZCb1BZWFF2RmJSMFFtaWh1OGl4VHpTZmlxdGU4alo0d1Vv?oc=5",
+   "source": "WHDH",
+   "group": "영국 언론",
+   "date": 1796818427000,
+   "added": 1796828048680,
+   "cat": null,
+   "titleKo": "첼시 고등학교, 축구 경기 중 발생한 치명적인 총격 사건 이후 보안 강화"
   },
   {
    "id": "https://www.football.london/chelsea-fc/news/maxence-lacroix-injury-premier-league-35031265",
@@ -887,6 +1048,17 @@
    "added": 1796815655466,
    "cat": "이적",
    "titleKo": "맨유와의 연결 고리 이후 첼시를 떠난 후 첫 직장을 구한 이적 전문가"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE00NzVoV01pNVpDWWR5bEkxZ2VXMlFHUm1Jal9UeGgzUk1TN2dueFk3Mm5qSC14R1FLZ29nZnJUQVZWekd2TnJ6bVdkNUtNdzA?oc=5",
+   "title": "Emiliano Martínez calls Birmingham \"a cemetery\" after Chelsea move",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE00NzVoV01pNVpDWWR5bEkxZ2VXMlFHUm1Jal9UeGgzUk1TN2dueFk3Mm5qSC14R1FLZ29nZnJUQVZWekd2TnJ6bVdkNUtNdzA?oc=5",
+   "source": "懂球帝",
+   "group": "영국 언론",
+   "date": 1796815200000,
+   "added": 1796828048680,
+   "cat": null,
+   "titleKo": "에밀리아노 마르티네스, 첼시 이적 후 버밍엄을 '묘지'라고 표현"
   },
   {
    "id": "https://talksport.com/football/4756221/emi-martinez-aston-villa-reunion-chelsea-birmingham-horrible/",
@@ -1029,6 +1201,17 @@
    "titleKo": "맨체스터 시티 부상, 첼시전 출장 정지 명단 및 복귀일: 마테오 코바치치 최근 소식"
   },
   {
+   "id": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9zVG5ON2pHV2tVRENiS3FtbV9nS2E2djh2Q2xBZ1BMR1FaRUg5TTBSMFdQTTY2RTBISXpwNmhZRzhiWS1DMmdOZUMzNzliWjg?oc=5",
+   "title": "Oxford United's 72nd-minute 3-0 comeback among latest ever, Leeds and Chelsea earlier",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9zVG5ON2pHV2tVRENiS3FtbV9nS2E2djh2Q2xBZ1BMR1FaRUg5TTBSMFdQTTY2RTBISXpwNmhZRzhiWS1DMmdOZUMzNzliWjg?oc=5",
+   "source": "懂球帝",
+   "group": "영국 언론",
+   "date": 1796809800000,
+   "added": 1796828048681,
+   "cat": null,
+   "titleKo": "옥스퍼드 유나이티드의 72분 3-0 역전승은 역대 가장 늦은 역전승 중 하나로, 리즈와 첼시가 그보다 앞서 역전승을 거둔 바 있습니다."
+  },
+  {
    "id": "https://www.sportsmole.co.uk/football/chelsea/top-four-race/injuries-and-suspensions/pedro-lacroix-james-latest-chelsea-injury-suspension-list-vs-man-city_610823.html",
    "title": "Chelsea injury, suspension list and return dates vs. Man City: Joao Pedro, Maxence Lacroix, Reece James latest",
    "link": "https://www.sportsmole.co.uk/football/chelsea/top-four-race/injuries-and-suspensions/pedro-lacroix-james-latest-chelsea-injury-suspension-list-vs-man-city_610823.html",
@@ -1157,6 +1340,17 @@
    "added": 1796809505096,
    "cat": null,
    "titleKo": "막상스 라크루아, 첼시 훈련에 복귀"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBENGJ1WHBYWTNHMHdCUGk3UmYyOUUzS0pHWFo1TzlOa3hqajhwMGJsSFQ3cFI5QWtIZmE1c056MUZGemZmd05GU0wtNlZJLW8?oc=5",
+   "title": "Xabi Alonso may change only Chelsea's No.9 for Manchester City trip as Lacroix returns",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBENGJ1WHBYWTNHMHdCUGk3UmYyOUUzS0pHWFo1TzlOa3hqajhwMGJsSFQ3cFI5QWtIZmE1c056MUZGemZmd05GU0wtNlZJLW8?oc=5",
+   "source": "懂球帝",
+   "group": "영국 언론",
+   "date": 1796802600000,
+   "added": 1796828048680,
+   "cat": null,
+   "titleKo": "라크루아가 복귀하면서, 사비 알론소 감독은 맨체스터 시티 원정 경기에서 첼시의 9번 선수만 교체할 수 있습니다."
   },
   {
    "id": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1ZOVZjUldaSnpJT1g0YkVMeW9JcW00R3YtYVZraGY1SkduU2ItMklZdC1tTGRlbU1tUWlabTJBay05b3pxa3l0WmtwbmR3NlVyQWdfVA?oc=5",
@@ -1453,6 +1647,17 @@
    "added": 1796769135764,
    "cat": null,
    "titleKo": "첼시의 에이스 콜 파머와 모건 로저스가 새벽 5시에 여성 12명과 함께 체크인하려다 경찰에 의해 고급 호텔에서 쫓겨났습니다."
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQaFdYVi1falF3YnVvREhGM0lXS1NOWmVraVhiTHJMU29lTTRRT1NTejZaSW5iQVdtQmNwbnB1emsycy02djZMTXVKUVRnWmRUWDFJUk9oV1dEdVVlSU0xZThVLWVQWVJjRmVwRDIxRkdNcFpmT193bnVXeUstX2g1b0djTXA4Znh3WGpIcy1xU3Q5RXlZMndFNkVocjQ3cHNy?oc=5",
+   "title": "MK Dons v Chelsea U21 | Match",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQaFdYVi1falF3YnVvREhGM0lXS1NOWmVraVhiTHJMU29lTTRRT1NTejZaSW5iQVdtQmNwbnB1emsycy02djZMTXVKUVRnWmRUWDFJUk9oV1dEdVVlSU0xZThVLWVQWVJjRmVwRDIxRkdNcFpmT193bnVXeUstX2g1b0djTXA4Znh3WGpIcy1xU3Q5RXlZMndFNkVocjQ3cHNy?oc=5",
+   "source": "첼시 공식",
+   "group": "공식·FotMob",
+   "date": 1796766447000,
+   "added": 1796828048681,
+   "cat": null,
+   "titleKo": "MK 돈스 vs 첼시 U21 | 경기"
   },
   {
    "id": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5jQVNtV21QZWN2MDVFRUVXR3k1bzlVaGJTcU8zYTZyQ1VlTmdKYm9nLUNxNE4yYlkwcTlrdUpzVGJKT2REbmFiRjJqQ0FTTVE?oc=5",
@@ -4058,215 +4263,6 @@
    "titleKo": "친정팀 리버풀 보약 먹고 살아났다… 사비 알론소 첼시 감독의 기사회생, “부임 후 최고의 경기”",
    "imgTried": true,
    "image": "https://cdn.besteleven.com/news/photo/202612/314659_246367_1719.jpg"
-  },
-  {
-   "id": "https://www.interfootball.co.kr/news/articleView.html?idxno=700030",
-   "title": "‘맨유 기사회생!’ 첼시전 이어 또 극장골 내준 크리스탈 팰리스, 빌라에 0-3→3-3 충격 무승부 ‘꼴찌 추락’...프랭크 감독 “축구의 신이 우리를 싫어한다”",
-   "link": "https://www.interfootball.co.kr/news/articleView.html?idxno=700030",
-   "source": "인터풋볼",
-   "group": "한국 언론",
-   "date": 1796572800000,
-   "added": 1796542912844,
-   "cat": null,
-   "titleKo": "‘맨유 기사회생!’ 첼시전 이어 또 극장골 내준 크리스탈 팰리스, 빌라에 0-3→3-3 충격 무승부 ‘꼴찌 추락’...프랭크 감독 “축구의 신이 우리를 싫어한다”",
-   "imgTried": true,
-   "image": "https://cdn.interfootball.co.kr/news/thumbnail/202612/700030_835173_3532_v150.jpg"
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5QeGdIVHlOSlY3eHQtUEIzZlRoY3dzYzcyVzcxcXdJMHAxd2FfTG5rdzhIUy1rQkhfOGxVNjFWWnNZN0Nfay1QVW1XRVd4eFYybnFJSEgyQmpJMHlEcXNyY3FjWks0ajJiSi1hbjZsVk9GdWo3WTlQaTNrNmM?oc=5",
-   "title": "Chelsea’s Financial Strategy: What Do Premier League Rules Say?",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5QeGdIVHlOSlY3eHQtUEIzZlRoY3dzYzcyVzcxcXdJMHAxd2FfTG5rdzhIUy1rQkhfOGxVNjFWWnNZN0Nfay1QVW1XRVd4eFYybnFJSEgyQmpJMHlEcXNyY3FjWks0ajJiSi1hbjZsVk9GdWo3WTlQaTNrNmM?oc=5",
-   "source": "The Football Week",
-   "group": "영국 언론",
-   "date": 1796572597000,
-   "added": 1796574372358,
-   "cat": null,
-   "titleKo": "첼시의 재정 전략: 프리미어리그 규정은 무엇을 말하고 있나요?"
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5LTERXRVdGZE9RTXNlWkkzZ3RNQ2duclZPU1JUUmJXX25TRFVtUlJtU3NsUnFYRW41d3daZmxwemhkczZsR0pla2FPWFAtU1dOcUhn?oc=5",
-   "title": "Chelsea FC Women 대 브라이튼 경기 결과 (4-2): 선발 라인업·순위·통계 – 잉글랜드 여자 슈퍼리그 | All Football",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5LTERXRVdGZE9RTXNlWkkzZ3RNQ2duclZPU1JUUmJXX25TRFVtUlJtU3NsUnFYRW41d3daZmxwemhkczZsR0pla2FPWFAtU1dOcUhn?oc=5",
-   "source": "懂球帝",
-   "group": "한국 언론",
-   "date": 1796572415000,
-   "added": 1796629482501,
-   "cat": "프리뷰",
-   "titleKo": "Chelsea FC Women 대 브라이튼 경기 결과 (4-2): 선발 라인업·순위·통계 – 잉글랜드 여자 슈퍼리그 | All Football"
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOdDA1UDZ0SGlUU0VPVmsyQ0lCODlvVTI2dTRjSllGOWhHWmVCYVVtMEEtRWdLaDFhWkdyZ25qaXF1VUNTNFNyUjU1aGFuU2lmMVdNemtLX0l4ZUxVbnpVTGVvdFF5eUUxSEUybkxxVFlwSmd1S19nTjVSd3VYOUtQMHgzTlZUQndnam90NllQcmh5Z1YtUzB6TFIxZGNmLUE1V1BiQ0JZbFFtXzF3Vk05Rm13?oc=5",
-   "title": "Chelsea 1964 Home Knitted Short Sleeve Shirt",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOdDA1UDZ0SGlUU0VPVmsyQ0lCODlvVTI2dTRjSllGOWhHWmVCYVVtMEEtRWdLaDFhWkdyZ25qaXF1VUNTNFNyUjU1aGFuU2lmMVdNemtLX0l4ZUxVbnpVTGVvdFF5eUUxSEUybkxxVFlwSmd1S19nTjVSd3VYOUtQMHgzTlZUQndnam90NllQcmh5Z1YtUzB6TFIxZGNmLUE1V1BiQ0JZbFFtXzF3Vk05Rm13?oc=5",
-   "source": "첼시 공식",
-   "group": "공식·FotMob",
-   "date": 1796572269000,
-   "added": 1796619551432,
-   "cat": null,
-   "titleKo": "Chelsea 1964 홈경기 니트 반소매 유니폼 상의"
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNZTc1MUZFak94SnlsRG9JNkRoOGxuTHpCMXNra1E1blBjUmRZUFlYbi1oSDE1N0tQR0ZHcjVtWmVqMjdkOGhCd01Jb1hYdVNHX3hLR1U2Q21rZmZDakx5LWhYU1BXVFRZWHhTQTRNMGZDYW45UEd3ZnF5R2Q2NnlPSmNLbzRLOHNhTE1acGhISEx2NmtNdFkxWkFIVHBFei1tYlppY0dDN2haYXk2N0JJUE14QnZtNl80djNmQ19RYzhtcXJmUVRWQnRPWGFwM2tteEI2aXF3Qzc2eEJsMkYwNWhIQWR2QQ?oc=5",
-   "title": "Chelsea confirm Estevao exit update after form upturn",
-   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNZTc1MUZFak94SnlsRG9JNkRoOGxuTHpCMXNra1E1blBjUmRZUFlYbi1oSDE1N0tQR0ZHcjVtWmVqMjdkOGhCd01Jb1hYdVNHX3hLR1U2Q21rZmZDakx5LWhYU1BXVFRZWHhTQTRNMGZDYW45UEd3ZnF5R2Q2NnlPSmNLbzRLOHNhTE1acGhISEx2NmtNdFkxWkFIVHBFei1tYlppY0dDN2haYXk2N0JJUE14QnZtNl80djNmQ19RYzhtcXJmUVRWQnRPWGFwM2tteEI2aXF3Qzc2eEJsMkYwNWhIQWR2QQ?oc=5",
-   "source": "TribalFootball",
-   "group": "영국 언론",
-   "date": 1796569620000,
-   "added": 1796652015325,
-   "cat": "오피셜",
-   "titleKo": "첼시, 에스테바오의 경기력 회복 후 이적 가능성 시사"
-  },
-  {
-   "id": "https://www.sportsmole.co.uk/football/chelsea/transfer-talk/news/why-estevao-issue-is-worrying-blues-as-giants-circle-for-alonso-winger_610636.html",
-   "title": "Chelsea transfer news: Why Estevao 'issue' is worrying Stamford Bridge officials as giants circle for Xabi Alonso winger",
-   "link": "https://www.sportsmole.co.uk/football/chelsea/transfer-talk/news/why-estevao-issue-is-worrying-blues-as-giants-circle-for-alonso-winger_610636.html",
-   "source": "Sports Mole",
-   "group": "영국 언론",
-   "date": 1796569309000,
-   "image": "https://www.sportsmole.co.uk/thumbor/JNVJ2us4ASuVDChX9F9Cv75tvv0=/1200x0/smart/filters:format(webp)/https%3A%2F%2Fsportsmole-media-prod.s3.gra.io.cloud.ovh.net%2Fuploads%2F2026%2F12%2Fpoch-pavlidis-duplicated-email-sportmole-6b15747374c95125123153.jpg",
-   "added": 1796574372358,
-   "cat": "오피셜",
-   "titleKo": "첼시 이적 소식: 자비 알론소 감독이 이끄는 강팀들이 에스타우를 노리는 가운데, 스탬퍼드 브리지 구단 관계자들이 에스타우 '문제'로 우려하는 이유"
-  },
-  {
-   "id": "https://www.caughtoffside.com/2026/12/06/chelsea-make-firm-january-transfer-decision-on-highly-rated-19-year-old-ace/",
-   "title": "Chelsea make firm January transfer decision on highly rated 19-year-old ace",
-   "link": "https://www.caughtoffside.com/2026/12/06/chelsea-make-firm-january-transfer-decision-on-highly-rated-19-year-old-ace/",
-   "source": "CaughtOffside",
-   "group": "영국 언론",
-   "date": 1796569200000,
-   "image": "https://icdn.caughtoffside.com/2026/10/COS-Featured_Hero-Image-Templates-1793254025.jpg",
-   "added": 1796571331837,
-   "cat": "이적",
-   "titleKo": "첼시, 유망한 19세 에이스에 대한 1월 이적 결정을 확고히 내림"
-  },
-  {
-   "id": "https://www.besteleven.com/news/articleView.html?idxno=314654",
-   "title": "첼시전 1-0→ 1-2, 빌라전 3-0→ 3-3… 이게 말이 되나? 프랭크 팰리스 감독의 좌절감 “평생 상처로 남을 것”",
-   "link": "https://www.besteleven.com/news/articleView.html?idxno=314654",
-   "source": "베스트일레븐",
-   "group": "한국 언론",
-   "date": 1796569123000,
-   "added": 1796538116842,
-   "cat": null,
-   "titleKo": "첼시전 1-0→ 1-2, 빌라전 3-0→ 3-3… 이게 말이 되나? 프랭크 팰리스 감독의 좌절감 “평생 상처로 남을 것”",
-   "imgTried": true,
-   "image": "https://cdn.besteleven.com/news/photo/202612/314654_246352_5623.jpg"
-  },
-  {
-   "id": "https://www.caughtoffside.com/2026/12/06/chelsea-eye-kounde-and-alexander-arnold-transfers/",
-   "title": "Chelsea eye Barcelona & Real Madrid stars as transfer targets to fix problem position",
-   "link": "https://www.caughtoffside.com/2026/12/06/chelsea-eye-kounde-and-alexander-arnold-transfers/",
-   "source": "CaughtOffside",
-   "group": "영국 언론",
-   "date": 1796568126000,
-   "image": "https://icdn.caughtoffside.com/2026/12/COS-FeaturedHero-Image-Templates-32.jpg",
-   "added": 1796568846668,
-   "cat": "이적",
-   "titleKo": "첼시, 문제 포지션 해결을 위해 바르셀로나와 레알 마드리드의 스타들을 영입 대상으로 고려"
-  },
-  {
-   "id": "https://www.sportsmole.co.uk/football/man-utd/transfer-talk/news/under-threat-uniteds-interest-in-important-psg-star-at-risk-because-of-blues_610634.html",
-   "title": "Man United transfer news: Mauricio Pochettino interest in 'important' £57m PSG star under threat from Chelsea this January",
-   "link": "https://www.sportsmole.co.uk/football/man-utd/transfer-talk/news/under-threat-uniteds-interest-in-important-psg-star-at-risk-because-of-blues_610634.html",
-   "source": "Sports Mole",
-   "group": "영국 언론",
-   "date": 1796565955000,
-   "image": "https://www.sportsmole.co.uk/thumbor/uGQolhvdYqcBagNRvqyPZy-amB4=/1200x0/smart/filters:format(webp)/https%3A%2F%2Fsportsmole-media-prod.s3.gra.io.cloud.ovh.net%2Fuploads%2F2026%2F12%2Fmauricio-pochettino-6-6b1569c1144a1399369043.jpg",
-   "added": 1796571331837,
-   "cat": "이적",
-   "titleKo": "맨유 이적 소식: 마우리시오 포체티노 감독, 첼시의 관심을 받고 있는 5,700만 파운드(약 950억 원) 상당의 '중요한' PSG 스타에 관심을 보임"
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE94TDVPWXJHQUNIdC1nTFJOT3JScGNDREtaR0x3S3RPR0p5ME9zVWRTLVNuR2lCbUNKN1dKeXB6WS1qRkU2ZF8tblNUdXM3M2M?oc=5",
-   "title": "Jobe Bellingham not planning Dortmund exit as Liverpool, Arsenal, Chelsea step up interest",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE94TDVPWXJHQUNIdC1nTFJOT3JScGNDREtaR0x3S3RPR0p5ME9zVWRTLVNuR2lCbUNKN1dKeXB6WS1qRkU2ZF8tblNUdXM3M2M?oc=5",
-   "source": "懂球帝",
-   "group": "영국 언론",
-   "date": 1796565060000,
-   "added": 1796585975059,
-   "cat": null,
-   "titleKo": "리버풀, 아스널, 첼시가 관심을 보이는 가운데, 조벨링엄은 도르트문트 이적을 계획하고 있지 않음"
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOb2xkZldReFU3azR5SHBQNzJVcWItYjVOaUtBMzdrcUVkY3gzbld4MXlBYUp1NHVBUFdFcHZjeXVpRDJ0ZHdDUmpMZEJVLXlORHlBV2hQMkVTVXMtMTVVOUYzQXFPZzB1MFhnNUxER1puczdJQmFkMlhkdk1xNE9kNkRsUnFfbWNqd1AxcEJaWU5xcEZlVDduR3VEZ1Y1bHJpM0RJZ3JKZVZMUdIBrwFBVV95cUxPRDFuVG1HdUJFbGwwSy0xaXlyTzcySW14WFVOalRCNVlMdDlTcmZzTmhXdmR1bEJCWUtMTkFuSTllbHFiM0RqXzE5anFSQ0VqUFpXTG44NHBITjNtZVFFOUFDVTUybnVDWjZKU1o0c29XVVByUEx4N0Q4cHdhdzM5eWp2b1ZpM2xIbmhTVEwwSE00T0I5YmdzcTBwSHJSRGtiZVZnbTJmUlpCUkZuNFdJ?oc=5",
-   "title": "Chelsea make final transfer decision on Estevao ahead of January window",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOb2xkZldReFU3azR5SHBQNzJVcWItYjVOaUtBMzdrcUVkY3gzbld4MXlBYUp1NHVBUFdFcHZjeXVpRDJ0ZHdDUmpMZEJVLXlORHlBV2hQMkVTVXMtMTVVOUYzQXFPZzB1MFhnNUxER1puczdJQmFkMlhkdk1xNE9kNkRsUnFfbWNqd1AxcEJaWU5xcEZlVDduR3VEZ1Y1bHJpM0RJZ3JKZVZMUdIBrwFBVV95cUxPRDFuVG1HdUJFbGwwSy0xaXlyTzcySW14WFVOalRCNVlMdDlTcmZzTmhXdmR1bEJCWUtMTkFuSTllbHFiM0RqXzE5anFSQ0VqUFpXTG44NHBITjNtZVFFOUFDVTUybnVDWjZKU1o0c29XVVByUEx4N0Q4cHdhdzM5eWp2b1ZpM2xIbmhTVEwwSE00T0I5YmdzcTBwSHJSRGtiZVZnbTJmUlpCUkZuNFdJ?oc=5",
-   "source": "Metro.co.uk",
-   "group": "영국 언론",
-   "date": 1796564940000,
-   "added": 1796565894967,
-   "cat": "이적",
-   "titleKo": "첼시, 1월 이적 시장을 앞두고 에스타우에 대한 최종 이적 결정을 내리다"
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPdldYbHpZQ1RFaXdheVNldmQxRUdqSm1QMDZ1UjhwencxMU9FVzJRTUs2V21YYjA5SjdUYUtuVkpsNFg4OGRuVHFmdXJGXzVRcTV4RGpoTVJmTzFrbjN1YUtUNy1LX25QZklxeGJkMThiYmJ2Y05LYThxNmxLZHVRY1N4N0ZqdGVVZEY5WHF4azR1ZzkyOGRWbmp1S25OcEZHR3owQnVUc3J6R3R5YnV1T2hlSzFGLW55ektVRzV5QXhfTkhwUGd0TkRVdnhtTUE?oc=5",
-   "title": "Man United set sights on ex-Chelsea chief - director of football shortlist revealed",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPdldYbHpZQ1RFaXdheVNldmQxRUdqSm1QMDZ1UjhwencxMU9FVzJRTUs2V21YYjA5SjdUYUtuVkpsNFg4OGRuVHFmdXJGXzVRcTV4RGpoTVJmTzFrbjN1YUtUNy1LX25QZklxeGJkMThiYmJ2Y05LYThxNmxLZHVRY1N4N0ZqdGVVZEY5WHF4azR1ZzkyOGRWbmp1S25OcEZHR3owQnVUc3J6R3R5YnV1T2hlSzFGLW55ektVRzV5QXhfTkhwUGd0TkRVdnhtTUE?oc=5",
-   "source": "Football Insider",
-   "group": "영국 언론",
-   "date": 1796564700000,
-   "added": 1796698354555,
-   "cat": null,
-   "titleKo": "맨유, 전 첼시 단장 영입 추진 - 축구 단장 후보 명단 공개"
-  },
-  {
-   "id": "https://www.football.london/premier-league/premier-league-manchester-city-document-35005796",
-   "title": "Premier League release 958-page Man City document as Arsenal, Chelsea and Spurs await next steps",
-   "link": "https://www.football.london/premier-league/premier-league-manchester-city-document-35005796",
-   "source": "football.london",
-   "group": "영국 언론",
-   "date": 1796564407000,
-   "image": "https://i2-prod.football.london/incoming/article35005820.ece/ALTERNATES/s615/0_GettyImages-2299674530.jpg",
-   "added": 1796565894966,
-   "cat": null,
-   "titleKo": "프리미어리그, 맨체스터 시티 관련 958페이지 분량의 문서 공개. 아스널, 첼시, 토트넘은 다음 단계를 기다리는 중"
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5iNnZhQ0tsdHFhX3kxSWwxOXp0X1J6Nk44cUtkSjJQTWRsWk1udm50VE9WbHl3bE9BbUUwQ3dvcFJzUzBwLUxfOHdoNVdPdk0?oc=5",
-   "title": "Iraola calls Liverpool's first half season's worst in 0-3 loss to Chelsea as Barcola sees red",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5iNnZhQ0tsdHFhX3kxSWwxOXp0X1J6Nk44cUtkSjJQTWRsWk1udm50VE9WbHl3bE9BbUUwQ3dvcFJzUzBwLUxfOHdoNVdPdk0?oc=5",
-   "source": "懂球帝",
-   "group": "영국 언론",
-   "date": 1796564100000,
-   "added": 1796600629534,
-   "cat": null,
-   "titleKo": "이라올라 감독, 첼시와의 경기에서 0-3으로 패한 리버풀의 전반전을 시즌 최악이라고 평가. 바르콜라는 퇴장당함."
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9yM0psVFRhNHFVNDhkclc5SFI5aEE3dUVqSDFXWjlPWlo5ZWZRVXNJbUMzMEVMSkpRaTdjNkZsRDhJUkE1WXZtdmM0WWliQms?oc=5",
-   "title": "Bradley Barcola Suspended for Leeds After Chelsea Red Card, One Booking From Another Ban",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9yM0psVFRhNHFVNDhkclc5SFI5aEE3dUVqSDFXWjlPWlo5ZWZRVXNJbUMzMEVMSkpRaTdjNkZsRDhJUkE1WXZtdmM0WWliQms?oc=5",
-   "source": "懂球帝",
-   "group": "영국 언론",
-   "date": 1796563200000,
-   "added": 1796595265433,
-   "cat": null,
-   "titleKo": "브래들리 바르콜라, 첼시전 레드카드 퇴장으로 리즈전 출장 정지, 경고 1회 추가 시 또 다른 출장 정지"
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNakdpLS1DZTAxQUloNWlFRkdIejRqVTNCeFd5S0tsRlpzcENRTG1TVUFEMEQ4R2NkQlNaSGlDVEVYd0x5RHNocVFWZWdJX0pYNWxPUUhTSFpxYUVUNHlGM0ROYjIzd09xOTg0SVVpaWdfc0UyaFgwdHdadlZZQmhmMHZ0R1RyUm42MGNkZHdueHM3WW4teGU3UXROQ204TU5QalpmX2V5bk0xMmpiNHhvemln?oc=5",
-   "title": "Xabi Alonso Addresses ‘Tough’ Estevao Decision After More Chelsea Heroics",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNakdpLS1DZTAxQUloNWlFRkdIejRqVTNCeFd5S0tsRlpzcENRTG1TVUFEMEQ4R2NkQlNaSGlDVEVYd0x5RHNocVFWZWdJX0pYNWxPUUhTSFpxYUVUNHlGM0ROYjIzd09xOTg0SVVpaWdfc0UyaFgwdHdadlZZQmhmMHZ0R1RyUm42MGNkZHdueHM3WW4teGU3UXROQ204TU5QalpmX2V5bk0xMmpiNHhvemln?oc=5",
-   "source": "Forza Football",
-   "group": "영국 언론",
-   "date": 1796562900000,
-   "added": 1796565894967,
-   "cat": null,
-   "titleKo": "사비 알론소, 에스테바오의 '힘든' 결정에 대해 언급"
-  },
-  {
-   "id": "https://www.besteleven.com/news/articleView.html?idxno=314651",
-   "title": "“같은 행동을 한 50명에게도 경고 줬어야”… 심판 판정 일관성에 의문 제기한 이라올라, 첼시전 퇴장 바르콜라는 ‘경고 한 장’이면 또 결장",
-   "link": "https://www.besteleven.com/news/articleView.html?idxno=314651",
-   "source": "베스트일레븐",
-   "group": "한국 언론",
-   "date": 1796562115000,
-   "added": 1796530922275,
-   "cat": "부상",
-   "titleKo": "“같은 행동을 한 50명에게도 경고 줬어야”… 심판 판정 일관성에 의문 제기한 이라올라, 첼시전 퇴장 바르콜라는 ‘경고 한 장’이면 또 결장",
-   "imgTried": true,
-   "image": "https://cdn.besteleven.com/news/photo/202612/314651_246338_121.jpg"
   }
  ]
 }
