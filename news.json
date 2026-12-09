@@ -1,5 +1,5 @@
 {
- "updated": 1796839172917,
+ "updated": 1796842623388,
  "stats": {
   "BBC Sport": 24,
   "Sky Sports": 0,
@@ -7,9 +7,9 @@
   "The Guardian": "실패: 403",
   "football.london": 25,
   "Evening Standard": 4,
-  "The Sun": 2,
+  "The Sun": 1,
   "Mirror": 1,
-  "Daily Mail": 10,
+  "Daily Mail": 11,
   "Telegraph": 7,
   "Independent": 1,
   "Express": 0,
@@ -21,14 +21,14 @@
   "인터풋볼": 1,
   "풋볼리스트": 0,
   "베스트일레븐": 1,
-  "구글뉴스(한국어)": 42,
+  "구글뉴스(한국어)": 43,
   "Talk Chelsea": 10,
   "Chelsea News": 10,
   "The Chelsea Blog": 10,
   "Chelsea Supporters Trust": 10,
   "첼시 공식": 80,
   "FotMob": 10,
-  "이번 상대": "Manchester City · 새 기사 114건"
+  "이번 상대": "Manchester City · 새 기사 113건"
  },
  "match": {
   "id": "6095752177796555232",
@@ -40,6 +40,16 @@
   "kickoff": 1797096600000,
   "state": "pre",
   "items": [
+   {
+    "id": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5EM2tqZG5aaVkzMmg0WERORi1nY2RjbnJRaFBFRVBDTk55Q2ZJV21DemFFbXVhekx1eUt6c3J1bG0yNko1TXdWTlF4MDlVOXEzYjhEVU82TFhFRDFxcDBoQXpfNHA1SUVEVlVxZW92ODZMU0xuTWt4Q3JR?oc=5",
+    "title": "Why Emmanuel Emegha Missed Starting vs Liverpool and How He Can Force His Way In at Man City",
+    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5EM2tqZG5aaVkzMmg0WERORi1nY2RjbnJRaFBFRVBDTk55Q2ZJV21DemFFbXVhekx1eUt6c3J1bG0yNko1TXdWTlF4MDlVOXEzYjhEVU82TFhFRDFxcDBoQXpfNHA1SUVEVlVxZW92ODZMU0xuTWt4Q3JR?oc=5",
+    "source": "Dave.Sport",
+    "date": 1796839200000,
+    "added": 1796842618198,
+    "tag": "상대 소식",
+    "titleKo": "에마뉘엘 에메가가 리버풀과의 경기에서 선발 출전하지 못한 이유와 맨체스터 시티에서 주전 자리를 차지할 수 있는 방법"
+   },
    {
     "id": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNMUtQTUxBTjBKbWQtbF9YYnROSDYtaDBOMGFaU1lUaGgyLXRKR2Ficm9PQ0hlWG5reUJiRWQ4TEhDeUNWQWE1aDliOGNNbW9EeUxaUWxma0tmQ0tsQzV1Q3pYLVhodTZlUWl6Q3ZxRy12UnlLUV9obmZJc3FXM2ZPUkhORUI5SlRfT045NGJ4dTd6dEE4QTBNdTRfTQ?oc=5",
     "title": "Manchester City vs Chelsea Premier League preview: Wounded Cityzens collide with resurgent Blues",
@@ -239,6 +249,16 @@
     "added": 1796809506244,
     "tag": "상대 소식",
     "titleKo": "엔조 페르난데스: 바르셀로나전 이후 화가 났고, 첼시를 상대로는 골을 넣어도 세리머니를 하지 않을 겁니다."
+   },
+   {
+    "id": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNNUNlQ2VqRmxyNHR5NVlLMEtJcF81dWgyWFZJdnBSMlpvTTN3VHFQQm1LRmQtNlpYcUp3THpoeEJ2MXlnZUJZdUw5TEd3OUVsOHdfdmk1TlpycXlGUm1lRm8yVmtMcGx3TGNCQUpJV25XWDhnRk10ZHp4emxhM1NqTXV6TVpTRTJJNFkxYS1walhVQlVqWEFJYQ?oc=5",
+    "title": "City v Chelsea: Don’t miss Battle of the Blues with tickets still available",
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNNUNlQ2VqRmxyNHR5NVlLMEtJcF81dWgyWFZJdnBSMlpvTTN3VHFQQm1LRmQtNlpYcUp3THpoeEJ2MXlnZUJZdUw5TEd3OUVsOHdfdmk1TlpycXlGUm1lRm8yVmtMcGx3TGNCQUpJV25XWDhnRk10ZHp4emxhM1NqTXV6TVpTRTJJNFkxYS1walhVQlVqWEFJYQ?oc=5",
+    "source": "Manchester City FC",
+    "date": 1796803200000,
+    "added": 1796842618197,
+    "tag": "상대 소식",
+    "titleKo": "맨체스터 시티 vs 첼시: 아직 티켓이 남아 있는 '블루 더비'를 놓치지 마세요"
    },
    {
     "id": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNeXhBS0xsclNBcXlDUFpnTFZXSzFkUm9QNjRiUlhDU1pIR0RqZnE3OU9CQUVkQVNBY2RhdGROdzByV1hVd2EybUttYm01NXdVLWRrcXBra2h0Tlc1ajR4UVFSSUY1LU1haFdrTGFBOEcxSWd1Ym5QLXVkVWM3cUwwcXVpUWRvQ0NU?oc=5",
@@ -819,26 +839,6 @@
     "added": 1796729691570,
     "tag": "상대 소식",
     "titleKo": "바르셀로나 vs 맨체스터 시티: 맨체스터 시티와의 재회를 앞두고 로드리가 전 소속팀에 대해 질문을 받음"
-   },
-   {
-    "id": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPVWRMWUJ6aE9vdEpCQzlkZVAyU1dILUNPeGRfTFI5b1dyLWt2THlRbTQ3bGZxd2pidUR0U1M2aUtsR1VJd01LMV9ieXlVWDdFZmJQcFFYX2FHRDVHOE5ucURfWnJBOXpKdGNZa053MEZ5Z0hCeUpncTJkRFRFM1Iwa085MzFWcXJDR1hJaGpxc3JZTzRpV01kRnBQTHItUEZuUngtNC1OLW84ZUlDTktNRF9iajZkMXlSdm9aMTR1OHZObkpZdW82alJab2o1aHFHTTBfV0hSRmtvcUlXWXRla21MdWx5QWRTT0hCdU5n?oc=5",
-    "title": "Barcelona vs Man City lineups: Predicted XIs and confirmed team news",
-    "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPVWRMWUJ6aE9vdEpCQzlkZVAyU1dILUNPeGRfTFI5b1dyLWt2THlRbTQ3bGZxd2pidUR0U1M2aUtsR1VJd01LMV9ieXlVWDdFZmJQcFFYX2FHRDVHOE5ucURfWnJBOXpKdGNZa053MEZ5Z0hCeUpncTJkRFRFM1Iwa085MzFWcXJDR1hJaGpxc3JZTzRpV01kRnBQTHItUEZuUngtNC1OLW84ZUlDTktNRF9iajZkMXlSdm9aMTR1OHZObkpZdW82alJab2o1aHFHTTBfV0hSRmtvcUlXWXRla21MdWx5QWRTT0hCdU5n?oc=5",
-    "source": "London Evening Standard",
-    "date": 1796718252000,
-    "added": 1796729691570,
-    "tag": "라인업·팀뉴스",
-    "titleKo": "바르셀로나 vs 맨체스터 시티 선발 명단: 예상 선발 명단 및 확정된 팀 소식"
-   },
-   {
-    "id": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNQU9HSXJ5ZFotNWFGX0RzbVBoRU5RbXFDN2lZQnZlSGJfWnVvSU9EdF9CS2puZnYzWWY1bHVPTnRPSWpfa0tpMjZLWngtRXY1MnNROHRpUEpKSk9BTFdkWDU1UXZ3YUZIbUh0LS1TMFNRbUlicEhGOVVjMER1Tjh5bG9UVG8tV2F0RFpjblFyNnBsN29hQXlFMV9IbGRQWmpWUG1kOU11anl1UlZ4bEhsMW1OYkdzVVRjRlVhbjNvT2U5bVpJZUVSZWJ1MHJBZGxzUHNvYm5GVHFENWRXN0E?oc=5",
-    "title": "Manchester United host Chelsea in the third round of the FA Cup, City have an easy task on paper",
-    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNQU9HSXJ5ZFotNWFGX0RzbVBoRU5RbXFDN2lZQnZlSGJfWnVvSU9EdF9CS2puZnYzWWY1bHVPTnRPSWpfa0tpMjZLWngtRXY1MnNROHRpUEpKSk9BTFdkWDU1UXZ3YUZIbUh0LS1TMFNRbUlicEhGOVVjMER1Tjh5bG9UVG8tV2F0RFpjblFyNnBsN29hQXlFMV9IbGRQWmpWUG1kOU11anl1UlZ4bEhsMW1OYkdzVVRjRlVhbjNvT2U5bVpJZUVSZWJ1MHJBZGxzUHNvYm5GVHFENWRXN0E?oc=5",
-    "source": "vijesti.me",
-    "date": 1796717508000,
-    "added": 1796722347997,
-    "tag": "상대 소식",
-    "titleKo": "맨체스터 유나이티드가 FA컵 3라운드에서 첼시를 홈으로 불러들입니다. 맨체스터 시티는 표면적으로는 쉬운 경기를 치르게 됩니다."
    }
   ]
  },
@@ -855,6 +855,18 @@
    "titleKo": "‘빌라 팬들 뒷목 잡을 폭탄 발언 터졌다!’ 첼시로 떠난 마르티네스, 6년 정든 빌라 저격...“공동묘지처럼 끔찍해, 런던행 확정되자 아내와 샴페인 땄다”",
    "imgTried": true,
    "image": "https://cdn.interfootball.co.kr/news/thumbnail/202612/700342_835825_4616_v150.jpg"
+  },
+  {
+   "id": "https://www.dailymail.com/sport/football/article-16357513/cole-palmer-mayfair-chelsea-ego.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+   "title": "'He's drunk on his own publicity': How Cole Palmer's 5am Mayfair bust-up has added to insiders' fears Chelsea star is drowning in entitlement and ego - and that he could drag Morgan Rogers down to the depths with him",
+   "link": "https://www.dailymail.com/sport/football/article-16357513/cole-palmer-mayfair-chelsea-ego.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+   "source": "Daily Mail",
+   "group": "영국 언론",
+   "date": 1796839910000,
+   "image": "https://i.dailymail.com/1s/2026/12/09/17/112992945-0-image-a-6_1796837089344.jpg",
+   "added": 1796842615876,
+   "cat": null,
+   "titleKo": "'그는 자신의 명성에 취해 있다': 콜 파머의 새벽 5시 메이페어 난동 사건이 인사이더들의 우려를 가중시켰습니다. 첼시의 스타가 특권 의식과 자아에 빠져들고 있으며, 모건 로저스를 함께 나락으로 끌어내릴 수 있다는 우려입니다."
   },
   {
    "id": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5PNHFOeEJfYVh4Z3BWcFozT3l6MGR2U2tHX0dNbUFwcWRnZ3h3d0ktY2JNQ1Y3ajhmR25Z?oc=5",
@@ -912,6 +924,17 @@
    "added": 1796833899734,
    "cat": null,
    "titleKo": "샤비 알론소가 리버풀의 약점을 드러내기 위해 사용한 영리한 전술 – 그리고 그 전술이 다시 사용될 가능성"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1ETEpHNXRTaTdjT3FJY2dWYlIxcWJHdGlYX1dnckdnRURWa0xsOS10aFVWZGNqU0lsLXQ2cFVMbnpMQW13dDllYW42OFc2WVU?oc=5",
+   "title": "Iraola: Liverpool must use Chelsea frustration against Porto at Anfield",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1ETEpHNXRTaTdjT3FJY2dWYlIxcWJHdGlYX1dnckdnRURWa0xsOS10aFVWZGNqU0lsLXQ2cFVMbnpMQW13dDllYW42OFc2WVU?oc=5",
+   "source": "懂球帝",
+   "group": "영국 언론",
+   "date": 1796833200000,
+   "added": 1796842615876,
+   "cat": null,
+   "titleKo": "이라올라: 리버풀은 첼시의 좌절감을 안필드에서 포르투를 상대로 이용해야 합니다."
   },
   {
    "id": "https://www.talkchelsea.net/news/chelsea-big-transfer-mistake-now-valued-at-e80m/",
@@ -1611,6 +1634,17 @@
    "added": 1796802856929,
    "cat": "오피셜",
    "titleKo": "맨체스터 시티 vs 첼시 경기 프리뷰: TV 채널, 킥오프 시간 및 시청 방법 | 뉴스 | 공식 사이트"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiakFVX3lxTE80UHN0MTZYNkZLZ1N3S3RibXNDWXVSX1FEOTBaZmp1Yjhua19TNTBHYU5sOXNPRmJtcWROM0VXM3lzdWo1b2xpZGJnc0ZPbHZINWZuU3ZraFk3Y3BHMEFvTDB6X195UFZ2NGc?oc=5",
+   "title": "'첼시' 파머·로저스, 여성 12명과 호텔 입장 시도... 무슨 일?",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE80UHN0MTZYNkZLZ1N3S3RibXNDWXVSX1FEOTBaZmp1Yjhua19TNTBHYU5sOXNPRmJtcWROM0VXM3lzdWo1b2xpZGJnc0ZPbHZINWZuU3ZraFk3Y3BHMEFvTDB6X195UFZ2NGc?oc=5",
+   "source": "금강일보",
+   "group": "한국 언론",
+   "date": 1796797439000,
+   "added": 1796842615876,
+   "cat": null,
+   "titleKo": "'첼시' 파머·로저스, 여성 12명과 호텔 입장 시도... 무슨 일?"
   },
   {
    "id": "https://www.caughtoffside.com/2026/12/09/laurence-stewart-to-snub-man-united-for-al-ahli/",
@@ -3836,6 +3870,17 @@
    "titleKo": "리버풀이 첼시를 꺾은 경기에서 로메오 라비아가 첼시 스타에게 고함을 지르는 장면이 포착되었으며, 사비 알론소가 리스 제임스에게 힘을 실어주었습니다."
   },
   {
+   "id": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOc1BpT1pKZndTMHJfNjhvWWVKZm5ZUWFvdUk3R2hEZWJzYldCaW04WjVUYU8tc0t1SjlMWll2ODdwcFRhLUdYVDA0RG5pbi02dld4VUhoV2dyMlRjUVdRUHkzdVRPNmpfMXpld2FiWXhzWExxcGhBX2ZpUjE5YVlCelJYejlVTDlOOGUtWHY5RmFsdElJZFZiaTA1LUpUbS1mVkVHMm10b1lVMlRNcWE3ag?oc=5",
+   "title": "FA Cup third round draw 2026/27: How to watch, Chelsea's ball number and fixture dates",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOc1BpT1pKZndTMHJfNjhvWWVKZm5ZUWFvdUk3R2hEZWJzYldCaW04WjVUYU8tc0t1SjlMWll2ODdwcFRhLUdYVDA0RG5pbi02dld4VUhoV2dyMlRjUVdRUHkzdVRPNmpfMXpld2FiWXhzWExxcGhBX2ZpUjE5YVlCelJYejlVTDlOOGUtWHY5RmFsdElJZFZiaTA1LUpUbS1mVkVHMm10b1lVMlRNcWE3ag?oc=5",
+   "source": "첼시 공식",
+   "group": "공식·FotMob",
+   "date": 1796644800000,
+   "added": 1796842615877,
+   "cat": null,
+   "titleKo": "2026/27 FA컵 3라운드 대진 추첨: 시청 방법, 첼시의 공 번호 및 경기 일정"
+  },
+  {
    "id": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1GM3pBQmlweURtaFhjM3VnWUNEUzM5SnlULVp2d05WMUdGZnBQeTlsOUZBc2ZmZHh2b2VSbzNCWngtcXdEVTdmX2ZLWGxXcUk?oc=5",
    "title": "Chelsea's Emmanuel Emegha Shares Mopepe Amapiano Dance Video After 3-0 Win Over Liverpool",
    "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1GM3pBQmlweURtaFhjM3VnWUNEUzM5SnlULVp2d05WMUdGZnBQeTlsOUZBc2ZmZHh2b2VSbzNCWngtcXdEVTdmX2ZLWGxXcUk?oc=5",
@@ -4209,52 +4254,6 @@
    "added": 1796592248176,
    "cat": "이적",
    "titleKo": "애스턴 빌라, 하비 엘리엇과 비교되는 알레한드로 가르나초에 대한 새로운 이적 메시지 전달(단독)"
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOV3Q3YnRuaXV5NzJsX0tQSlEtTzFPT0U2cUlXRHlQbFVha2hjTmlrY05OMl96aEZJLThibGx6UlZjaGlBSjB6NXd6aWNmR2NlZTFOdWc1c2tNTlM3YmJLdUVmQVYxb3FOdnBDWmFXUXZBWFRiandaYzRyM3JBMEtFbEZOWlE2a3VmTXMtMHlfcGFrUE5ib3hVM29aR3ZSU3BrbHpBdjB6U0N2SFJBbWM5MnZPd2NKVFBLdXpncW9OQQ?oc=5",
-   "title": "Chelsea have got it spot-on with Xabi Alonso as 'clear' sack plan revealed - Expert",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOV3Q3YnRuaXV5NzJsX0tQSlEtTzFPT0U2cUlXRHlQbFVha2hjTmlrY05OMl96aEZJLThibGx6UlZjaGlBSjB6NXd6aWNmR2NlZTFOdWc1c2tNTlM3YmJLdUVmQVYxb3FOdnBDWmFXUXZBWFRiandaYzRyM3JBMEtFbEZOWlE2a3VmTXMtMHlfcGFrUE5ib3hVM29aR3ZSU3BrbHpBdjB6U0N2SFJBbWM5MnZPd2NKVFBLdXpncW9OQQ?oc=5",
-   "source": "Football Insider",
-   "group": "영국 언론",
-   "date": 1796586300000,
-   "added": 1796698354555,
-   "cat": null,
-   "titleKo": "첼시, 사비 알론소 영입에 대한 '명확한' 해임 계획이 밝혀지면서 적중 - 전문가"
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBGcmFtX2Y2QXQzUVNsY2U3T1JaeE9xLS1jNnRaT2FJTUljRjdPemVEX0RVSUJlSENZZVpkVmJqN2JVZUxYZDM0YWk2blF3cFE?oc=5",
-   "title": "Caicedo stars as Chelsea beat Liverpool 3-0; Joe Cole calls him best in the world",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBGcmFtX2Y2QXQzUVNsY2U3T1JaeE9xLS1jNnRaT2FJTUljRjdPemVEX0RVSUJlSENZZVpkVmJqN2JVZUxYZDM0YWk2blF3cFE?oc=5",
-   "source": "懂球帝",
-   "group": "영국 언론",
-   "date": 1796585820000,
-   "added": 1796611913668,
-   "cat": null,
-   "titleKo": "카이세도가 활약하며 첼시가 리버풀을 3-0으로 이겼습니다. 조 콜은 그를 세계 최고의 선수라고 평가했습니다."
-  },
-  {
-   "id": "https://www.standard.co.uk/sport/football/tottenham-chelsea-arsenal-fc-b1307897.html",
-   "title": "How Tottenham built on Chelsea win to suffocate Arsenal in north London derby",
-   "link": "https://www.standard.co.uk/sport/football/tottenham-chelsea-arsenal-fc-b1307897.html",
-   "source": "Evening Standard",
-   "group": "영국 언론",
-   "date": 1796584588000,
-   "image": "https://static.standard.co.uk/2026/12/06/19/2307978421..?width=1200&auto=webp&crop=3%3A2",
-   "added": 1796585975059,
-   "cat": null,
-   "titleKo": "토트넘이 첼시전 승리를 발판 삼아 북런던 더비에서 아스널을 압도한 방법"
-  },
-  {
-   "id": "https://www.thesun.co.uk/sport/41288616/morgan-rogers-chelsea-xabi-alonso-liverpool/",
-   "title": "‘We need to understand’ – Morgan Rogers reveals ‘ruthless’ clear-the-air talks paved way for Chelsea thumping Liverpool",
-   "link": "https://www.thesun.co.uk/sport/41288616/morgan-rogers-chelsea-xabi-alonso-liverpool/",
-   "source": "The Sun",
-   "group": "영국 언론",
-   "date": 1796583665000,
-   "image": "https://www.thesun.co.uk/wp-content%2Fuploads%2F2026%2F12%2FDK-OP-ROGERS.jpg?quality%3D90%26strip%3Dall",
-   "added": 1796585975059,
-   "cat": "이적",
-   "titleKo": "‘우리는 이해해야 합니다’ – 모건 로저스, 첼시의 리버풀 대승을 이끈 ‘무자비한’ 솔직한 대화에 대해 밝히다"
   }
  ]
 }
