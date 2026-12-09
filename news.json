@@ -1,34 +1,34 @@
 {
- "updated": 1796842623388,
+ "updated": 1796846999097,
  "stats": {
   "BBC Sport": 24,
   "Sky Sports": 0,
-  "talkSPORT": 3,
+  "talkSPORT": "실패: 기사 목록 없음",
   "The Guardian": "실패: 403",
   "football.london": 25,
   "Evening Standard": 4,
-  "The Sun": 1,
+  "The Sun": "실패: 기사 목록 없음",
   "Mirror": 1,
   "Daily Mail": 11,
   "Telegraph": 7,
   "Independent": 1,
   "Express": 0,
   "Sports Mole": 8,
-  "CaughtOffside": 1,
+  "CaughtOffside": 2,
   "90min": 1,
-  "The Athletic": 4,
-  "구글뉴스(영어)": 60,
+  "The Athletic": 3,
+  "구글뉴스(영어)": 61,
   "인터풋볼": 1,
   "풋볼리스트": 0,
   "베스트일레븐": 1,
-  "구글뉴스(한국어)": 43,
+  "구글뉴스(한국어)": 41,
   "Talk Chelsea": 10,
   "Chelsea News": 10,
   "The Chelsea Blog": 10,
   "Chelsea Supporters Trust": 10,
   "첼시 공식": 80,
   "FotMob": 10,
-  "이번 상대": "Manchester City · 새 기사 113건"
+  "이번 상대": "Manchester City · 새 기사 112건"
  },
  "match": {
   "id": "6095752177796555232",
@@ -40,6 +40,16 @@
   "kickoff": 1797096600000,
   "state": "pre",
   "items": [
+   {
+    "id": "https://news.google.com/rss/articles/CBMickFVX3lxTE5kMUJZVmtNSFZwejltQ0ZZZFpDQTE2LThuVlpVSEZfZ0NlQ3l1TkVyZ0ZyQS1rTnJRXzZ6UUJ4aW5MbnJockQ1bTJBMmxGX2wtODBldXVmNVVwLVZFemIzN1h0MFZSdzUtVExKZ3llVWg1Zw?oc=5",
+    "title": "“맨유 우승 메달 레알 라커룸에서 받을게!” 무리뉴의 여전한 입담...맨시티 재정 규정 위반 혐의에 대해 B.실바와 농담 주고받아",
+    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5kMUJZVmtNSFZwejltQ0ZZZFpDQTE2LThuVlpVSEZfZ0NlQ3l1TkVyZ0ZyQS1rTnJRXzZ6UUJ4aW5MbnJockQ1bTJBMmxGX2wtODBldXVmNVVwLVZFemIzN1h0MFZSdzUtVExKZ3llVWg1Zw?oc=5",
+    "source": "포포투",
+    "date": 1796842800000,
+    "added": 1796846993683,
+    "tag": "상대 소식",
+    "titleKo": "“맨유 우승 메달 레알 라커룸에서 받을게!” 무리뉴의 여전한 입담...맨시티 재정 규정 위반 혐의에 대해 B.실바와 농담 주고받아"
+   },
    {
     "id": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5EM2tqZG5aaVkzMmg0WERORi1nY2RjbnJRaFBFRVBDTk55Q2ZJV21DemFFbXVhekx1eUt6c3J1bG0yNko1TXdWTlF4MDlVOXEzYjhEVU82TFhFRDFxcDBoQXpfNHA1SUVEVlVxZW92ODZMU0xuTWt4Q3JR?oc=5",
     "title": "Why Emmanuel Emegha Missed Starting vs Liverpool and How He Can Force His Way In at Man City",
@@ -229,6 +239,16 @@
     "added": 1796821151241,
     "tag": "라인업·팀뉴스",
     "titleKo": "첼시 부상자 소식: 주앙 페드로, 라크루아, 하토의 최근 복귀일"
+   },
+   {
+    "id": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNcWpEdlBKNTllQkVKYzdxTjRpV1UtYW9MdjY1YURveWphOVdEYUlmb0xPTDc2T3d4b1Bxb1FGXy1BSl9FdHdrZllIVVBaRDVNbnV1ZjdWVXRUblZzSTZfT2RqT0VUU2p0NHYyY0M0bTBfRUw3YU02Q29NX3NvNFV1b2lxeUZzNmJudlhkbWExM3RGMGtudDZEM3pjdnN0SEQySWlxdFMyRUdqc2VpRHRFRW5IVdIBuAFBVV95cUxQWXZXVlBYY3NHWURYMWtqRFlCZEpzQWtCbU5MMXM4SDRqQTEtRnRjeXRITXFuazFDNTNyM3l1Vjh2TGh0QW94QmpEa2JxQ3BQUmg3enBPcUdDLVk4a0xvMWJMcE0ydzV6czhQX3BTT3QxWVhMeTNVNFlHMFFqeTNseHRZNm12SGNIOXIzM0J2eGN2aVVwcndQYXgzMUdDdGNpdVlHYXpUbnlZakVPY1JINjJHWDIzZ09F?oc=5",
+    "title": "Manchester City financial rule breaches: The 10 most interesting findings",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNcWpEdlBKNTllQkVKYzdxTjRpV1UtYW9MdjY1YURveWphOVdEYUlmb0xPTDc2T3d4b1Bxb1FGXy1BSl9FdHdrZllIVVBaRDVNbnV1ZjdWVXRUblZzSTZfT2RqT0VUU2p0NHYyY0M0bTBfRUw3YU02Q29NX3NvNFV1b2lxeUZzNmJudlhkbWExM3RGMGtudDZEM3pjdnN0SEQySWlxdFMyRUdqc2VpRHRFRW5IVdIBuAFBVV95cUxQWXZXVlBYY3NHWURYMWtqRFlCZEpzQWtCbU5MMXM4SDRqQTEtRnRjeXRITXFuazFDNTNyM3l1Vjh2TGh0QW94QmpEa2JxQ3BQUmg3enBPcUdDLVk4a0xvMWJMcE0ydzV6czhQX3BTT3QxWVhMeTNVNFlHMFFqeTNseHRZNm12SGNIOXIzM0J2eGN2aVVwcndQYXgzMUdDdGNpdVlHYXpUbnlZakVPY1JINjJHWDIzZ09F?oc=5",
+    "source": "Al Jazeera",
+    "date": 1796809402000,
+    "added": 1796846993682,
+    "tag": "상대 소식",
+    "titleKo": "맨체스터 시티의 재정 규정 위반: 가장 흥미로운 10가지 조사 결과"
    },
    {
     "id": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQNnUtSTJTTmpwYkxhenU2UjhLbFlCYkFLSkJCN2lCajFNRkYxRkJETzFtd3FvbHR6emQyeUdua2pOWEZuT3Bka3NkcE5YdjctQU9hZHlONlE4YmtIbEpFNnZOc0tuZFdLaUZHdlpxLWtWWS1tR3JqX2cwYmRFNnhmblhRZDV6Zw?oc=5",
@@ -819,26 +839,6 @@
     "added": 1796733641678,
     "tag": "라인업·팀뉴스",
     "titleKo": "경기 프리뷰 | FC 바르셀로나 vs 맨체스터 시티"
-   },
-   {
-    "id": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNQkhIUTV3LUJRcWs0UEpHZWZQZkRNZkl0RldpVjlaS1d6UUJrODJuY1JhVWFqTXpCOF9TMy1wSFFwWklLZzF1NEwyQk5UZXFoS2FIcV9NRWtJeUZjaWlnZlJVUVNTR05YYVYyOEFtZ2l1OEFzYjNjcjRJYjAtbWpBamJhbmp6X1FYSkxWQVh5eWRDZkVWRDg2cWpzT3BlVkdRSUNRVVU3Rm9Fc0l4blVfbVlaUVNjWDg2UDMtSkk0clNxY1hIeVBDelhZSmI5am5NaEdxb3lycWxTVTRFRTRlYnVhSlI4b190d2NtQlU1OTI5QQ?oc=5",
-    "title": "Manchester City news: Guehi 'really struggling at the moment' - Hart",
-    "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNQkhIUTV3LUJRcWs0UEpHZWZQZkRNZkl0RldpVjlaS1d6UUJrODJuY1JhVWFqTXpCOF9TMy1wSFFwWklLZzF1NEwyQk5UZXFoS2FIcV9NRWtJeUZjaWlnZlJVUVNTR05YYVYyOEFtZ2l1OEFzYjNjcjRJYjAtbWpBamJhbmp6X1FYSkxWQVh5eWRDZkVWRDg2cWpzT3BlVkdRSUNRVVU3Rm9Fc0l4blVfbVlaUVNjWDg2UDMtSkk0clNxY1hIeVBDelhZSmI5am5NaEdxb3lycWxTVTRFRTRlYnVhSlI4b190d2NtQlU1OTI5QQ?oc=5",
-    "source": "BBC",
-    "date": 1796721942000,
-    "added": 1796726062984,
-    "tag": "상대 소식",
-    "titleKo": "맨체스터 시티 뉴스: 하트, \"게히는 현재 정말 어려움을 겪고 있다\""
-   },
-   {
-    "id": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNampxNWdzTmEtSXNmZmhCd0JSclp2SGVzUE84SGNldlJYVEhmQlNKU2VXSVA3WmQ2QS1GbmVHem5rOGpvRGpjVy1Dc3loVnFPeXQ5WU5BMy1KdnpaRzdwWjlWX25idWhkSjNUaVZUeGEyWkJUcFY3bW5pZ1EzQjN0TktnSGZXaktRTGdOamhjRWVYRW1DZ3JTNDkzUFp0Ni1zN2VhZmZldXp1ZGhRQ3BGSnU2b3RRMHI3QWlrSHRnTENxajRrMl9fMV9ZSTlnbVU3dUE?oc=5",
-    "title": "Barcelona vs Man City: Rodri quizzed on Man City charges ahead of reunion with old club",
-    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNampxNWdzTmEtSXNmZmhCd0JSclp2SGVzUE84SGNldlJYVEhmQlNKU2VXSVA3WmQ2QS1GbmVHem5rOGpvRGpjVy1Dc3loVnFPeXQ5WU5BMy1KdnpaRzdwWjlWX25idWhkSjNUaVZUeGEyWkJUcFY3bW5pZ1EzQjN0TktnSGZXaktRTGdOamhjRWVYRW1DZ3JTNDkzUFp0Ni1zN2VhZmZldXp1ZGhRQ3BGSnU2b3RRMHI3QWlrSHRnTENxajRrMl9fMV9ZSTlnbVU3dUE?oc=5",
-    "source": "Sky Sports",
-    "date": 1796720735000,
-    "added": 1796729691570,
-    "tag": "상대 소식",
-    "titleKo": "바르셀로나 vs 맨체스터 시티: 맨체스터 시티와의 재회를 앞두고 로드리가 전 소속팀에 대해 질문을 받음"
    }
   ]
  },
@@ -855,6 +855,30 @@
    "titleKo": "‘빌라 팬들 뒷목 잡을 폭탄 발언 터졌다!’ 첼시로 떠난 마르티네스, 6년 정든 빌라 저격...“공동묘지처럼 끔찍해, 런던행 확정되자 아내와 샴페인 땄다”",
    "imgTried": true,
    "image": "https://cdn.interfootball.co.kr/news/thumbnail/202612/700342_835825_4616_v150.jpg"
+  },
+  {
+   "id": "https://www.caughtoffside.com/2026/12/09/chelsea-antonio-nusa-personal-terms-agreed-arsenal-transfer-indy-kaila/",
+   "title": "Chelsea agree personal terms with €80m-rated attacker with 10 goals and nine assists this season – report",
+   "link": "https://www.caughtoffside.com/2026/12/09/chelsea-antonio-nusa-personal-terms-agreed-arsenal-transfer-indy-kaila/",
+   "source": "CaughtOffside",
+   "group": "영국 언론",
+   "date": 1796846673000,
+   "image": "https://icdn.caughtoffside.com/2026/11/COS-Featured_Hero-Image-Templates-19.jpg",
+   "added": 1796846991769,
+   "cat": null,
+   "titleKo": "첼시, 이번 시즌 10골 9도움을 기록한 시장 가치 8천만 유로의 공격수와 개인 조건에 합의 – 보도"
+  },
+  {
+   "id": "https://www.sportsmole.co.uk/football/chelsea/feature/romeo-lavia-vindicates-gus-poyet-with-chelsea-resurgence_610847.html",
+   "title": "'I don't know why he doesn't play more' – Chelsea legend's Romeo Lavia assessment looks increasingly justified",
+   "link": "https://www.sportsmole.co.uk/football/chelsea/feature/romeo-lavia-vindicates-gus-poyet-with-chelsea-resurgence_610847.html",
+   "source": "Sports Mole",
+   "group": "영국 언론",
+   "date": 1796841905000,
+   "image": "https://www.sportsmole.co.uk/thumbor/xqpMGF-BB6l_XRyEDoFZEORfCIQ=/1200x0/smart/filters:format(webp)/https%3A%2F%2Fsportsmole-media-prod.s3.gra.io.cloud.ovh.net%2Fuploads%2F2026%2F12%2Flavia-chelsea-6b19a19e54706600143654.jpg",
+   "added": 1796846991769,
+   "cat": null,
+   "titleKo": "'왜 그가 더 많이 출전하지 않는지 모르겠습니다' – 첼시의 전설이 내린 로메오 라비아에 대한 평가는 점점 더 타당성을 인정받고 있습니다."
   },
   {
    "id": "https://www.dailymail.com/sport/football/article-16357513/cole-palmer-mayfair-chelsea-ego.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
@@ -891,6 +915,17 @@
    "titleKo": "예언적이었나? - 첼시 듀오의 새벽 5시 호텔 사건 이후 게리 네빌이 콜 파머와 모건 로저스에게 한 경고가 다시 화제가 되다"
   },
   {
+   "id": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQTE5PcWYtYUlSeDhnaFdMUTFaM0VKWFNvS1FFS05pWkhpTUJSc3ZNT01fMndDQ195Z0lnNUx3UmpLM3Jpc1dnbllmSWpnNDVwOUFiZUs4bnlfbHFHWVd4SWZVUFItVkZFeXBrYWV3Mm5PdzBrbEhJcGRWWXhxaWNkakVaR1pFNTh2ZmN6MHd6UDR4LWlZN29JZ0gxc2hsMGs4S1dOWWFyLTExOHNkN0E?oc=5",
+   "title": "Chelsea Women's Constant Contact November Goal of the Month revealed!",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQTE5PcWYtYUlSeDhnaFdMUTFaM0VKWFNvS1FFS05pWkhpTUJSc3ZNT01fMndDQ195Z0lnNUx3UmpLM3Jpc1dnbllmSWpnNDVwOUFiZUs4bnlfbHFHWVd4SWZVUFItVkZFeXBrYWV3Mm5PdzBrbEhJcGRWWXhxaWNkakVaR1pFNTh2ZmN6MHd6UDR4LWlZN29JZ0gxc2hsMGs4S1dOWWFyLTExOHNkN0E?oc=5",
+   "source": "첼시 공식",
+   "group": "공식·FotMob",
+   "date": 1796835600000,
+   "added": 1796846991771,
+   "cat": null,
+   "titleKo": "첼시 여자팀의 11월 '콘스탄트 콘택트 이달의 골'이 공개되었습니다!"
+  },
+  {
    "id": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE10M05rRWNWeHpnMU9IZjIzVkpZak9PaUczNVAzXzk1Qm91NHlfQ2xzVVM1T3lKZFhXWkxLYVJjWkI5cURUUU5CblZQSkdKUXRwSTVRQ3pUWQ?oc=5",
    "title": "Give your loved ones a VIP matchday or tour of Chelsea FC, London's Home of Trophies, this Christmas",
    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE10M05rRWNWeHpnMU9IZjIzVkpZak9PaUczNVAzXzk1Qm91NHlfQ2xzVVM1T3lKZFhXWkxLYVJjWkI5cURUUU5CblZQSkdKUXRwSTVRQ3pUWQ?oc=5",
@@ -924,6 +959,17 @@
    "added": 1796833899734,
    "cat": null,
    "titleKo": "샤비 알론소가 리버풀의 약점을 드러내기 위해 사용한 영리한 전술 – 그리고 그 전술이 다시 사용될 가능성"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1XT21GX2ZHQ3JQNzRVSkVQRjB1N2lyY1FfbnplbzAwdWVmbmlfbWZibkpaeHBpVjhkc3BzeWRKSGZvbFlGVUtwbnNyaU1fWHc?oc=5",
+   "title": "Van Dijk: Liverpool must push forwards again against FC Porto after Chelsea loss",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1XT21GX2ZHQ3JQNzRVSkVQRjB1N2lyY1FfbnplbzAwdWVmbmlfbWZibkpaeHBpVjhkc3BzeWRKSGZvbFlGVUtwbnNyaU1fWHc?oc=5",
+   "source": "懂球帝",
+   "group": "영국 언론",
+   "date": 1796833200000,
+   "added": 1796846991770,
+   "cat": null,
+   "titleKo": "반 다이크: 리버풀은 첼시전 패배 후 FC 포르투를 상대로 다시 공격을 펼쳐야 합니다"
   },
   {
    "id": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1ETEpHNXRTaTdjT3FJY2dWYlIxcWJHdGlYX1dnckdnRURWa0xsOS10aFVWZGNqU0lsLXQ2cFVMbnpMQW13dDllYW42OFc2WVU?oc=5",
@@ -4209,51 +4255,6 @@
    "added": 1796729689343,
    "cat": null,
    "titleKo": "첼시%2520FC%252525252525252"
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA2YUtjc2FuUS1UVDZqX251b1BOdDBWZDRjcS0waDlfN2dKaFFQOUtXUXRxWmhack1vS0Q0OTZwVTRLd19kc2I2TzB1dGdkeXAwSmREVnVtcjlSbHVDNFd2bnZSb0I?oc=5",
-   "title": "첼시, 리버풀 3-0 완파…프리미어리그 순위 경쟁",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA2YUtjc2FuUS1UVDZqX251b1BOdDBWZDRjcS0waDlfN2dKaFFQOUtXUXRxWmhack1vS0Q0OTZwVTRLd19kc2I2TzB1dGdkeXAwSmREVnVtcjlSbHVDNFd2bnZSb0I?oc=5",
-   "source": "bnt뉴스",
-   "group": "한국 언론",
-   "date": 1796591563000,
-   "added": 1796592248177,
-   "cat": null,
-   "titleKo": "첼시, 리버풀 3-0 완파…프리미어리그 순위 경쟁"
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBaWEJxWUdVSEZiazFPQU1hdHc0OTVsbmdBNWNXZTRiSlNDNlpCMlBnSUxJdnVjRVcwTlF6VTdSWHMwQUdtVWU5bDM5MEpZMzNWMFFCUk5oTGh1OUNSbUJHdmtLTmZZMVdPMlgydw?oc=5",
-   "title": "Milton Keynes Dons vs Chelsea FC Reserves prediction market contracts",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBaWEJxWUdVSEZiazFPQU1hdHc0OTVsbmdBNWNXZTRiSlNDNlpCMlBnSUxJdnVjRVcwTlF6VTdSWHMwQUdtVWU5bDM5MEpZMzNWMFFCUk5oTGh1OUNSbUJHdmtLTmZZMVdPMlgydw?oc=5",
-   "source": "懂球帝",
-   "group": "영국 언론",
-   "date": 1796590448000,
-   "added": 1796603347597,
-   "cat": null,
-   "titleKo": "밀턴 케인스 돈스 vs 첼시 FC 리저브 경기 예측 마켓 계약"
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMiowRBVV95cUxPSVNQRVNpS09JQUdyYlBPalB6bHZKVHlwMEJ4dndpUV9sRWppM2FaQklPY2RlTy1adlE1QmVtWDZYeUhKQkVHVWxUY0x3Vk43a0pwUjExa09jaFVUVkJBT2Y3SmNQcVE4ZzA4Q1FVZHRsSmdjQTlKa2RUcml6S1d2cV9QRnktN0xqSEo1eUVRVjZTOGp2ZE93WVBjYjdkWUtPY005aEpoM1lBWnhiekRNMTVTNTNlY1pUODNBbGJPVUpjUnNNeWVWUUVVYkt6RFZyRWN0bEtpdzVyX250ZmtpSDh3dm9KbWN2ZnhwMnJNN2NPX3RVT0RqOGVERnkyMGdJSHV2akJmdy02VFNhVkxvYllZUDdMMEY3RmhWUjduUTh6Z1VkSmhwZHdsZkV6eUExMmJJaDZheW9tcFB2emNtTFc0UUtERTF5Y0Vlc1A2ZmMyOGc2dklEelB1eFRPNGJ3ZmttSXdQUEVENFZ3dWVMMDhMSE1ZUVM4bkN2bGJuRlNINld4Rm51UEc0T2JjbURmZzZZRkIzOGxnaUs4cVdkdzZMclNhVUlJdk1yV095dEk4b2ZEYkNZSjJRR3RTaldybTljYUtUY2Z0VW0xSWQ0NklwemFST0gyNHFjSmEwVmVtQmo0RXF3ODlhd25SQ3g1M3RBZTcwMU1Ed2Y3YWZUYV9SamlvYzhSUmc5QWlaWWRuUVhpcUkwYjBna20tbTBWaVBR?oc=5",
-   "title": "chelsea%25252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252520fc%2525252525252525252",
-   "link": "https://news.google.com/rss/articles/CBMiowRBVV95cUxPSVNQRVNpS09JQUdyYlBPalB6bHZKVHlwMEJ4dndpUV9sRWppM2FaQklPY2RlTy1adlE1QmVtWDZYeUhKQkVHVWxUY0x3Vk43a0pwUjExa09jaFVUVkJBT2Y3SmNQcVE4ZzA4Q1FVZHRsSmdjQTlKa2RUcml6S1d2cV9QRnktN0xqSEo1eUVRVjZTOGp2ZE93WVBjYjdkWUtPY005aEpoM1lBWnhiekRNMTVTNTNlY1pUODNBbGJPVUpjUnNNeWVWUUVVYkt6RFZyRWN0bEtpdzVyX250ZmtpSDh3dm9KbWN2ZnhwMnJNN2NPX3RVT0RqOGVERnkyMGdJSHV2akJmdy02VFNhVkxvYllZUDdMMEY3RmhWUjduUTh6Z1VkSmhwZHdsZkV6eUExMmJJaDZheW9tcFB2emNtTFc0UUtERTF5Y0Vlc1A2ZmMyOGc2dklEelB1eFRPNGJ3ZmttSXdQUEVENFZ3dWVMMDhMSE1ZUVM4bkN2bGJuRlNINld4Rm51UEc0T2JjbURmZzZZRkIzOGxnaUs4cVdkdzZMclNhVUlJdk1yV095dEk4b2ZEYkNZSjJRR3RTaldybTljYUtUY2Z0VW0xSWQ0NklwemFST0gyNHFjSmEwVmVtQmo0RXF3ODlhd25SQ3g1M3RBZTcwMU1Ed2Y3YWZUYV9SamlvYzhSUmc5QWlaWWRuUVhpcUkwYjBna20tbTBWaVBR?oc=5",
-   "source": "Football.com",
-   "group": "영국 언론",
-   "date": 1796588519000,
-   "added": 1796729689343,
-   "cat": null,
-   "titleKo": "첼시%2520FC%25252525252525252"
-  },
-  {
-   "id": "https://www.sportsmole.co.uk/football/aston-villa/transfer-talk/news/exclusive-villa-sent-new-garnacho-transfer-message-amid-elliott-2-0_610659.html",
-   "title": "Aston Villa sent new Alejandro Garnacho transfer message as Harvey Elliott comparison made (exclusive)",
-   "link": "https://www.sportsmole.co.uk/football/aston-villa/transfer-talk/news/exclusive-villa-sent-new-garnacho-transfer-message-amid-elliott-2-0_610659.html",
-   "source": "Sports Mole",
-   "group": "영국 언론",
-   "date": 1796588416000,
-   "image": "https://www.sportsmole.co.uk/thumbor/pLVPh9DSCmh8v49fAOMzgtEXSpw=/1200x0/smart/filters:format(webp)/https%3A%2F%2Fsportsmole-media-prod.s3.gra.io.cloud.ovh.net%2Fuploads%2F2026%2F12%2Fnsn-thumbnail-v3-email-sportmole-2-6b15c360ca5a3489796886.jpg",
-   "added": 1796592248176,
-   "cat": "이적",
-   "titleKo": "애스턴 빌라, 하비 엘리엇과 비교되는 알레한드로 가르나초에 대한 새로운 이적 메시지 전달(단독)"
   }
  ]
 }
