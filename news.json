@@ -1,34 +1,34 @@
 {
- "updated": 1796908737906,
+ "updated": 1796915514046,
  "stats": {
   "BBC Sport": 24,
   "Sky Sports": 0,
-  "talkSPORT": 4,
+  "talkSPORT": 5,
   "The Guardian": "실패: 403",
   "football.london": 25,
-  "Evening Standard": "실패: The operation was aborted due to timeout",
+  "Evening Standard": 3,
   "The Sun": 2,
   "Mirror": 0,
   "Daily Mail": 10,
   "Telegraph": 7,
-  "Independent": 1,
+  "Independent": 0,
   "Express": 0,
-  "Sports Mole": 8,
+  "Sports Mole": 7,
   "CaughtOffside": 3,
   "90min": 1,
   "The Athletic": 2,
-  "구글뉴스(영어)": 64,
+  "구글뉴스(영어)": 67,
   "인터풋볼": 0,
   "풋볼리스트": 0,
   "베스트일레븐": 2,
-  "구글뉴스(한국어)": 21,
+  "구글뉴스(한국어)": 22,
   "Talk Chelsea": 10,
   "Chelsea News": 10,
   "The Chelsea Blog": 10,
   "Chelsea Supporters Trust": 10,
-  "첼시 공식": "실패: 429",
+  "첼시 공식": 80,
   "FotMob": 10,
-  "이번 상대": "Manchester City · 새 기사 106건"
+  "이번 상대": "Manchester City · 새 기사 102건"
  },
  "match": {
   "id": "6095752177796555232",
@@ -40,6 +40,36 @@
   "kickoff": 1797096600000,
   "state": "pre",
   "items": [
+   {
+    "id": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNMkxueV9EY3FpWkdRbk9Xc0o4ZGtsTTRYa1pZWUYwZkxoblFvVnVtSEJUMC1nbnl6UzExNzJ6OXpZT2wxR0RYNEJVLTBlSmkyd1FRbm5Od0pTWmRuTmgwcWNCUFpiWTk3UWo5UC1ocFdNd1V2VzV2eFBXcmtGR3JpdG1GWEs?oc=5",
+    "title": "Analysing Chelsea ahead of Saturday’s Premier League meeting",
+    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNMkxueV9EY3FpWkdRbk9Xc0o4ZGtsTTRYa1pZWUYwZkxoblFvVnVtSEJUMC1nbnl6UzExNzJ6OXpZT2wxR0RYNEJVLTBlSmkyd1FRbm5Od0pTWmRuTmgwcWNCUFpiWTk3UWo5UC1ocFdNd1V2VzV2eFBXcmtGR3JpdG1GWEs?oc=5",
+    "source": "Manchester City FC",
+    "date": 1796911200000,
+    "added": 1796915500141,
+    "tag": "상대 소식",
+    "titleKo": "토요일 프리미어리그 경기를 앞두고 첼시 분석하기"
+   },
+   {
+    "id": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPVUFkeU4ydlJGRm1ydWtYTVhiV3Rmc1JwY1JObHBVdl9DOF9nYzk3SkRHcGp2VU05MVJoV3d5R01ISUpwaHRTSDlLUU9yM2w0MGxSam1ETE51OVpIeGszamhRZ054TzJIR05UM0NDV1ZBUVFVc2xnbEJac3NibG1tUjkyQnF3elhQaThhUmtBRlo4d1FBb2dtdk55Ukh3TXFiSjdLRjB6STBJSUsyYmZYYXlVaGprd08yYXZZQXZR?oc=5",
+    "title": "David Squires on … Manchester City putting the A-League on the map",
+    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPVUFkeU4ydlJGRm1ydWtYTVhiV3Rmc1JwY1JObHBVdl9DOF9nYzk3SkRHcGp2VU05MVJoV3d5R01ISUpwaHRTSDlLUU9yM2w0MGxSam1ETE51OVpIeGszamhRZ054TzJIR05UM0NDV1ZBUVFVc2xnbEJac3NibG1tUjkyQnF3elhQaThhUmtBRlo4d1FBb2dtdk55Ukh3TXFiSjdLRjB6STBJSUsyYmZYYXlVaGprd08yYXZZQXZR?oc=5",
+    "source": "The Guardian",
+    "date": 1796911200000,
+    "added": 1796915500141,
+    "tag": "상대 소식",
+    "titleKo": "데이비드 스콰이어스가 말하는... 맨체스터 시티가 A리그를 주목받게 만든 이야기"
+   },
+   {
+    "id": "https://news.google.com/rss/articles/CBMipAFBVV95cUxORGdSbEZWaDg1U0ZMVXZvbWMtSjhialExS0I1RDFOeUU4dEpDVXZoMzhLNnBDOW14ZHI1TTU0X3Axa0k5cTZVVzN3TGlMQTRYazBPU1h3NUlGcHI0TWxFQTU2NDJLaUNvdFo5Tmtsbi14VENlWk43TzNMQXRBLWxIdkFtclpQNlFNekNIdktGU3F1VC10ZnVjVmpDUG9WWFowU1Vhcw?oc=5",
+    "title": "Where to watch Man City vs Chelsea as Enzo Maresca takes on former club",
+    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxORGdSbEZWaDg1U0ZMVXZvbWMtSjhialExS0I1RDFOeUU4dEpDVXZoMzhLNnBDOW14ZHI1TTU0X3Axa0k5cTZVVzN3TGlMQTRYazBPU1h3NUlGcHI0TWxFQTU2NDJLaUNvdFo5Tmtsbi14VENlWk43TzNMQXRBLWxIdkFtclpQNlFNekNIdktGU3F1VC10ZnVjVmpDUG9WWFowU1Vhcw?oc=5",
+    "source": "talkSPORT",
+    "date": 1796909471000,
+    "added": 1796915500141,
+    "tag": "상대 소식",
+    "titleKo": "엔조 마레스카 감독이 전 소속팀과 맞붙는 맨체스터 시티 vs 첼시 경기를 시청할 수 있는 곳"
+   },
    {
     "id": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4yaUtGb3A0UHRDSU5XOFdIQ0o4dWVYTmt5UHpRVk5hdVFpMFN4dG8zMHlZbjBBSERzUzYwQ2s2V191QTJvenFGRkVQWHYzLWtUVVNjWlN2elQ1S2N3eGpyMVYtZ2dzcU1YczZ5OV9UX0s1WGhvUkNIaDJldTZjVDA?oc=5",
     "title": "Try our pre-Manchester City quiz! | News | Official Site",
@@ -809,40 +839,114 @@
     "added": 1796765736818,
     "tag": "상대 소식",
     "titleKo": "맨체스터 시티에 대한 조사 결과: 프리미어리그 구단이 모든 재정적 혐의에서 벗어나야 한다고 주장할 예정"
-   },
-   {
-    "id": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPZHZnT1k4bFhYWTdNTGJnanJVRTdTdTBfWlZ2UkYwT0p5dENycDBtWkdUeV9mQ2VtMy15U3hQekc2RVp5VXpSMDd1N2VBUWJUbGxid1Q2NkJ5ZXFPX003bGhDaGZqWENONkV0SEs5bW5RaUczZmp2aXh3MlBUTEx5RXNVN1l3MHZuNmlYTEFYMWsxekkyTXJsSDVPZ3VLQndPem8zd3kzNlphYVhlV1d1LXhvT2hxcVZ4Y2RnLUpIRDFhSkhmQ1AwckFR?oc=5",
-    "title": "FA Cup third round draw: Chelsea host Man Utd in box-office clash as Man City face Exeter",
-    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPZHZnT1k4bFhYWTdNTGJnanJVRTdTdTBfWlZ2UkYwT0p5dENycDBtWkdUeV9mQ2VtMy15U3hQekc2RVp5VXpSMDd1N2VBUWJUbGxid1Q2NkJ5ZXFPX003bGhDaGZqWENONkV0SEs5bW5RaUczZmp2aXh3MlBUTEx5RXNVN1l3MHZuNmlYTEFYMWsxekkyTXJsSDVPZ3VLQndPem8zd3kzNlphYVhlV1d1LXhvT2hxcVZ4Y2RnLUpIRDFhSkhmQ1AwckFR?oc=5",
-    "source": "Flashscore.com",
-    "date": 1796751981000,
-    "added": 1796785178993,
-    "tag": "상대 소식",
-    "titleKo": "FA컵 3라운드 대진 추첨: 첼시가 맨유를 홈으로 불러들여 흥행 대결을 펼치고, 맨시티는 엑서터와 맞붙습니다."
-   },
-   {
-    "id": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPbXBmMEpuNVJHZG92WVRjTEx4TG9fNzhkcVFpWW8wU090VEM3SEpTQXZDczZhZ2NtZHlCV29hYjZPRVZLa01GQTJKQzdvTEQ1VzVYb2hvRzc0OXBoZEFIVlZlcURrWlo2U3RLNXNIVlpUSXVld0dmM2NteEVFWDl3OHAtT2V3eWhPa05wbzVGV3J4d3ZSOHN6Q3dSYmE4dW1tVkNJRGkzcHcybGxmanc1RU1qaEpCdzlxaVJMTDdRemM5cnZxcXoyeXJmcVNiekhsV2xmM0hB?oc=5",
-    "title": "Man City charges: The emails that first revealed how club planned to falsify their accounts",
-    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPbXBmMEpuNVJHZG92WVRjTEx4TG9fNzhkcVFpWW8wU090VEM3SEpTQXZDczZhZ2NtZHlCV29hYjZPRVZLa01GQTJKQzdvTEQ1VzVYb2hvRzc0OXBoZEFIVlZlcURrWlo2U3RLNXNIVlpUSXVld0dmM2NteEVFWDl3OHAtT2V3eWhPa05wbzVGV3J4d3ZSOHN6Q3dSYmE4dW1tVkNJRGkzcHcybGxmanc1RU1qaEpCdzlxaVJMTDdRemM5cnZxcXoyeXJmcVNiekhsV2xmM0hB?oc=5",
-    "source": "Sky Sports",
-    "date": 1796751269000,
-    "added": 1796755834023,
-    "tag": "상대 소식",
-    "titleKo": "맨체스터 시티에 대한 혐의: 구단이 회계 장부를 조작할 계획을 세웠다는 사실을 처음으로 밝힌 이메일"
-   },
-   {
-    "id": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1CcTRGU1hjbHRxMkJjUjR5aGtHT2p5eDJoY2lYUzBOMFZNNXRiX0JRX3Q4SGxTcjI4Y2xJaFR3aEJiV3hzU204RVQ1X0dHRXNnTlliSGUyZnMwZ2tLUEE?oc=5",
-    "title": "What we know about Burnham's meetings with Man City",
-    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1CcTRGU1hjbHRxMkJjUjR5aGtHT2p5eDJoY2lYUzBOMFZNNXRiX0JRX3Q4SGxTcjI4Y2xJaFR3aEJiV3hzU204RVQ1X0dHRXNnTlliSGUyZnMwZ2tLUEE?oc=5",
-    "source": "BBC",
-    "date": 1796751038000,
-    "added": 1796755834023,
-    "tag": "상대 소식",
-    "titleKo": "번햄이 맨체스터 시티와 가진 회의에 대해 우리가 아는 것"
    }
   ]
  },
  "items": [
+  {
+   "id": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBZdTk5QlFsbmtvNzh2aWdFVlZhWmhhZzdNd0dEa2ZvY0VjUVJtYkxZbmh3S2ZiakQ1U2FUSENyMlJCcW12aTlVN3FxVnE5OXVwQkZjRjFiSkNHVDBnTlZnRGhtRlNmWThGSmlsc1pRUjU?oc=5",
+   "title": "'동거 시작한 지 얼마나 됐다고' 여성 12명과 호텔 찾았던 첼시 스타, 여자친구에게 된통 혼났다! 구단 수뇌부까지 면담",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBZdTk5QlFsbmtvNzh2aWdFVlZhWmhhZzdNd0dEa2ZvY0VjUVJtYkxZbmh3S2ZiakQ1U2FUSENyMlJCcW12aTlVN3FxVnE5OXVwQkZjRjFiSkNHVDBnTlZnRGhtRlNmWThGSmlsc1pRUjU?oc=5",
+   "source": "SPOTV NEWS",
+   "group": "한국 언론",
+   "date": 1796915100000,
+   "added": 1796915499111,
+   "cat": null,
+   "titleKo": "'동거 시작한 지 얼마나 됐다고' 여성 12명과 호텔 찾았던 첼시 스타, 여자친구에게 된통 혼났다! 구단 수뇌부까지 면담"
+  },
+  {
+   "id": "https://www.caughtoffside.com/2026/12/10/chelsea-make-checks-on-antonio-nusa-transfer/",
+   "title": "Chelsea have made checks on £85m Arsenal transfer target",
+   "link": "https://www.caughtoffside.com/2026/12/10/chelsea-make-checks-on-antonio-nusa-transfer/",
+   "source": "CaughtOffside",
+   "group": "영국 언론",
+   "date": 1796913511000,
+   "image": "https://icdn.caughtoffside.com/2026/12/COS-FeaturedHero-Image-Templates-60.jpg",
+   "added": 1796915499110,
+   "cat": "이적",
+   "titleKo": "첼시, 아스널의 8,500만 파운드 영입 대상 선수에 대한 조사 실시"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNY1RucG5fMFpBQWtwVjRHcUVneWpyY3JKeWpELTVIWlF2Y1RPVXpUSW8zWVB6T1drUkN6eEFnOExHTnI3RnlOZ1VjMi05alo2MWZBeFdJODBscDF5Z3IycUhwZjZVb0Q3S2hYR3pWMVZGRzJiWnBsbGZYQU5MZUR2RzRhS1lSMTVSV1FHbTFUV2lXYTJoaXd0S2E1bVlEWFHSAaQBQVVfeXFMTnJ5Y2kzd2hYQmgtNXNkWGplSzd2TnNfV29qNkhKc3hEOTZ4S1dfWGlzY0FMNkJrQ2ptR1ZtQlFKazg1Q1NQWVVZOV9KU2tHNVdjd0l6UkNxRWNINlM4TkRuNFRFNEpjTHFzU01vMFFZdkNkbDZVXy1iQ3BlRDlTbmwxMEprZHpYb2drWWJMWXR0R1U5SDB4THNiUTFZNWtybW0wRTc?oc=5",
+   "title": "Chelsea plot fresh move for £83million Arsenal transfer target",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNY1RucG5fMFpBQWtwVjRHcUVneWpyY3JKeWpELTVIWlF2Y1RPVXpUSW8zWVB6T1drUkN6eEFnOExHTnI3RnlOZ1VjMi05alo2MWZBeFdJODBscDF5Z3IycUhwZjZVb0Q3S2hYR3pWMVZGRzJiWnBsbGZYQU5MZUR2RzRhS1lSMTVSV1FHbTFUV2lXYTJoaXd0S2E1bVlEWFHSAaQBQVVfeXFMTnJ5Y2kzd2hYQmgtNXNkWGplSzd2TnNfV29qNkhKc3hEOTZ4S1dfWGlzY0FMNkJrQ2ptR1ZtQlFKazg1Q1NQWVVZOV9KU2tHNVdjd0l6UkNxRWNINlM4TkRuNFRFNEpjTHFzU01vMFFZdkNkbDZVXy1iQ3BlRDlTbmwxMEprZHpYb2drWWJMWXR0R1U5SDB4THNiUTFZNWtybW0wRTc?oc=5",
+   "source": "Metro.co.uk",
+   "group": "영국 언론",
+   "date": 1796913360000,
+   "added": 1796915499110,
+   "cat": "이적",
+   "titleKo": "첼시, 아스널의 8,300만 파운드 이적 대상 선수 영입을 위한 새로운 움직임"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNT3l0Yzl0Y0k0TmpKMlR5TWYyajB2b2pwSHNwNDJUcVZ2MEh0Z000dzBOdzIxaU16WVFza05RUkZaRXBGbUc5dWk5dWhlQlVfNFRtMk85N0Q4ZGMteEtidzB2ZXNRRE1JM2tzN1k4SHl5MXMxQjV3bHJyaV9RVHdLOTg0RzNWaWlxVHZ1X1lTM09JTnZ5eXNDRDhvTUJiNTdaWks3MA?oc=5",
+   "title": "Chelsea online shopping for Christmas: Dates you need to know | News | Official Site",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNT3l0Yzl0Y0k0TmpKMlR5TWYyajB2b2pwSHNwNDJUcVZ2MEh0Z000dzBOdzIxaU16WVFza05RUkZaRXBGbUc5dWk5dWhlQlVfNFRtMk85N0Q4ZGMteEtidzB2ZXNRRE1JM2tzN1k4SHl5MXMxQjV3bHJyaV9RVHdLOTg0RzNWaWlxVHZ1X1lTM09JTnZ5eXNDRDhvTUJiNTdaWks3MA?oc=5",
+   "source": "Chelsea Football Club",
+   "group": "영국 언론",
+   "date": 1796911200000,
+   "added": 1796915499110,
+   "cat": "오피셜",
+   "titleKo": "크리스마스를 위한 첼시 온라인 쇼핑: 알아두어야 할 날짜 | 뉴스 | 공식 사이트"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOQTBQM0JmMmZJRkhVa2dMM1BuN0xRYjdYbVhiV1lDZlhiWkhUWG9lMXBuZWRKQ09fN0xERFI3b0JCT01Fdi1VRk1PSV9LSnZhcndPd1c2ZFFQMDMwRU92Qk9YUEN5d3VQdU1aakNLaDZOaHh3RlhLX1phSzMzeGtkTHNIUW8zdGptdDEtTzdUYXMxdHdhYzFUOUp1UVRra1lzRnBSczZwejhUcHluMjZjNkhWWWtKbl9tTEtKcXNuaw?oc=5",
+   "title": "Transfer news LIVE: Erling Haaland wants Barcelona move as Chelsea eye Deket",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOQTBQM0JmMmZJRkhVa2dMM1BuN0xRYjdYbVhiV1lDZlhiWkhUWG9lMXBuZWRKQ09fN0xERFI3b0JCT01Fdi1VRk1PSV9LSnZhcndPd1c2ZFFQMDMwRU92Qk9YUEN5d3VQdU1aakNLaDZOaHh3RlhLX1phSzMzeGtkTHNIUW8zdGptdDEtTzdUYXMxdHdhYzFUOUp1UVRra1lzRnBSczZwejhUcHluMjZjNkhWWWtKbl9tTEtKcXNuaw?oc=5",
+   "source": "Transfermarkt",
+   "group": "영국 언론",
+   "date": 1796909716000,
+   "added": 1796915499110,
+   "cat": "이적",
+   "titleKo": "이적 시장 소식 라이브: 엘링 홀란드가 바르셀로나 이적을 원하며, 첼시는 데케트를 눈여겨보고 있습니다."
+  },
+  {
+   "id": "https://www.talkchelsea.net/news/manager-strong-prediction-extremely-annoyed/",
+   "title": "“Extremely annoyed” – Manager makes strong prediction about Chelsea wonderkid’s future",
+   "link": "https://www.talkchelsea.net/news/manager-strong-prediction-extremely-annoyed/",
+   "source": "Talk Chelsea",
+   "group": "팬 블로그",
+   "date": 1796909699000,
+   "image": "https://icdn.talkchelsea.net/wp-content/uploads/2026/11/Getty-Images-1-414x264.jpg",
+   "added": 1796915499111,
+   "cat": null,
+   "titleKo": "\"매우 화가 났다\" – 감독이 첼시의 원더키드 미래에 대해 강력한 예측을 내놓다"
+  },
+  {
+   "id": "https://talksport.com/football/4759505/where-watch-man-city-vs-chelsea-channel-live-stream-commentary/",
+   "title": "Where to watch Man City vs Chelsea as Enzo Maresca takes on former club",
+   "link": "https://talksport.com/football/4759505/where-watch-man-city-vs-chelsea-channel-live-stream-commentary/",
+   "source": "talkSPORT",
+   "group": "영국 언론",
+   "date": 1796909471000,
+   "added": 1796915499110,
+   "cat": null,
+   "titleKo": "엔조 마레스카 감독이 전 소속팀과 맞붙는 맨체스터 시티 대 첼시 경기를 시청할 수 있는 곳",
+   "imgTried": true,
+   "image": "https://talksport.com/wp-content/uploads/2026/11/enzo-maresca-manchester-city-manager-1126371169.jpg?strip=all&quality=100&w=1920&h=1080&crop=1"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQWGhYUFNpWXUzay02WjM5X040YXdJWkszUGxPYXNiNFRvOThHaWpGNFRIMzR2XzFydWQ0cDZUNkhZdkVUaVhyUkhNVUJqZ2RidDBMWjJmQWFmNnFDM1RpZWw3NmFRaEpLZFdlN3ltaWdqd29JU2NQclFYd0h2R3VUeG5UUURYSjA3OXA0?oc=5",
+   "title": "Chelsea v Manchester United",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQWGhYUFNpWXUzay02WjM5X040YXdJWkszUGxPYXNiNFRvOThHaWpGNFRIMzR2XzFydWQ0cDZUNkhZdkVUaVhyUkhNVUJqZ2RidDBMWjJmQWFmNnFDM1RpZWw3NmFRaEpLZFdlN3ltaWdqd29JU2NQclFYd0h2R3VUeG5UUURYSjA3OXA0?oc=5",
+   "source": "첼시 공식",
+   "group": "공식·FotMob",
+   "date": 1796909466000,
+   "added": 1796915499111,
+   "cat": null,
+   "titleKo": "첼시 vs 맨체스터 유나이티드"
+  },
+  {
+   "id": "https://www.talkchelsea.net/transfers/chelsea-linked-bundesliga-star-former-manager/",
+   "title": "Chelsea linked to Bundesliga star – by their own former manager",
+   "link": "https://www.talkchelsea.net/transfers/chelsea-linked-bundesliga-star-former-manager/",
+   "source": "Talk Chelsea",
+   "group": "팬 블로그",
+   "date": 1796909338000,
+   "image": "https://icdn.talkchelsea.net/wp-content/uploads/2026/12/Getty-Images-13-414x276.jpg",
+   "added": 1796915499111,
+   "cat": null,
+   "titleKo": "첼시, 분데스리가 스타와 연결 – 첼시의 전 감독이 밝힘"
+  },
   {
    "id": "https://www.besteleven.com/news/articleView.html?idxno=314796",
    "title": "“첼시 상대로 골 넣어도 세리머니 안 할 거야”… 2,150억에 맨시티 간 엔소, 주말 친정팀과 맞대결 앞두고 특별한 약속",
@@ -892,6 +996,18 @@
    "titleKo": "첼시, 임대 선수 스타가 후반전 막판 결승골을 넣으며 미래를 내다봄"
   },
   {
+   "id": "https://www.standard.co.uk/sport/football/chelsea-fc-kavumamcqueen-portsmouth-b1308498.html",
+   "title": "Chelsea get glimpse of bright future as wonderkid continues stellar loan form with late winner",
+   "link": "https://www.standard.co.uk/sport/football/chelsea-fc-kavumamcqueen-portsmouth-b1308498.html",
+   "source": "Evening Standard",
+   "group": "영국 언론",
+   "date": 1796903461000,
+   "image": "https://static.standard.co.uk/2026/12/10/11/2309075930..?width=1200&auto=webp&crop=3%3A2",
+   "added": 1796915499110,
+   "cat": "이적",
+   "titleKo": "첼시, 원더키드가 후반 추가 시간 결승골을 넣으며 뛰어난 임대 활약을 이어가면서 밝은 미래를 내다봄"
+  },
+  {
    "id": "https://www.thesun.co.uk/sport/41336076/piers-morgan-spoiled-brat-cole-palmer-chelsea-hotel/",
    "title": "Piers Morgan takes withering shot at ‘spoiled brat’ Cole Palmer after Chelsea star was kicked out of hotel with 12 women",
    "link": "https://www.thesun.co.uk/sport/41336076/piers-morgan-spoiled-brat-cole-palmer-chelsea-hotel/",
@@ -937,6 +1053,17 @@
    "titleKo": "슈퍼 프랭크 - 곧 출시 예정!"
   },
   {
+   "id": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQVnRyTEtyS2VaUDI2TlVKUVBsdXBCRUtqNXFHRDNVSUU5MUI3ZTktU0tWM0tTa3BEamw3eERaVVhUU2gxYjREUVVFT0hqSUlZRklYVXlOSWtuUUdnMFpXSFJJei1zVmRRSmJULUdBY0JybU9OZ0hhU1dDeGRGTTlJak1aUG12M1dFTGNDVzZRQU0xUHZwLUctR3FXSXZZeE9LSWE4RA?oc=5",
+   "title": "Chelsea Star Cole Palmer provides early Christmas surprise",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQVnRyTEtyS2VaUDI2TlVKUVBsdXBCRUtqNXFHRDNVSUU5MUI3ZTktU0tWM0tTa3BEamw3eERaVVhUU2gxYjREUVVFT0hqSUlZRklYVXlOSWtuUUdnMFpXSFJJei1zVmRRSmJULUdBY0JybU9OZ0hhU1dDeGRGTTlJak1aUG12M1dFTGNDVzZRQU0xUHZwLUctR3FXSXZZeE9LSWE4RA?oc=5",
+   "source": "South West Londoner",
+   "group": "영국 언론",
+   "date": 1796900285000,
+   "added": 1796915499110,
+   "cat": null,
+   "titleKo": "첼시의 스타 선수 콜 파머가 성탄절을 앞두고 깜짝 선물을 선사합니다"
+  },
+  {
    "id": "https://www.caughtoffside.com/2026/12/10/chelsea-eye-rayan-cherki-transfer-from-man-city/",
    "title": "Chelsea very interested in Manchester City star who they’ve tried to sign before",
    "link": "https://www.caughtoffside.com/2026/12/10/chelsea-eye-rayan-cherki-transfer-from-man-city/",
@@ -971,6 +1098,17 @@
    "added": 1796903493472,
    "cat": "이적",
    "titleKo": "첼시, 스트라이커 영입을 놓고 아스널과 경쟁 중. 깜짝 영입 가능성도 점쳐짐"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQaTVWY2FVcXRLMllXWWVwZ3c4QWY1M1NlLUpHLXIyckZ3ZEZkY1dJZnpFN3liMF9rZE9qOHR4Vk81VGp1Z2dFNHREWUtGalZZSzlpMW9XSmtITjEyRnVEcEQzc2RJdkk5QVpYUS1XdnVjRXF3anpDV2FuZllMcW5Yck1rdzFTRlRBcnJqaEY1WkdwUlNSeloxMzVISVJmcnRsOVE?oc=5",
+   "title": "What kit are Chelsea wearing against Manchester City?",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQaTVWY2FVcXRLMllXWWVwZ3c4QWY1M1NlLUpHLXIyckZ3ZEZkY1dJZnpFN3liMF9rZE9qOHR4Vk81VGp1Z2dFNHREWUtGalZZSzlpMW9XSmtITjEyRnVEcEQzc2RJdkk5QVpYUS1XdnVjRXF3anpDV2FuZllMcW5Yck1rdzFTRlRBcnJqaEY1WkdwUlNSeloxMzVISVJmcnRsOVE?oc=5",
+   "source": "첼시 공식",
+   "group": "공식·FotMob",
+   "date": 1796896800000,
+   "added": 1796915499111,
+   "cat": null,
+   "titleKo": "첼시는 맨체스터 시티와의 경기에서 어떤 유니폼을 입을까요?"
   },
   {
    "id": "https://www.standard.co.uk/sport/football/james-chelsea-fc-injury-update-latest-b1308470.html",
@@ -4111,146 +4249,6 @@
    "added": 1796672470187,
    "cat": null,
    "titleKo": "FA컵 3라운드 대진 추첨에서 첼시가 맨유와 맞붙게 된 것을 비롯해 프리미어리그 팀 간의 대결이 6번이나 성사되었습니다."
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMiigJBVV95cUxONEZSbGc3MHFDby02QzJrTFozVDFEaV8tUkdsMU1PcUM2eENwamh3YzdQemMyekRyU3ZuT1hFTzIwNVhuc0lVa25lc05vWmZDRTNfWEZ4MDZhcThIbDBfRXJ1THJfU2t3dmJFSERRemg2UWExUFVYY29XcUp5dnB6WmRza1djLXR2dVoxbTV2Vm9ETzh2WnVlNUFxeWozRG5xckhTRENTeFo2QWUySzNxSGZBZml4STMtT1dHcUVzRE4zVTB1R2V0Vlp2ZlczWkhuaFpPR0syUHZCUWFNNW9jOGNkSy1mOHdDVW1tZEwzUm5SMW9aWEU0RXkyQzhPSGIyMHJfaS1kczA5UQ?oc=5",
-   "title": "FA Cup third-round draw: Man Utd face Chelsea, Liverpool go to Nottingham Forest and non-League Barrow get Premier League opponents",
-   "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxONEZSbGc3MHFDby02QzJrTFozVDFEaV8tUkdsMU1PcUM2eENwamh3YzdQemMyekRyU3ZuT1hFTzIwNVhuc0lVa25lc05vWmZDRTNfWEZ4MDZhcThIbDBfRXJ1THJfU2t3dmJFSERRemg2UWExUFVYY29XcUp5dnB6WmRza1djLXR2dVoxbTV2Vm9ETzh2WnVlNUFxeWozRG5xckhTRENTeFo2QWUySzNxSGZBZml4STMtT1dHcUVzRE4zVTB1R2V0Vlp2ZlczWkhuaFpPR0syUHZCUWFNNW9jOGNkSy1mOHdDVW1tZEwzUm5SMW9aWEU0RXkyQzhPSGIyMHJfaS1kczA5UQ?oc=5",
-   "source": "Sky Sports",
-   "group": "영국 언론",
-   "date": 1796671246000,
-   "added": 1796676295455,
-   "cat": null,
-   "titleKo": "FA컵 3라운드 대진 추첨: 맨유, 첼시와 맞대결. 리버풀, 노팅엄 포레스트 원정. 비리그 팀 배로, 프리미어리그 팀과 맞대결"
-  },
-  {
-   "id": "https://www.independent.co.uk/sport/football/fa-cup-draw-live-fixtures-arsenal-liverpool-man-utd-b3098003.html",
-   "title": "FA Cup draw LIVE: Chelsea to face Man Utd in blockbuster tie as clubs learn third-round fate",
-   "link": "https://www.independent.co.uk/sport/football/fa-cup-draw-live-fixtures-arsenal-liverpool-man-utd-b3098003.html",
-   "source": "Independent",
-   "group": "영국 언론",
-   "date": 1796670945000,
-   "image": "https://static.independent.co.uk/2026/12/07/12/2308527570..?width=1200&auto=webp&trim=34%2C0%2C34%2C0",
-   "added": 1796672470187,
-   "cat": null,
-   "titleKo": "FA컵 대진 추첨 생중계: 클럽들이 3라운드 대진을 확인하는 가운데, 첼시가 맨유와 빅매치를 치르게 됩니다."
-  },
-  {
-   "id": "https://www.standard.co.uk/sport/football/fa-cup-third-round-draw-arsenal-fc-chelsea-man-utd-b1308052.html",
-   "title": "FA Cup third round draw in full: Arsenal handed away tie, Chelsea face Man Utd as Tottenham get Mansfield",
-   "link": "https://www.standard.co.uk/sport/football/fa-cup-third-round-draw-arsenal-fc-chelsea-man-utd-b1308052.html",
-   "source": "Evening Standard",
-   "group": "영국 언론",
-   "date": 1796670610000,
-   "image": "https://static.standard.co.uk/2025/12/08/7/49/GettyImages-2229361837-(1).jpeg?width=1200&auto=webp&crop=3%3A2",
-   "added": 1796672470187,
-   "cat": null,
-   "titleKo": "FA컵 3라운드 대진표 전면 공개: 아스널은 원정 경기, 첼시는 맨유와 맞붙고 토트넘은 맨스필드와 대결"
-  },
-  {
-   "id": "https://www.skysports.com/football/news/11095/13621093/fa-cup-third-round-draw-man-utd-face-chelsea-liverpool-go-to-nottingham-forest-and-non-league-barrow-get-premier-league-opponents",
-   "title": "Man Utd face trip to Chelsea in FA Cup third round",
-   "link": "https://www.skysports.com/football/news/11095/13621093/fa-cup-third-round-draw-man-utd-face-chelsea-liverpool-go-to-nottingham-forest-and-non-league-barrow-get-premier-league-opponents",
-   "source": "Sky Sports",
-   "group": "영국 언론",
-   "date": 1796670600000,
-   "image": "https://e1.365dm.com/26/12/1920x1080/skysports-chelsea-manchester-united_7427338.jpg?20261207191118",
-   "added": 1796672470186,
-   "cat": null,
-   "titleKo": "맨유, FA컵 3라운드에서 첼시 원정 경기에 나섭니다."
-  },
-  {
-   "id": "https://talksport.com/football/4752985/fa-cup-third-round-draw/",
-   "title": "FA Cup draw: Chelsea vs Man United, Liverpool get Premier League side, Arsenal and Man City with potential banana skins",
-   "link": "https://talksport.com/football/4752985/fa-cup-third-round-draw/",
-   "source": "talkSPORT",
-   "group": "영국 언론",
-   "date": 1796670562000,
-   "added": 1796672470186,
-   "cat": null,
-   "titleKo": "FA컵 대진 추첨: 첼시 vs 맨유, 리버풀은 프리미어리그 팀과 맞대결, 아스널과 맨시티는 이변의 희생양이 될 가능성",
-   "imgTried": true,
-   "image": "https://talksport.com/wp-content/uploads/2026/12/detailed-view-emirates-fa-cup-1127919138.jpg?strip=all&quality=100&w=1920&h=1080&crop=1"
-  },
-  {
-   "id": "https://www.sportsmole.co.uk/football/arsenal/fa-cup/news/fa-cup-third-round-draw-confirmed-chelsea-man-united-among-six-all-pl-ties_610720.html",
-   "title": "FA Cup third round draw in full: Chelsea, Manchester United among six all-Premier League ties",
-   "link": "https://www.sportsmole.co.uk/football/arsenal/fa-cup/news/fa-cup-third-round-draw-confirmed-chelsea-man-united-among-six-all-pl-ties_610720.html",
-   "source": "Sports Mole",
-   "group": "영국 언론",
-   "date": 1796670060000,
-   "image": "https://www.sportsmole.co.uk/thumbor/aMp7RjhoB0AZwXmglHJbjlkC_to=/1200x0/smart/filters:format(webp)/https%3A%2F%2Fsportsmole-media-prod.s3.gra.io.cloud.ovh.net%2Fuploads%2F2026%2F12%2Ffa-cup-trophy-in-the-2026-final-action-plus-6b12049ee448f225438746.jpg",
-   "added": 1796676295455,
-   "cat": null,
-   "titleKo": "FA컵 3라운드 대진표 전체: 첼시, 맨체스터 유나이티드 등 6개 팀이 프리미어리그 팀끼리 맞붙음"
-  },
-  {
-   "id": "https://www.thesun.co.uk/sport/41298871/fa-cup-third-round-draw-full-chelsea-man-utd/",
-   "title": "FA Cup third round draw in full: Chelsea to host Man Utd as Arsenal visit former winners with huge derby to take place",
-   "link": "https://www.thesun.co.uk/sport/41298871/fa-cup-third-round-draw-full-chelsea-man-utd/",
-   "source": "The Sun",
-   "group": "영국 언론",
-   "date": 1796670015000,
-   "image": "https://www.thesun.co.uk/wp-content%2Fuploads%2F2026%2F12%2FRR-07-12-FA-CUP_OP_583b42.jpg?quality%3D90%26strip%3Dall",
-   "added": 1796672470187,
-   "cat": null,
-   "titleKo": "FA컵 3라운드 대진표 전체: 첼시, 맨유와 홈경기. 아스널, 전 우승팀과 맞대결. 빅매치 더비 성사"
-  },
-  {
-   "id": "https://www.mirror.co.uk/sport/football/news/fa-cup-draw-live-manutd-37954088",
-   "title": "FA Cup third round draw in full as Man Utd pitted against Chelsea in huge clash",
-   "link": "https://www.mirror.co.uk/sport/football/news/fa-cup-draw-live-manutd-37954088",
-   "source": "Mirror",
-   "group": "영국 언론",
-   "date": 1796669991000,
-   "image": "https://i2-prod.mirror.co.uk/incoming/article37951519.ece/ALTERNATES/s615/0_Dover-Athletic-v-Leicester-City-Emirates-FA-Cup-Second-Round-Crabble-Athletic-Ground.jpg",
-   "added": 1796672470187,
-   "cat": null,
-   "titleKo": "맨유가 첼시와 맞붙는 대형 매치 등 FA컵 3라운드 대진표 전격 공개"
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE02bGwwSWU3eG9UWWlYc0c0amNQTV9Jb3NqVWRicWQzVkM2RXUxYkhTdVdjbzlKZWc1VnZxcThxMHlCNVVQOVBFeFJqeDNDM0ZlNDF5MFMxYw?oc=5",
-   "title": "FA컵 3라운드 대진 확정: 첼시 대 맨체스터 유나이티드, 노팅엄 포레스트 대 리버풀",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE02bGwwSWU3eG9UWWlYc0c0amNQTV9Jb3NqVWRicWQzVkM2RXUxYkhTdVdjbzlKZWc1VnZxcThxMHlCNVVQOVBFeFJqeDNDM0ZlNDF5MFMxYw?oc=5",
-   "source": "懂球帝",
-   "group": "한국 언론",
-   "date": 1796669940000,
-   "added": 1796769135764,
-   "cat": null,
-   "titleKo": "FA컵 3라운드 대진 확정: 첼시 대 맨체스터 유나이티드, 노팅엄 포레스트 대 리버풀"
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOOEhyMUpVM2oxMWNMZlBUcXI4cG1YeVZiY1R4ZnhMNEF1QUJuU3BKSGJkTWJnbndHTmRiWlBFNmp6ZGxGUEpEcGstRXNZVDlMWm1jelJDUGQ2QmZMVkt5SU1kSFh6c0VXclpfN3lhckpGUWp1Q3p2YzdvVWNvaW1IZUtiTks3eV9FVG9lWm9GQ28wREZBOUI3R2w1aVpDcEZZ0gGmAUFVX3lxTE9HR3ZfWlJkSG9Nano0Y2wtNlJBQ0xwNjBNY29lMThna1RiVFI1eE5xV3BVUG1McmJsN1RHYVdkME9PQ2E1X1hNQ0JHeHUtYXBFNFFWR2Z2QklZNkpXN1E2WGdMWmtUc2szX09adGtKME9BOUVZSzVDZGd6QTRJRlpfcEs4NHdaN2tHOXkwX3ppdEEwTEJBNm96OFJPcWdLYkdXUVY5NEE?oc=5",
-   "title": "Arsenal, Chelsea and Man Utd learn FA Cup third round opponents",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOOEhyMUpVM2oxMWNMZlBUcXI4cG1YeVZiY1R4ZnhMNEF1QUJuU3BKSGJkTWJnbndHTmRiWlBFNmp6ZGxGUEpEcGstRXNZVDlMWm1jelJDUGQ2QmZMVkt5SU1kSFh6c0VXclpfN3lhckpGUWp1Q3p2YzdvVWNvaW1IZUtiTks3eV9FVG9lWm9GQ28wREZBOUI3R2w1aVpDcEZZ0gGmAUFVX3lxTE9HR3ZfWlJkSG9Nano0Y2wtNlJBQ0xwNjBNY29lMThna1RiVFI1eE5xV3BVUG1McmJsN1RHYVdkME9PQ2E1X1hNQ0JHeHUtYXBFNFFWR2Z2QklZNkpXN1E2WGdMWmtUc2szX09adGtKME9BOUVZSzVDZGd6QTRJRlpfcEs4NHdaN2tHOXkwX3ppdEEwTEJBNm96OFJPcWdLYkdXUVY5NEE?oc=5",
-   "source": "Metro.co.uk",
-   "group": "영국 언론",
-   "date": 1796669940000,
-   "added": 1796676295455,
-   "cat": null,
-   "titleKo": "아스널, 첼시, 맨유, FA컵 3라운드 상대팀 결정"
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOdllOS3pWQnpiNjFxQnJWUThnN3ZzNDJXR01tdzVjaXR3bHZpaWxEV3dKaEpMd3pvLVI3Rl9TbjUtRE1FdjdIMzluTDFaSDVIZXZuVFczcWdZdS13NkplXzV2aEtWd3BLMXdGakpzakEyZ2Y5SnBqTDdaZmRaNFlSd1VUbjFrTGQ0MG4zMUN6QmFyb1EzNElr?oc=5",
-   "title": "Chelsea discover FA Cup third round opponents",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOdllOS3pWQnpiNjFxQnJWUThnN3ZzNDJXR01tdzVjaXR3bHZpaWxEV3dKaEpMd3pvLVI3Rl9TbjUtRE1FdjdIMzluTDFaSDVIZXZuVFczcWdZdS13NkplXzV2aEtWd3BLMXdGakpzakEyZ2Y5SnBqTDdaZmRaNFlSd1VUbjFrTGQ0MG4zMUN6QmFyb1EzNElr?oc=5",
-   "source": "첼시 공식",
-   "group": "공식·FotMob",
-   "date": 1796669400000,
-   "added": 1796672470188,
-   "cat": null,
-   "titleKo": "첼시, FA컵 3라운드 상대팀 결정"
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOX0dfNk9LRWlZUk9VbENvTFRxa2lORG56MHdmdkJhQkRTS1BaTUx5UEpJZk92VElDUDNFUDFzU2U3emtyZW1ISU1fQkt4WlotN2VDY0ZCNWVRTkRsNlcyZWcwWUpQUVV3T3dRTWhGU0pXQk1YbTlMWmN4aFZ3ZXVKZTBJeXltMUXSAYwBQVVfeXFMTXBwWV9kb2owRGVhVzNtQkpOeFQwVHZuWWFtR1R6TFphcDd4Tm90UkpWLVZXZnlBd3BLTXNSdXFPSXlZZms0ZmwzY2FfUDVHZ1c0c043b1YyanRPMlJsRzZOdC1fbjYycmY2Q1NlMnVFUEMzTVE5Zk9VZGh4bzJRLWg5ZXI2bFI5TlpjRmc?oc=5",
-   "title": "FA Cup third-round draw in full: Chelsea vs Man Utd as Liverpool get tricky draw",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOX0dfNk9LRWlZUk9VbENvTFRxa2lORG56MHdmdkJhQkRTS1BaTUx5UEpJZk92VElDUDNFUDFzU2U3emtyZW1ISU1fQkt4WlotN2VDY0ZCNWVRTkRsNlcyZWcwWUpQUVV3T3dRTWhGU0pXQk1YbTlMWmN4aFZ3ZXVKZTBJeXltMUXSAYwBQVVfeXFMTXBwWV9kb2owRGVhVzNtQkpOeFQwVHZuWWFtR1R6TFphcDd4Tm90UkpWLVZXZnlBd3BLTXNSdXFPSXlZZms0ZmwzY2FfUDVHZ1c0c043b1YyanRPMlJsRzZOdC1fbjYycmY2Q1NlMnVFUEMzTVE5Zk9VZGh4bzJRLWg5ZXI2bFI5TlpjRmc?oc=5",
-   "source": "Daily Express",
-   "group": "영국 언론",
-   "date": 1796667540000,
-   "added": 1796698354555,
-   "cat": null,
-   "titleKo": "FA컵 3라운드 대진표 전체: 첼시 vs 맨유, 리버풀은 까다로운 대진표를 받음"
   }
  ]
 }
