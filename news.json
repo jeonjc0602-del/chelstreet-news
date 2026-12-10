@@ -1,34 +1,34 @@
 {
- "updated": 1796903511455,
+ "updated": 1796908737906,
  "stats": {
   "BBC Sport": 24,
   "Sky Sports": 0,
   "talkSPORT": 4,
   "The Guardian": "실패: 403",
   "football.london": 25,
-  "Evening Standard": 3,
+  "Evening Standard": "실패: The operation was aborted due to timeout",
   "The Sun": 2,
-  "Mirror": 1,
-  "Daily Mail": 9,
+  "Mirror": 0,
+  "Daily Mail": 10,
   "Telegraph": 7,
   "Independent": 1,
   "Express": 0,
-  "Sports Mole": 9,
+  "Sports Mole": 8,
   "CaughtOffside": 3,
   "90min": 1,
-  "The Athletic": 3,
-  "구글뉴스(영어)": 63,
+  "The Athletic": 2,
+  "구글뉴스(영어)": 64,
   "인터풋볼": 0,
   "풋볼리스트": 0,
   "베스트일레븐": 2,
-  "구글뉴스(한국어)": 22,
+  "구글뉴스(한국어)": 21,
   "Talk Chelsea": 10,
   "Chelsea News": 10,
   "The Chelsea Blog": 10,
   "Chelsea Supporters Trust": 10,
-  "첼시 공식": 80,
+  "첼시 공식": "실패: 429",
   "FotMob": 10,
-  "이번 상대": "Manchester City · 새 기사 112건"
+  "이번 상대": "Manchester City · 새 기사 106건"
  },
  "match": {
   "id": "6095752177796555232",
@@ -40,6 +40,16 @@
   "kickoff": 1797096600000,
   "state": "pre",
   "items": [
+   {
+    "id": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4yaUtGb3A0UHRDSU5XOFdIQ0o4dWVYTmt5UHpRVk5hdVFpMFN4dG8zMHlZbjBBSERzUzYwQ2s2V191QTJvenFGRkVQWHYzLWtUVVNjWlN2elQ1S2N3eGpyMVYtZ2dzcU1YczZ5OV9UX0s1WGhvUkNIaDJldTZjVDA?oc=5",
+    "title": "Try our pre-Manchester City quiz! | News | Official Site",
+    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4yaUtGb3A0UHRDSU5XOFdIQ0o4dWVYTmt5UHpRVk5hdVFpMFN4dG8zMHlZbjBBSERzUzYwQ2s2V191QTJvenFGRkVQWHYzLWtUVVNjWlN2elQ1S2N3eGpyMVYtZ2dzcU1YczZ5OV9UX0s1WGhvUkNIaDJldTZjVDA?oc=5",
+    "source": "Chelsea Football Club",
+    "date": 1796905800000,
+    "added": 1796908727807,
+    "tag": "상대 소식",
+    "titleKo": "맨체스터 시티전 전 퀴즈를 풀어보세요! | 뉴스 | 공식 사이트"
+   },
    {
     "id": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPSDVDM250OVpNQmxzVHFEYkxnakJKYTlnTmRxZ3RVTkZ4ZjJULWxmemNTN25WNFFZeXZRYVFmNXk4U09NaG8xNEh6Yk9OaUc0VVl6UjJDdWpXRjhBWUU4eWgwMUQxOEE0dlUwR01kRDF4T2RuV2pDRlZaQjAtSWlEMGJtX0dLblljMHo5V2Zid1VtaW8?oc=5",
     "title": "One Moment in Time: Anelka spoils Chelsea's unbeaten run",
@@ -69,6 +79,16 @@
     "added": 1796903499249,
     "tag": "상대 소식",
     "titleKo": "첼시, 이전에 영입을 시도했던 맨체스터 시티의 스타 선수에 대해 큰 관심을 보이고 있음"
+   },
+   {
+    "id": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPVnEwUnFrOTRmNWVZaUdBZ0tTWVJrZ2tXSFNFZUxLWk1HWVFWVVBkNkNDdFo0Q3d2TjNrVlAyZVJCX0Q1dGNlajZLYnZvY29zMFlPTUJFMmZacmR1MUkwVU52d2tjRXdraEtTbzk2X3FGbU5fbTB4ZWwtNFRmWjhwdXVXeVBCRjZ6MV9MTw?oc=5",
+    "title": "City launch FAST channel ‘Man City 24/7’",
+    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPVnEwUnFrOTRmNWVZaUdBZ0tTWVJrZ2tXSFNFZUxLWk1HWVFWVVBkNkNDdFo0Q3d2TjNrVlAyZVJCX0Q1dGNlajZLYnZvY29zMFlPTUJFMmZacmR1MUkwVU52d2tjRXdraEtTbzk2X3FGbU5fbTB4ZWwtNFRmWjhwdXVXeVBCRjZ6MV9MTw?oc=5",
+    "source": "Manchester City FC",
+    "date": 1796896800000,
+    "added": 1796908727808,
+    "tag": "상대 소식",
+    "titleKo": "맨체스터 시티, FAST 채널 'Man City 24/7' 론칭"
    },
    {
     "id": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQaTVWY2FVcXRLMllXWWVwZ3c4QWY1M1NlLUpHLXIyckZ3ZEZkY1dJZnpFN3liMF9rZE9qOHR4Vk81VGp1Z2dFNHREWUtGalZZSzlpMW9XSmtITjEyRnVEcEQzc2RJdkk5QVpYUS1XdnVjRXF3anpDV2FuZllMcW5Yck1rdzFTRlRBcnJqaEY1WkdwUlNSeloxMzVISVJmcnRsOVE?oc=5",
@@ -279,6 +299,16 @@
     "added": 1796839150391,
     "tag": "상대 소식",
     "titleKo": "맨체스터 시티, 1월 이적 시장을 앞두고 오랫동안 노려온 수비수 영입 포기"
+   },
+   {
+    "id": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQZU0tdEM1NlBobEstYW13UmtZX1BOWXhRblZTUkVRTUV4dzd6VDRMV3VMcl93VXJVUEttOW5lc3dxUm13a1Y5WEdKaXhXNjFLTlpxU2REbmVxSF9GcVdFME10eldVaWZGSU1GUkhINzh5VXduYmF2YklDa1BVTmVCOWl3?oc=5",
+    "title": "Manchester City vs Chelsea compositions - Premier League 2026/27",
+    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQZU0tdEM1NlBobEstYW13UmtZX1BOWXhRblZTUkVRTUV4dzd6VDRMV3VMcl93VXJVUEttOW5lc3dxUm13a1Y5WEdKaXhXNjFLTlpxU2REbmVxSF9GcVdFME10eldVaWZGSU1GUkhINzh5VXduYmF2YklDa1BVTmVCOWl3?oc=5",
+    "source": "BeSoccer Livescore",
+    "date": 1796830926000,
+    "added": 1796908727807,
+    "tag": "상대 소식",
+    "titleKo": "맨체스터 시티 vs 첼시 선발 명단 - 2026/27 프리미어리그"
    },
    {
     "id": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1jYlRWMzcwLXJMSGl0ejhTMkkyNGlOU01MU1BJWUh4WGN6d1BHeHEyVTJTdHlBT1VUN0hMc1kyQl8xcjZMVUxyRjBhTmtEQ2s?oc=5",
@@ -809,36 +839,6 @@
     "added": 1796755834023,
     "tag": "상대 소식",
     "titleKo": "번햄이 맨체스터 시티와 가진 회의에 대해 우리가 아는 것"
-   },
-   {
-    "id": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPbnBJVzdiYXg1YmNwdzUzaV8zdjFWejVIbUw2bVVBN1FvZzNZZWFwNzJqbV9yeEs5QVlTcndXZWhqNUU0emoxX0ZZUWJHSW13cmRtQm9DdGdvam5KeVV6UTl5Ti1ONm52OFl1SF9ldklrSHdqRnBNR0JCaEo3akRqcGgzdFUyQUM4UnJKWHdISkRySDlWajFIU1hKdk1GcmhFNFFFR3BQbnQxWFd5ck5sUlBheWRiMTVmdVBta0hR?oc=5",
-    "title": "How will Manchester City approach the appeal?",
-    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPbnBJVzdiYXg1YmNwdzUzaV8zdjFWejVIbUw2bVVBN1FvZzNZZWFwNzJqbV9yeEs5QVlTcndXZWhqNUU0emoxX0ZZUWJHSW13cmRtQm9DdGdvam5KeVV6UTl5Ti1ONm52OFl1SF9ldklrSHdqRnBNR0JCaEo3akRqcGgzdFUyQUM4UnJKWHdISkRySDlWajFIU1hKdk1GcmhFNFFFR3BQbnQxWFd5ck5sUlBheWRiMTVmdVBta0hR?oc=5",
-    "source": "Sky Sports",
-    "date": 1796750667000,
-    "added": 1796755834023,
-    "tag": "상대 소식",
-    "titleKo": "맨체스터 시티는 항소에 어떻게 접근할까요?"
-   },
-   {
-    "id": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZk9sOFRfT003VGlVWWxac2toS3JKUG4wSUIxcVR5dzBCZ2gwOEtGREJFNEJPWGh5QmZMUzBZQWVnLUpCaElNckJkRy00MXhnUzFmQ1lSRE05clM5OTBRQzlPa2hfMmI4UUhVZ0x2UVlwUDRhczFuc2VFZkZUSnpwR3ZDckdCdkJ0Z2I2ckw3WFRENW9WdDladlJTXzV1Y0dnd3dkY1dySVVERzF4UFZ3WnNfSmV6Zw?oc=5",
-    "title": "How to watch Barcelona vs Manchester City live: Stream, TV, team news, prediction",
-    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZk9sOFRfT003VGlVWWxac2toS3JKUG4wSUIxcVR5dzBCZ2gwOEtGREJFNEJPWGh5QmZMUzBZQWVnLUpCaElNckJkRy00MXhnUzFmQ1lSRE05clM5OTBRQzlPa2hfMmI4UUhVZ0x2UVlwUDRhczFuc2VFZkZUSnpwR3ZDckdCdkJ0Z2I2ckw3WFRENW9WdDladlJTXzV1Y0dnd3dkY1dySVVERzF4UFZ3WnNfSmV6Zw?oc=5",
-    "source": "NBC Sports",
-    "date": 1796749840000,
-    "added": 1796755834023,
-    "tag": "라인업·팀뉴스",
-    "titleKo": "바르셀로나 vs 맨체스터 시티 경기 실시간 시청 방법: 스트리밍, TV, 팀 소식, 예상 결과"
-   },
-   {
-    "id": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObFBhU3FGY3d1NzdvRHYwaGtvSTlmRDl2RlNxeEhTM05oYV9uU3AyS0JqNHpDakY0YTVPQVdhd1hIOTY3eTdnVTVONjZLRk9RUGZkbmdhT3oteXpVNVphWngwZG5EaTQwUi1SSUxQYTVkd1Y5SUJWVmZKNnZ1OXFtZUhzS1l0Z2VnTnF2ZDJVSlQ3S1IxS1RTNw?oc=5",
-    "title": "Chelsea Receive João Pedro Injury Boost Ahead Of Manchester City Clash",
-    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObFBhU3FGY3d1NzdvRHYwaGtvSTlmRDl2RlNxeEhTM05oYV9uU3AyS0JqNHpDakY0YTVPQVdhd1hIOTY3eTdnVTVONjZLRk9RUGZkbmdhT3oteXpVNVphWngwZG5EaTQwUi1SSUxQYTVkd1Y5SUJWVmZKNnZ1OXFtZUhzS1l0Z2VnTnF2ZDJVSlQ3S1IxS1RTNw?oc=5",
-    "source": "LEADERSHIP Newspapers",
-    "date": 1796748215000,
-    "added": 1796752521123,
-    "tag": "라인업·팀뉴스",
-    "titleKo": "첼시, 맨체스터 시티와의 맞대결을 앞두고 주앙 페드로의 부상으로 인한 전력 손실"
    }
   ]
  },
@@ -855,6 +855,41 @@
    "titleKo": "“첼시 상대로 골 넣어도 세리머니 안 할 거야”… 2,150억에 맨시티 간 엔소, 주말 친정팀과 맞대결 앞두고 특별한 약속",
    "imgTried": true,
    "image": "https://cdn.besteleven.com/news/photo/202612/314796_246775_4026.jpg"
+  },
+  {
+   "id": "https://chelsea.news/2026/12/man-city-beaten-late-at-barcelona-and-sit-11th-in-europe-before-hosting-chelsea/",
+   "title": "Man City beaten late at Barcelona and sit 11th in Europe before hosting Chelsea",
+   "link": "https://chelsea.news/2026/12/man-city-beaten-late-at-barcelona-and-sit-11th-in-europe-before-hosting-chelsea/",
+   "source": "Chelsea News",
+   "group": "팬 블로그",
+   "date": 1796906131000,
+   "image": "https://chelsea.news/wp-content/uploads/2026/12/camp-nou.jpg",
+   "added": 1796908726750,
+   "cat": null,
+   "titleKo": "맨체스터 시티, 바르셀로나 원정에서 막판에 패배하며 유럽 11위에 머물고, 이제 첼시를 홈으로 맞이할 예정"
+  },
+  {
+   "id": "https://www.dailymail.com/sport/football/article-16357691/chelsea-enzo-fernandez-manchester-city-transfer.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+   "title": "Chelsea Confidential: Revealed - Enzo Fernandez agreed new Blues deal before U-turn to join Man City, Xabi Alonso in hunt for £85m winger and the loan shake-up planned for January",
+   "link": "https://www.dailymail.com/sport/football/article-16357691/chelsea-enzo-fernandez-manchester-city-transfer.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+   "source": "Daily Mail",
+   "group": "영국 언론",
+   "date": 1796904462000,
+   "image": "https://i.dailymail.com/1s/2026/12/10/11/113007885-0-image-a-6_1796901784463.jpg",
+   "added": 1796908726749,
+   "cat": "이적",
+   "titleKo": "첼시 내부 소식: 공개 - 엔조 페르난데스가 맨체스터 시티 이적을 위해 방향을 선회하기 전에 첼시와 새로운 계약에 합의, 사비 알론소가 8,500만 파운드의 윙어를 영입하기 위해 노력 중이며 1월 이적 시장을 위한 임대 선수 개편 계획"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOYWVhU0NYNWtQYnNuMkd0U0IxU093M2hjT3ZQbEhkb051cndqRE5WRXVBTFlWWnBlelg5bDYwVTJGTTdKSHp5S09rRFotRE5xazRtQVRTd2dTaWpaUWNvdDhnWnlGUmZyMDhrZTV5di1ra3JHbkJkUzIyWWRYTFUxRV9BZHl6WW1XVm9HdnQzM2RENGowZ1E?oc=5",
+   "title": "Chelsea get glimpse of the future as starlet bags late winner on loan",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOYWVhU0NYNWtQYnNuMkd0U0IxU093M2hjT3ZQbEhkb051cndqRE5WRXVBTFlWWnBlelg5bDYwVTJGTTdKSHp5S09rRFotRE5xazRtQVRTd2dTaWpaUWNvdDhnWnlGUmZyMDhrZTV5di1ra3JHbkJkUzIyWWRYTFUxRV9BZHl6WW1XVm9HdnQzM2RENGowZ1E?oc=5",
+   "source": "London Evening Standard",
+   "group": "영국 언론",
+   "date": 1796903529000,
+   "added": 1796908726749,
+   "cat": "이적",
+   "titleKo": "첼시, 임대 선수 스타가 후반전 막판 결승골을 넣으며 미래를 내다봄"
   },
   {
    "id": "https://www.thesun.co.uk/sport/41336076/piers-morgan-spoiled-brat-cole-palmer-chelsea-hotel/",
@@ -993,6 +1028,17 @@
    "added": 1796897333082,
    "cat": null,
    "titleKo": "첼시와 토트넘, 1월 이적 시장을 앞두고 7천만 파운드(약 1,130억 원) '괴물' 선수를 직접 보기 위해 안필드로 스카우트를 파견"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNQ0NQbXVZSWxMZ0NBalNwOHBoT1BMQmJIVFhTUXd5dWFHQXlHUnpMazdVbWpoN2VlWlRuTW5tLVE0TWdieDB4OEVzb09fSW9PMzBOYUl3VlFfemVuN1dZdWFuT28wbnIwaXlMM3U2X0Y3dFhQS1FuMlV1b0FfNlBqUGZVc0VKNkJtbS1GWEVwYTMza1h6VTBMeFVoQi1idHh4STF4d05QeGhWOW1DXy1rLXhWV25JWkdLYU54X3F3MS1lckJ6ZTh2emgyR2RXem1leTRpeDBNZE94aXcwVWJEWlBoMFpyQ0FfU0drdG1R?oc=5",
+   "title": "Chelsea stars Cole Palmer and Morgan Rogers kicked out of London hotel after arriving with 12 women",
+   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNQ0NQbXVZSWxMZ0NBalNwOHBoT1BMQmJIVFhTUXd5dWFHQXlHUnpMazdVbWpoN2VlWlRuTW5tLVE0TWdieDB4OEVzb09fSW9PMzBOYUl3VlFfemVuN1dZdWFuT28wbnIwaXlMM3U2X0Y3dFhQS1FuMlV1b0FfNlBqUGZVc0VKNkJtbS1GWEVwYTMza1h6VTBMeFVoQi1idHh4STF4d05QeGhWOW1DXy1rLXhWV25JWkdLYU54X3F3MS1lckJ6ZTh2emgyR2RXem1leTRpeDBNZE94aXcwVWJEWlBoMFpyQ0FfU0drdG1R?oc=5",
+   "source": "VnExpress International",
+   "group": "영국 언론",
+   "date": 1796889255000,
+   "added": 1796908726749,
+   "cat": null,
+   "titleKo": "첼시의 스타 선수인 콜 파머와 모건 로저스가 12명의 여성과 함께 호텔에 도착한 후 런던의 한 호텔에서 퇴출당했습니다."
   },
   {
    "id": "https://www.standard.co.uk/sport/football/transfer-news-live-arsenal-fc-man-utd-chelsea-liverpool-vinicius-jr-nusa-scott-b1303142.html",
@@ -1325,6 +1371,17 @@
    "titleKo": "'왜 그가 더 많이 출전하지 않는지 모르겠습니다' – 첼시의 전설이 내린 로메오 라비아에 대한 평가는 점점 더 타당성을 인정받고 있습니다."
   },
   {
+   "id": "https://news.google.com/rss/articles/CBMipgFBVV95cUxObWNrVENxVXFFOGY0bmo3WFJ2Y25yNkpCYmd3NFdmRmZBaGZPUFNoZ0RmWmkwT0RYZ1BKbGVFWXlfblBYYk14TTRpV2plRGtiZXVackQ4SWYtVE9nZGVfb3dsakdXem91SWM3azlIanh3a2tDT3ZubENCalBfNWQ1SGRpeVRuQTlNNlM3WHBneHBwc1BZMW5uREVob21QT1BWVEFRcmFB?oc=5",
+   "title": "Arsenal lead race for €100m Shakhtar pair as Chelsea deploy scouts",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxObWNrVENxVXFFOGY0bmo3WFJ2Y25yNkpCYmd3NFdmRmZBaGZPUFNoZ0RmWmkwT0RYZ1BKbGVFWXlfblBYYk14TTRpV2plRGtiZXVackQ4SWYtVE9nZGVfb3dsakdXem91SWM3azlIanh3a2tDT3ZubENCalBfNWQ1SGRpeVRuQTlNNlM3WHBneHBwc1BZMW5uREVob21QT1BWVEFRcmFB?oc=5",
+   "source": "London Evening Standard",
+   "group": "영국 언론",
+   "date": 1796841719000,
+   "added": 1796908726749,
+   "cat": null,
+   "titleKo": "아스널, 1억 유로짜리 샤흐타르 듀오 영입 경쟁에서 선두 차지... 첼시도 스카우트 파견"
+  },
+  {
    "id": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNbWVRTTJvYk1qQkxWYXVKVnh5cVlFbUM4b3RTVk8wamRWY1hFbTZfSnpwdXBoVUJLMk8tMXVVV2c0NXlub1RzdWtZSVBDMjdSc21vSFZyMnpRV1ZBdHF0QlRBLVM3TzdXc0JENU04Z01GMFpnTVdHQ1EyaGQ2Q0pLbG5VX0xoZWJRMTB4WWdQX19ZSmxDWHQ1Z0NYZXl5SzhCSXVNVmVn?oc=5",
    "title": "Tottenham and Chelsea scouts set to watch Samu at Anfield",
    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNbWVRTTJvYk1qQkxWYXVKVnh5cVlFbUM4b3RTVk8wamRWY1hFbTZfSnpwdXBoVUJLMk8tMXVVV2c0NXlub1RzdWtZSVBDMjdSc21vSFZyMnpRV1ZBdHF0QlRBLVM3TzdXc0JENU04Z01GMFpnTVdHQ1EyaGQ2Q0pLbG5VX0xoZWJRMTB4WWdQX19ZSmxDWHQ1Z0NYZXl5SzhCSXVNVmVn?oc=5",
@@ -1492,6 +1549,17 @@
    "added": 1796839147784,
    "cat": null,
    "titleKo": "훈련 갤러리: 에티하드에 주목"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOLXZBOEYySkV6WHNQMFA1RVNuTUxrRXFUd2NKWF83S3Juc09mQXR5T1JPU2ZUb3drUFdVeVBSbVVnc2VscU5HeHJzSnpORURjNC01SmtiY09lUWZMQnpwSndEYXJiM0ZfUUM2b3V5WXlJUnVNUEhjNGQ2Q0VpbmExejdETXYxazN0am1sdV9Sa09vWEoyVEdSUVBlT3ZKcmtCUFFvSHNDU3VtekNHU0h0THhB?oc=5",
+   "title": "Chelsea Women vs London City Lionesses: How to watch, kick-off time, live stream info | News | Official Site",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOLXZBOEYySkV6WHNQMFA1RVNuTUxrRXFUd2NKWF83S3Juc09mQXR5T1JPU2ZUb3drUFdVeVBSbVVnc2VscU5HeHJzSnpORURjNC01SmtiY09lUWZMQnpwSndEYXJiM0ZfUUM2b3V5WXlJUnVNUEhjNGQ2Q0VpbmExejdETXYxazN0am1sdV9Sa09vWEoyVEdSUVBlT3ZKcmtCUFFvSHNDU3VtekNHU0h0THhB?oc=5",
+   "source": "Chelsea Football Club",
+   "group": "영국 언론",
+   "date": 1796828400000,
+   "added": 1796908726749,
+   "cat": "오피셜",
+   "titleKo": "첼시 여자팀 vs 런던 시티 라이오네스: 시청 방법, 킥오프 시간, 실시간 스트리밍 정보 | 뉴스 | 공식 사이트"
   },
   {
    "id": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPdDFMSXVqakRscHJVWDAyV2EtYW9XVU43MnloN09OTDJ3NlRlNFBkbVY3dmhJZ0pmdzBVeEZqRERlSlRUMnltT3hQMUQ4S2YyM2RZb3RDMEN3Vy13NzVwSDdLQV8tclBaUHNROVFCc1hJY3JUTEN5X1RWcllBWnl1cnFDNGYxaXVfRUczb1ctWnVXUdIBlwFBVV95cUxQb2tDVkVhLTNrSG1vXzRlOGxocjBrNDRPbExnOWI4M0F3U3pTZVFvMDk5bnZxREJDYXhhQl9QbFVycl90QlJVdkM3c1FpU0puQUFRajhOTnlPQk1sMmMxcEJxalFicUs2c3FTOFFwQlc1ZVpIck4teFBvdG50aGgzSTdNYlJmUjJxS2ROV0pMM2t1RFY1UlJR?oc=5",
@@ -3964,6 +4032,18 @@
    "titleKo": "포체티노 감독의 첼시 복귀가 확정되었습니다! 맨체스터 유나이티드, FA컵 3라운드에서 스탬퍼드 브리지 원정 경기를 치르게 되다"
   },
   {
+   "id": "https://www.football.london/premier-league/fa-cup-draw-live-third-35020281",
+   "title": "Chelsea draw huge FA Cup clash as Arsenal and Tottenham land dream ties",
+   "link": "https://www.football.london/premier-league/fa-cup-draw-live-third-35020281",
+   "source": "football.london",
+   "group": "영국 언론",
+   "date": 1796674269000,
+   "image": "https://i2-prod.football.london/incoming/article35020300.ece/ALTERNATES/s615/1_GettyImages-2308527570.jpg",
+   "added": 1796908726749,
+   "cat": null,
+   "titleKo": "첼시, 아스널과 토트넘의 드림 매치와 맞먹는 대형 FA컵 대진표를 뽑았습니다."
+  },
+  {
    "id": "https://www.talkchelsea.net/news/alonso-dressing-room-rift-solid-proof/",
    "title": "“I have a great connection” – Alonso denies dressing room rift, with player celebrations solid proof",
    "link": "https://www.talkchelsea.net/news/alonso-dressing-room-rift-solid-proof/",
@@ -4171,84 +4251,6 @@
    "added": 1796698354555,
    "cat": null,
    "titleKo": "FA컵 3라운드 대진표 전체: 첼시 vs 맨유, 리버풀은 까다로운 대진표를 받음"
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1rZDNHYk9lel9OMXR1cWhZdHdPSmVVOEJOcFdkSkZHaC1ZdFBfZGthQnlGYUZwcmVqRmRGQ25SZC1DVHNFb2lJMWtLMXNrTXM?oc=5",
-   "title": "Xabi Alonso hails Marco Palestra after Chelsea's 3-0 win over Liverpool",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1rZDNHYk9lel9OMXR1cWhZdHdPSmVVOEJOcFdkSkZHaC1ZdFBfZGthQnlGYUZwcmVqRmRGQ25SZC1DVHNFb2lJMWtLMXNrTXM?oc=5",
-   "source": "懂球帝",
-   "group": "영국 언론",
-   "date": 1796665680000,
-   "added": 1796694975961,
-   "cat": null,
-   "titleKo": "사비 알론소, 첼시의 리버풀 3-0 승리 후 마르코 팔레스트라를 칭찬하다"
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBON01mWWxPU0ljcTZnYnJwV0xvMzlfemg1MXFaOE94OEFYaF9CLTBSbDZNcE9BQ3Y5R3NfdjhyRVU5UHhYUlA2TWVCTjNndE0?oc=5",
-   "title": "Moisés Caicedo named in Alan Shearer's Premier League Team of the Week after Chelsea 3-0 Liverpool",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBON01mWWxPU0ljcTZnYnJwV0xvMzlfemg1MXFaOE94OEFYaF9CLTBSbDZNcE9BQ3Y5R3NfdjhyRVU5UHhYUlA2TWVCTjNndE0?oc=5",
-   "source": "懂球帝",
-   "group": "영국 언론",
-   "date": 1796665620000,
-   "added": 1796676295455,
-   "cat": null,
-   "titleKo": "모이세스 카이세도, 첼시가 리버풀을 3-0으로 이긴 후 앨런 시어러의 프리미어리그 이주의 팀에 선정"
-  },
-  {
-   "id": "https://www.talkchelsea.net/news/rogers-team-meetings-explains-what-was-said/",
-   "title": "Morgan Rogers explains what was said in Chelsea team meetings which helped Blues beat Liverpool",
-   "link": "https://www.talkchelsea.net/news/rogers-team-meetings-explains-what-was-said/",
-   "source": "Talk Chelsea",
-   "group": "팬 블로그",
-   "date": 1796665533000,
-   "image": "https://icdn.talkchelsea.net/wp-content/uploads/2026/12/Getty-Images-12-414x276.jpg",
-   "added": 1796667225841,
-   "cat": "인터뷰",
-   "titleKo": "모건 로저스가 첼시 팀 미팅에서 나온 내용 중 리버풀을 이기는 데 도움이 된 부분을 설명합니다."
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZ2pNTlpqRVlzNWU3QTAtOWNLaFZsZFctWFEtY3dqNXhvdm96YzJvM180YnhFV2pLRmxYR05jeFhNTFlCdEYyYTB5dzd6T1MyTE4ySlQ3eDZ1VVVDT1hlMWFmd1BXRjlDd3Flb0k0bWY3anBSdWF4bWRHVnA5X3NyUklMODI5VXJIdVZicmRhTU8yZWdNTGJWYUk2OUU5eUFwZmplVQ?oc=5",
-   "title": "Estevao has 'forced' Xabi Alonso decision at Chelsea - ex-scout",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZ2pNTlpqRVlzNWU3QTAtOWNLaFZsZFctWFEtY3dqNXhvdm96YzJvM180YnhFV2pLRmxYR05jeFhNTFlCdEYyYTB5dzd6T1MyTE4ySlQ3eDZ1VVVDT1hlMWFmd1BXRjlDd3Flb0k0bWY3anBSdWF4bWRHVnA5X3NyUklMODI5VXJIdVZicmRhTU8yZWdNTGJWYUk2OUU5eUFwZmplVQ?oc=5",
-   "source": "Football Insider",
-   "group": "영국 언론",
-   "date": 1796665500000,
-   "added": 1796698354555,
-   "cat": null,
-   "titleKo": "에스테바우, 첼시의 사비 알론소 영입 결정에 '영향' - 전 스카우트"
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE43ME5Nd3FwVmFDeXozSlg5RDRELS1sa2NEeFd2VVFhSXRlZFVfZmZ1ZWQybVNRWnJCQ3VuTkhuOUVYSGVET0xJ?oc=5",
-   "title": "- Chelsea FC Store",
-   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE43ME5Nd3FwVmFDeXozSlg5RDRELS1sa2NEeFd2VVFhSXRlZFVfZmZ1ZWQybVNRWnJCQ3VuTkhuOUVYSGVET0xJ?oc=5",
-   "source": "첼시 공식",
-   "group": "공식·FotMob",
-   "date": 1796665417000,
-   "added": 1796679734338,
-   "cat": null,
-   "titleKo": "- 첼시 FC 스토어"
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOcHR2MTZuT3hYTFVLd1ZzeVJwY0dhbnNCemtDVEowT3FHdjVTVllZd2s5YjNDd2k2dDY3Z08zUzBtOGdMM2hFeVM0ZmdFYnN1bEJXeVRXM1ViTlVzRUIzb2g0N1NxM25YYWFMa1ItT3hTQU0tYm5sN0RZRjhZc3BvaWlISzhKajVRVTUzZ2ZDNS1UZw?oc=5",
-   "title": "Italians abroad: Man City, Chelsea, Spurs and Arsenal stars in Premier League action",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOcHR2MTZuT3hYTFVLd1ZzeVJwY0dhbnNCemtDVEowT3FHdjVTVllZd2s5YjNDd2k2dDY3Z08zUzBtOGdMM2hFeVM0ZmdFYnN1bEJXeVRXM1ViTlVzRUIzb2g0N1NxM25YYWFMa1ItT3hTQU0tYm5sN0RZRjhZc3BvaWlISzhKajVRVTUzZ2ZDNS1UZw?oc=5",
-   "source": "Yahoo Sports",
-   "group": "영국 언론",
-   "date": 1796665260000,
-   "added": 1796667225841,
-   "cat": null,
-   "titleKo": "해외에 있는 이탈리아 선수들: 맨체스터 시티, 첼시, 토트넘, 아스널의 스타들이 프리미어리그 경기에 출전합니다."
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE4zeV9QZG9aSzdHM3FaMGxOM0xFUVBOU3luTDJhUHFVQURrSGZCV3o1UW05RVA0VDdzV29LTlE0OEZxa0tQNm5MZ3Z6eW9Gd0U?oc=5",
-   "title": "Morgan Rogers: Chelsea's 'ruthless' talks sparked 3-0 win over Liverpool",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE4zeV9QZG9aSzdHM3FaMGxOM0xFUVBOU3luTDJhUHFVQURrSGZCV3o1UW05RVA0VDdzV29LTlE0OEZxa0tQNm5MZ3Z6eW9Gd0U?oc=5",
-   "source": "懂球帝",
-   "group": "영국 언론",
-   "date": 1796664780000,
-   "added": 1796701817334,
-   "cat": "이적",
-   "titleKo": "모건 로저스: 첼시의 '무자비한' 대화가 리버풀을 상대로 3-0 승리를 이끌어냈다"
   }
  ]
 }
