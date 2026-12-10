@@ -1,5 +1,5 @@
 {
- "updated": 1796926594044,
+ "updated": 1796932296665,
  "stats": {
   "BBC Sport": 24,
   "Sky Sports": 0,
@@ -12,23 +12,23 @@
   "Daily Mail": 9,
   "Telegraph": 7,
   "Independent": 0,
-  "Express": 0,
+  "Express": "실패: 403",
   "Sports Mole": 12,
-  "CaughtOffside": 1,
+  "CaughtOffside": 2,
   "90min": 1,
-  "The Athletic": 2,
-  "구글뉴스(영어)": 66,
+  "The Athletic": 1,
+  "구글뉴스(영어)": 67,
   "인터풋볼": 0,
   "풋볼리스트": 0,
   "베스트일레븐": 2,
-  "구글뉴스(한국어)": "실패: 429",
+  "구글뉴스(한국어)": 21,
   "Talk Chelsea": 10,
   "Chelsea News": 10,
   "The Chelsea Blog": 10,
   "Chelsea Supporters Trust": 10,
   "첼시 공식": 80,
   "FotMob": 10,
-  "이번 상대": "Manchester City · 새 기사 111건"
+  "이번 상대": "Manchester City · 새 기사 76건"
  },
  "match": {
   "id": "6095752177796555232",
@@ -844,6 +844,40 @@
  },
  "items": [
   {
+   "id": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOX2RPQkpqV3FKQUhiMEtpcndkSDlHcHVZQTFSUGQybDBOc3ZoZVNWS29Rby1DVzMxbjlONXVjSE4tMzdyYlZ3VU1PWkFhRGpFaTB4dUJkR2dta2U0U0MyeGhvd0lkb3plSGQ4cjNJVGdTUkR5akJBa2JOYjVLQU91XzdKaDMzeGZkYXdwcVQ3SnUtcTRGUEI5ZDVIWDVWaFJhZGdUS1EtMklCUG5zaVl5Ymk1TnZxUHQ5NTJOb2ViaXJoQWlzeXdValVySQ?oc=5",
+   "title": "Women's Super League predictions: Chelsea predicted to beat London City in top-of-the-table tussle",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOX2RPQkpqV3FKQUhiMEtpcndkSDlHcHVZQTFSUGQybDBOc3ZoZVNWS29Rby1DVzMxbjlONXVjSE4tMzdyYlZ3VU1PWkFhRGpFaTB4dUJkR2dta2U0U0MyeGhvd0lkb3plSGQ4cjNJVGdTUkR5akJBa2JOYjVLQU91XzdKaDMzeGZkYXdwcVQ3SnUtcTRGUEI5ZDVIWDVWaFJhZGdUS1EtMklCUG5zaVl5Ymk1TnZxUHQ5NTJOb2ViaXJoQWlzeXdValVySQ?oc=5",
+   "source": "www.soccernews.com",
+   "group": "영국 언론",
+   "date": 1796931362000,
+   "added": 1796932291713,
+   "cat": "프리뷰",
+   "titleKo": "여자 슈퍼리그 예측: 첼시가 선두 경쟁에서 런던 시티를 꺾을 것으로 예상"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPcW41SUVxQlFXekhMMmZsMlRqVXJBRGdvVTVyaXVSN2hJU1VZX0FSNmMyN25TTExORlNtVUZwb1NYMC1MM2JYWHZ2VnlrUG95ZUpZVmN0bTZVcFJoMlNhQVlQdVFDRldtYkVKUjE1RllndFVJMTVrcUFjWjduOE1fbS1KMmIxcl9hT0VkZGExLTBHUnJzRzJiblhIVFpuemc2V2VmNjNZVXVwYl9mMlJNSFExT25DYUZJQXBzM1kxQ2VtQjh2anlBbmt2cVN2dWx2Y3BNNlctQUtscjg1Q2s3amMya3phaE9yUWJQRl9mREJ3Zw?oc=5",
+   "title": "Premier League predictions & Jones Knows' best bets: Manchester City vs Chelsea, Arsenal vs Bournemouth and more!",
+   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPcW41SUVxQlFXekhMMmZsMlRqVXJBRGdvVTVyaXVSN2hJU1VZX0FSNmMyN25TTExORlNtVUZwb1NYMC1MM2JYWHZ2VnlrUG95ZUpZVmN0bTZVcFJoMlNhQVlQdVFDRldtYkVKUjE1RllndFVJMTVrcUFjWjduOE1fbS1KMmIxcl9hT0VkZGExLTBHUnJzRzJiblhIVFpuemc2V2VmNjNZVXVwYl9mMlJNSFExT25DYUZJQXBzM1kxQ2VtQjh2anlBbmt2cVN2dWx2Y3BNNlctQUtscjg1Q2s3amMya3phaE9yUWJQRl9mREJ3Zw?oc=5",
+   "source": "Sky Sports",
+   "group": "영국 언론",
+   "date": 1796929655000,
+   "added": 1796932291712,
+   "cat": null,
+   "titleKo": "프리미어리그 예측 및 존스 노우스(Jones Knows)의 베스트 베팅: 맨체스터 시티 vs 첼시, 아스널 vs 본머스 등!"
+  },
+  {
+   "id": "https://www.caughtoffside.com/2026/12/10/chelsea-and-man-utd-offered-bargain-opportunity-to-sign-experienced-la-liga-star/",
+   "title": "Chelsea and Man Utd offered bargain opportunity to sign experienced La Liga star",
+   "link": "https://www.caughtoffside.com/2026/12/10/chelsea-and-man-utd-offered-bargain-opportunity-to-sign-experienced-la-liga-star/",
+   "source": "CaughtOffside",
+   "group": "영국 언론",
+   "date": 1796927400000,
+   "image": "https://icdn.caughtoffside.com/2025/10/COS-FeaturedHero-Image-Templates-11-2.jpg",
+   "added": 1796932291712,
+   "cat": null,
+   "titleKo": "첼시와 맨유, 경험이 풍부한 라리가 스타 영입을 위한 저렴한 기회를 얻었습니다."
+  },
+  {
    "id": "https://www.sportsmole.co.uk/football/chelsea/transfer-talk/news/can-chelsea-end-derrys-sporting-loan-frustration-in-january_610937.html",
    "title": "Chelsea transfer news: Can Jesse Derry's loan spell at Sporting Lisbon be terminated in January?",
    "link": "https://www.sportsmole.co.uk/football/chelsea/transfer-talk/news/can-chelsea-end-derrys-sporting-loan-frustration-in-january_610937.html",
@@ -1260,6 +1294,17 @@
    "added": 1796897333082,
    "cat": "부상",
    "titleKo": "첼시 주장 제임스, 부상 회복 소식 전하며 복귀 임박"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQOXMwR0Zyd2FPREJkRktwdHJWcTBDb1Y2dUtUWnBBRjBTYUx2M05QRHl6bmNYOExpZDVPbnR1cUhMa1hRbnFGTndmRzJDWTNNMHV1ZzRXXzlvWm9jcDR2Z0liYzFhSkFuaUhVUDVzZ08tdnh0Tl9uWlA2d25ycGZzVi15X1VHY2ZmX3I0MjdZU1BmMzNNVTN5ZnIweEtoQkx3azktWHBRcWR0SV9kUkE?oc=5",
+   "title": "Premier League ticket news: Crystal Palace away - loyalty point update for season ticket holders",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQOXMwR0Zyd2FPREJkRktwdHJWcTBDb1Y2dUtUWnBBRjBTYUx2M05QRHl6bmNYOExpZDVPbnR1cUhMa1hRbnFGTndmRzJDWTNNMHV1ZzRXXzlvWm9jcDR2Z0liYzFhSkFuaUhVUDVzZ08tdnh0Tl9uWlA2d25ycGZzVi15X1VHY2ZmX3I0MjdZU1BmMzNNVTN5ZnIweEtoQkx3azktWHBRcWR0SV9kUkE?oc=5",
+   "source": "첼시 공식",
+   "group": "공식·FotMob",
+   "date": 1796893200000,
+   "added": 1796932291714,
+   "cat": null,
+   "titleKo": "프리미어리그 티켓 소식: 크리스털 팰리스 원정 경기 - 시즌 티켓 소지자를 위한 로열티 포인트 업데이트"
   },
   {
    "id": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxQci1YQ3pVSWZaeWZkQk5BQzR2MFQ4TFQzNnBNQl9zcDNjaDNpVTMtNUZPZGdyZmVsYm11Q0poakoyU1BDdTB1TFF5cFFOS2NsNTd6Mlh2YjIycVNuRXBaMEIzS0ljZGNPeVpBY2xDWmdPa2FZUExvTUoxRlhUVnFwaV9fSFp5ZHdLM3h3dV9ranZlaktFemZJR2lyNmk5dDU0T2FuSG9aeFdMU2Q3UUdTV3kzdWVubmhvVGdTT2hDeXlsRTBCTHJDRS1CSm5DU2szS3FIQzdrcEIzcnV2b2pHQjItcENEc0VhNkFDT05CM2cxWEpkaVZsUHlwbEhnaUVzYkRDTG82TmoxRHVnY0tSNXptY1FLTE9mSzZSZWZFNDFRQnpQT1BUbUhWMC1Sd3lGVEtTTDBjSTc?oc=5",
@@ -4205,51 +4250,6 @@
    "added": 1796701817334,
    "cat": null,
    "titleKo": "첼시 대 맨체스터 유나이티드, FA컵 3라운드 대진표의 헤드라인을 장식하다"
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1sdUt5dG9qR0tSRjlnTmJhV1MxMjZJdDhaTWZHU3k5MWY1bEdPbm9BcWNFaHN4LUR1TDEwRThtQ1ZaY1hwTEdKTnV5Y3hmb3RKNDEwZ0hoOUR4UQ?oc=5",
-   "title": "하이라이트 리버풀 대 첼시: 리버풀 5-3 첼시, 골 장면과 주요 장면 | All Football",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1sdUt5dG9qR0tSRjlnTmJhV1MxMjZJdDhaTWZHU3k5MWY1bEdPbm9BcWNFaHN4LUR1TDEwRThtQ1ZaY1hwTEdKTnV5Y3hmb3RKNDEwZ0hoOUR4UQ?oc=5",
-   "source": "懂球帝",
-   "group": "한국 언론",
-   "date": 1796678687000,
-   "added": 1796683385241,
-   "cat": null,
-   "titleKo": "하이라이트 리버풀 대 첼시: 리버풀 5-3 첼시, 골 장면과 주요 장면 | All Football"
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBoYWsxTjlUU3JRMG1UMDVOdVlnZDlteTctek1mMlpnNWxuTEJxaFdzeEFnM1pXZnVEQm9CTEZENFA3akNXaGg3VTFsal9zajA?oc=5",
-   "title": "Bradley Barcola sent off in Liverpool's 3-0 loss at Chelsea, banned for Leeds clash",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBoYWsxTjlUU3JRMG1UMDVOdVlnZDlteTctek1mMlpnNWxuTEJxaFdzeEFnM1pXZnVEQm9CTEZENFA3akNXaGg3VTFsal9zajA?oc=5",
-   "source": "懂球帝",
-   "group": "영국 언론",
-   "date": 1796678220000,
-   "added": 1796694975961,
-   "cat": null,
-   "titleKo": "브래들리 바콜라, 첼시와의 경기에서 리버풀이 3-0으로 패한 후 퇴장당해 리즈와의 경기에 출전 정지"
-  },
-  {
-   "id": "https://www.standard.co.uk/sport/football/man-city-injury-news-kovacic-chelsea-fc-premier-league-b1308076.html",
-   "title": "Man City dealt new injury worry ahead of Chelsea clash after squad announcement",
-   "link": "https://www.standard.co.uk/sport/football/man-city-injury-news-kovacic-chelsea-fc-premier-league-b1308076.html",
-   "source": "Evening Standard",
-   "group": "영국 언론",
-   "date": 1796677599000,
-   "image": "https://static.standard.co.uk/2026/12/07/20/01M940ZKHNEQ873P1R1Y6TNR1S.jpg?width=1200&auto=webp&crop=3%3A2",
-   "added": 1796679734337,
-   "cat": "오피셜",
-   "titleKo": "맨체스터 시티, 첼시와의 맞대결을 앞두고 선수단 명단 발표 후 새로운 부상 우려에 직면"
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQclkxTkx5a1VxZHA4ZFBfbzVDVzc0bElsNTNaRWxON3hHdTFxaGdfWFlMNGtuNzBGUFktdXlfa2ZIc2UyeWpuaUhtU1dTc0xvQTZONGpCZElsd2hNMkN1RDU3bkNtX1VrcHUxUFM1TGFSbVJjeFN1U0EzellEZG4wNTRBMVgzUGpRS1R2a01NTm5oZUNWLWVDSXM4a1hrQkJwUlpWVThiOWxvUXo5Q1VV?oc=5",
-   "title": "Man City midfielder misses training ahead of Chelsea reunion",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQclkxTkx5a1VxZHA4ZFBfbzVDVzc0bElsNTNaRWxON3hHdTFxaGdfWFlMNGtuNzBGUFktdXlfa2ZIc2UyeWpuaUhtU1dTc0xvQTZONGpCZElsd2hNMkN1RDU3bkNtX1VrcHUxUFM1TGFSbVJjeFN1U0EzellEZG4wNTRBMVgzUGpRS1R2a01NTm5oZUNWLWVDSXM4a1hrQkJwUlpWVThiOWxvUXo5Q1VV?oc=5",
-   "source": "London Evening Standard",
-   "group": "영국 언론",
-   "date": 1796677599000,
-   "added": 1796679734337,
-   "cat": null,
-   "titleKo": "맨체스터 시티의 미드필더, 첼시와의 재대결을 앞두고 훈련에 불참"
   }
  ]
 }
