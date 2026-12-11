@@ -1,5 +1,5 @@
 {
- "updated": 1796986728385,
+ "updated": 1796991736768,
  "stats": {
   "BBC Sport": 24,
   "Sky Sports": 1,
@@ -9,26 +9,26 @@
   "Evening Standard": 6,
   "The Sun": 1,
   "Mirror": 1,
-  "Daily Mail": 10,
+  "Daily Mail": 11,
   "Telegraph": 7,
-  "Independent": 0,
+  "Independent": 1,
   "Express": 0,
-  "Sports Mole": 10,
+  "Sports Mole": 13,
   "CaughtOffside": 1,
   "90min": 1,
   "The Athletic": 2,
-  "구글뉴스(영어)": 63,
+  "구글뉴스(영어)": 65,
   "인터풋볼": 0,
   "풋볼리스트": 0,
   "베스트일레븐": 1,
-  "구글뉴스(한국어)": 11,
+  "구글뉴스(한국어)": "실패: 429",
   "Talk Chelsea": 10,
   "Chelsea News": 10,
   "The Chelsea Blog": 10,
   "Chelsea Supporters Trust": 10,
   "첼시 공식": 80,
   "FotMob": 10,
-  "이번 상대": "Manchester City · 새 기사 97건"
+  "이번 상대": "Manchester City · 새 기사 99건"
  },
  "match": {
   "id": "6095752177796555232",
@@ -41,6 +41,33 @@
   "state": "pre",
   "items": [
    {
+    "id": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5QTml2Y1czNFNmelpsclV1dS1hNkk5MkxnVVJvcWZ3WEdPOXdEbmYxMld1QUU5cks2WXU4T0J2QWk3WFdfWGxHdU45anp6TXc?oc=5",
+    "title": "Manchester City host Chelsea as Maresca's slump meets Alonso's revival",
+    "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5QTml2Y1czNFNmelpsclV1dS1hNkk5MkxnVVJvcWZ3WEdPOXdEbmYxMld1QUU5cks2WXU4T0J2QWk3WFdfWGxHdU45anp6TXc?oc=5",
+    "source": "懂球帝",
+    "date": 1796988000000,
+    "added": 1796991736267,
+    "tag": "상대 소식"
+   },
+   {
+    "id": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQZHd4TkNDVGZYdFhPMjhtZ0VhV2hReHVQaElnWl9VVXFGMExRcXZVSVhObTRuUG1UaFpKek9KQ3hvZU8wRTBscGFfWktDdUktTzdDc3VYUjdkR21nQzQ3eFdmeFBBQ0o4ZEtqcW5vZzJ2S3Y3U3A0OFNwRGY1dWNWdUFvTEJQQm5Hbk5QSm5QZjk4UzNCSEpsVUs2R0JXX3N1SzNJeWRjWU1xMHVseVpDLVhXZ3p5RWxZUkxQSlJSN1F6OG5kNDZkc3EtSDVTRS1nbDdWZXBpMjRtYnJFM2p2VG1ETDV4MDA?oc=5",
+    "title": "Chelsea XI vs Man City: Confirmed team news and predicted lineup",
+    "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQZHd4TkNDVGZYdFhPMjhtZ0VhV2hReHVQaElnWl9VVXFGMExRcXZVSVhObTRuUG1UaFpKek9KQ3hvZU8wRTBscGFfWktDdUktTzdDc3VYUjdkR21nQzQ3eFdmeFBBQ0o4ZEtqcW5vZzJ2S3Y3U3A0OFNwRGY1dWNWdUFvTEJQQm5Hbk5QSm5QZjk4UzNCSEpsVUs2R0JXX3N1SzNJeWRjWU1xMHVseVpDLVhXZ3p5RWxZUkxQSlJSN1F6OG5kNDZkc3EtSDVTRS1nbDdWZXBpMjRtYnJFM2p2VG1ETDV4MDA?oc=5",
+    "source": "London Evening Standard",
+    "date": 1796987899000,
+    "added": 1796991736267,
+    "tag": "라인업·팀뉴스"
+   },
+   {
+    "id": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQd0puYnd0Q0NMU01EVWt6djM0bS1WblBIZDRsWE5FSEpqNmNFZlVSTkMzdG5ReEdoMVhwblRiVWhYcVVtZHZQUG92RkVRYVZTWWJNUm50d2x4VUNrczV2UXdZbmFhNkJHdVBlQl9kTHZaOTBOM24zeU1YeDl2Nk9CbTJ3dENrR0RTNUxKbFZNX1JpTnNnSEdvMW9UWHVsZUVWMnAyMmFwb21ZVUh5M184RjRWTFEtemxFR1F3dk9ycDNmUQ?oc=5",
+    "title": "Man City and Chelsea’s money skewed the Premier League – now their rivals are angrier than ever",
+    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQd0puYnd0Q0NMU01EVWt6djM0bS1WblBIZDRsWE5FSEpqNmNFZlVSTkMzdG5ReEdoMVhwblRiVWhYcVVtZHZQUG92RkVRYVZTWWJNUm50d2x4VUNrczV2UXdZbmFhNkJHdVBlQl9kTHZaOTBOM24zeU1YeDl2Nk9CbTJ3dENrR0RTNUxKbFZNX1JpTnNnSEdvMW9UWHVsZUVWMnAyMmFwb21ZVUh5M184RjRWTFEtemxFR1F3dk9ycDNmUQ?oc=5",
+    "source": "The Independent",
+    "date": 1796986800000,
+    "added": 1796991736267,
+    "tag": "상대 소식"
+   },
+   {
     "id": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBqUlVRMTdSc0I2YURTN2UzNkFITkVQLV9YaG04ZEJFekhzM0EtWFhONnVNcWRuZXRBRDdoS1JpMV90b3ZMWVhja25qeFlLYXdXQWFlbmt1dWYtZVdPRVRSaDMwRWFqc3F4ZS16dFIzSXNMc2Nxb2xmSg?oc=5",
     "title": "Jay Bothroyd's combined Man City / Chelsea XI - Who's in, who's out?",
     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBqUlVRMTdSc0I2YURTN2UzNkFITkVQLV9YaG04ZEJFekhzM0EtWFhONnVNcWRuZXRBRDdoS1JpMV90b3ZMWVhja25qeFlLYXdXQWFlbmt1dWYtZVdPRVRSaDMwRWFqc3F4ZS16dFIzSXNMc2Nxb2xmSg?oc=5",
@@ -49,6 +76,24 @@
     "added": 1796986718888,
     "tag": "라인업·팀뉴스",
     "titleKo": "제이 보스로이드가 선정한 맨시티/첼시 베스트 11 - 누가 포함되고 누가 제외되었을까요?"
+   },
+   {
+    "id": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZ1BaSUlzbEtsV3FBTklnQzRyblVLMWJnREN6eWFRX1piV0JhNE9ibF9yMEYzYW9XSDZpV0JSM1dLMVBENlo5SWVnMkwxYXBaZU55MnFtU3R0MlhLTjVSUFVHZEdRbEpSYnJ5aXJhNllxNzZRRER2SmdVeU5DNGNvWHpoRVp4eGVFNUkyTWI4bC1VSndEVGlz?oc=5",
+    "title": "Enzo Maresca Lifts Lid on Controversial And Disruptive Chelsea Exit Ahead of Manchester City Clash",
+    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZ1BaSUlzbEtsV3FBTklnQzRyblVLMWJnREN6eWFRX1piV0JhNE9ibF9yMEYzYW9XSDZpV0JSM1dLMVBENlo5SWVnMkwxYXBaZU55MnFtU3R0MlhLTjVSUFVHZEdRbEpSYnJ5aXJhNllxNzZRRER2SmdVeU5DNGNvWHpoRVp4eGVFNUkyTWI4bC1VSndEVGlz?oc=5",
+    "source": "Yahoo Sports",
+    "date": 1796986380000,
+    "added": 1796991736267,
+    "tag": "상대 소식"
+   },
+   {
+    "id": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNQjJ5aGFIeGVUTjNIeE1wTVBVSHg5cVVuc1hTS1BjdWs4OEd2VHo1c0EwMTE0ZlYzTjFhZHNYQmlYYnNSYzBGcG9KZUxhSUV1c2YwcExzRFVMcndkOUZXVGJFbUM5ckdicXJxcWs4cUtUUFh5d2hpZmJ3a1NpQXhuc3ZTTGowOXFlVjdKX080R2NyWGtOLXN1MzZ1TFltcVM0eUtGdmFKVGViZnkzeHM0ZlVEQVlJWXdHM2UwS1ZJX0dydk83RFhBUG9FUlZiSnY3aHljVFZOQXlnVVUyUmRfVWhHQjk3Y1NGMW5j?oc=5",
+    "title": "Chelsea's Cole Palmer is benefitting from a tactical change which could help him star on return to Man City",
+    "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNQjJ5aGFIeGVUTjNIeE1wTVBVSHg5cVVuc1hTS1BjdWs4OEd2VHo1c0EwMTE0ZlYzTjFhZHNYQmlYYnNSYzBGcG9KZUxhSUV1c2YwcExzRFVMcndkOUZXVGJFbUM5ckdicXJxcWs4cUtUUFh5d2hpZmJ3a1NpQXhuc3ZTTGowOXFlVjdKX080R2NyWGtOLXN1MzZ1TFltcVM0eUtGdmFKVGViZnkzeHM0ZlVEQVlJWXdHM2UwS1ZJX0dydk83RFhBUG9FUlZiSnY3aHljVFZOQXlnVVUyUmRfVWhHQjk3Y1NGMW5j?oc=5",
+    "source": "Sky Sports",
+    "date": 1796986350000,
+    "added": 1796991736267,
+    "tag": "상대 소식"
    },
    {
     "id": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNeFVNREdIQmR2c2I0bV9rWGIxU0xLeHBpS05sOXRZb3paRms2RlR4MTlXN29TNl9MODF6UmhmMzhkY194WDh1QnRIZmRYTUw4Y0x1eVUwbE5QbHFVT0dWZXNaZFpoc0xuMmR2eS1lTGJHTWFlOGlvamJEb2poQWdiSlZTSnk4OFg0QnV1aC1hOEl0eUhPY29ucE9JeXdnRWtDTThLRG92WUVsdzFaTldZaVkxZXBKM3hrUGhsSDh2dTNSNE1DaWxwZGFBdm9qNi1ud3NTMlJWN21sakhVMERFbHJhNHVwUVZzc1UxUlQ0d0o2QQ?oc=5",
@@ -789,60 +834,125 @@
     "added": 1796839150391,
     "tag": "상대 소식",
     "titleKo": "2위 맨체스터 시티가 오는 12월 12일 토요일 오후 12시 30분(미 동부 표준시)에 NBC, PEACOCK, TELEMUNDO에서 첼시를 홈으로 맞이하며, 이번 주말 NBC SPORTS의 프리미어리그 중계의 하이라이트를 장식합니다."
-   },
-   {
-    "id": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNWjJldVRHVkg4NXFGbWlpZzNVVXRHN0g5U3I1a0xIQ3ZNY01mRGU1eHJaaUl0QUF6Q0tRMjVHYUhSMC1KQTlURUlGNkExc3RaNk9Oal9Hd0VhU2piMl9QYk9wd0hINHpmV3AwNURPOGVJandtVHFsOFVoSEN3NzR4a1l3VzRFb2prbmNkUlVyQm13THEyekcxLUJnM2lUbkhwUkc3aklZdWlJcG8?oc=5",
-    "title": "5 reasons why Chelsea cannot emulate Barcelona tactics to beat Manchester City",
-    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNWjJldVRHVkg4NXFGbWlpZzNVVXRHN0g5U3I1a0xIQ3ZNY01mRGU1eHJaaUl0QUF6Q0tRMjVHYUhSMC1KQTlURUlGNkExc3RaNk9Oal9Hd0VhU2piMl9QYk9wd0hINHpmV3AwNURPOGVJandtVHFsOFVoSEN3NzR4a1l3VzRFb2prbmNkUlVyQm13THEyekcxLUJnM2lUbkhwUkc3aklZdWlJcG8?oc=5",
-    "source": "The Pride of London",
-    "date": 1796835600000,
-    "added": 1796839150391,
-    "tag": "상대 소식",
-    "titleKo": "첼시가 맨체스터 시티를 이기기 위해 바르셀로나의 전술을 모방할 수 없는 5가지 이유"
-   },
-   {
-    "id": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOMmZ4N2ZJT1gydDdBTEtaT0t0R0htTTFUY3ByR0RDMEFmbDduN1JQVHRubHlEc09PSkhfTmdCMFJKZkoxRDZGbWhadXYyRlJQejI1RzJZdGEtVXRCdU9BZm0zejItdzR3bGxHQWJkbDhQSGRVREZDeG12OF9ITnBMZzFTSkk?oc=5",
-    "title": "Manchester City Walk Away From Long-Pursued Defensive Target Ahead of January Transfer Window",
-    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOMmZ4N2ZJT1gydDdBTEtaT0t0R0htTTFUY3ByR0RDMEFmbDduN1JQVHRubHlEc09PSkhfTmdCMFJKZkoxRDZGbWhadXYyRlJQejI1RzJZdGEtVXRCdU9BZm0zejItdzR3bGxHQWJkbDhQSGRVREZDeG12OF9ITnBMZzFTSkk?oc=5",
-    "source": "Yahoo Sports",
-    "date": 1796833800000,
-    "added": 1796839150391,
-    "tag": "상대 소식",
-    "titleKo": "맨체스터 시티, 1월 이적 시장을 앞두고 오랫동안 노려온 수비수 영입 포기"
-   },
-   {
-    "id": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQZU0tdEM1NlBobEstYW13UmtZX1BOWXhRblZTUkVRTUV4dzd6VDRMV3VMcl93VXJVUEttOW5lc3dxUm13a1Y5WEdKaXhXNjFLTlpxU2REbmVxSF9GcVdFME10eldVaWZGSU1GUkhINzh5VXduYmF2YklDa1BVTmVCOWl3?oc=5",
-    "title": "Manchester City vs Chelsea compositions - Premier League 2026/27",
-    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQZU0tdEM1NlBobEstYW13UmtZX1BOWXhRblZTUkVRTUV4dzd6VDRMV3VMcl93VXJVUEttOW5lc3dxUm13a1Y5WEdKaXhXNjFLTlpxU2REbmVxSF9GcVdFME10eldVaWZGSU1GUkhINzh5VXduYmF2YklDa1BVTmVCOWl3?oc=5",
-    "source": "BeSoccer Livescore",
-    "date": 1796830926000,
-    "added": 1796908727807,
-    "tag": "상대 소식",
-    "titleKo": "맨체스터 시티 vs 첼시 선발 명단 - 2026/27 프리미어리그"
-   },
-   {
-    "id": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBRbTJaYTd3cDZJT2ZmRzh2WWp3VmhwUkR3Uk9FSHNSc3lDcnVGLU1mNFJxZllIdUZzdEw0WnBVYzVBUWttaGdlLWh2OG9TUkE?oc=5",
-    "title": "Erling Haaland, 맨시티 떠나면 바르셀로나 이적을 '다음 큰 도전'으로 여겨",
-    "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBRbTJaYTd3cDZJT2ZmRzh2WWp3VmhwUkR3Uk9FSHNSc3lDcnVGLU1mNFJxZllIdUZzdEw0WnBVYzVBUWttaGdlLWh2OG9TUkE?oc=5",
-    "source": "懂球帝",
-    "date": 1796829600000,
-    "added": 1796968087781,
-    "tag": "상대 소식",
-    "titleKo": "Erling Haaland, 맨시티 떠나면 바르셀로나 이적을 '다음 큰 도전'으로 여겨"
-   },
-   {
-    "id": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1HSDRrd0FRT3hsQl9qZWo1VGY0U3o0M2F6cXl3eUFQQXhnU0hROXpObVJRd1dkYThGTDJMMmV1YWRrVzRySzYzWGtWWkczX1U?oc=5",
-    "title": "Maxence Lacroix, 6주 부상 끝에 Chelsea 훈련 복귀…Manchester City전 선발은 불투명",
-    "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1HSDRrd0FRT3hsQl9qZWo1VGY0U3o0M2F6cXl3eUFQQXhnU0hROXpObVJRd1dkYThGTDJMMmV1YWRrVzRySzYzWGtWWkczX1U?oc=5",
-    "source": "懂球帝",
-    "date": 1796829600000,
-    "added": 1796949869562,
-    "tag": "라인업·팀뉴스",
-    "titleKo": "Maxence Lacroix, 6주 부상 끝에 Chelsea 훈련 복귀…Manchester City전 선발은 불투명"
    }
   ]
  },
  "items": [
+  {
+   "id": "https://www.football.london/chelsea-fc/news/enzo-maresca-reunion-manchester-city-35042590",
+   "title": "Enzo Maresca reveals Chelsea 'unhappiness' and likens Blues exit to getting divorced",
+   "link": "https://www.football.london/chelsea-fc/news/enzo-maresca-reunion-manchester-city-35042590",
+   "source": "football.london",
+   "group": "영국 언론",
+   "date": 1796991211000,
+   "image": "https://i2-prod.football.london/incoming/article35042693.ece/ALTERNATES/s615/0_GettyImages-2295064727.jpg",
+   "added": 1796991734116,
+   "cat": "인터뷰"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE00V1B5VTV6UkQ5MEMwZERPSDBQYzVFZHFrRGdURDVTTlNXTTl6cWY0bnl2RHV3Wm5sUWQ4WFotak1BMVFNbG5jUEFYaTYzTXc?oc=5",
+   "title": "Opta Supercomputer Favours Man City Over Chelsea at Etihad Despite Poor Run",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE00V1B5VTV6UkQ5MEMwZERPSDBQYzVFZHFrRGdURDVTTlNXTTl6cWY0bnl2RHV3Wm5sUWQ4WFotak1BMVFNbG5jUEFYaTYzTXc?oc=5",
+   "source": "懂球帝",
+   "group": "영국 언론",
+   "date": 1796990700000,
+   "added": 1796991734117,
+   "cat": null
+  },
+  {
+   "id": "https://www.dailymail.com/sport/football/article-16360669/Enzo-Fernandez-Rayan-Cherki-Man-City-Chelsea.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+   "title": "How 'coach's son' Enzo Fernandez has muscled Rayan Cherki out of the Man City team, why Chelsea are still bitter about his exit and how Argentine will feed off that hatred in Etihad showdown",
+   "link": "https://www.dailymail.com/sport/football/article-16360669/Enzo-Fernandez-Rayan-Cherki-Man-City-Chelsea.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+   "source": "Daily Mail",
+   "group": "영국 언론",
+   "date": 1796990446000,
+   "image": "https://i.dailymail.com/1s/2026/12/11/11/113030979-0-image-a-2_1796987522657.jpg",
+   "added": 1796991734117,
+   "cat": "이적"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1DY0QyM2tFYkx5YUpUMVFpTWpVc2VjdThDQVNKSGx1V1JXRzVXX1padXdqazdNVFAyVVVualpVTEhtbzZKTGludjRlSFlIbUE?oc=5",
+   "title": "Kendry Paez expected to leave Chelsea on loan in January",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1DY0QyM2tFYkx5YUpUMVFpTWpVc2VjdThDQVNKSGx1V1JXRzVXX1padXdqazdNVFAyVVVualpVTEhtbzZKTGludjRlSFlIbUE?oc=5",
+   "source": "懂球帝",
+   "group": "영국 언론",
+   "date": 1796988960000,
+   "added": 1796991734117,
+   "cat": "이적"
+  },
+  {
+   "id": "https://www.independent.co.uk/sport/football/man-city-chelsea-preview-enzo-maresca-premier-league-b3101050.html",
+   "title": "Messy divorce leaves Enzo Maresca with unanswered Chelsea questions",
+   "link": "https://www.independent.co.uk/sport/football/man-city-chelsea-preview-enzo-maresca-premier-league-b3101050.html",
+   "source": "Independent",
+   "group": "영국 언론",
+   "date": 1796988804000,
+   "image": "https://static.independent.co.uk/2026/12/11/11/01M9BSDE2VMQG71YTPAAF3A6PX.jpg?width=1200&auto=webp&trim=11%2C0%2C11%2C0",
+   "added": 1796991734117,
+   "cat": null
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPVzFyOTRfQkxTOTdXMDFTZGo0cmtoaDUxbmhwak9SM1FOUmh5ZGN5ekRjd3FYSGF2amFWZmtIT0Q3WFM3My1LM251aENJbUNMS0NLaEZNQXNhcXFkb0kwdVI5TkZEX2p5R29xZXkyNHVpMzRTVk1ELVctYUh1MkZQakxWNnhhRzVjZ3daSUM1QXhnaGVPT3lra3ZWTkdjalp4LWdzbXpOVlh2VjJWQ2FlUWRVNUZtLXZoYlVN?oc=5",
+   "title": "'I have no regrets over Chelsea exit' Maresca has no reason to look back as he prepares to take on former club",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPVzFyOTRfQkxTOTdXMDFTZGo0cmtoaDUxbmhwak9SM1FOUmh5ZGN5ekRjd3FYSGF2amFWZmtIT0Q3WFM3My1LM251aENJbUNMS0NLaEZNQXNhcXFkb0kwdVI5TkZEX2p5R29xZXkyNHVpMzRTVk1ELVctYUh1MkZQakxWNnhhRzVjZ3daSUM1QXhnaGVPT3lra3ZWTkdjalp4LWdzbXpOVlh2VjJWQ2FlUWRVNUZtLXZoYlVN?oc=5",
+   "source": "DAZN",
+   "group": "영국 언론",
+   "date": 1796988627000,
+   "added": 1796991734117,
+   "cat": null
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5QTml2Y1czNFNmelpsclV1dS1hNkk5MkxnVVJvcWZ3WEdPOXdEbmYxMld1QUU5cks2WXU4T0J2QWk3WFdfWGxHdU45anp6TXc?oc=5",
+   "title": "Manchester City host Chelsea as Maresca's slump meets Alonso's revival",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5QTml2Y1czNFNmelpsclV1dS1hNkk5MkxnVVJvcWZ3WEdPOXdEbmYxMld1QUU5cks2WXU4T0J2QWk3WFdfWGxHdU45anp6TXc?oc=5",
+   "source": "懂球帝",
+   "group": "영국 언론",
+   "date": 1796988000000,
+   "added": 1796991734117,
+   "cat": null
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQZHd4TkNDVGZYdFhPMjhtZ0VhV2hReHVQaElnWl9VVXFGMExRcXZVSVhObTRuUG1UaFpKek9KQ3hvZU8wRTBscGFfWktDdUktTzdDc3VYUjdkR21nQzQ3eFdmeFBBQ0o4ZEtqcW5vZzJ2S3Y3U3A0OFNwRGY1dWNWdUFvTEJQQm5Hbk5QSm5QZjk4UzNCSEpsVUs2R0JXX3N1SzNJeWRjWU1xMHVseVpDLVhXZ3p5RWxZUkxQSlJSN1F6OG5kNDZkc3EtSDVTRS1nbDdWZXBpMjRtYnJFM2p2VG1ETDV4MDA?oc=5",
+   "title": "Chelsea XI vs Man City: Confirmed team news and predicted lineup",
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQZHd4TkNDVGZYdFhPMjhtZ0VhV2hReHVQaElnWl9VVXFGMExRcXZVSVhObTRuUG1UaFpKek9KQ3hvZU8wRTBscGFfWktDdUktTzdDc3VYUjdkR21nQzQ3eFdmeFBBQ0o4ZEtqcW5vZzJ2S3Y3U3A0OFNwRGY1dWNWdUFvTEJQQm5Hbk5QSm5QZjk4UzNCSEpsVUs2R0JXX3N1SzNJeWRjWU1xMHVseVpDLVhXZ3p5RWxZUkxQSlJSN1F6OG5kNDZkc3EtSDVTRS1nbDdWZXBpMjRtYnJFM2p2VG1ETDV4MDA?oc=5",
+   "source": "London Evening Standard",
+   "group": "영국 언론",
+   "date": 1796987899000,
+   "added": 1796991734117,
+   "cat": "오피셜"
+  },
+  {
+   "id": "https://www.standard.co.uk/sport/football/chelsea-fc-xi-vs-man-city-confirmed-team-news-predicted-lineup-injury-latest-premier-league-2026-b1308622.html",
+   "title": "Chelsea XI vs Man City: Confirmed team news, predicted lineup, injury latest for Premier League",
+   "link": "https://www.standard.co.uk/sport/football/chelsea-fc-xi-vs-man-city-confirmed-team-news-predicted-lineup-injury-latest-premier-league-2026-b1308622.html",
+   "source": "Evening Standard",
+   "group": "영국 언론",
+   "date": 1796987674000,
+   "image": "https://static.standard.co.uk/2026/11/05/22/38/ChelseaPredictedXI2627.png?width=1200&auto=webp&crop=3%3A2",
+   "added": 1796991734117,
+   "cat": "오피셜"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNNGtpTmU1OHdUWTlydms2N1hCZXF4a0pUNWNHRzFScTZmMWNYQ1JkS1ZXaHNBZXhHWWZUaU1obzYyd2hBRG1Bb2xVQXA2M25NZUJSTTYwaDhGZWM5eHRBLWZnVFJaQnBrYnhXc2pxdmVmdnExcHdlZzFvR294MG1ZcXpXbkR4d3IwTl80TlNtQkpRUENnU0pF?oc=5",
+   "title": "Emi Martínez determined to win trophies at Chelsea after making move from Villa",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNNGtpTmU1OHdUWTlydms2N1hCZXF4a0pUNWNHRzFScTZmMWNYQ1JkS1ZXaHNBZXhHWWZUaU1obzYyd2hBRG1Bb2xVQXA2M25NZUJSTTYwaDhGZWM5eHRBLWZnVFJaQnBrYnhXc2pxdmVmdnExcHdlZzFvR294MG1ZcXpXbkR4d3IwTl80TlNtQkpRUENnU0pF?oc=5",
+   "source": "ESPN",
+   "group": "영국 언론",
+   "date": 1796987540000,
+   "added": 1796991734117,
+   "cat": null
+  },
+  {
+   "id": "https://www.sportsmole.co.uk/football/man-city/news/man-city-on-the-same-page-as-arsenal-as-maresca-defends-recent-form_610989.html",
+   "title": "Man City vs Chelsea: Enzo Maresca insists Citizens are \"on the same page\" as Arsenal despite recent slump",
+   "link": "https://www.sportsmole.co.uk/football/man-city/news/man-city-on-the-same-page-as-arsenal-as-maresca-defends-recent-form_610989.html",
+   "source": "Sports Mole",
+   "group": "영국 언론",
+   "date": 1796987387000,
+   "image": "https://www.sportsmole.co.uk/thumbor/_i_KionpDCkUd1FLEGCRLCrw5-E=/1200x0/smart/filters:format(webp)/https%3A%2F%2Fsportsmole-media-prod.s3.gra.io.cloud.ovh.net%2Fuploads%2F2026%2F07%2Fsm-azzuu-maresca-mcfc-6a4c0be146601619978799.jpg",
+   "added": 1796991734117,
+   "cat": "인터뷰"
+  },
   {
    "id": "https://www.bbc.co.uk/sport/football/videos/c64gnyv83nj8o?at_medium=RSS&at_campaign=rss",
    "title": "Maresca jokes that Fernandez is his 'son'",
@@ -854,6 +964,48 @@
    "added": 1796986716755,
    "cat": null,
    "titleKo": "마레스카 감독은 페르난데스를 '아들'이라고 농담합니다."
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBqUlVRMTdSc0I2YURTN2UzNkFITkVQLV9YaG04ZEJFekhzM0EtWFhONnVNcWRuZXRBRDdoS1JpMV90b3ZMWVhja25qeFlLYXdXQWFlbmt1dWYtZVdPRVRSaDMwRWFqc3F4ZS16dFIzSXNMc2Nxb2xmSg?oc=5",
+   "title": "Jay Bothroyd's combined Man City / Chelsea XI - Who's in, who's out?",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBqUlVRMTdSc0I2YURTN2UzNkFITkVQLV9YaG04ZEJFekhzM0EtWFhONnVNcWRuZXRBRDdoS1JpMV90b3ZMWVhja25qeFlLYXdXQWFlbmt1dWYtZVdPRVRSaDMwRWFqc3F4ZS16dFIzSXNMc2Nxb2xmSg?oc=5",
+   "source": "Sky Sports",
+   "group": "영국 언론",
+   "date": 1796986464000,
+   "added": 1796991734117,
+   "cat": null,
+   "titleKo": "제이 보스로이드가 선정한 맨시티/첼시 베스트 11 - 누가 포함되고 누가 제외되었을까요?"
+  },
+  {
+   "id": "https://www.sportsmole.co.uk/football/man-city/how-to-watch/how-to-watch-man-city-vs-chelsea-date-time-live-stream-and-tv-channel_610988.html",
+   "title": "Manchester City vs. Chelsea: How to watch, date, time, live stream and TV channel for Premier League clash",
+   "link": "https://www.sportsmole.co.uk/football/man-city/how-to-watch/how-to-watch-man-city-vs-chelsea-date-time-live-stream-and-tv-channel_610988.html",
+   "source": "Sports Mole",
+   "group": "영국 언론",
+   "date": 1796986388000,
+   "image": "https://www.sportsmole.co.uk/thumbor/p9bHqEhRMb_QntA4KILsEUcebXA=/1200x0/smart/filters:format(webp)/https%3A%2F%2Fsportsmole-media-prod.s3.gra.io.cloud.ovh.net%2Fuploads%2F2026%2F08%2Faaa-em-6a8c9d02f0c7d940415956.jpg",
+   "added": 1796991734117,
+   "cat": null
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1seFhEYWx5aUVqQkltWUp3ZmVUc0tRVHliMWNHOWR5UUZpUy1yVXFCYS1pR0x2Wk5LQ1BUc3NpZEFsWXJfcTdXVUFKZFAtNjA?oc=5",
+   "title": "Liverpool host in-form Leeds after Chelsea and Porto defeats",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1seFhEYWx5aUVqQkltWUp3ZmVUc0tRVHliMWNHOWR5UUZpUy1yVXFCYS1pR0x2Wk5LQ1BUc3NpZEFsWXJfcTdXVUFKZFAtNjA?oc=5",
+   "source": "懂球帝",
+   "group": "영국 언론",
+   "date": 1796986200000,
+   "added": 1796991734117,
+   "cat": null
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9HX1dsWnhBdllKbzlOUFpaSC02OTB6bGdZLTRxTHc1dDlWbTZJYmZEekRYYVBpd0RORFo1M25NTHBLTWdsWjBfd3czeVUzVVE?oc=5",
+   "title": "Emi Martinez Targets Top Four and FA Cup as Chelsea Prepare for Manchester City Trip",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9HX1dsWnhBdllKbzlOUFpaSC02OTB6bGdZLTRxTHc1dDlWbTZJYmZEekRYYVBpd0RORFo1M25NTHBLTWdsWjBfd3czeVUzVVE?oc=5",
+   "source": "懂球帝",
+   "group": "영국 언론",
+   "date": 1796986200000,
+   "added": 1796991734117,
+   "cat": "이적"
   },
   {
    "id": "https://www.dailymail.com/sport/football/article-16362253/Emiliano-Martinez-Birmingham-Chelsea-liars.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
@@ -880,6 +1032,17 @@
    "titleKo": "엔조 마레스카 감독, 첼시와의 불화로 인한 퇴단에 대해 \"이혼과 같았다\"고 밝힌 맨시티 감독의 발언에 대해 \"설명할 수 없다\"고 강조"
   },
   {
+   "id": "https://www.sportsmole.co.uk/football/chelsea/news/i-cant-speak-man-citys-maresca-hints-at-untold-truth-behind-chelsea-exit_610987.html",
+   "title": "Man City vs Chelsea: Enzo Maresca refuses to reveal truth about Stamford Bridge exit ahead of Premier League reunion",
+   "link": "https://www.sportsmole.co.uk/football/chelsea/news/i-cant-speak-man-citys-maresca-hints-at-untold-truth-behind-chelsea-exit_610987.html",
+   "source": "Sports Mole",
+   "group": "영국 언론",
+   "date": 1796986020000,
+   "image": "https://www.sportsmole.co.uk/thumbor/pUQzpenVDgtdD8bFXH-nf66ncd0=/1200x0/smart/filters:format(webp)/https%3A%2F%2Fsportsmole-media-prod.s3.gra.io.cloud.ovh.net%2Fuploads%2F2025%2F12%2Farne-slot-mo-salah-correspondent-email-sportmole-11-69558698385e2888525830.jpg",
+   "added": 1796991734117,
+   "cat": null
+  },
+  {
    "id": "https://www.standard.co.uk/sport/football/enzo-maresca-chelsea-fc-supporters-man-city-b1308641.html",
    "title": "Enzo Maresca sends message to Chelsea supporters ahead of Man City reunion",
    "link": "https://www.standard.co.uk/sport/football/enzo-maresca-chelsea-fc-supporters-man-city-b1308641.html",
@@ -890,6 +1053,26 @@
    "added": 1796986716756,
    "cat": null,
    "titleKo": "엔조 마레스카, 맨체스터 시티와의 재회를 앞두고 첼시 팬들에게 메시지 전해"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQalJuSjNDUUxkdnlYbEtPbFVuUDhkeWFla3hDbGxQQnBVNDY4TFNENE1fQUR5dEdJVU16MmxfNzZCalFlajJhS0xZMmpJRm1Wc3VaSFpwTG0xcWRrRkdfNHdjVDhseHp5dG9OTUNyckZYM0pPdkhia3Z6aVZQb3NTOGhMZThyM2pvbmdxaEhCRlRDYTk3QU1QYlRfY3NkRGY4WVpZ?oc=5",
+   "title": "Chizaram Ezenwata wins Premier League 2 Player of the Month",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQalJuSjNDUUxkdnlYbEtPbFVuUDhkeWFla3hDbGxQQnBVNDY4TFNENE1fQUR5dEdJVU16MmxfNzZCalFlajJhS0xZMmpJRm1Wc3VaSFpwTG0xcWRrRkdfNHdjVDhseHp5dG9OTUNyckZYM0pPdkhia3Z6aVZQb3NTOGhMZThyM2pvbmdxaEhCRlRDYTk3QU1QYlRfY3NkRGY4WVpZ?oc=5",
+   "source": "첼시 공식",
+   "group": "공식·FotMob",
+   "date": 1796983200000,
+   "added": 1796991734118,
+   "cat": null
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNMTdNLXRveFlWOUNMOTQ4eU5YOEZMRkZvY291bDVpMlBfLXBQTVQ1TUk5OS1kMmE5TWF6Q3BXWGJUdDk5LU9ka205SDJlV2dPRkZtUXk1eEltcTFEUTFsalpfVHVLQWFURk5MVTJmY3NaXzBaNWt3dnpkLVF1aUZIQWMzN3djd0VDV3FfVnp0NktfejFtNjVXOG16M0VwMlIzYUVIWWdXcGtHcEt4ZHJIZXdrU24zbUxFekh4X2lOTDk0b0nSAcsBQVVfeXFMUC1ISWJPSGd2QjhzY0laLW84QThsb1BNMzdXRGQ3ZjltTVN5QW55RlFhcXNRZTBveFdveDZXRHZqVFRtZmIxMTRVa3ljWmJaWmZVd3NNcW85cjFBdFhoV3ZJUEFuc3dxc1NEU3hzOXM1OVlKQ0V4eUpXSlFXeEVPUXZCVTA4TjVKdk1nUUk0RzhDaHgtM0JuQ0RfWXlHeE9Gc05ybmFvZmxscFVLcVg2bk9HUDEtWTNYSk43STVKZkxhRF9pQVVSaDk1NW8?oc=5",
+   "title": "Man City v Chelsea: Heavyweights to slug out 4/1 draw",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNMTdNLXRveFlWOUNMOTQ4eU5YOEZMRkZvY291bDVpMlBfLXBQTVQ1TUk5OS1kMmE5TWF6Q3BXWGJUdDk5LU9ka205SDJlV2dPRkZtUXk1eEltcTFEUTFsalpfVHVLQWFURk5MVTJmY3NaXzBaNWt3dnpkLVF1aUZIQWMzN3djd0VDV3FfVnp0NktfejFtNjVXOG16M0VwMlIzYUVIWWdXcGtHcEt4ZHJIZXdrU24zbUxFekh4X2lOTDk0b0nSAcsBQVVfeXFMUC1ISWJPSGd2QjhzY0laLW84QThsb1BNMzdXRGQ3ZjltTVN5QW55RlFhcXNRZTBveFdveDZXRHZqVFRtZmIxMTRVa3ljWmJaWmZVd3NNcW85cjFBdFhoV3ZJUEFuc3dxc1NEU3hzOXM1OVlKQ0V4eUpXSlFXeEVPUXZCVTA4TjVKdk1nUUk0RzhDaHgtM0JuQ0RfWXlHeE9Gc05ybmFvZmxscFVLcVg2bk9HUDEtWTNYSk43STVKZkxhRF9pQVVSaDk1NW8?oc=5",
+   "source": "Betfair",
+   "group": "영국 언론",
+   "date": 1796983078000,
+   "added": 1796991734117,
+   "cat": null
   },
   {
    "id": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQNEhhZkdPVWtmMWJQc2dXVlRSd250X01VRVZlM2YtMWNOSDZxNlJ2ZDBSLVBYMW02YUpuVVJKQ2U0eHlSSzcxMFBfZWdnUE9KX1JIZXJsQ3Z0NkJKdzFLZTN3bVg5Sl9pcHZJRmlJTHc2UGlid3JCb3E2WUlWWjMxUDZmX01NQ2YwUFIwVXZOQ3REWG5BQlRFRFVJblUyeHdEYzk3d2Rka0lwbDZkX0NkZUZKS0wtQkJxbVhsclNn?oc=5",
@@ -936,6 +1119,27 @@
    "added": 1796980625564,
    "cat": "이적",
    "titleKo": "이적 시장 뉴스 실시간: 아스널의 새로운 스트라이커 영입 대상, 바에나 영입; 스콧, 첼시로 이적; 맨유, 리버풀 최신 소식"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcmFBRFF6czhiQ1EwcTJUemdmaWE3ck5sLTZYb05QWG9Rbkl6NS1Ya2YtcE5wOEV5NDhNOFo2MG5YZ0ZFTmY3QVpOaUF1QU90dlZQN2hYWXRkWWVFQVZ0SDJWODFLdFBmV09ycW9XOUo2VGhFclhPQy1Ud3JyWFU0QWV6RFBsVWtXRVJKV1hINEhYUjdnMGJPdU5ETlRaZmNmaHZUQXdsNUU?oc=5",
+   "title": "WATCH LIVE: Enzo Maresca’s City v Chelsea press conference",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcmFBRFF6czhiQ1EwcTJUemdmaWE3ck5sLTZYb05QWG9Rbkl6NS1Ya2YtcE5wOEV5NDhNOFo2MG5YZ0ZFTmY3QVpOaUF1QU90dlZQN2hYWXRkWWVFQVZ0SDJWODFLdFBmV09ycW9XOUo2VGhFclhPQy1Ud3JyWFU0QWV6RFBsVWtXRVJKV1hINEhYUjdnMGJPdU5ETlRaZmNmaHZUQXdsNUU?oc=5",
+   "source": "Manchester City FC",
+   "group": "영국 언론",
+   "date": 1796979600000,
+   "added": 1796991734117,
+   "cat": "인터뷰",
+   "titleKo": "곧 공개: 엔조 마레스카 감독의 맨체스터 시티 vs 첼시 경기 기자회견"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5EUl9vNlZOWFFLWko4X3IyMkdEVXczaDV4ZDhUMXdMSnVhYkVyVjV1R2JocVVlYThCY3FTai1zWUFrLTVLZmx3NWZQanAyZms?oc=5",
+   "title": "Rosenior faces PSG with Paris FC nine months after Chelsea exit",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5EUl9vNlZOWFFLWko4X3IyMkdEVXczaDV4ZDhUMXdMSnVhYkVyVjV1R2JocVVlYThCY3FTai1zWUFrLTVLZmx3NWZQanAyZms?oc=5",
+   "source": "懂球帝",
+   "group": "영국 언론",
+   "date": 1796977200000,
+   "added": 1796991734117,
+   "cat": null
   },
   {
    "id": "https://www.sportsmole.co.uk/football/man-utd/transfer-talk/news/leipzigs-nusa-stance-confirmed-as-arsenal-face-battle-from-two-prem-rivals_610977.html",
@@ -1029,6 +1233,17 @@
    "added": 1796968085188,
    "cat": null,
    "titleKo": "프리미어리그 예측: 맨체스터 시티 vs 첼시, 리버풀 vs 리즈 및 GW15의 나머지 경기"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE10S3FhUENzVlF4SU5lN0pwZGFJUFJWNi1QZ3J6cmFzcmlLX29DUEJfUGtuOEQ0ZnRKeXpWUG5PRkNNTHVGTTFzZG5ZY2UwNEU?oc=5",
+   "title": "Chelsea Predicted Lineup vs Manchester City: Welbeck Leads 4-2-3-1 at Etihad",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE10S3FhUENzVlF4SU5lN0pwZGFJUFJWNi1QZ3J6cmFzcmlLX29DUEJfUGtuOEQ0ZnRKeXpWUG5PRkNNTHVGTTFzZG5ZY2UwNEU?oc=5",
+   "source": "懂球帝",
+   "group": "영국 언론",
+   "date": 1796955420000,
+   "added": 1796991734117,
+   "cat": "프리뷰",
+   "titleKo": "첼시의 맨체스터 시티전 예상 선발 명단: 에티하드 스타디움에서 웰벡이 이끄는 4-2-3-1 포메이션"
   },
   {
    "id": "https://www.thesun.co.uk/sport/41345564/chelsea-files-kendry-paez-ryan-kavuma-mcqueen-harry-mckirdy/",
@@ -4020,244 +4235,6 @@
    "added": 1796729689342,
    "cat": "이적",
    "titleKo": "에밀리아노 마르티네스가 여름 이적 후 첼시에서의 일정 공개, 마이크 펜더스는 기회를 기다리는 중"
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1ieUxJd3dpZjYtYnZGWURINXUwRkFZaThHbUIzWlhGWEhHWmRFcDVoS193WFY5OVhHX1o2dzI4OFhfaVBlWkZaRXV0NmNDbG8?oc=5",
-   "title": "Xabi Alonso asks Chelsea to sign Como defender Jacobo Ramón",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1ieUxJd3dpZjYtYnZGWURINXUwRkFZaThHbUIzWlhGWEhHWmRFcDVoS193WFY5OVhHX1o2dzI4OFhfaVBlWkZaRXV0NmNDbG8?oc=5",
-   "source": "懂球帝",
-   "group": "영국 언론",
-   "date": 1796728860000,
-   "added": 1796738229508,
-   "cat": null,
-   "titleKo": "사비 알론소, 첼시에 코모 수비수 하코보 라몬 영입 요청"
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9vTnZnRTlYcW1aTTJJSFJMLVotbzg4UVlONGp3aW0tWkFnNkVFZTc5SWYzT3ByN0syV1JMNlQyWXFRN1dxcWNKVXFGTU5jSnpEOWY2MnlFalZraE9BaGhyVkYybTdBOXp6?oc=5",
-   "title": "Ex-Chelsea executive Stewart to join Al-Ahli amid Man Utd links",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9vTnZnRTlYcW1aTTJJSFJMLVotbzg4UVlONGp3aW0tWkFnNkVFZTc5SWYzT3ByN0syV1JMNlQyWXFRN1dxcWNKVXFGTU5jSnpEOWY2MnlFalZraE9BaGhyVkYybTdBOXp6?oc=5",
-   "source": "BBC",
-   "group": "영국 언론",
-   "date": 1796726878000,
-   "added": 1796821149343,
-   "cat": null,
-   "titleKo": "맨유와의 연결 고리 속에서 첼시 전 임원 스튜어트, 알아흘리에 합류"
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9tYnB6ZkU1NGd1ekZjeVFsc2trWjcxQmtVd1Q1YVZzcXNoZ2pUbjRIb1o5T0hmZFlpVGJMbE9pTUhRdHZkTnFoQkVjYw?oc=5",
-   "title": "Two limited edition jerseys by Jermaine Bates of Hard In The Paint. One painted by hand, one screen printed.",
-   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9tYnB6ZkU1NGd1ekZjeVFsc2trWjcxQmtVd1Q1YVZzcXNoZ2pUbjRIb1o5T0hmZFlpVGJMbE9pTUhRdHZkTnFoQkVjYw?oc=5",
-   "source": "첼시 공식",
-   "group": "공식·FotMob",
-   "date": 1796726577000,
-   "added": 1796733639908,
-   "cat": null,
-   "titleKo": "Hard In The Paint의 저메인 베이츠(Jermaine Bates)가 디자인한 한정판 저지 2벌. 하나는 손으로 그린 것이고, 다른 하나는 스크린 프린팅한 것입니다."
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1Makt3V2d0QWdXd0JkNy1MQXQyUG1aMTlwX2JLRmxTUEVLWWxtRllyNU1QTFNHMGs4ZjZveThhLThuSkh5T1VncFgwaG9lbEk?oc=5",
-   "title": "Chelsea, Malo Gusto에 새 클럽 찾으라 통보…Alexander-Arnold·Kounde 영입 저울질",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1Makt3V2d0QWdXd0JkNy1MQXQyUG1aMTlwX2JLRmxTUEVLWWxtRllyNU1QTFNHMGs4ZjZveThhLThuSkh5T1VncFgwaG9lbEk?oc=5",
-   "source": "懂球帝",
-   "group": "한국 언론",
-   "date": 1796726040000,
-   "added": 1796796463095,
-   "cat": "이적",
-   "titleKo": "Chelsea, Malo Gusto에 새 클럽 찾으라 통보…Alexander-Arnold·Kounde 영입 저울질"
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBGemtJbmtlVG9ud0x4RHlWWUxYNFY0VXdrQzRFZHVRcFM1UmVGTXY4VlFJRDM0M1lkUEF0c2UxSWZ4MktoZWlsX1ZsZ2lNVjZMeWxlU1Nnd21RS1Bkb25HWWNsVGdNREtFeWxZcXE3UWRjN2JjY0NNY21abzhLQQ?oc=5",
-   "title": "Keeping up with the Pookies | S4 EP 9 | Video",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBGemtJbmtlVG9ud0x4RHlWWUxYNFY0VXdrQzRFZHVRcFM1UmVGTXY4VlFJRDM0M1lkUEF0c2UxSWZ4MktoZWlsX1ZsZ2lNVjZMeWxlU1Nnd21RS1Bkb25HWWNsVGdNREtFeWxZcXE3UWRjN2JjY0NNY21abzhLQQ?oc=5",
-   "source": "첼시 공식",
-   "group": "공식·FotMob",
-   "date": 1796724342000,
-   "added": 1796749212585,
-   "cat": null,
-   "titleKo": "푸키들과 함께하기 | 시즌4 9화 | 동영상"
-  },
-  {
-   "id": "https://www.thesun.co.uk/sport/41302193/chelsea-transfer-news-vinny-garcia-thomas-tuchel-stamford-bridge/",
-   "title": "Chelsea ‘set to sign USA prodigy Vinny Garcia’ as ace, 16, watches Liverpool thrashing with England boss Thomas Tuchel",
-   "link": "https://www.thesun.co.uk/sport/41302193/chelsea-transfer-news-vinny-garcia-thomas-tuchel-stamford-bridge/",
-   "source": "The Sun",
-   "group": "영국 언론",
-   "date": 1796723943000,
-   "image": "https://www.thesun.co.uk/wp-content%2Fuploads%2F2026%2F12%2FDF-OP-GARCIA.jpg?quality%3D90%26strip%3Dall",
-   "added": 1796726062195,
-   "cat": null,
-   "titleKo": "첼시, 16세의 천재 선수 비니 가르시아 영입 준비 중. 잉글랜드 대표팀 감독 토마스 투헬과 함께 리버풀의 대승을 지켜본 선수"
-  },
-  {
-   "id": "https://chelsea.news/2026/12/full-958-page-city-ruling-says-executives-misled-commission-days-before-chelsea-visit/",
-   "title": "Full 958-page City ruling says executives misled Commission days before Chelsea visit",
-   "link": "https://chelsea.news/2026/12/full-958-page-city-ruling-says-executives-misled-commission-days-before-chelsea-visit/",
-   "source": "Chelsea News",
-   "group": "팬 블로그",
-   "date": 1796720914000,
-   "image": "https://chelsea.news/wp-content/uploads/2026/12/city-of-manchester-stadium-2.jpg",
-   "added": 1796729689343,
-   "cat": "인터뷰",
-   "titleKo": "958페이지에 달하는 맨체스터 시티 판결문에 따르면, 구단 경영진이 첼시 방문 며칠 전에 위원회를 오도한 것으로 나타났습니다."
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPLS1Sc3k5eDhqdXV3b2o4UHlIc3NpSjBTazBYeXJiOTNiRExRTk14SkJjSmpsc3JSUnJ1WjgwY2ZsYnRMTDZBNlNYN0JnS0tmbmNVaWlwc0xsaVowMC1xVWQ0M25tV3VLVzZaMjBTX3hieXNqTkJwRG1UMTJlWDhkTHUxdnhwTlBKVzNJTkNuYTRiV0RCMC0xYkN0UUtkb2hOOWhPSGF2bG9tdVQ0dWtndkxNcWhTUQ?oc=5",
-   "title": "Hand-painted or specially printed: Limited-edition Chelsea shirts launched today | News | Official Site",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPLS1Sc3k5eDhqdXV3b2o4UHlIc3NpSjBTazBYeXJiOTNiRExRTk14SkJjSmpsc3JSUnJ1WjgwY2ZsYnRMTDZBNlNYN0JnS0tmbmNVaWlwc0xsaVowMC1xVWQ0M25tV3VLVzZaMjBTX3hieXNqTkJwRG1UMTJlWDhkTHUxdnhwTlBKVzNJTkNuYTRiV0RCMC0xYkN0UUtkb2hOOWhPSGF2bG9tdVQ0dWtndkxNcWhTUQ?oc=5",
-   "source": "Chelsea official site",
-   "group": "영국 언론",
-   "date": 1796720400000,
-   "added": 1796722345758,
-   "cat": "오피셜",
-   "titleKo": "수작업으로 그린 또는 특별 인쇄: 오늘 출시된 한정판 첼시 유니폼 상의 | 뉴스 | 공식 사이트"
-  },
-  {
-   "id": "https://www.thesun.co.uk/sport/41301740/var-premier-league-table-chelsea-liverpool-arsenal-man-utd/",
-   "title": "Premier League table without VAR ‘errors’ revealed as Chelsea jump four places and Liverpool tumble down",
-   "link": "https://www.thesun.co.uk/sport/41301740/var-premier-league-table-chelsea-liverpool-arsenal-man-utd/",
-   "source": "The Sun",
-   "group": "영국 언론",
-   "date": 1796720068000,
-   "image": "https://www.thesun.co.uk/wp-content%2Fuploads%2F2026%2F12%2FDD-08-12-prem-table-without-var_OP.jpg?quality%3D90%26strip%3Dall",
-   "added": 1796722345758,
-   "cat": null,
-   "titleKo": "VAR '오심'이 없었다면 첼시가 4계단 상승하고 리버풀이 하락했을 프리미어리그 순위표"
-  },
-  {
-   "id": "https://www.besteleven.com/news/articleView.html?idxno=314718",
-   "title": "[오피셜] FA컵 3라운드부터 ‘포체티노 더비’ 성사됐다… 맨체스터 유나이티드, 내년 1월 첼시 원정 예정→ 노팅엄·리버풀 맞대결도 관심",
-   "link": "https://www.besteleven.com/news/articleView.html?idxno=314718",
-   "source": "베스트일레븐",
-   "group": "한국 언론",
-   "date": 1796719121000,
-   "added": 1796689980290,
-   "cat": "오피셜",
-   "titleKo": "[오피셜] FA컵 3라운드부터 ‘포체티노 더비’ 성사됐다… 맨체스터 유나이티드, 내년 1월 첼시 원정 예정→ 노팅엄·리버풀 맞대결도 관심",
-   "imgTried": true,
-   "image": "https://cdn.besteleven.com/news/photo/202612/314718_246546_3728.jpg"
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNUkN1dkZXSTByX0Jmdmk4Z21CSWVXcXBWRTJkYWc3M08wbzJxa0RTNGhUSUZpZnFCNHBQcGQ5RzJfS3RxWExoZXdZbFEwcXdzamtWS0FzSThfeUdKclJydXVmY0Z6bEhWaFQ0aXAwWGsyemotenFRZlpubk5JRW1ESW9tRmNnY1pfa045bjdn?oc=5",
-   "title": "Emegha pleased to repay the fans with goals",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNUkN1dkZXSTByX0Jmdmk4Z21CSWVXcXBWRTJkYWc3M08wbzJxa0RTNGhUSUZpZnFCNHBQcGQ5RzJfS3RxWExoZXdZbFEwcXdzamtWS0FzSThfeUdKclJydXVmY0Z6bEhWaFQ0aXAwWGsyemotenFRZlpubk5JRW1ESW9tRmNnY1pfa045bjdn?oc=5",
-   "source": "첼시 공식",
-   "group": "공식·FotMob",
-   "date": 1796716800000,
-   "added": 1796738229509,
-   "cat": null,
-   "titleKo": "에메가는 골로 팬들에게 보답하게 되어 기쁘다."
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8tVVNWRTFNNTEydk96MWxpcEtmbmVydEZZaURfdlpDUmdsMzZiWnFncjBHQWEyY0t2enJaeC1aQmxpLTdOcW1yVXptWHRROHh5YndEZDU0cU1RQXNHU1UyWmtFMm5NM0FiV1E?oc=5",
-   "title": "The Big Chelsea Crossword",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8tVVNWRTFNNTEydk96MWxpcEtmbmVydEZZaURfdlpDUmdsMzZiWnFncjBHQWEyY0t2enJaeC1aQmxpLTdOcW1yVXptWHRROHh5YndEZDU0cU1RQXNHU1UyWmtFMm5NM0FiV1E?oc=5",
-   "source": "FourFourTwo",
-   "group": "영국 언론",
-   "date": 1796716800000,
-   "added": 1796733639907,
-   "cat": null,
-   "titleKo": "첼시 대형 낱말풀이"
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNUWNuaG5NQ05neC12TjRMOFpJbmRhdlJXZDhocUlabTNRUHEzdV95aHpWUmV5dFZoSGxtNFlWbXB2TUFYN3IxQ0tHMXFiT0tUZ2pxdk15NUNhdG1Xb3otTnNnOUxVZ3ZBZzZVcVhfSURyX3NCNzlobjJyMWRQbjAyRE9uUXZldXZkdDQybE5DdzNQRUlZZW9iWVl6WEFrRW9BblBPWlJxRGY4b1VmcVdNbkU4Y05mSVFuLUdUMnBhNHN6VmQ1T29ILTd2TWpyOU5QSlE?oc=5",
-   "title": "Marco Palestra is indispensable for Chelsea, 60% and 0.35 stats prove it ahead of Man City clash",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNUWNuaG5NQ05neC12TjRMOFpJbmRhdlJXZDhocUlabTNRUHEzdV95aHpWUmV5dFZoSGxtNFlWbXB2TUFYN3IxQ0tHMXFiT0tUZ2pxdk15NUNhdG1Xb3otTnNnOUxVZ3ZBZzZVcVhfSURyX3NCNzlobjJyMWRQbjAyRE9uUXZldXZkdDQybE5DdzNQRUlZZW9iWVl6WEFrRW9BblBPWlJxRGY4b1VmcVdNbkU4Y05mSVFuLUdUMnBhNHN6VmQ1T29ILTd2TWpyOU5QSlE?oc=5",
-   "source": "Football Insider",
-   "group": "영국 언론",
-   "date": 1796716519000,
-   "added": 1796815655466,
-   "cat": "프리뷰",
-   "titleKo": "마르코 팔레스트라는 첼시에 없어서는 안 될 선수입니다. 맨체스터 시티와의 경기를 앞두고 60%와 0.35의 통계가 이를 증명합니다."
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMi0wpBVV95cUxOREg2eDNaYi1lbXVHc2N6RGVJSVRyM09XNXBveGsxQlNNOUJRcHRRdG1HTUJfMllHSm8wbXRMSFltV0hleUtYeWN6YVhKdEc0Z2ZBZFRRUWFfS19TaXg2eUpxektpLTJOc1B3TDVzVUZFamNsXzM0WkY4dEpiVktXYW5pTXVpWmFmejFDbnFEUkV5OWtsLUFEd1NYSjU2SWc4X09OVkZUaHhzaVpuZmFBNWNwT2JXVUNQRG5VSi1XT1hUNWxCVkF2LU5ibU5HXzBCN1phZVhXRzMzQldnOHNHRW16NHZjMjhSZWdhYl9mYV9PUndJel9Vb20tNWpTOXp2aFRLUW5XeUxOb3NlenhiUjE4VnJyZnNjVzk0RG1RLWRlLTluNTNFc2ttVU5WczYzSjZocnYxOVlMbnpPTVFKczl3UklMVUNYelFXbHdkR04zN2d3bEUwSVdzaEZWbGhiSEtLTWNLNng5RUYyakFEQTdhMjJmWk42a2RGX2Y5NVBZeHRFaWFDYW9kM3p4LXNfMFpoYjNTbVgtZ3BvYWE5TXRyY2xCZEtCU2JsLWd5YjY1bTM4cEZEQnhqckJGeXBkelR1QlAzMW9lWTBQektSTi1yUjB2dUU0TkQ0QVN5VkFrdkFTYml5Z1psYmZ1OU5nTEdtR2RfLU5IejhobVlqTnR1VkNsb3N2MU8tZ0ZzUlVueFlscW9QQ2NQTWZPWWM4X1U3NnBVaDlRejR4VzZtc2lvVWJHOUNjLWVGWEY2T2RhYkktSkV3VTA4ZHAxa2dpenlXV0E2WjhiMFZmdUhZOTY1SWl0ckwtRU9XSTUwMHd5eG5QbFRSZ1NoNVY1a3NXX1hrX3YyNlU3OUZKWE9tRGFnYk5kal8tZGRyV0dfQnB6Vi02bktPMldjUjZPTzlWQkFDSGt2NV9JMFpiLVd5akR3RVhPeVhpWHljMlQyeDNkU2huOWYxbHRCM1lfWmd2MGlHUGpKby0zRDJHRmpkRzlEY2lXWllLZHhEc1hzc3ZjcjV1c0ZfZU1nTjdqMVdUNXh6eXlIeEJsQU1PSVJMSnZiVEQxQ0h1U1JXZV8tN2lJdkttT0ZUZFVvTE1NZFBrcDQyWUlZYXJDRWQxMG5zNHkyV2tuX1BiTHIxTTFwRHFYNFJILXE5NnVaNUdDMVJFQURoZkl1OTFGWG1WVnVVSm42Y3VmVkRmV1l6VkNlRU1GSlZubGNNZFdjSW9DYmpSN2RfenNTWlBCb3QxbDd0ZnFLM25pVVVkQ3B2X0M4cUxhcmZncEJuQzZ4cld0Vko5ODVDY0RyZEdGV0xFMEFXcU1DZE53UUcwMlRMWHNyRWtiWUhuY0RGZFZ5NS1CamFJSVNiajRsVzc4RzZIdlpzaVNMRzQ3cDZWdFgyRE1LMG85b1VsRnpoVjY2QWo1bGx1RTlkMU45VWlRQjIzZ2pWcHQwd1dhaFpFWndaMk9rcXBiT19XZEtXX2JfMk8yVlk3b081cmNCSmpFdUVzU2NwUTNOSnZRQUlZcFZNbkM4Z2FCUHZJVUxkRldRQVNwaXd1anBfalRuSHdPMUlNNXVkODhCem1iUXFKT2cxNzRwNEF5WndTSXdGS3NyWkZWVGlCMmN0V0tqMFVMZzJwY2RfbWdjbld6a2otRjBSV0xEV3p2a0YzYUpCQ0FIOTY3RElUamlnaUxyTkRITE1HTzNXcDJaT1RJb29QQzB3OThZRkt2UVIyeGRXTGdoaDZubGlRZk5hY1VZbGlYbmpoblBZMmdLaFFDLXpxS21PalhpU1pGTFNPRHBCZ3pBdW5BS3NCYkVJ?oc=5",
-   "title": "12일간 5경기 '강행군'→충격의 첼시 원정 3연패…결국 고개 숙인 이라올라 \"무슨 일 일어났는지 되짚어 봐야\"",
-   "link": "https://news.google.com/rss/articles/CBMi0wpBVV95cUxOREg2eDNaYi1lbXVHc2N6RGVJSVRyM09XNXBveGsxQlNNOUJRcHRRdG1HTUJfMllHSm8wbXRMSFltV0hleUtYeWN6YVhKdEc0Z2ZBZFRRUWFfS19TaXg2eUpxektpLTJOc1B3TDVzVUZFamNsXzM0WkY4dEpiVktXYW5pTXVpWmFmejFDbnFEUkV5OWtsLUFEd1NYSjU2SWc4X09OVkZUaHhzaVpuZmFBNWNwT2JXVUNQRG5VSi1XT1hUNWxCVkF2LU5ibU5HXzBCN1phZVhXRzMzQldnOHNHRW16NHZjMjhSZWdhYl9mYV9PUndJel9Vb20tNWpTOXp2aFRLUW5XeUxOb3NlenhiUjE4VnJyZnNjVzk0RG1RLWRlLTluNTNFc2ttVU5WczYzSjZocnYxOVlMbnpPTVFKczl3UklMVUNYelFXbHdkR04zN2d3bEUwSVdzaEZWbGhiSEtLTWNLNng5RUYyakFEQTdhMjJmWk42a2RGX2Y5NVBZeHRFaWFDYW9kM3p4LXNfMFpoYjNTbVgtZ3BvYWE5TXRyY2xCZEtCU2JsLWd5YjY1bTM4cEZEQnhqckJGeXBkelR1QlAzMW9lWTBQektSTi1yUjB2dUU0TkQ0QVN5VkFrdkFTYml5Z1psYmZ1OU5nTEdtR2RfLU5IejhobVlqTnR1VkNsb3N2MU8tZ0ZzUlVueFlscW9QQ2NQTWZPWWM4X1U3NnBVaDlRejR4VzZtc2lvVWJHOUNjLWVGWEY2T2RhYkktSkV3VTA4ZHAxa2dpenlXV0E2WjhiMFZmdUhZOTY1SWl0ckwtRU9XSTUwMHd5eG5QbFRSZ1NoNVY1a3NXX1hrX3YyNlU3OUZKWE9tRGFnYk5kal8tZGRyV0dfQnB6Vi02bktPMldjUjZPTzlWQkFDSGt2NV9JMFpiLVd5akR3RVhPeVhpWHljMlQyeDNkU2huOWYxbHRCM1lfWmd2MGlHUGpKby0zRDJHRmpkRzlEY2lXWllLZHhEc1hzc3ZjcjV1c0ZfZU1nTjdqMVdUNXh6eXlIeEJsQU1PSVJMSnZiVEQxQ0h1U1JXZV8tN2lJdkttT0ZUZFVvTE1NZFBrcDQyWUlZYXJDRWQxMG5zNHkyV2tuX1BiTHIxTTFwRHFYNFJILXE5NnVaNUdDMVJFQURoZkl1OTFGWG1WVnVVSm42Y3VmVkRmV1l6VkNlRU1GSlZubGNNZFdjSW9DYmpSN2RfenNTWlBCb3QxbDd0ZnFLM25pVVVkQ3B2X0M4cUxhcmZncEJuQzZ4cld0Vko5ODVDY0RyZEdGV0xFMEFXcU1DZE53UUcwMlRMWHNyRWtiWUhuY0RGZFZ5NS1CamFJSVNiajRsVzc4RzZIdlpzaVNMRzQ3cDZWdFgyRE1LMG85b1VsRnpoVjY2QWo1bGx1RTlkMU45VWlRQjIzZ2pWcHQwd1dhaFpFWndaMk9rcXBiT19XZEtXX2JfMk8yVlk3b081cmNCSmpFdUVzU2NwUTNOSnZRQUlZcFZNbkM4Z2FCUHZJVUxkRldRQVNwaXd1anBfalRuSHdPMUlNNXVkODhCem1iUXFKT2cxNzRwNEF5WndTSXdGS3NyWkZWVGlCMmN0V0tqMFVMZzJwY2RfbWdjbld6a2otRjBSV0xEV3p2a0YzYUpCQ0FIOTY3RElUamlnaUxyTkRITE1HTzNXcDJaT1RJb29QQzB3OThZRkt2UVIyeGRXTGdoaDZubGlRZk5hY1VZbGlYbmpoblBZMmdLaFFDLXpxS21PalhpU1pGTFNPRHBCZ3pBdW5BS3NCYkVJ?oc=5",
-   "source": "Goal.com",
-   "group": "한국 언론",
-   "date": 1796716405000,
-   "added": 1796717745977,
-   "cat": null,
-   "titleKo": "12일간 5경기 '강행군'→충격의 첼시 원정 3연패…결국 고개 숙인 이라올라 \"무슨 일 일어났는지 되짚어 봐야\""
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB3RHEyalNQc3FGUDZXM3JQRkZRaVJwd2p6UmUtcUVVblRod3NZb3Vfd2lZSUYtQ2hZX0dZZG9NN2NhY0VjeHZqWnhIWUNyX0U?oc=5",
-   "title": "Juventus tracking Chelsea's 17-year-old Morocco winger Ibrahim Rabbaj",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB3RHEyalNQc3FGUDZXM3JQRkZRaVJwd2p6UmUtcUVVblRod3NZb3Vfd2lZSUYtQ2hZX0dZZG9NN2NhY0VjeHZqWnhIWUNyX0U?oc=5",
-   "source": "懂球帝",
-   "group": "영국 언론",
-   "date": 1796714400000,
-   "added": 1796745374501,
-   "cat": null,
-   "titleKo": "유벤투스, 첼시의 17세 모로코 윙어 이브라힘 라바즈 영입 추진"
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5BVmgzZWxnMW9SdURSeWpnZlY1QU1XNXkwZ2lzUHRWU3RzSjFMMldoOG5kQTN5aGwyaEU2R0JLWDBSUkJuc2lB?oc=5",
-   "title": "B/R Football: Chelsea draw Manchester United in FA Cup third round",
-   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5BVmgzZWxnMW9SdURSeWpnZlY1QU1XNXkwZ2lzUHRWU3RzSjFMMldoOG5kQTN5aGwyaEU2R0JLWDBSUkJuc2lB?oc=5",
-   "source": "Digg",
-   "group": "영국 언론",
-   "date": 1796713863000,
-   "added": 1796726062195,
-   "cat": null,
-   "titleKo": "B/R 축구: 첼시, FA컵 3라운드에서 맨체스터 유나이티드와 맞대결"
-  },
-  {
-   "id": "https://www.standard.co.uk/sport/football/transfer-news-live-arsenal-fc-chelsea-man-utd-liverpool-cisse-raum-b1303142.html",
-   "title": "Transfer news LIVE: Shock Arsenal striker target; Man Utd deal close; Chelsea, Liverpool latest",
-   "link": "https://www.standard.co.uk/sport/football/transfer-news-live-arsenal-fc-chelsea-man-utd-liverpool-cisse-raum-b1303142.html",
-   "source": "Evening Standard",
-   "group": "영국 언론",
-   "date": 1796713605000,
-   "image": "https://static.standard.co.uk/2026/12/08/7/03/FotoJet-(34).jpeg?width=1200&auto=webp&crop=3%3A2",
-   "added": 1796717745976,
-   "cat": "이적",
-   "titleKo": "이적 시장 뉴스 라이브: 아스널의 깜짝 공격수 영입 대상; 맨유의 영입 협상 마무리 단계; 첼시, 리버풀 최신 소식"
-  },
-  {
-   "id": "https://www.football.london/chelsea-fc/transfer-news/chelsea-could-helped-january-transfer-35022280",
-   "title": "Chelsea could be helped in January transfer window as Xabi Alonso given crucial £47m boost",
-   "link": "https://www.football.london/chelsea-fc/transfer-news/chelsea-could-helped-january-transfer-35022280",
-   "source": "football.london",
-   "group": "영국 언론",
-   "date": 1796713200000,
-   "image": "https://i2-prod.football.london/incoming/article35022318.ece/ALTERNATES/s615/0_GettyImages-2307724081.jpg",
-   "added": 1796717745976,
-   "cat": "이적",
-   "titleKo": "첼시가 1월 이적 시장에서 도움을 받을 수 있는 이유는 사비 알론소에게 4,700만 파운드의 막대한 자금이 지원되었기 때문입니다."
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1wUmV0MkR4QUQyZ3JpRG1XTVZjSmVMVlk4WHVTbzdpbmdaWGNFQUJvTjc4cnZYdllpOW42RHN5QTZLNzFZckZxZUlpbWRsb2l6UktGbmt3?oc=5",
-   "title": "포체티노 맨유, 2년 반 만에 친정 첼시 원정…FA컵 64강서 ‘포체티노 더비’ 성사",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1wUmV0MkR4QUQyZ3JpRG1XTVZjSmVMVlk4WHVTbzdpbmdaWGNFQUJvTjc4cnZYdllpOW42RHN5QTZLNzFZckZxZUlpbWRsb2l6UktGbmt3?oc=5",
-   "source": "위키트리",
-   "group": "한국 언론",
-   "date": 1796713200000,
-   "added": 1796717745977,
-   "cat": null,
-   "titleKo": "포체티노 맨유, 2년 반 만에 친정 첼시 원정…FA컵 64강서 ‘포체티노 더비’ 성사"
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1WOWRQMUpPcVFNajdGMjNUaEE3b3ZfSG0zWEFiNjlmRFJtcEhKNlFjOVN6QTVMRGtkeDBTQ19LXzQzenNUNFNrU2o0bVUtcElxUFZCWFdlbkZtZng0VEticUdUOFlRdw?oc=5",
-   "title": "[오피셜] '충격 공식발표' 맨체스터 유나이티드, 진짜 안 풀린다! FA컵 3라운드서 첼시 원정 확정...2년 연속 '조기 탈락' 위기",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1WOWRQMUpPcVFNajdGMjNUaEE3b3ZfSG0zWEFiNjlmRFJtcEhKNlFjOVN6QTVMRGtkeDBTQ19LXzQzenNUNFNrU2o0bVUtcElxUFZCWFdlbkZtZng0VEticUdUOFlRdw?oc=5",
-   "source": "마이데일리",
-   "group": "한국 언론",
-   "date": 1796711580000,
-   "added": 1796712561992,
-   "cat": "오피셜",
-   "titleKo": "[오피셜] '충격 공식발표' 맨체스터 유나이티드, 진짜 안 풀린다! FA컵 3라운드서 첼시 원정 확정...2년 연속 '조기 탈락' 위기"
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQOXNQbVFoQ0VyQ3BYaUVtNFR5dGc5b3NWY0xTZUw0X0ZHSm1fbzBGYmJZX1VlTDQtYmhUXzJUdEFhdUlsZEQ3Z180TENfbUJlSWpmTUoxdkwyTXc4OGRFZFFyRldvVXRHM3I1aUQ5eHpsYWlXSWRoUnN1TThuSER6ZVFaWjlTYjBtWXluN1g3M01oUFIyX2ZFSDZudDdVWUlLZkZIMXVpRQ?oc=5",
-   "title": "Chelsea’s dilemma over Garnacho as club try to avoid Harvey Elliott repeat",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQOXNQbVFoQ0VyQ3BYaUVtNFR5dGc5b3NWY0xTZUw0X0ZHSm1fbzBGYmJZX1VlTDQtYmhUXzJUdEFhdUlsZEQ3Z180TENfbUJlSWpmTUoxdkwyTXc4OGRFZFFyRldvVXRHM3I1aUQ5eHpsYWlXSWRoUnN1TThuSER6ZVFaWjlTYjBtWXluN1g3M01oUFIyX2ZFSDZudDdVWUlLZkZIMXVpRQ?oc=5",
-   "source": "The Telegraph",
-   "group": "영국 언론",
-   "date": 1796711400000,
-   "added": 1796712561991,
-   "cat": null,
-   "titleKo": "첼시, 하비 엘리엇 사태 재발 방지를 위해 가르나초 영입에 대한 고민에 빠져"
   }
  ]
 }
