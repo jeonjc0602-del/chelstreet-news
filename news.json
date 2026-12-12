@@ -1,12 +1,12 @@
 {
- "updated": 1797067511612,
+ "updated": 1797072044386,
  "stats": {
   "BBC Sport": 24,
   "Sky Sports": 3,
   "talkSPORT": 6,
   "The Guardian": "실패: 403",
   "football.london": 25,
-  "Evening Standard": 12,
+  "Evening Standard": 11,
   "The Sun": 2,
   "Mirror": 2,
   "Daily Mail": 15,
@@ -17,18 +17,18 @@
   "CaughtOffside": 1,
   "90min": 1,
   "The Athletic": 2,
-  "구글뉴스(영어)": 58,
+  "구글뉴스(영어)": 57,
   "인터풋볼": 4,
   "풋볼리스트": 0,
   "베스트일레븐": 1,
-  "구글뉴스(한국어)": 37,
+  "구글뉴스(한국어)": 28,
   "Talk Chelsea": 10,
   "Chelsea News": 10,
   "The Chelsea Blog": 10,
   "Chelsea Supporters Trust": 10,
   "첼시 공식": 80,
   "FotMob": 10,
-  "이번 상대": "Manchester City · 새 기사 111건"
+  "이번 상대": "Manchester City · 새 기사 103건"
  },
  "match": {
   "id": "6095752177796555232",
@@ -40,6 +40,26 @@
   "kickoff": 1797096600000,
   "state": "pre",
   "items": [
+   {
+    "id": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQcDVtRENqbEo0VFUySkd0dlBQTEkzUmM1RFpBNmRlZFBRY0xjQmNTU28ybEIwTlhJaFUtSl9PeWxoZ3VWYjlGTGpBVHhXSmEtN2s2N1BnS1BXWnpOc2FOTWE1NnBReUhmY2ZleWhlLUItYkZEaWlmbS1PRTBwSEZiMnRJVTJXUldPS25ZOGZlcjhQSEQ3cUVKalRqa3dXcmprRUNjUjNpWHVkYjcyTDFidDlwdDhBd1VhYVVsQnFDNm82MlRkeTFBbFR6N2RBYVlUNGU5UWI1TUw?oc=5",
+    "title": "Manchester City vs Chelsea: Classic match - Sergio Aguero rules the Etihad in six-goal rout",
+    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQcDVtRENqbEo0VFUySkd0dlBQTEkzUmM1RFpBNmRlZFBRY0xjQmNTU28ybEIwTlhJaFUtSl9PeWxoZ3VWYjlGTGpBVHhXSmEtN2s2N1BnS1BXWnpOc2FOTWE1NnBReUhmY2ZleWhlLUItYkZEaWlmbS1PRTBwSEZiMnRJVTJXUldPS25ZOGZlcjhQSEQ3cUVKalRqa3dXcmprRUNjUjNpWHVkYjcyTDFidDlwdDhBd1VhYVVsQnFDNm82MlRkeTFBbFR6N2RBYVlUNGU5UWI1TUw?oc=5",
+    "source": "Goal.com",
+    "date": 1797071638000,
+    "added": 1797072036275,
+    "tag": "상대 소식",
+    "titleKo": "맨체스터 시티 vs 첼시: 클래식 매치 - 세르히오 아구에로가 에티하드 스타디움에서 6골을 터뜨리며 승리를 이끌다"
+   },
+   {
+    "id": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNVEhzR1I0aVk0SmVNSDdlZXlRajA3MmxkVndIVVpNaXpEWVN4cFQydFBpN1FZSXh3SUpNMlBLWXdKa2RvSzBLb2ROT2xfNHI0MUE5c3dNMVNmZEZ4UUN5OGl0QlRDd0RrbzlReVUwb3R3Q3hZX0NfYTNjelg3MlY1ZzQ1aHJPVFNHeUg0cVVEeGY4b0lGMnprYzFlQU1Hekx3Z2RLLQ?oc=5",
+    "title": "프리미어 리그 맨시티 대 첼시 점수 예측",
+    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNVEhzR1I0aVk0SmVNSDdlZXlRajA3MmxkVndIVVpNaXpEWVN4cFQydFBpN1FZSXh3SUpNMlBLWXdKa2RvSzBLb2ROT2xfNHI0MUE5c3dNMVNmZEZ4UUN5OGl0QlRDd0RrbzlReVUwb3R3Q3hZX0NfYTNjelg3MlY1ZzQ1aHJPVFNHeUg0cVVEeGY4b0lGMnprYzFlQU1Hekx3Z2RLLQ?oc=5",
+    "source": "Laodong.vn",
+    "date": 1797071363000,
+    "added": 1797072036276,
+    "tag": "상대 소식",
+    "titleKo": "프리미어 리그 맨시티 대 첼시 점수 예측"
+   },
    {
     "id": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQS3RGN0l1c2x3alR1MlptbjdSWVJGeF92SWxNWnFiMGQwZUVUakx6UWdmRjhRWWUtME5ZUXJFUm9JS1pzZzB2OTdVTXctNnZUZzdzcGhHakwtZWdqcE5VRHdTRS0ycnZiR3l2dzUwVHc4alF6dHRFS05XN0otcUZWUFEzRUhIM3I2U0FreVlfVnh1LW9weERRRnhQandRT0x5QUlaX3Z3?oc=5",
     "title": "2026/27 프리미어 리그, 12월 13일 00:30에 열리는 맨체스터 시티 대 첼시 경기 생중계 링크입니다.",
@@ -411,6 +431,16 @@
     "titleKo": "맨체스터 시티 vs 첼시: 시청 방법, TV 채널 및 킥오프 시간 | Goal.com UK"
    },
    {
+    "id": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE4tYW4zU19DSXFaRkZtalhZTUxWUHQ0cEhNSFJRUldvZVRhMVpQTkhJeHJWZHZuR3RQN2JJaWFJc29RM3dudGc5Ujg4MUNKYkU?oc=5",
+    "title": "Xabi Alonso, 맨시티 원정 앞두고 \"첼시는 정신력까지 갖춰야\"",
+    "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE4tYW4zU19DSXFaRkZtalhZTUxWUHQ0cEhNSFJRUldvZVRhMVpQTkhJeHJWZHZuR3RQN2JJaWFJc29RM3dudGc5Ujg4MUNKYkU?oc=5",
+    "source": "懂球帝",
+    "date": 1797040020000,
+    "added": 1797072036276,
+    "tag": "상대 소식",
+    "titleKo": "Xabi Alonso, 맨시티 원정 앞두고 \"첼시는 정신력까지 갖춰야\""
+   },
+   {
     "id": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1KcHgwZXlqZllCWldPanhLdDFjZnJtOWFKTkhXdXpNUjlfb1B2aUZtTVJueHZHQmxBQk1NanQwYUlSR2FORFktSW82TmthUHM?oc=5",
     "title": "Xabi Alonso: Chelsea Need Strong Mentality at Manchester City",
     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1KcHgwZXlqZllCWldPanhLdDFjZnJtOWFKTkhXdXpNUjlfb1B2aUZtTVJueHZHQmxBQk1NanQwYUlSR2FORFktSW82TmthUHM?oc=5",
@@ -439,6 +469,16 @@
     "added": 1797051252534,
     "tag": "라인업·팀뉴스",
     "titleKo": "프리미어리그 예측: 맨시티, 첼시와 홈경기. 맨유, 하위 2위 팀과 맞대결"
+   },
+   {
+    "id": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWTRQSmRTX1NOczF1cy0taTJBZUhvMEJKNFRpSjN4dV9QUXcxZm54ZnVoSDZVbWVlOHE5c3NkbVFfMHNkcnYzQlpEYzNydTg1VHhuSDFvcFlNSzYtLXpUTFdsTWlhdkF2VzF5R2cyVENIYXZMZDNyQzNqU1htZzFaaXY0LUJKLXhN?oc=5",
+    "title": "Man City vs. Chelsea Predictions: Maresca, Fernandez Face Former Club",
+    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWTRQSmRTX1NOczF1cy0taTJBZUhvMEJKNFRpSjN4dV9QUXcxZm54ZnVoSDZVbWVlOHE5c3NkbVFfMHNkcnYzQlpEYzNydTg1VHhuSDFvcFlNSzYtLXpUTFdsTWlhdkF2VzF5R2cyVENIYXZMZDNyQzNqU1htZzFaaXY0LUJKLXhN?oc=5",
+    "source": "Sports Illustrated",
+    "date": 1797037200000,
+    "added": 1797072036275,
+    "tag": "라인업·팀뉴스",
+    "titleKo": "맨체스터 시티 vs 첼시 경기 예측: 마레스카, 페르난데스가 전 소속팀과 맞대결"
    },
    {
     "id": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNRnBzNGx6TnlYQ1MyOC0yQ3NIVW5BR1h0bmdQaEhFalJfUkVUQjV3N2NvVUlKZ1NtcHBGTDNnRDVlb21oOTRRaThfZm11NDB3U01ZaVAweTBRU3U4ZU8zcmN2SGRCZjYzZkw4MTVqektRM0tsdUNwX1pfbkpYVklCQnBtNGRrVlpVVWlWLVpMRmdxT1Q0QjAtUndiWnJnNmtNQnlzNWxHUXFNSFZPWnRsYkFrWE1TRXIyOVBMYUNFNEMxOVdPVVZsVg?oc=5",
@@ -691,6 +731,16 @@
     "titleKo": "앤디 번햄: 10번지(총리 관저)에서 맨체스터 시장 재임 당시 총리가 맨체스터 시티 관계자들과 만난 54건의 행사에 대한 세부 정보를 공개했습니다."
    },
    {
+    "id": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNYUZvTk9IVDBHamtvTzkydUlDam5OR210NDh1bXBQaklaYUhKemkyd2d2UEN2cmpZNWNIQ3RFb0pIWEVtUUU0cGtHbnZKbmlzWC1ZWmlEYllwXzNpelduQ2ZoMkk1MzBTdjVMaTJQX3NLQ2JlTUplTzZzSEVXV2NZaWZPNGUzUjZkWDlFTDdBMlNIQUlLckpxNVFkVmJBUjBuYlZWNm94OS1vamNueE5IdA?oc=5",
+    "title": "Investigation opened into auditors of Manchester City’s accounts",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNYUZvTk9IVDBHamtvTzkydUlDam5OR210NDh1bXBQaklaYUhKemkyd2d2UEN2cmpZNWNIQ3RFb0pIWEVtUUU0cGtHbnZKbmlzWC1ZWmlEYllwXzNpelduQ2ZoMkk1MzBTdjVMaTJQX3NLQ2JlTUplTzZzSEVXV2NZaWZPNGUzUjZkWDlFTDdBMlNIQUlLckpxNVFkVmJBUjBuYlZWNm94OS1vamNueE5IdA?oc=5",
+    "source": "The Guardian",
+    "date": 1797015660000,
+    "added": 1797072036275,
+    "tag": "상대 소식",
+    "titleKo": "맨체스터 시티의 회계 감사에 대한 조사 개시"
+   },
+   {
     "id": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNRHpwU3NsV2NBeHZuYmk1R3dnZ3c4c2FGM1FteElCTkIzcjAyd1dqaVJOSnR0M3liX3JCZDZGTU84WFQxbEw0NVhpRTZ1WXNCUEZ0ei1wX3BBenRMcXVUa2pDNmY1NGptN2ZnZjE5NXh0Nkt1T0V2a3ZGRVF6a0FDNXpCWERJNEI0WklhZlVoa2hTSnNmbGdfeEsxdTk1aWdMcVZzcHZERXhvMXItM0pSZnVLRDNpSF9CRXEwMFZaa2dkb0Q5YXBxZ0s4aEo2NWJzQlAxcHczR3BMLUhhSmt0R2daVEVtTDhwbXFR?oc=5",
     "title": "Manchester City v Chelsea Tips and Best Bets: Cards to trump goals in edgy encounter",
     "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNRHpwU3NsV2NBeHZuYmk1R3dnZ3c4c2FGM1FteElCTkIzcjAyd1dqaVJOSnR0M3liX3JCZDZGTU84WFQxbEw0NVhpRTZ1WXNCUEZ0ei1wX3BBenRMcXVUa2pDNmY1NGptN2ZnZjE5NXh0Nkt1T0V2a3ZGRVF6a0FDNXpCWERJNEI0WklhZlVoa2hTSnNmbGdfeEsxdTk1aWdMcVZzcHZERXhvMXItM0pSZnVLRDNpSF9CRXEwMFZaa2dkb0Q5YXBxZ0s4aEo2NWJzQlAxcHczR3BMLUhhSmt0R2daVEVtTDhwbXFR?oc=5",
@@ -789,56 +839,6 @@
     "added": 1797013667610,
     "tag": "상대 소식",
     "titleKo": "엔조 페르난데스가 맨체스터 시티의 엔조 마레스카 감독을 칭찬하며 전 소속팀 첼시와의 재회를 앞두고 있습니다."
-   },
-   {
-    "id": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQOHZLem9xcWJQVE51MWttcXFqMnkwUGNqNTFETzNlbmFrMHBVZjJmc3RMRTJpcE4zTFlmMnotUFpzUkE0akRFQWM5YUNXWmVOVkZfZ0VnNEt2M3Y3M0NPUWlqOG1nOUVKbC0zc2lqLWdpdVY4VGlsR0RBc1YyZXFYZzd5MU41SG1wSFhILUFyQTQzYm9NTkFTUA?oc=5",
-    "title": "Cobham Unseen: pre-Man City (a) | Video | Official Site",
-    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQOHZLem9xcWJQVE51MWttcXFqMnkwUGNqNTFETzNlbmFrMHBVZjJmc3RMRTJpcE4zTFlmMnotUFpzUkE0akRFQWM5YUNXWmVOVkZfZ0VnNEt2M3Y3M0NPUWlqOG1nOUVKbC0zc2lqLWdpdVY4VGlsR0RBc1YyZXFYZzd5MU41SG1wSFhILUFyQTQzYm9NTkFTUA?oc=5",
-    "source": "Chelsea Football Club",
-    "date": 1797008637000,
-    "added": 1797019023405,
-    "tag": "상대 소식",
-    "titleKo": "코범 비하인드: 맨체스터 시티 원정 경기 전 | 동영상 | 공식 사이트"
-   },
-   {
-    "id": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQNFdBcW4zeE9uNkYzc3pKcDVXRGYwaFVHT1VIMjN6QkN1WVZQT25zdjJWcVk5NnFYZjFFX0pnZHEwQ0R0djczRF9WQnRyNG1LM0VJRlBmY3NWTHNNQ2dSX05qaEtrNlJ1aWtuR0hOY1VXUmdCNDJkMlZmOFUzWElrQV82NHdvWXU5ZnZ6cmt3MUZBcWdkdGlxczVhMXJVYnk3R3N1MmhZSldkQ0RRZEZwU1lYYUtTMFVNY1lF?oc=5",
-    "title": "Emi Martinez eyes top four as Chelsea face Maresca and Fernandez",
-    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQNFdBcW4zeE9uNkYzc3pKcDVXRGYwaFVHT1VIMjN6QkN1WVZQT25zdjJWcVk5NnFYZjFFX0pnZHEwQ0R0djczRF9WQnRyNG1LM0VJRlBmY3NWTHNNQ2dSX05qaEtrNlJ1aWtuR0hOY1VXUmdCNDJkMlZmOFUzWElrQV82NHdvWXU5ZnZ6cmt3MUZBcWdkdGlxczVhMXJVYnk3R3N1MmhZSldkQ0RRZEZwU1lYYUtTMFVNY1lF?oc=5",
-    "source": "DAZN",
-    "date": 1797008400000,
-    "added": 1797013667610,
-    "tag": "상대 소식",
-    "titleKo": "에밀리아노 마르티네스, 첼시가 마레스카 감독과 페르난데스를 상대하는 가운데 4위 진입을 노린다"
-   },
-   {
-    "id": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOWVFTWjNnX250U2VrRWVldVd6UnVzMjEtTi1nUnI3R21zY0xIdEo0SEpTZ3luMWlTZjE5SDZROWVkeXJvZ1g3czdEaXI1eHU0Z3VFVktGTm5QTjZOQ1c3RmZQM09WaVNId3hjeWVXdTJYMEpmams3Z1daU21OdG53ajB2SURwRWZmSEw4cllmbEEtVEpGM1d4aFZkUG02MnhsR0NGcmRxYThuWDdYODZ6TWdFNzRsT1djeUNVWm5LQTRWUkVxYkZqNTlKZVJjajJ6Nnh5NWZDYlNkZmVpek5mU2VlVC0tUG9uNjd3eG52bVZCQTA?oc=5",
-    "title": "Manchester City: Enzo Maresca speaks on his delight at Enzo Fernandez's performances for his Manchester City side",
-    "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOWVFTWjNnX250U2VrRWVldVd6UnVzMjEtTi1nUnI3R21zY0xIdEo0SEpTZ3luMWlTZjE5SDZROWVkeXJvZ1g3czdEaXI1eHU0Z3VFVktGTm5QTjZOQ1c3RmZQM09WaVNId3hjeWVXdTJYMEpmams3Z1daU21OdG53ajB2SURwRWZmSEw4cllmbEEtVEpGM1d4aFZkUG02MnhsR0NGcmRxYThuWDdYODZ6TWdFNzRsT1djeUNVWm5LQTRWUkVxYkZqNTlKZVJjajJ6Nnh5NWZDYlNkZmVpek5mU2VlVC0tUG9uNjd3eG52bVZCQTA?oc=5",
-    "source": "Sky Sports",
-    "date": 1797008375000,
-    "added": 1797022796536,
-    "tag": "상대 소식",
-    "titleKo": "맨체스터 시티: 엔조 마레스카 감독이 맨체스터 시티에서 엔조 페르난데스의 활약에 대해 기뻐하는 소감을 밝혔습니다."
-   },
-   {
-    "id": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOTTIzSU9DbWc0ZTJTZ3ItUDczT01vdGYtaW1iYkJ0Wk1NcjZwVnhNVDVhMFJRRmVoekVncFptZ2pZTW9jdnROeEppTlVJa0Z0UTI3SzdFTkdaZ3ZscndxUXl0SGR3YXdMTW9YUHNhdkxNd2pyUWNlUVBsMmlodjZubXFqbUN3LU1ITHFPUXJ3?oc=5",
-    "title": "Predicted Chelsea Line-Up vs Man City: Lacroix Back In Starting XI, Estevao On Bench Again",
-    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOTTIzSU9DbWc0ZTJTZ3ItUDczT01vdGYtaW1iYkJ0Wk1NcjZwVnhNVDVhMFJRRmVoekVncFptZ2pZTW9jdnROeEppTlVJa0Z0UTI3SzdFTkdaZ3ZscndxUXl0SGR3YXdMTW9YUHNhdkxNd2pyUWNlUVBsMmlodjZubXFqbUN3LU1ITHFPUXJ3?oc=5",
-    "source": "Yahoo Sports",
-    "date": 1797007150000,
-    "added": 1797022796536,
-    "tag": "라인업·팀뉴스",
-    "titleKo": "첼시의 맨체스터 시티전 예상 선발 명단: 라크루아, 다시 선발 출전. 에스테바오, 다시 벤치 대기"
-   },
-   {
-    "id": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPWl9rRVdnN1lMRXJ4ZlhMaWR5b3BDZEhKOWFIVVJKN1l2dW94R2tHSmRvbVpOUjMtR0hZa0xaQ2lycTRQbHFmbGxGVVhmVUgtaVlEYVBxMXAzbGlRcDlSejhvTy1zM01iQWhKZDdlUXItdy16eGFOZndLakFuMEdhYzJQSTVPUG5qanNrVENFQy1RaUw4VFk0dTVpY0V5bnJDRlN6ek1halZEUWtORlJvem9qVENEcmxfaHRMWVhTa2FpMC1wSUUtMzZxeDR2dUs5aktDM2pkZ2lMUk1hMWc?oc=5",
-    "title": "Where are they now? The last Chelsea side to defeat Manchester City",
-    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPWl9rRVdnN1lMRXJ4ZlhMaWR5b3BDZEhKOWFIVVJKN1l2dW94R2tHSmRvbVpOUjMtR0hZa0xaQ2lycTRQbHFmbGxGVVhmVUgtaVlEYVBxMXAzbGlRcDlSejhvTy1zM01iQWhKZDdlUXItdy16eGFOZndLakFuMEdhYzJQSTVPUG5qanNrVENFQy1RaUw4VFk0dTVpY0V5bnJDRlN6ek1halZEUWtORlJvem9qVENEcmxfaHRMWVhTa2FpMC1wSUUtMzZxeDR2dUs5aktDM2pkZ2lMUk1hMWc?oc=5",
-    "source": "LiveScore",
-    "date": 1797005930000,
-    "added": 1797013667609,
-    "tag": "상대 소식",
-    "titleKo": "그들은 지금 어디에 있을까요? 맨체스터 시티를 꺾은 마지막 첼시 팀"
    }
   ]
  },
@@ -894,6 +894,51 @@
    "titleKo": "'106일 만에 경질됐던 첼시 前 감독의 대반전!' 로세니어, 파리 FC 이끌고 리그1 3위 돌풍... '이제 PSG와 파리 더비 격돌!'",
    "imgTried": true,
    "image": "https://cdn.interfootball.co.kr/news/thumbnail/202612/700531_836246_46_v150.jpg"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNVEhzR1I0aVk0SmVNSDdlZXlRajA3MmxkVndIVVpNaXpEWVN4cFQydFBpN1FZSXh3SUpNMlBLWXdKa2RvSzBLb2ROT2xfNHI0MUE5c3dNMVNmZEZ4UUN5OGl0QlRDd0RrbzlReVUwb3R3Q3hZX0NfYTNjelg3MlY1ZzQ1aHJPVFNHeUg0cVVEeGY4b0lGMnprYzFlQU1Hekx3Z2RLLQ?oc=5",
+   "title": "프리미어 리그 맨시티 대 첼시 점수 예측",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNVEhzR1I0aVk0SmVNSDdlZXlRajA3MmxkVndIVVpNaXpEWVN4cFQydFBpN1FZSXh3SUpNMlBLWXdKa2RvSzBLb2ROT2xfNHI0MUE5c3dNMVNmZEZ4UUN5OGl0QlRDd0RrbzlReVUwb3R3Q3hZX0NfYTNjelg3MlY1ZzQ1aHJPVFNHeUg0cVVEeGY4b0lGMnprYzFlQU1Hekx3Z2RLLQ?oc=5",
+   "source": "Laodong.vn",
+   "group": "한국 언론",
+   "date": 1797071363000,
+   "added": 1797072034325,
+   "cat": null,
+   "titleKo": "프리미어 리그 맨시티 대 첼시 점수 예측"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5aVHlwdXJSalEtV2FvU1VPcHpGclVCZFo1MTYtRkwxVnk4T282UUMwWjJVRi0wV1pXdXpfVkxXenp3a3k3SWZIWFJteUtxdGc?oc=5",
+   "title": "Xabi Alonso faces Palmer and Rogers call for Chelsea's Manchester City clash",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5aVHlwdXJSalEtV2FvU1VPcHpGclVCZFo1MTYtRkwxVnk4T282UUMwWjJVRi0wV1pXdXpfVkxXenp3a3k3SWZIWFJteUtxdGc?oc=5",
+   "source": "懂球帝",
+   "group": "영국 언론",
+   "date": 1797070920000,
+   "added": 1797072034325,
+   "cat": null,
+   "titleKo": "사비 알론소 감독, 첼시와의 맨체스터 시티전을 앞두고 팔머와 로저스의 소집에 직면"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1KNnROWHVNM1g2OTJzby03WnMxUEltWWRXcG1oY3pjUG1FTk1EWFREU0R3R1pLeUZvZjloM1RjUVZiaWwtZDI2UVhmOTk0bTg?oc=5",
+   "title": "Chelsea concede 12 set-piece goals before Man City clash as Alonso faces defensive concerns",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1KNnROWHVNM1g2OTJzby03WnMxUEltWWRXcG1oY3pjUG1FTk1EWFREU0R3R1pLeUZvZjloM1RjUVZiaWwtZDI2UVhmOTk0bTg?oc=5",
+   "source": "懂球帝",
+   "group": "영국 언론",
+   "date": 1797068940000,
+   "added": 1797072034325,
+   "cat": null,
+   "titleKo": "알론소 감독이 수비진에 우려를 표명한 가운데, 첼시가 맨체스터 시티와의 맞대결을 앞두고 12골을 실점했습니다."
+  },
+  {
+   "id": "https://www.caughtoffside.com/2026/12/12/chelsea-worrying-defensive-stats-set-pieces-manchester-city/",
+   "title": "Five worrying statistics that spell trouble for Chelsea ahead of Man City clash",
+   "link": "https://www.caughtoffside.com/2026/12/12/chelsea-worrying-defensive-stats-set-pieces-manchester-city/",
+   "source": "CaughtOffside",
+   "group": "영국 언론",
+   "date": 1797068129000,
+   "image": "https://icdn.caughtoffside.com/2026/12/COS-Featured_Hero-Image-Templates-20.jpg",
+   "added": 1797072034324,
+   "cat": null,
+   "titleKo": "맨체스터 시티와의 맞대결을 앞둔 첼시에게 문제를 예고하는 5가지 우려스러운 통계"
   },
   {
    "id": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQS3RGN0l1c2x3alR1MlptbjdSWVJGeF92SWxNWnFiMGQwZUVUakx6UWdmRjhRWWUtME5ZUXJFUm9JS1pzZzB2OTdVTXctNnZUZzdzcGhHakwtZWdqcE5VRHdTRS0ycnZiR3l2dzUwVHc4alF6dHRFS05XN0otcUZWUFEzRUhIM3I2U0FreVlfVnh1LW9weERRRnhQandRT0x5QUlaX3Z3?oc=5",
@@ -1286,6 +1331,17 @@
    "titleKo": "맨체스터 시티에서 첼시로 처음 이적했을 때 저는 분노에 휩싸여 있었습니다. 많은 것들이 잘못되어 있었죠."
   },
   {
+   "id": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE92U2FCSmI5bHgzUjFELXpUZS1Fd0hUYnFmVmN3VzFVOG1lSmxuZUhxOFE0RThuZ0VqdzBRdERwSFd4SkJRQ2J3RVBGRG9xMlBReWhtY240bW9nUEdBRUdKN1l5dw?oc=5",
+   "title": "Watch WSL build-up: Leaders Chelsea host high-flying London City Lionesses",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE92U2FCSmI5bHgzUjFELXpUZS1Fd0hUYnFmVmN3VzFVOG1lSmxuZUhxOFE0RThuZ0VqdzBRdERwSFd4SkJRQ2J3RVBGRG9xMlBReWhtY240bW9nUEdBRUdKN1l5dw?oc=5",
+   "source": "BBC",
+   "group": "영국 언론",
+   "date": 1797052125000,
+   "added": 1797072034325,
+   "cat": null,
+   "titleKo": "WSL 경기 예고: 선두를 달리는 첼시가 상승세를 타고 있는 런던 시티 라이오네스를 홈으로 맞이합니다."
+  },
+  {
    "id": "https://www.besteleven.com/news/articleView.html?idxno=314827",
    "title": "“행복하지 않으면 헤어져야지!”… 첼시와의 결별을 이혼에 빗댄 마레스카 맨시티 감독, “떠난 것 후회 안 해”",
    "link": "https://www.besteleven.com/news/articleView.html?idxno=314827",
@@ -1343,6 +1399,17 @@
    "titleKo": "맨시티 대 첼시 경기 프리뷰 및 예측: 승점 3점을 위한 맞대결."
   },
   {
+   "id": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFA4NTYzcG9vSU1rRUFwcGR0LXRPdTZiNUdfYzhOaGRfRjVfX2hSVTF2aExCRzJTSTJSWkpCRG9TZk1YZnFQTkEtaXZrWVhHR2M?oc=5",
+   "title": "Roméo Lavia leads Chelsea holding midfielders with 12 Premier League appearances",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFA4NTYzcG9vSU1rRUFwcGR0LXRPdTZiNUdfYzhOaGRfRjVfX2hSVTF2aExCRzJTSTJSWkpCRG9TZk1YZnFQTkEtaXZrWVhHR2M?oc=5",
+   "source": "懂球帝",
+   "group": "영국 언론",
+   "date": 1797044520000,
+   "added": 1797072034325,
+   "cat": null,
+   "titleKo": "로메오 라비아가 12번의 프리미어리그 출전으로 첼시의 수비형 미드필더 중 선두를 달리고 있습니다."
+  },
+  {
    "id": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNQnJvWG1DN0VUZWJTX1h0S0QtT0pvQ3B3OUIyX3JzR0M4aFdpSnJ0dEx1NHJrdDZzNUJTeGY5aU5UaGRlT3VocFpBTDBsUndLV0JIcXRjaHdKZnpzcjBaQ19ERlNuYVlidjNKMS1XdU5scW1TMDFzNTE3akdFbDJIQXJ5alIwMjl6X3JCZg?oc=5",
    "title": "주말 축구 하이라이트: 맨시티, 첼시를 꺾다.",
    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNQnJvWG1DN0VUZWJTX1h0S0QtT0pvQ3B3OUIyX3JzR0M4aFdpSnJ0dEx1NHJrdDZzNUJTeGY5aU5UaGRlT3VocFpBTDBsUndLV0JIcXRjaHdKZnpzcjBaQ19ERlNuYVlidjNKMS1XdU5scW1TMDFzNTE3akdFbDJIQXJ5alIwMjl6X3JCZg?oc=5",
@@ -1363,6 +1430,17 @@
    "added": 1797045655254,
    "cat": null,
    "titleKo": "잉글랜드 프리미어 리그 경기 결과 예측: 첼시가 맨시티를 또 한 번 이변으로 이길 수 있을까?"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9DT1h1RHc0aExjMzlmWkRPSEoyYU5hbUpId3pfR1l4UldHb0o4d3ktaXFVbzJSdU9vaVdNb0pUQVNsd0R3WmRBb2hsd0JvcGs?oc=5",
+   "title": "Martínez edges Donnarumma in Man City-Chelsea combined XI ahead of Etihad clash",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9DT1h1RHc0aExjMzlmWkRPSEoyYU5hbUpId3pfR1l4UldHb0o4d3ktaXFVbzJSdU9vaVdNb0pUQVNsd0R3WmRBb2hsd0JvcGs?oc=5",
+   "source": "懂球帝",
+   "group": "영국 언론",
+   "date": 1797041880000,
+   "added": 1797072034325,
+   "cat": null,
+   "titleKo": "에티하드 경기 앞두고 맨시티-첼시 통합 베스트 11에 마르티네스가 돈나룸마를 제치고 선정"
   },
   {
    "id": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOdV9PU0lHRlpncUdrRmxvN0pvZFZJbnhsNzdXMDY4dEN2V0NENGNjODNGajJURERQTkp4NjNuV201SEZIODdRSkFGaUF6QWtidFJlVHhWc2Fza0dQMFdiOFdvb181c2JyNFpESkt0TGs2SE5xMk9sRFlQaU9iczFDT0x4aEt1MGlOenZ1THlFSlIxTWxoczltTG92bzlHUjZSTk1qUw?oc=5",
@@ -4182,85 +4260,6 @@
    "titleKo": "‘빌라 팬들 뒷목 잡을 폭탄 발언 터졌다!’ 첼시로 떠난 마르티네스, 6년 정든 빌라 저격...“공동묘지처럼 끔찍해, 런던행 확정되자 아내와 샴페인 땄다”",
    "imgTried": true,
    "image": "https://cdn.interfootball.co.kr/news/thumbnail/202612/700342_835825_4616_v150.jpg"
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOVXdiMl9rQzQ5ckliakhLbDVvUzFxVnlPcC1hVzJ4UnB6amN3cC1OQkFnOVVOdThyZDBFTDMtZWZ2MHV0eV9OSUVPYkpsYUxNS3lSVDdaM3J2Q2lNbFZkYkNsSzQxQUdvUG9zX1BBdDR4aFVxLXVHeGFkSGkyUlYwUkpRTQ?oc=5",
-   "title": "Chelsea launch wild experience with fans to eat 3-course meal in dressing room",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOVXdiMl9rQzQ5ckliakhLbDVvUzFxVnlPcC1hVzJ4UnB6amN3cC1OQkFnOVVOdThyZDBFTDMtZWZ2MHV0eV9OSUVPYkpsYUxNS3lSVDdaM3J2Q2lNbFZkYkNsSzQxQUdvUG9zX1BBdDR4aFVxLXVHeGFkSGkyUlYwUkpRTQ?oc=5",
-   "source": "The Irish Sun",
-   "group": "영국 언론",
-   "date": 1796856917000,
-   "added": 1796870257754,
-   "cat": null,
-   "titleKo": "첼시, 팬들과 함께하는 '와일드 익스피리언스' 론칭... 선수 라커룸에서 3코스 식사 제공"
-  },
-  {
-   "id": "https://www.thesun.co.uk/sport/41332438/chelsea-dining-experience-dressing-room/",
-   "title": "Chelsea launch bizarre dining experience with fans able to eat three-course meal in Stamford Bridge DRESSING ROOM",
-   "link": "https://www.thesun.co.uk/sport/41332438/chelsea-dining-experience-dressing-room/",
-   "source": "The Sun",
-   "group": "영국 언론",
-   "date": 1796856610000,
-   "image": "https://www.thesun.co.uk/wp-content%2Fuploads%2F2026%2F12%2Fgeneral-view-premier-league-match-1127005991_2b829b.jpg?quality%3D90%26strip%3Dall",
-   "added": 1796859496583,
-   "cat": null,
-   "titleKo": "첼시, 팬들이 스탬퍼드 브리지 라커룸에서 3코스 식사를 즐길 수 있는 기이한 식사 경험을 선보이다"
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMilAFBVV95cUxORWNMeTVVa3JUbEZWbm5scDQ1SFBjZ25XbHNaYkJjTkF0a0Q2M3BkQjVOZWFQYWV2cDVGQjdvTzNrVnlFUkhGd2JMZE9vWG5PRkpLUnVDRHA3M1F3NlljTURrSUt6Qzg0V2tFYk9lMm1sZWhBeVp3cURJTnk5M2cxQlNwVWZnMXpmV2FEVVE1QUp5WE9D?oc=5",
-   "title": "‘A Chelsea tradition that was ruined’: 18-year-old charged in football game murder",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxORWNMeTVVa3JUbEZWbm5scDQ1SFBjZ25XbHNaYkJjTkF0a0Q2M3BkQjVOZWFQYWV2cDVGQjdvTzNrVnlFUkhGd2JMZE9vWG5PRkpLUnVDRHA3M1F3NlljTURrSUt6Qzg0V2tFYk9lMm1sZWhBeVp3cURJTnk5M2cxQlNwVWZnMXpmV2FEVVE1QUp5WE9D?oc=5",
-   "source": "Boston Herald",
-   "group": "영국 언론",
-   "date": 1796853410000,
-   "added": 1796855387821,
-   "cat": null,
-   "titleKo": "‘망가진 첼시의 전통’: 축구 경기 중 살인 혐의로 18세 청소년 기소"
-  },
-  {
-   "id": "https://www.caughtoffside.com/2026/12/09/chelsea-scouts-identify-emerging-european-talent-after-10-goal-breakthrough-season/",
-   "title": "Chelsea scouts identify emerging European talent after 10-goal breakthrough season",
-   "link": "https://www.caughtoffside.com/2026/12/09/chelsea-scouts-identify-emerging-european-talent-after-10-goal-breakthrough-season/",
-   "source": "CaughtOffside",
-   "group": "영국 언론",
-   "date": 1796851800000,
-   "image": "https://icdn.caughtoffside.com/2026/10/COS-Featured_Hero-Image-Templates-1793254025.jpg",
-   "added": 1796855387821,
-   "cat": null,
-   "titleKo": "첼시 스카우트, 10골을 터뜨린 돌풍의 시즌을 보낸 유럽의 신예 유망주를 발굴하다"
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQUGFsSXVid1F6RVVwZzJTTnRicUxYNEJtNUNtYk1remxBMHFEMm9BZnNRekI0bkNXRktZcFQxVXVjMFhBcW9xNmdOVkhnT0diZVpFbTlqQ2t5WS1zY0FDMGJ4bE5LRFoyNVVSVnB3d1I2Y2s1U0N5bUwyVmN6TVN6MFB4UEJpZXBXN3VvenNJVnhlZDZPaDFNYk81MEdDeEttaU5vU3F2ZjF6UUw0QlNFZm1Cb2xXVUJ3LUkyWHF4ZHhsVWF4bnlPNFZQWS1ZaHNWQWJjc2hyeDJ4R2dZeXfSAfIBQVVfeXFMTWhaOWtlQWQ1WDRuS2ZNZkYtUlJGTVBwNXdwcTJKZDdnYmVBWnJUdFUyckVpejBxaEg4Y1M2Vk9fek5oTWNZeWpxaWpLMm50aTctd1FPcHMxM19rYWphU0VfTENjVnU1cmUtN3VQWVF2cXRvbjRRdE16MHI5X2t3RXQ3b3ZzcGdlTVpHZTkxdmR2bXB1OWh3cVQycnRSMlJfeHNvbWg5QVlybzVhNi1fbG1RYzhEWWFuM3F1SlR0a3N4cmtxNzVoUEo5djNMVFZCQ0NvdWlLa3JtT01vMmtWTzRVcWZWZmNyZjVQVHpKcW52Rmc?oc=5",
-   "title": "18-year-old woman accused of killing man at Chelsea football game held without bail",
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQUGFsSXVid1F6RVVwZzJTTnRicUxYNEJtNUNtYk1remxBMHFEMm9BZnNRekI0bkNXRktZcFQxVXVjMFhBcW9xNmdOVkhnT0diZVpFbTlqQ2t5WS1zY0FDMGJ4bE5LRFoyNVVSVnB3d1I2Y2s1U0N5bUwyVmN6TVN6MFB4UEJpZXBXN3VvenNJVnhlZDZPaDFNYk81MEdDeEttaU5vU3F2ZjF6UUw0QlNFZm1Cb2xXVUJ3LUkyWHF4ZHhsVWF4bnlPNFZQWS1ZaHNWQWJjc2hyeDJ4R2dZeXfSAfIBQVVfeXFMTWhaOWtlQWQ1WDRuS2ZNZkYtUlJGTVBwNXdwcTJKZDdnYmVBWnJUdFUyckVpejBxaEg4Y1M2Vk9fek5oTWNZeWpxaWpLMm50aTctd1FPcHMxM19rYWphU0VfTENjVnU1cmUtN3VQWVF2cXRvbjRRdE16MHI5X2t3RXQ3b3ZzcGdlTVpHZTkxdmR2bXB1OWh3cVQycnRSMlJfeHNvbWg5QVlybzVhNi1fbG1RYzhEWWFuM3F1SlR0a3N4cmtxNzVoUEo5djNMVFZCQ0NvdWlLa3JtT01vMmtWTzRVcWZWZmNyZjVQVHpKcW52Rmc?oc=5",
-   "source": "Boston 25 News",
-   "group": "영국 언론",
-   "date": 1796851763000,
-   "added": 1796855387821,
-   "cat": null,
-   "titleKo": "첼시 축구 경기에서 남성을 살해한 혐의로 18세 여성이 보석 없이 구금됨"
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPTDVPS1RNVkJCOG5tZGVNbFMxNlRsblZNcXdlNWxLTFlfNlU0QzNWbFFRVFZfT2ZUOXRrTk14NmltcWJJSWJrd0tuejZWLThqejJxVmlJUUNjNkY3aE9DS3RtOE9hem9Iem9QT2Vjd1R0TEJ0dDFrTER0ZVFnc0VQRVJoQVVVbjZHQlJKaDdpTDlCRTNk?oc=5",
-   "title": "18-year-old woman held without bail in deadly shooting at Chelsea High School football game",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPTDVPS1RNVkJCOG5tZGVNbFMxNlRsblZNcXdlNWxLTFlfNlU0QzNWbFFRVFZfT2ZUOXRrTk14NmltcWJJSWJrd0tuejZWLThqejJxVmlJUUNjNkY3aE9DS3RtOE9hem9Iem9QT2Vjd1R0TEJ0dDFrTER0ZVFnc0VQRVJoQVVVbjZHQlJKaDdpTDlCRTNk?oc=5",
-   "source": "Boston.com",
-   "group": "영국 언론",
-   "date": 1796851620000,
-   "added": 1796855387821,
-   "cat": null,
-   "titleKo": "첼시 고등학교 미식축구 경기에서 발생한 치명적인 총격 사건으로 18세 여성이 보석 없이 구금됨"
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPajY3aHR1N09lblVWZGs0ZDg4Zl9DSHRGZkRyQUJQRHpqVUZDLUE5SVRYb1Y1Z3FObEhxQ25IVXA3cmdOX2xqMjE0Z3BTanhNbkFkTEV1cGpnek5WeHhPUXJZcHdKQlplbDA1aG5lYXgzYVlrZ20tR2VKVkxWVk1lYmJJMERGUVEwNThzYVE2dFk2b3ZFSzRqNUhaekhua1hoYlhGN3ZRWjd5bVVJR0cyY0ZBQzZnWmdrTk4zRmhqb2FkU19NVFpPRkphNnktNW5jei1pQS1vbmQ?oc=5",
-   "title": "WATCH: Video shared exclusively with Boston 25 shows the moments leading up to a deadly shooting at a high school football game in Chelsea on Nov 25. The suspect, identified as Gabriella Diaz, was held without bail in court Wednesday.",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPajY3aHR1N09lblVWZGs0ZDg4Zl9DSHRGZkRyQUJQRHpqVUZDLUE5SVRYb1Y1Z3FObEhxQ25IVXA3cmdOX2xqMjE0Z3BTanhNbkFkTEV1cGpnek5WeHhPUXJZcHdKQlplbDA1aG5lYXgzYVlrZ20tR2VKVkxWVk1lYmJJMERGUVEwNThzYVE2dFk2b3ZFSzRqNUhaekhua1hoYlhGN3ZRWjd5bVVJR0cyY0ZBQzZnWmdrTk4zRmhqb2FkU19NVFpPRkphNnktNW5jei1pQS1vbmQ?oc=5",
-   "source": "Facebook",
-   "group": "영국 언론",
-   "date": 1796851592000,
-   "added": 1796855387821,
-   "cat": "인터뷰",
-   "titleKo": "동영상 시청: Boston 25에 독점적으로 공개된 동영상은 11월 25일 첼시에서 열린 고등학교 미식축구 경기에서 발생한 치명적인 총격 사건이 일어나기 직전의 순간을 보여줍니다. 가브리엘라 디아스로 신원이 확인된 용의자는 수요일 법원에서 보석 없이 구금되었습니다."
   }
  ]
 }
