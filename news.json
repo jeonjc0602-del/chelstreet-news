@@ -1,34 +1,34 @@
 {
- "updated": 1797030823877,
+ "updated": 1797034479237,
  "stats": {
   "BBC Sport": 24,
   "Sky Sports": 3,
   "talkSPORT": 6,
   "The Guardian": "실패: 403",
   "football.london": 25,
-  "Evening Standard": 10,
+  "Evening Standard": 9,
   "The Sun": 2,
   "Mirror": 1,
   "Daily Mail": 14,
   "Telegraph": 7,
-  "Independent": 3,
-  "Express": 0,
+  "Independent": 5,
+  "Express": "실패: 403",
   "Sports Mole": 19,
   "CaughtOffside": 1,
   "90min": 1,
   "The Athletic": 2,
-  "구글뉴스(영어)": 59,
+  "구글뉴스(영어)": 60,
   "인터풋볼": 0,
   "풋볼리스트": 0,
   "베스트일레븐": 2,
-  "구글뉴스(한국어)": 11,
+  "구글뉴스(한국어)": 13,
   "Talk Chelsea": 10,
   "Chelsea News": 10,
   "The Chelsea Blog": 10,
   "Chelsea Supporters Trust": 10,
   "첼시 공식": 80,
   "FotMob": 10,
-  "이번 상대": "Manchester City · 새 기사 111건"
+  "이번 상대": "Manchester City · 새 기사 105건"
  },
  "match": {
   "id": "6095752177796555232",
@@ -40,6 +40,26 @@
   "kickoff": 1797096600000,
   "state": "pre",
   "items": [
+   {
+    "id": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQTVU0cXhweUlVM1ZxUVNxLUpLRHlPbjl6VmpuYm16bk5Cam5oQ1lKSDFsYkVfSmQyZHBLQmtVNWxHZTNHWWVkdDE2b2tPRGVndFViWEdMOUE0U2VlNjI3NXBnbGZQU2VycFUweFJVcUMtZjJXamZ4dUEyOTVBZWhMWFFPU04xMllRaFNwS3FWa0hETWtwRUtuY0Z0Qzlha2FxemIwY1Bnaw?oc=5",
+    "title": "유럽 ​​축구 경기 일정: 맨시티와 첼시의 맞대결, 바르셀로나와 파리 생제르맹의 경기가 펼쳐집니다.",
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQTVU0cXhweUlVM1ZxUVNxLUpLRHlPbjl6VmpuYm16bk5Cam5oQ1lKSDFsYkVfSmQyZHBLQmtVNWxHZTNHWWVkdDE2b2tPRGVndFViWEdMOUE0U2VlNjI3NXBnbGZQU2VycFUweFJVcUMtZjJXamZ4dUEyOTVBZWhMWFFPU04xMllRaFNwS3FWa0hETWtwRUtuY0Z0Qzlha2FxemIwY1Bnaw?oc=5",
+    "source": "Vietnam.vn",
+    "date": 1797033219000,
+    "added": 1797034475449,
+    "tag": "상대 소식",
+    "titleKo": "유럽 ​​축구 경기 일정: 맨시티와 첼시의 맞대결, 바르셀로나와 파리 생제르맹의 경기가 펼쳐집니다."
+   },
+   {
+    "id": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVEo3a1c0OHVXM2FiVG45Z1g1WUdZZ1pyeHJyZ3lHUzg0QnFHNHV5aEFsMGFsVWl5Qjl3bDNocGVMTGJpQy1xbFI3TW83ZDhRV1RvNkhQc0d2VW9QeTBoVFd3OUkwV1ZEY2lhdXJTMUhJQW41Tk5LZC0wdmxwUXFxeHJvNVlLWVdHR25iSFFWSE1GekU3TUFPMjFHQ1BfdVE?oc=5",
+    "title": "Enzo Fernandez: ‘I didn’t hesitate for a second’ to swap Chelsea for Man City",
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVEo3a1c0OHVXM2FiVG45Z1g1WUdZZ1pyeHJyZ3lHUzg0QnFHNHV5aEFsMGFsVWl5Qjl3bDNocGVMTGJpQy1xbFI3TW83ZDhRV1RvNkhQc0d2VW9QeTBoVFd3OUkwV1ZEY2lhdXJTMUhJQW41Tk5LZC0wdmxwUXFxeHJvNVlLWVdHR25iSFFWSE1GekU3TUFPMjFHQ1BfdVE?oc=5",
+    "source": "The Independent",
+    "date": 1797033180000,
+    "added": 1797034475449,
+    "tag": "상대 소식",
+    "titleKo": "엔조 페르난데스: \"첼시를 떠나 맨시티로 이적하는 데 단 1초도 망설이지 않았다\""
+   },
    {
     "id": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNdFpFR1ZoWjRsQk1NZERQYkdaSGVjN05xaVNiOFhMY1o5X010a3ZuOW5sbjRmY3p5ZS1oaEEzWEppWk9fY2xNSDdQWjNIcC1adDlHcFVVbEMyRFNsbjdQUUNUTkFGNWlaSDB1MURwWER4ek1rX2hjeWYtNURYMmNCTnpUZ1VOay1ySkZUQkhJVU1hcXMxMlItWTR3cklETVlMOUFTUnhrYjZmNGF0OENpTzVYTVV2WXhSeDlUamVBN0J2WlhfMXc2bmFIYmNDdVZwdHd4NjQxUzJPcHh4OGZiSHhzWWljaTRu?oc=5",
     "title": "Manchester City vs. Chelsea: Prediction, date, venue, and how to watch Premier League match",
@@ -819,26 +839,6 @@
     "added": 1796980627910,
     "tag": "상대 소식",
     "titleKo": "프리미어리그에서 맨시티를 상대로 어떤 버전의 샤비 알론소의 첼시가 등장할까요?"
-   },
-   {
-    "id": "https://news.google.com/rss/articles/CBMingFBVV95cUxOSnRYemlFSXNscmJmQkcwSzU2alU1WlVPbXRpR1RMdUh1WjN6Qm5PaE9vMkVKZ29zUnlMQVNRWDQ3VkFpZXRvcHhPQm9EWUt4d29wTW9rSUM3amlhT1daSHpCRkVPSnNScTJxeGZaZWtDZEEyclZRYjNIaWlvR0VIa0x3bzM3M05JNmtwRDZYakhMWE5rS2N1b0ZIcWE4QQ?oc=5",
-    "title": "Manchester City Museum: Experience our history like never before",
-    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOSnRYemlFSXNscmJmQkcwSzU2alU1WlVPbXRpR1RMdUh1WjN6Qm5PaE9vMkVKZ29zUnlMQVNRWDQ3VkFpZXRvcHhPQm9EWUt4d29wTW9rSUM3amlhT1daSHpCRkVPSnNScTJxeGZaZWtDZEEyclZRYjNIaWlvR0VIa0x3bzM3M05JNmtwRDZYakhMWE5rS2N1b0ZIcWE4QQ?oc=5",
-    "source": "Manchester City FC",
-    "date": 1796976900000,
-    "added": 1797003780743,
-    "tag": "상대 소식",
-    "titleKo": "맨체스터 시티 박물관: 그 어느 때보다 생생하게 만나는 맨체스터의 역사"
-   },
-   {
-    "id": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOcWQ3amthbHNqVGxkSWhkakNNMk5CQ0pvVGZhTzVqc0xLNDQ1UGR4RGxfaEtjdGVJa2lScEpEUWp2SDhpUVF6MmpOaFZ6dzkxb2owYUJkZThRWFp4RUREaWFrdWo5MVRwdDJ0c0g1TlBMUHpNa3pra0M3ODc4dDVPN3pEVDRwU1prSVd5aQ?oc=5",
-    "title": "Premier League predictions: Man City vs Chelsea, Liverpool vs Leeds and rest of GW15",
-    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOcWQ3amthbHNqVGxkSWhkakNNMk5CQ0pvVGZhTzVqc0xLNDQ1UGR4RGxfaEtjdGVJa2lScEpEUWp2SDhpUVF6MmpOaFZ6dzkxb2owYUJkZThRWFp4RUREaWFrdWo5MVRwdDJ0c0g1TlBMUHpNa3pra0M3ODc4dDVPN3pEVDRwU1prSVd5aQ?oc=5",
-    "source": "The New York Times",
-    "date": 1796976660000,
-    "added": 1796980627910,
-    "tag": "라인업·팀뉴스",
-    "titleKo": "프리미어리그 예측: 맨체스터 시티 vs 첼시, 리버풀 vs 리즈 및 GW15의 나머지 경기"
    }
   ]
  },
@@ -855,6 +855,63 @@
    "titleKo": "“행복하지 않으면 헤어져야지!”… 첼시와의 결별을 이혼에 빗댄 마레스카 맨시티 감독, “떠난 것 후회 안 해”",
    "imgTried": true,
    "image": "https://cdn.besteleven.com/news/photo/202612/314827_246868_447.jpg"
+  },
+  {
+   "id": "https://www.independent.co.uk/sport/football/enzo-fernandez-chelsea-man-city-maresca-b3101495.html",
+   "title": "Enzo Fernandez: ‘I didn’t hesitate for a second’ to swap Chelsea for Man City",
+   "link": "https://www.independent.co.uk/sport/football/enzo-fernandez-chelsea-man-city-maresca-b3101495.html",
+   "source": "Independent",
+   "group": "영국 언론",
+   "date": 1797033234000,
+   "image": "https://static.independent.co.uk/2026/12/11/15/8d0ce544bdb39fe1975defca58c63618Y29udGVudHNlYXJjaGFwaSwxNzk3MDg5MDMz-2.85916448.jpg?width=1200&auto=webp&crop=3%3A2",
+   "added": 1797034474417,
+   "cat": "이적",
+   "titleKo": "엔조 페르난데스: \"첼시를 떠나 맨시티로 이적하는 것을 단 1초도 망설이지 않았습니다.\""
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQTVU0cXhweUlVM1ZxUVNxLUpLRHlPbjl6VmpuYm16bk5Cam5oQ1lKSDFsYkVfSmQyZHBLQmtVNWxHZTNHWWVkdDE2b2tPRGVndFViWEdMOUE0U2VlNjI3NXBnbGZQU2VycFUweFJVcUMtZjJXamZ4dUEyOTVBZWhMWFFPU04xMllRaFNwS3FWa0hETWtwRUtuY0Z0Qzlha2FxemIwY1Bnaw?oc=5",
+   "title": "유럽 ​​축구 경기 일정: 맨시티와 첼시의 맞대결, 바르셀로나와 파리 생제르맹의 경기가 펼쳐집니다.",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQTVU0cXhweUlVM1ZxUVNxLUpLRHlPbjl6VmpuYm16bk5Cam5oQ1lKSDFsYkVfSmQyZHBLQmtVNWxHZTNHWWVkdDE2b2tPRGVndFViWEdMOUE0U2VlNjI3NXBnbGZQU2VycFUweFJVcUMtZjJXamZ4dUEyOTVBZWhMWFFPU04xMllRaFNwS3FWa0hETWtwRUtuY0Z0Qzlha2FxemIwY1Bnaw?oc=5",
+   "source": "Vietnam.vn",
+   "group": "한국 언론",
+   "date": 1797033219000,
+   "added": 1797034474417,
+   "cat": null,
+   "titleKo": "유럽 ​​축구 경기 일정: 맨시티와 첼시의 맞대결, 바르셀로나와 파리 생제르맹의 경기가 펼쳐집니다."
+  },
+  {
+   "id": "https://www.independent.co.uk/sport/football/xabi-alonso-enzo-maresca-fernandez-chelsea-man-city-b3101476.html",
+   "title": "Xabi Alonso says Chelsea not fuelled by wanting to beat Man City’s two Enzos",
+   "link": "https://www.independent.co.uk/sport/football/xabi-alonso-enzo-maresca-fernandez-chelsea-man-city-b3101476.html",
+   "source": "Independent",
+   "group": "영국 언론",
+   "date": 1797032937000,
+   "image": "https://static.independent.co.uk/2026/12/11/22/89e37a1911a133213096f61cb9c1039aY29udGVudHNlYXJjaGFwaSwxNzk3MTAxMDI5-2.85751865.jpg?width=1200&auto=webp&crop=3%3A2",
+   "added": 1797034474417,
+   "cat": "인터뷰",
+   "titleKo": "사비 알론소, 첼시가 맨시티의 엔조 2명을 이기고 싶어 하는 것이 아니라고 말함"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPeEF0ZFFVa2hjbFBST2NwVmJTTUwzRmlCTXgzbDVLVUxGZHdzRDZDalhBQ3h6cDdtSkx6ZXpvOUFNMDUyQ0FnSC1jWTBEazVRZGdrNkZsamF2ZDlCVENjRFItakkzQ0o4cU51NmNMTnJHWkQxRFo1TUsweWhfZDhZWEJTeGhHWVdhc3JxV3hKWmVBNDZ0SEpqQkhrbkZRQmMtMjMyZFJ3?oc=5",
+   "title": "Chelsea vs. London City, Women’s Super League: Preview, team news, how to watch",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPeEF0ZFFVa2hjbFBST2NwVmJTTUwzRmlCTXgzbDVLVUxGZHdzRDZDalhBQ3h6cDdtSkx6ZXpvOUFNMDUyQ0FnSC1jWTBEazVRZGdrNkZsamF2ZDlCVENjRFItakkzQ0o4cU51NmNMTnJHWkQxRFo1TUsweWhfZDhZWEJTeGhHWVdhc3JxV3hKWmVBNDZ0SEpqQkhrbkZRQmMtMjMyZFJ3?oc=5",
+   "source": "Yahoo Sports",
+   "group": "영국 언론",
+   "date": 1797032431000,
+   "added": 1797034474417,
+   "cat": "프리뷰",
+   "titleKo": "첼시 vs. 런던 시티, 여자 슈퍼리그: 프리뷰, 팀 소식, 시청 방법"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMickFVX3lxTFBoYTR1ZFhsVWM4ek5Ua1FWMGMyQy0xWVBBQkZzVjRwVjdZcTdTNTdWUVJVYTZKQVBZWTVyTTdFSHJOSmx5YjMzVGh0cFVuZTROZ3RzWTVpRzdWbXp4dVVWWGVsQXFKU1U1NXh2bV9tRjBPZw?oc=5",
+   "title": "'첼시가 다 잡은 줄 알았던 선수인데!'…리버풀이 가로채나, 2004년생 중원 특급 카마라와 개인 조건 협상 진전",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBoYTR1ZFhsVWM4ek5Ua1FWMGMyQy0xWVBBQkZzVjRwVjdZcTdTNTdWUVJVYTZKQVBZWTVyTTdFSHJOSmx5YjMzVGh0cFVuZTROZ3RzWTVpRzdWbXp4dVVWWGVsQXFKU1U1NXh2bV9tRjBPZw?oc=5",
+   "source": "포포투",
+   "group": "한국 언론",
+   "date": 1797031500000,
+   "added": 1797034474418,
+   "cat": null,
+   "titleKo": "'첼시가 다 잡은 줄 알았던 선수인데!'…리버풀이 가로채나, 2004년생 중원 특급 카마라와 개인 조건 협상 진전"
   },
   {
    "id": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOWVZCWFFpSWtadFpEbzE5MEhoYWk5eTlTNTFFRjNhNXliWWNETGF2c0ZUejAzMl9ZSmYtWWVvd0VvZnBiQ3g0MHNVWHNHMlQyWEVjci02U0k5b0dxNGVzazVQdUE3TXVKd1Y0RGVxTmd4aE5ZWVQwdG9EV1hlOEFGOXktUEREYTdXbFdlZWVtVGR5OXhYTXpqSjhKbXRYQ25TU0dPNVlWbWRzVW9NRG9raWtDUGdlcFZ0VUE2OExvcDVsMFFHSU1fMg?oc=5",
@@ -4203,64 +4260,6 @@
    "imgTried": true,
    "image": "https://talksport.com/wp-content/uploads/2026/12/crop-3940553.jpg?strip=all&quality=100&w=1920&h=1080&crop=1",
    "titleKo": "첼시, 한때 자신들을 모욕했던 트렌트 알렉산더-아놀드를 우측 수비수로 영입하지 말라는 촉구 받아"
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOSk9JMkZBbjlMd29MczQ1ckNDN25TQVdXaXpLdmZKZ0MxVHBxbkxCbHI4SUpaeGMzN3QzZVlDRTI4dVdlZ2xfYVZBcEZiSXBJLVJBbkUyaWdnZDdiWFpjLXVhdWJjczZyLUtoSjI1NkVxMklrRVlERkd4eFk5c0hHaXctd2ExZXpfLVMyVVRTS1FiNkNxVEE?oc=5",
-   "title": "첼시 소속 선수 두 명이 여자 12명을 데리고 호텔에 갔다가 쫓겨났다.",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOSk9JMkZBbjlMd29MczQ1ckNDN25TQVdXaXpLdmZKZ0MxVHBxbkxCbHI4SUpaeGMzN3QzZVlDRTI4dVdlZ2xfYVZBcEZiSXBJLVJBbkUyaWdnZDdiWFpjLXVhdWJjczZyLUtoSjI1NkVxMklrRVlERkd4eFk5c0hHaXctd2ExZXpfLVMyVVRTS1FiNkNxVEE?oc=5",
-   "source": "Vietnam.vn",
-   "group": "한국 언론",
-   "date": 1796808333000,
-   "added": 1796815655467,
-   "cat": null,
-   "titleKo": "첼시 소속 선수 두 명이 여자 12명을 데리고 호텔에 갔다가 쫓겨났다."
-  },
-  {
-   "id": "https://www.dailymail.com/sport/football/article-16354189/Mauricio-Pochettino-sent-Andre-Santos-loan-Chelsea-four-days-proved-boss-pick-Uniteds-starting-XI-writes-NATHAN-SALT.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-   "title": "Mauricio Pochettino sent Andrey Santos out on loan when he was at Chelsea but in the last four days he has proved the boss MUST pick him in United's starting XI, writes NATHAN SALT",
-   "link": "https://www.dailymail.com/sport/football/article-16354189/Mauricio-Pochettino-sent-Andre-Santos-loan-Chelsea-four-days-proved-boss-pick-Uniteds-starting-XI-writes-NATHAN-SALT.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-   "source": "Daily Mail",
-   "group": "영국 언론",
-   "date": 1796808330000,
-   "image": "https://i.dailymail.com/1s/2026/12/09/09/112984395-0-image-a-5_1796808309086.jpg",
-   "added": 1796809505096,
-   "cat": "이적",
-   "titleKo": "나탄 솔트 기자는 마우리시오 포체티노 감독이 첼시에서 안드레이 산토스를 임대로 보냈지만, 지난 4일 동안 그는 감독이 맨유의 선발 명단에 그를 포함시켜야 한다는 것을 증명했다고 전합니다."
-  },
-  {
-   "id": "https://www.thesun.co.uk/sport/41318329/emi-martinez-birmingham-aston-villa-chelsea-london/",
-   "title": "Emi Martinez brands ‘horrible’ Birmingham a ‘CEMETERY’ and popped Champagne after quitting Aston Villa for Chelsea",
-   "link": "https://www.thesun.co.uk/sport/41318329/emi-martinez-birmingham-aston-villa-chelsea-london/",
-   "source": "The Sun",
-   "group": "영국 언론",
-   "date": 1796807869000,
-   "image": "https://www.thesun.co.uk/wp-content%2Fuploads%2F2026%2F12%2Fcrop-41318687.jpg?quality%3D90%26strip%3Dall",
-   "added": 1796809505096,
-   "cat": null,
-   "titleKo": "에밀리아노 마르티네스, '끔찍한' 버밍엄을 '묘지'라고 표현하며 아스톤 빌라를 떠나 첼시로 이적한 후 샴페인을 터뜨렸다."
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNOHN2RnduMDBIN000MU9pM0FKQy15Ry1OUVAtdXBPZ1FILW1SSnUwRUNzdmtkMUFlNDUwNHc5NEJVdHFJV212aFJ6YmRDQzVZalFqOVo3Y1hxZmZjQjlqSWFVcnpaVDVnelNOdW1WbjZmNEdXTVpvU3NlaUhWMjF3eFB4N3c4ZVZCYlFhTU5lYm81djVaU1E?oc=5",
-   "title": "Emi Martinez brands 'horrible' Birmingham a 'cemetery' after move to Chelsea",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNOHN2RnduMDBIN000MU9pM0FKQy15Ry1OUVAtdXBPZ1FILW1SSnUwRUNzdmtkMUFlNDUwNHc5NEJVdHFJV212aFJ6YmRDQzVZalFqOVo3Y1hxZmZjQjlqSWFVcnpaVDVnelNOdW1WbjZmNEdXTVpvU3NlaUhWMjF3eFB4N3c4ZVZCYlFhTU5lYm81djVaU1E?oc=5",
-   "source": "The Sun",
-   "group": "영국 언론",
-   "date": 1796807820000,
-   "added": 1796956234370,
-   "cat": "이적",
-   "titleKo": "에밀리아노 마르티네스, 첼시로 이적한 후 버밍엄을 '끔찍한 곳', '묘지'라고 표현"
-  },
-  {
-   "id": "https://www.caughtoffside.com/2026/12/09/man-uniteds-pochettino-on-antonio-nusa-transfer/",
-   "title": "“They were talking about him” – Pochettino speaks out on Chelsea trying to sign Arsenal target",
-   "link": "https://www.caughtoffside.com/2026/12/09/man-uniteds-pochettino-on-antonio-nusa-transfer/",
-   "source": "CaughtOffside",
-   "group": "영국 언론",
-   "date": 1796806829000,
-   "image": "https://icdn.caughtoffside.com/2026/12/COS-FeaturedHero-Image-Templates-40.jpg",
-   "added": 1796809505096,
-   "cat": "이적",
-   "titleKo": "\"사람들이 그 선수에 대해 이야기하고 있었습니다\" – 포체티노 감독이 아스널의 영입 대상인 선수를 첼시가 영입하려고 시도한 것에 대해 입을 열었습니다."
   }
  ]
 }
