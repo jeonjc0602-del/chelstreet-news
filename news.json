@@ -1,27 +1,27 @@
 {
- "updated": 1797193894092,
+ "updated": 1797197774385,
  "stats": {
   "BBC Sport": 24,
   "Sky Sports": 0,
   "talkSPORT": 9,
   "The Guardian": "실패: 403",
   "football.london": 25,
-  "Evening Standard": 6,
-  "The Sun": 1,
-  "Mirror": 5,
+  "Evening Standard": 3,
+  "The Sun": 0,
+  "Mirror": 4,
   "Daily Mail": 17,
   "Telegraph": 7,
-  "Independent": 1,
-  "Express": 0,
+  "Independent": 0,
+  "Express": "실패: 403",
   "Sports Mole": 13,
   "CaughtOffside": 0,
   "90min": 1,
   "The Athletic": 5,
-  "구글뉴스(영어)": 66,
-  "인터풋볼": 0,
+  "구글뉴스(영어)": 67,
+  "인터풋볼": 1,
   "풋볼리스트": 2,
   "베스트일레븐": 2,
-  "구글뉴스(한국어)": 72,
+  "구글뉴스(한국어)": 74,
   "Talk Chelsea": 10,
   "Chelsea News": 10,
   "The Chelsea Blog": 10,
@@ -40,6 +40,46 @@
   "kickoff": 1797883200000,
   "state": "pre",
   "items": [
+   {
+    "id": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOUTZRQ3Z6bTE0d3c1NEVnOVJ4eWVXeTRFekpwazlRN3l5Rks5a05qNkZlU2hBRUF6THZ2eXpESTZMekgwMGNSMTlJX0hobWxsaEhyT2M2M3Z2Sk5wZDJsSzQ2WUl5ZWp1RWpfRzBIb0FtRDJ3QlotM0h0WDVBYWpkVFBWTGpLbEZodzRBS3NIMnZWdUt1N2hkbEItSl92ejNDcVlOWHh2YmstaGdmS2lV?oc=5",
+    "title": "EPL: Ex-Chelsea star Nicolas Jackson scores hat-trick as Aston Villa thrash Coventry City",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOUTZRQ3Z6bTE0d3c1NEVnOVJ4eWVXeTRFekpwazlRN3l5Rks5a05qNkZlU2hBRUF6THZ2eXpESTZMekgwMGNSMTlJX0hobWxsaEhyT2M2M3Z2Sk5wZDJsSzQ2WUl5ZWp1RWpfRzBIb0FtRDJ3QlotM0h0WDVBYWpkVFBWTGpLbEZodzRBS3NIMnZWdUt1N2hkbEItSl92ejNDcVlOWHh2YmstaGdmS2lV?oc=5",
+    "source": "Blueprint Newspapers",
+    "date": 1797196938000,
+    "added": 1797197765912,
+    "tag": "상대 소식",
+    "titleKo": "EPL: 첼시 출신 스타 니콜라스 잭슨, 아스톤 빌라의 코번트리 시티 대승에 해트트릭으로 기여"
+   },
+   {
+    "id": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOSlF5aXoxbjJSb0c4Y2RVRnF3T3h1ekN0VFNrTFVGZTJnb1FDMl85b3pLNXhySUZkcUlTb0VlZG52aWxHd2ZkVWNzT1hyUDJkTG1FRFJ1bWd4NkJoRjhkWTA5SEtFQmJpbzc1NlU2OXpxN1hCclZQbWs5alM4cmRnZ09mSTJQcXdoYU9MbUNKVXRWQ1QtVXZtQ2JiTlBvcUF0eGMzZmt1Z0M3bVBVamtqOA?oc=5",
+    "title": "Nicolas Jackson hits hat-trick as Aston Villa put six past Coventry",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOSlF5aXoxbjJSb0c4Y2RVRnF3T3h1ekN0VFNrTFVGZTJnb1FDMl85b3pLNXhySUZkcUlTb0VlZG52aWxHd2ZkVWNzT1hyUDJkTG1FRFJ1bWd4NkJoRjhkWTA5SEtFQmJpbzc1NlU2OXpxN1hCclZQbWs5alM4cmRnZ09mSTJQcXdoYU9MbUNKVXRWQ1QtVXZtQ2JiTlBvcUF0eGMzZmt1Z0M3bVBVamtqOA?oc=5",
+    "source": "The Times",
+    "date": 1797192000000,
+    "added": 1797197765912,
+    "tag": "상대 소식",
+    "titleKo": "니콜라스 잭슨, 해트트릭 달성. 아스톤 빌라는 코번트리에 6골을 넣으며 승리"
+   },
+   {
+    "id": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBoNUpzS3Y5T0dwVGlCZnpYVjdHM2J2S1ZnVXJOR09WSXdreThYVVhveXg1Umk4WVZ3QmN2cm53UWRubjBoYVVYY0VzZ1VOa0llWk5tU056TmJ1NmY0Z0V2TnM3d2UtUkk2?oc=5",
+    "title": "Premier League: Coventry 0-6 Aston Villa - Unai Emery post-match interview",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBoNUpzS3Y5T0dwVGlCZnpYVjdHM2J2S1ZnVXJOR09WSXdreThYVVhveXg1Umk4WVZ3QmN2cm53UWRubjBoYVVYY0VzZ1VOa0llWk5tU056TmJ1NmY0Z0V2TnM3d2UtUkk2?oc=5",
+    "source": "BBC",
+    "date": 1797190954000,
+    "added": 1797197765912,
+    "tag": "상대 소식",
+    "titleKo": "프리미어리그: 코번트리 0-6 아스톤 빌라 - 우나이 에메리 감독 경기 후 인터뷰"
+   },
+   {
+    "id": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1wMGpPbjdVMGhPTjlVX0Z5SFlkZGpPeUIwbWZzODVJbnl5S1dUNUptZDBqZGx0eWNrX1BVRTlLMkdJZ19xOVFVd255OXVPbktCaGhPYkRrMENnZmEzREYxTVZtQ2FVdnp3UDgw?oc=5",
+    "title": "A watershed week for Aston Villa after Coventry rout",
+    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1wMGpPbjdVMGhPTjlVX0Z5SFlkZGpPeUIwbWZzODVJbnl5S1dUNUptZDBqZGx0eWNrX1BVRTlLMkdJZ19xOVFVd255OXVPbktCaGhPYkRrMENnZmEzREYxTVZtQ2FVdnp3UDgw?oc=5",
+    "source": "BBC",
+    "date": 1797190950000,
+    "added": 1797197765912,
+    "tag": "상대 소식",
+    "titleKo": "코번트리 대패 후 아스톤 빌라에게 중대한 전환점이 된 한 주"
+   },
    {
     "id": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOcUN0eXRzdjRiWmZGMGFBaTRhRFpCR3JRX3A4Vl80NmxiSk1YUkY1QlhvYzhqZkhnWXFqX3UzcGZTV1FSZFA2SERacUw2UmwwdERUUjRHa2FDRjFOVWxVSmpReURJVy1tckJCN2JmM082NU04RTRJV0xtUFlRbWw1Zl8xOXhIeHg1OF9XT1l0blI0V3J2Z0YxdUsxcjlERzjSAaQBQVVfeXFMT3d5SGV1cU5PS0VXaXpCRHdVVU9aSEExQW83QTJqcVcwY3BsbWJlRVc1dTBETTFaUWM2dlh4V0pzaWVFc0xrVTF2MGpIRUdQWG5aYUc2U3ZjOHNCcEN3Q0FNUHZJbDljWW9NNzdCMFVxUUd2WVNPVmE0MFFyd3Bfb2dHY3ZnZXF3dEhOUTdYT3I0V3RXaWpyU2FqNXc3V3pyU29FQm8?oc=5",
     "title": "Paul Merson explains the reason £65million star failed at Chelsea",
@@ -99,6 +139,16 @@
     "added": 1797190140649,
     "tag": "상대 소식",
     "titleKo": "잭슨과 만잠비, 새로운 애스턴 빌라 팀에서 코번트리를 완파하며 흥미진진한 경기를 펼쳤습니다."
+   },
+   {
+    "id": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQWk1rQVpDUG1fU2tHX3NIRVRRT1NMUUJCdTl6b0RVNVkzS2IwOEhmbGQxZWM3Vi16NjF5Q2dFdHVSQWVSM2VoQ0R3cGo5MXdBNWF4S1lKcXRIMDdEZ2FTM1h2T3RwT3hKbDZMY3hNbmdZVGctdGVFdW9RZ3E1Q3FoYS1ta0tNSmZ3VmRuZlRPWVRNTlVMVWdvQ1o3cUI5SGhEblE?oc=5",
+    "title": "Coventry 0-6 Aston Villa | Premier League highlights",
+    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQWk1rQVpDUG1fU2tHX3NIRVRRT1NMUUJCdTl6b0RVNVkzS2IwOEhmbGQxZWM3Vi16NjF5Q2dFdHVSQWVSM2VoQ0R3cGo5MXdBNWF4S1lKcXRIMDdEZ2FTM1h2T3RwT3hKbDZMY3hNbmdZVGctdGVFdW9RZ3E1Q3FoYS1ta0tNSmZ3VmRuZlRPWVRNTlVMVWdvQ1o3cUI5SGhEblE?oc=5",
+    "source": "Sky Sports",
+    "date": 1797188125000,
+    "added": 1797197765912,
+    "tag": "상대 소식",
+    "titleKo": "코번트리 0-6 아스톤 빌라 | 프리미어리그 하이라이트"
    },
    {
     "id": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQamdBekttNkQtcmNlRFBZb2JuTjJyY3RWQ2JCcFhoWHZqb3FmanU0bzJveUx5bGlSUm14ckhMS1JZS2h2V0UzeTVnOVdsWXpXM3NJdzFGQVY5MU52NThHeWJiZWZQSWlnRC01dVZFbTZiR0MwR0k5ODUyb05kMk5JbQ?oc=5",
@@ -209,6 +259,16 @@
     "added": 1797182075093,
     "tag": "라인업·팀뉴스",
     "titleKo": "코번트리 vs 아스톤 빌라 확정 선발 명단"
+   },
+   {
+    "id": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOMUh3ODVyZG9jUF96czh4UFZNeDFXV3lBZlV0SFZ3Z2s2clhvVVlTNXZmaHBTT3RnaEFYV0xMUFFUOFc1S0pRQ1hOX3ZJcTV3eUZxMG5PNUlJdTdDUmFuU0JkTS1mUUlDX2JHSWpIdm9PeFA2al9LeGxZUU1fcnhtazN1ckxKZEdPaUxYVF92LWlVcDdJT1pMNk5oUU9OLVFUMUhuVkZ6MEJPQlZJLUVuNVJUcWNzWmphcmhITEgtY2hQa3E5aU9mVWxUZ2x4N3JTZFNZV0pRamdzXzJ4LXRRZExMTzl1WmZnQmxTeko5dElXd3NfNVE?oc=5",
+    "title": "Coventry City vs. Aston Villa team news: Unai Emery makes surprise decisions for all-Midlands game",
+    "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOMUh3ODVyZG9jUF96czh4UFZNeDFXV3lBZlV0SFZ3Z2s2clhvVVlTNXZmaHBTT3RnaEFYV0xMUFFUOFc1S0pRQ1hOX3ZJcTV3eUZxMG5PNUlJdTdDUmFuU0JkTS1mUUlDX2JHSWpIdm9PeFA2al9LeGxZUU1fcnhtazN1ckxKZEdPaUxYVF92LWlVcDdJT1pMNk5oUU9OLVFUMUhuVkZ6MEJPQlZJLUVuNVJUcWNzWmphcmhITEgtY2hQa3E5aU9mVWxUZ2x4N3JTZFNZV0pRamdzXzJ4LXRRZExMTzl1WmZnQmxTeko5dElXd3NfNVE?oc=5",
+    "source": "Sports Mole",
+    "date": 1797175080000,
+    "added": 1797197765912,
+    "tag": "라인업·팀뉴스",
+    "titleKo": "코번트리 시티 vs. 아스톤 빌라 팀 소식: 우나이 에메리 감독, 미들랜즈 더비에 깜짝 결정을 내리다"
    },
    {
     "id": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNYU5rcjk1bFh5bUpxMEJXUlNKcHU2dTZSRDIzbVpxSTA2TUJ1N2FLcU1CODYyVUZuYjlfMnpMWXhxY19xVWlWenJtNkwwcHlKdExJejlLWlNyVjB6b1Z1aUI5dDZGS1NBbGZEZW41S0lvMEJiVEYzQUxZQjU1a2ZhTXBLWlI0OEQ0YW5zQmV2ZnV0Vi1LNVBsNVdhRWRLMnN0V19ncnFiNUhtdGJYZkl2NWhKdGxwUFNm?oc=5",
@@ -779,70 +839,34 @@
     "added": 1797099552070,
     "tag": "상대 소식",
     "titleKo": "하이라이트 아스널 대 아스톤 빌라: 아스널 0-2 아스톤 빌라, 골 장면과 주요 장면 | All Football"
-   },
-   {
-    "id": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBicDZnVEczam9OQ2ZDZ1JwRTl5ck1saF9oakNrbFFiaW9XWUVpRks0SDhxN3RlT1JIWkVJbUladXVnQWFPcFVXTjIxYUdlMTAxSlE?oc=5",
-    "title": "아스톤 빌라 U-21 대 맨체스터 유나이티드 U-21 배당률 및 핸디캡",
-    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBicDZnVEczam9OQ2ZDZ1JwRTl5ck1saF9oakNrbFFiaW9XWUVpRks0SDhxN3RlT1JIWkVJbUladXVnQWFPcFVXTjIxYUdlMTAxSlE?oc=5",
-    "source": "懂球帝",
-    "date": 1797060090000,
-    "added": 1797099552070,
-    "tag": "상대 소식",
-    "titleKo": "아스톤 빌라 U-21 대 맨체스터 유나이티드 U-21 배당률 및 핸디캡"
-   },
-   {
-    "id": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZzBVY0lSV0VpM1QzYXhTbXZWczZtNUdZN1htN28tTEx0YzdwSnlxTzRIMUVERUhqeDl1MGw3X2ltSTdOWkc1dEZONWlGMngyWmU2WHNUUUhURjlucFJCTTRaMUhPaTN2NjhTYmxzcE05aHBOanA4bENqRWlKekUtRnhLTFVyVUVJTEtpbFljTUZnaDVwaDlGZXo0SG5vUVpPRUEyTkpWN0U?oc=5",
-    "title": "Coventry v Aston Villa predicted line-ups + FPL team news",
-    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZzBVY0lSV0VpM1QzYXhTbXZWczZtNUdZN1htN28tTEx0YzdwSnlxTzRIMUVERUhqeDl1MGw3X2ltSTdOWkc1dEZONWlGMngyWmU2WHNUUUhURjlucFJCTTRaMUhPaTN2NjhTYmxzcE05aHBOanA4bENqRWlKekUtRnhLTFVyVUVJTEtpbFljTUZnaDVwaDlGZXo0SG5vUVpPRUEyTkpWN0U?oc=5",
-    "source": "www.fantasyfootballscout.co.uk",
-    "date": 1797042448000,
-    "added": 1797112147750,
-    "tag": "라인업·팀뉴스",
-    "titleKo": "코번트리 vs 아스톤 빌라 예상 선발 명단 + FPL 팀 소식"
-   },
-   {
-    "id": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1CQUoyeTNfQWxWd0JuaHpjcFRiWDUxb0tIeXRVcnNLWlZfWUJhdjFNMjBrd1MzZlVVNnpQZW5mZjFhdW9STXFIV2pEcVdwZlY1QndQY09fNG9XQQ?oc=5",
-    "title": "하이라이트 사우샘프턴 대 아스톤 빌라: 사우샘프턴 0-1 아스톤 빌라, 골 장면과 주요 장면 | All Football",
-    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1CQUoyeTNfQWxWd0JuaHpjcFRiWDUxb0tIeXRVcnNLWlZfWUJhdjFNMjBrd1MzZlVVNnpQZW5mZjFhdW9STXFIV2pEcVdwZlY1QndQY09fNG9XQQ?oc=5",
-    "source": "懂球帝",
-    "date": 1797042409000,
-    "added": 1797099552070,
-    "tag": "상대 소식",
-    "titleKo": "하이라이트 사우샘프턴 대 아스톤 빌라: 사우샘프턴 0-1 아스톤 빌라, 골 장면과 주요 장면 | All Football"
-   },
-   {
-    "id": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9xdHZNX0JBVkxaWVpBNF84R3RxSUw3WDJsNEt6LWFLX3gzMDUyNVBBVmFtaW14cFNqS2szM1FXYm9tZzljRTItdkFIZndaZDlQWnJRRHRiMUtmQQ?oc=5",
-    "title": "하이라이트 레스터 시티 대 아스톤 빌라: 레스터 시티 4-0 아스톤 빌라, 골 장면과 주요 장면 | All Football",
-    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9xdHZNX0JBVkxaWVpBNF84R3RxSUw3WDJsNEt6LWFLX3gzMDUyNVBBVmFtaW14cFNqS2szM1FXYm9tZzljRTItdkFIZndaZDlQWnJRRHRiMUtmQQ?oc=5",
-    "source": "懂球帝",
-    "date": 1797039923000,
-    "added": 1797099552070,
-    "tag": "상대 소식",
-    "titleKo": "하이라이트 레스터 시티 대 아스톤 빌라: 레스터 시티 4-0 아스톤 빌라, 골 장면과 주요 장면 | All Football"
-   },
-   {
-    "id": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOQmt6V05jVzNmdWZ6X0VVdHFjSi1XQkljZDA1cDF6bllXOTRkYkZCWFltM2kxR1JOck9GUXF5Z2F2U3hDbmtKUTNkd3NIQmNyVGk2TEluTjFQRHlMUnRTb2hfbDVObFIyMUpNeDRCTmZOLTNXeDN1M3VoVFlINnUxOGo1NHppUQ?oc=5",
-    "title": "Chelsea - Nottingham Forest",
-    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOQmt6V05jVzNmdWZ6X0VVdHFjSi1XQkljZDA1cDF6bllXOTRkYkZCWFltM2kxR1JOck9GUXF5Z2F2U3hDbmtKUTNkd3NIQmNyVGk2TEluTjFQRHlMUnRTb2hfbDVObFIyMUpNeDRCTmZOLTNXeDN1M3VoVFlINnUxOGo1NHppUQ?oc=5",
-    "source": "Flashscore.com",
-    "date": 1797037591000,
-    "added": 1797136170143,
-    "tag": "상대 소식",
-    "titleKo": "첼시 - 노팅엄 포레스트"
-   },
-   {
-    "id": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOMng1dW9uSjJaMEhDX3UtbFE3MnlqbnFLWl9Ud3UzV2tCdjRlMV9Pa1A3UmNMekF5S1JHSUE1NFgzb0I0TWQxYXBOOWNpNXcwcnNRdFFIdk02YlVnbENWR1Bjckh3ZWxqcHhUZDZsNFZVWVZVaTZhY1JGX3d0Sk9RLVJmdw?oc=5",
-    "title": "아스톤 빌라 대 리즈 유나이티드 실시간 중계, TV 채널, 킥오프 & 선발 라인업 (프리미어리그) | All Football",
-    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOMng1dW9uSjJaMEhDX3UtbFE3MnlqbnFLWl9Ud3UzV2tCdjRlMV9Pa1A3UmNMekF5S1JHSUE1NFgzb0I0TWQxYXBOOWNpNXcwcnNRdFFIdk02YlVnbENWR1Bjckh3ZWxqcHhUZDZsNFZVWVZVaTZhY1JGX3d0Sk9RLVJmdw?oc=5",
-    "source": "懂球帝",
-    "date": 1797035247000,
-    "added": 1797099552070,
-    "tag": "라인업·팀뉴스",
-    "titleKo": "아스톤 빌라 대 리즈 유나이티드 실시간 중계, TV 채널, 킥오프 & 선발 라인업 (프리미어리그) | All Football"
    }
   ]
  },
  "items": [
+  {
+   "id": "https://www.interfootball.co.kr/news/articleView.html?idxno=700610",
+   "title": "[PL STAR] '1932억 아깝지 않다'...박스 투 박스 미드필더 교과서! '맨시티의 맹수' 앤더슨이 첼시전 보여준 절정의 활약",
+   "link": "https://www.interfootball.co.kr/news/articleView.html?idxno=700610",
+   "source": "인터풋볼",
+   "group": "한국 언론",
+   "date": 1797227100000,
+   "added": 1797197763494,
+   "cat": null,
+   "titleKo": "[PL STAR] '1932억 아깝지 않다'...박스 투 박스 미드필더 교과서! '맨시티의 맹수' 앤더슨이 첼시전 보여준 절정의 활약",
+   "imgTried": true,
+   "image": "https://cdn.interfootball.co.kr/news/thumbnail/202612/700610_836434_390_v150.jpg"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9mZzFxWDNFeU15b1N1OEJoWmFYOHMzQmRGVnpNcm92aldpdkhOcmRJcEhDRWlDeU1wZXFSMUxYOXREMnpsVEVKc3NDaGp5S1JwUmNF?oc=5",
+   "title": "맨체스터 시티 대 첼시 경기 결과 (3-3): 선발 라인업·순위·통계 – 프리미어리그 | All Football",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9mZzFxWDNFeU15b1N1OEJoWmFYOHMzQmRGVnpNcm92aldpdkhOcmRJcEhDRWlDeU1wZXFSMUxYOXREMnpsVEVKc3NDaGp5S1JwUmNF?oc=5",
+   "source": "懂球帝",
+   "group": "한국 언론",
+   "date": 1797193030000,
+   "added": 1797197763494,
+   "cat": "프리뷰",
+   "titleKo": "맨체스터 시티 대 첼시 경기 결과 (3-3): 선발 라인업·순위·통계 – 프리미어리그 | All Football"
+  },
   {
    "id": "https://www.sportsmole.co.uk/football/arsenal/feature/every-premier-league-team-top-at-christmas-and-where-they-finished_611149.html",
    "title": "Every Premier League team top at Christmas, and where they finished",
@@ -909,6 +933,28 @@
    "added": 1797190138618,
    "cat": "인터뷰",
    "titleKo": "알론소, 맨시티와의 3-3 무승부는 공정한 결과라고 말해"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9nSzFzQ1Z6VVgtc0x3S24xYXlZdjdKT19ZYS1sWHBENGhnTG90cnBQSHpOUlYxR2kyUXl4NENZLUtkSTdUWUQ5NU1XNHdxbTA?oc=5",
+   "title": "William Gallas: Media Hurt Cole Palmer, Chelsea Stars Must 'Wake Up'",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9nSzFzQ1Z6VVgtc0x3S24xYXlZdjdKT19ZYS1sWHBENGhnTG90cnBQSHpOUlYxR2kyUXl4NENZLUtkSTdUWUQ5NU1XNHdxbTA?oc=5",
+   "source": "懂球帝",
+   "group": "영국 언론",
+   "date": 1797181560000,
+   "added": 1797197763493,
+   "cat": null,
+   "titleKo": "윌리엄 갈라스: 언론이 콜 파머에게 상처를 주었고, 첼시의 스타 선수들은 '정신을 차려야' 한다"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE01M2NINlBqZFVzbURFc2JXY00wMWNMVC04bThVSGhjX0FqTW92VUR0MG9BNU1kbnRtTXhpN3hUQmRjeFYyTXFyemdJbWhobzg?oc=5",
+   "title": "Romeo Lavia says Chelsea's 3-3 draw at Manchester City showed squad's character",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE01M2NINlBqZFVzbURFc2JXY00wMWNMVC04bThVSGhjX0FqTW92VUR0MG9BNU1kbnRtTXhpN3hUQmRjeFYyTXFyemdJbWhobzg?oc=5",
+   "source": "懂球帝",
+   "group": "영국 언론",
+   "date": 1797181500000,
+   "added": 1797197763493,
+   "cat": "인터뷰",
+   "titleKo": "로메오 라비아, 첼시가 맨체스터 시티와의 경기에서 3-3 무승부를 거둔 것은 팀의 성격을 보여준 것이라고 말함"
   },
   {
    "id": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBSMmpuYzBxSUlvMmY2T0dCM2JoMW5RbVVpZmFSQWFyM1o4c1hFOVJDU2RQVzhWWUVCX3QtLTBQRTM1NEc4LTF4by1NZw?oc=5",
@@ -4189,50 +4235,6 @@
    "added": 1797099550671,
    "cat": "오피셜",
    "titleKo": "경기 보고서: 첼시 5-1 런던 시티 라이오네스 | 뉴스 | 공식 사이트"
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOUUNxZzVwdlhpS3FqeVk4U2Y2bnF3ZHRxRERRbTY5LUMycDdRZlZjLV9YTWNWTXVya2pSRmdkTVNBcWhPUlg4MzlBR0Zpd3JIbUt3c01XUkNkbVh5S0RlS3FIN3Y0bUZ6cW0yM21wcXg1bDg5Y3RzbDF5Q1dCVHZaZkxsXzdlZ3lPZnAwQWh0R2FPSS02Wlk3UXNScENVREluWUVRTEhibGNyQ0tmVzJselVDWVQxNk5CcHRHQ1RiTGlOU09YMFFHUjF3bXd3cHBBUXpfdHo3M2RoQnpYMkQtb2FtZXVuLUpOcDI1MTdDLWxFSjR0V3FCSA?oc=5",
-   "title": "Report: Chelsea 5-1 London City Lionesses",
-   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOUUNxZzVwdlhpS3FqeVk4U2Y2bnF3ZHRxRERRbTY5LUMycDdRZlZjLV9YTWNWTXVya2pSRmdkTVNBcWhPUlg4MzlBR0Zpd3JIbUt3c01XUkNkbVh5S0RlS3FIN3Y0bUZ6cW0yM21wcXg1bDg5Y3RzbDF5Q1dCVHZaZkxsXzdlZ3lPZnAwQWh0R2FPSS02Wlk3UXNScENVREluWUVRTEhibGNyQ0tmVzJselVDWVQxNk5CcHRHQ1RiTGlOU09YMFFHUjF3bXd3cHBBUXpfdHo3M2RoQnpYMkQtb2FtZXVuLUpOcDI1MTdDLWxFSjR0V3FCSA?oc=5",
-   "source": "Sky Sports",
-   "group": "영국 언론",
-   "date": 1797086548000,
-   "added": 1797193885765,
-   "cat": null,
-   "titleKo": "경기 결과: 첼시 5-1 런던 시티 라이오네스"
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE45WTdKeWRYZDJVNUtxamwyMW9CRWJ1ZTNBaW1MRWNZeXZ5LVVFYVZDd2hvSUltN1JmMGZwTWhRT25qV1FJRHNOenhTQUozSXBH?oc=5",
-   "title": "맨체스터 시티 vs 첼시 중계 – 프리미어리그 실시간 무료 생중계 | All Football",
-   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE45WTdKeWRYZDJVNUtxamwyMW9CRWJ1ZTNBaW1MRWNZeXZ5LVVFYVZDd2hvSUltN1JmMGZwTWhRT25qV1FJRHNOenhTQUozSXBH?oc=5",
-   "source": "懂球帝",
-   "group": "한국 언론",
-   "date": 1797086542000,
-   "added": 1797087994347,
-   "cat": null,
-   "titleKo": "맨체스터 시티 vs 첼시 중계 – 프리미어리그 실시간 무료 생중계 | All Football"
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPQ0NZMGE2WWY0QUhtSzhFTzZqbV9IRXlQbFA2QTc3R3pNaEVobkpmZl9QWFQ5bUdURUJ4WDlsUWtSRmZqeEplQ0gya2ZCeDNGUzFJaVMxWXFaVERLdTZJZVdJU3hPV2tOSVEwZGltXzR5UkpCaEIyaURVSW1rbHpTbURFazl4VUNRNE52ME0xYURvNXlodDUwOTJnVQ?oc=5",
-   "title": "Manchester City v Chelsea | Match",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPQ0NZMGE2WWY0QUhtSzhFTzZqbV9IRXlQbFA2QTc3R3pNaEVobkpmZl9QWFQ5bUdURUJ4WDlsUWtSRmZqeEplQ0gya2ZCeDNGUzFJaVMxWXFaVERLdTZJZVdJU3hPV2tOSVEwZGltXzR5UkpCaEIyaURVSW1rbHpTbURFazl4VUNRNE52ME0xYURvNXlodDUwOTJnVQ?oc=5",
-   "source": "첼시 공식",
-   "group": "공식·FotMob",
-   "date": 1797086439000,
-   "added": 1797087994348,
-   "cat": null,
-   "titleKo": "맨체스터 시티 vs 첼시 | 경기"
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQZDdmZ1d3b3BubEZMSjhYeXhsa1UzdlI2SUIxT1NTRFFCZ3dYLXc5T1A0U0NUNDE4UkZHOVpyXzlVbVU4UmNFRDBOQWFzT2dtc3luanJKMzR6Yk9YbDhhSGYwbUJnZFo3OVBjWkc0aVhpWXRqeXRTRnEzQ0xfb0VLZWw3R2o1aW5qTFJ4MGVYWGZQMF9WWXNnVkVZam0zUG93NS1jNy1EUVlyTzVhLVkyQTh3bE1HNExHZ3dpN3B0R3lCZHVaN0paQUx5dGVMR1AxbEFJVzFJejk?oc=5",
-   "title": "Chelsea FCW 5-1 London City Lionesses, Women’s Super League: Post-match reaction",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQZDdmZ1d3b3BubEZMSjhYeXhsa1UzdlI2SUIxT1NTRFFCZ3dYLXc5T1A0U0NUNDE4UkZHOVpyXzlVbVU4UmNFRDBOQWFzT2dtc3luanJKMzR6Yk9YbDhhSGYwbUJnZFo3OVBjWkc0aVhpWXRqeXRTRnEzQ0xfb0VLZWw3R2o1aW5qTFJ4MGVYWGZQMF9WWXNnVkVZam0zUG93NS1jNy1EUVlyTzVhLVkyQTh3bE1HNExHZ3dpN3B0R3lCZHVaN0paQUx5dGVMR1AxbEFJVzFJejk?oc=5",
-   "source": "We Ain't Got No History",
-   "group": "영국 언론",
-   "date": 1797086231000,
-   "added": 1797087994346,
-   "cat": null,
-   "titleKo": "첼시 FCW 5-1 런던 시티 라이오네스, 여자 슈퍼리그: 경기 후 반응"
   }
  ]
 }
