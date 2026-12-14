@@ -1,9 +1,9 @@
 {
- "updated": 1797238927760,
+ "updated": 1797245646708,
  "stats": {
   "BBC Sport": 24,
   "Sky Sports": 0,
-  "talkSPORT": 9,
+  "talkSPORT": 8,
   "The Guardian": "실패: 403",
   "football.london": 25,
   "Evening Standard": 2,
@@ -12,23 +12,23 @@
   "Daily Mail": 11,
   "Telegraph": 7,
   "Independent": 0,
-  "Express": 0,
+  "Express": "실패: 403",
   "Sports Mole": 13,
   "CaughtOffside": 0,
   "90min": 1,
-  "The Athletic": 6,
-  "구글뉴스(영어)": 60,
+  "The Athletic": 5,
+  "구글뉴스(영어)": 59,
   "인터풋볼": 0,
   "풋볼리스트": 2,
   "베스트일레븐": 2,
-  "구글뉴스(한국어)": "실패: 429",
+  "구글뉴스(한국어)": 66,
   "Talk Chelsea": 10,
   "Chelsea News": 10,
   "The Chelsea Blog": 10,
   "Chelsea Supporters Trust": 10,
   "첼시 공식": 80,
   "FotMob": 10,
-  "이번 상대": "Aston Villa · 새 기사 110건"
+  "이번 상대": "Aston Villa · 새 기사 109건"
  },
  "match": {
   "id": "6135949337861911232",
@@ -49,6 +49,16 @@
     "added": 1797238914079,
     "tag": "상대 소식",
     "titleKo": "아스톤 빌라는 너무 늦기 전에 존 맥긴과의 새로운 계약에 합의해야 합니다."
+   },
+   {
+    "id": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQOUtrSlNJWWVpUEVXOHEtUkJzc1BfekdpVTloT1QyZ2hJWHdfb3VVWXBCTFlEOEIwWVgtSGlGNW1pU01VX0V2S0pCQ08xYW5ta0haSzBERjNUUVkwU3Q1ODBiMDZFV1FvYmI4WWVCclNGU3hMdW45RGE4Q0lpSlZnMzlvdUU0VHlDdFRPWWIwX3Vsa2tCZFAyYnBiNnJyTjNQVzNEdGJoNnJaX2VkQjdjWWxYcnNKYVpweTlHWlFLcndaaDJ2TnVfYWl3WEh6dFB1cUl3?oc=5",
+    "title": "Chelsea injury update: Caicedo, Joao Pedro, Emegha latest return dates",
+    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQOUtrSlNJWWVpUEVXOHEtUkJzc1BfekdpVTloT1QyZ2hJWHdfb3VVWXBCTFlEOEIwWVgtSGlGNW1pU01VX0V2S0pCQ08xYW5ta0haSzBERjNUUVkwU3Q1ODBiMDZFV1FvYmI4WWVCclNGU3hMdW45RGE4Q0lpSlZnMzlvdUU0VHlDdFRPWWIwX3Vsa2tCZFAyYnBiNnJyTjNQVzNEdGJoNnJaX2VkQjdjWWxYcnNKYVpweTlHWlFLcndaaDJ2TnVfYWl3WEh6dFB1cUl3?oc=5",
+    "source": "London Evening Standard",
+    "date": 1797234508000,
+    "added": 1797245638950,
+    "tag": "라인업·팀뉴스",
+    "titleKo": "첼시 부상자 소식: 카이세도, 주앙 페드로, 에메가의 최근 복귀일"
    },
    {
     "id": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNcG5MTVRzU1l2TkJRM09MaHFISGdQaXA0VnA3VXZDTXJKQ2tRZDhCQ0FPQUkxaVZMUmdGZFhWWElfMlhBbGpqSS1VNXloS2R4VnRHTV9rOGZXZFRNclRWVU1RNmdTcmx0Qk5LYzlsR3ZfX0VJMGh3YTF4cHdYc1BKNk5IUWNESm1jWDZRRWVnUTJvNS11d0ZEZnh4VG5yMlU?oc=5",
@@ -621,6 +631,16 @@
     "titleKo": "애스턴 빌라의 코번트리 시티전 예상 선발 명단: 에메리 감독, 주중 휴식을 취한 3인방을 선발 출전시킬 전망"
    },
    {
+    "id": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1lVjdpWkpLLTRYWGFlc2JhZ2M3WUwzajNHd3hybmw1TzI1SjQ1TDJ5anJDU2NqdFZzZVpudml1dWVlM0VqYnNxWnhfNk54OGhGaTBkVy1vMWhydGh5N3hzX3kwMDM0VDZMNXZ6TTNnS1BiMnFaLVE?oc=5",
+    "title": "Chelsea v. Aston Villa",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1lVjdpWkpLLTRYWGFlc2JhZ2M3WUwzajNHd3hybmw1TzI1SjQ1TDJ5anJDU2NqdFZzZVpudml1dWVlM0VqYnNxWnhfNk54OGhGaTBkVy1vMWhydGh5N3hzX3kwMDM0VDZMNXZ6TTNnS1BiMnFaLVE?oc=5",
+    "source": "USA Network",
+    "date": 1797141617000,
+    "added": 1797245638950,
+    "tag": "상대 소식",
+    "titleKo": "첼시 대 애스턴 빌라"
+   },
+   {
     "id": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWlZjblZkeGFrMzdSVHYzZVJKaDNNb1Vjb2IyZHh6N2htTEgyYVdGR1FtM3VxT1NDOGJMMmR6TFFEaU5PMnZkLUFNbld5cnZjdEJGQjBJZnJiM0lRLTAzb1ZVYWVPNEd4dUlORkswbUUyVmxlOXFVU3l6UjZWdlMwemdNVlJaZkpybVQzR29LVTRRVnI3?oc=5",
     "title": "West Ham United 2-1 Aston Villa",
     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWlZjblZkeGFrMzdSVHYzZVJKaDNNb1Vjb2IyZHh6N2htTEgyYVdGR1FtM3VxT1NDOGJMMmR6TFFEaU5PMnZkLUFNbld5cnZjdEJGQjBJZnJiM0lRLTAzb1ZVYWVPNEd4dUlORkswbUUyVmxlOXFVU3l6UjZWdlMwemdNVlJaZkpybVQzR29LVTRRVnI3?oc=5",
@@ -819,26 +839,6 @@
     "added": 1797144091609,
     "tag": "라인업·팀뉴스",
     "titleKo": "프리미어리그 예측 및 존스 노우스(Jones Knows)의 베스트 베팅: 맨체스터 시티 vs 첼시, 아스널 vs 본머스 등!"
-   },
-   {
-    "id": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQQU02VmFiX1N5NFVacVNxSUduc25GYXNudS1MRkdWZndoLTAxclhUajlFOVdOblFjUmY5Z0N6Z3hURzdlWFR5OUxNVzJ0Qlo5SXZ0dTlOWlBTeUVxc1FSZkVBNWhwbzdXc19vZ0U3TWNQVzJKWk1vLU9JUm1yOVpKN3JtYjFVT2RBVTdZbVFVblk1el9VRG1Fd2pNd1NFUW5oVWZBbkZycjBnWDBXOE5FUE1uMV83c2NPcFhVWnplWXBpdFllblBlMTZaMFMxRDdWNlNicm5RWHpQdFNvUGc?oc=5",
-    "title": "Romano confirms Chelsea seek buyer as relationship with winger is “closed”",
-    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQQU02VmFiX1N5NFVacVNxSUduc25GYXNudS1MRkdWZndoLTAxclhUajlFOVdOblFjUmY5Z0N6Z3hURzdlWFR5OUxNVzJ0Qlo5SXZ0dTlOWlBTeUVxc1FSZkVBNWhwbzdXc19vZ0U3TWNQVzJKWk1vLU9JUm1yOVpKN3JtYjFVT2RBVTdZbVFVblk1el9VRG1Fd2pNd1NFUW5oVWZBbkZycjBnWDBXOE5FUE1uMV83c2NPcFhVWnplWXBpdFllblBlMTZaMFMxRDdWNlNicm5RWHpQdFNvUGc?oc=5",
-    "source": "LiveScore",
-    "date": 1797101404000,
-    "added": 1797112147749,
-    "tag": "상대 소식",
-    "titleKo": "로마노 기자가 첼시가 윙어와의 관계가 \"끝났다\"며 매수자를 찾고 있다고 확인했습니다."
-   },
-   {
-    "id": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5DZkxDdHpVVzRFRmZmMUdzMkRIdGJRRGZoUFF5eUNBa1FXV0tFOTRpSEp2TzFnXzNDYmZSeU0xSldiV2xQcC1yNVhHMG1RZll0Sk9KVVR3OA?oc=5",
-    "title": "첼시 에메가, 25분 만에 눈물의 교체…햄스트링 재발",
-    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5DZkxDdHpVVzRFRmZmMUdzMkRIdGJRRGZoUFF5eUNBa1FXV0tFOTRpSEp2TzFnXzNDYmZSeU0xSldiV2xQcC1yNVhHMG1RZll0Sk9KVVR3OA?oc=5",
-    "source": "懂球帝",
-    "date": 1797098700000,
-    "added": 1797201647548,
-    "tag": "상대 소식",
-    "titleKo": "첼시 에메가, 25분 만에 눈물의 교체…햄스트링 재발"
    }
   ]
  },
@@ -854,6 +854,28 @@
    "added": 1797238912914,
    "cat": "이적",
    "titleKo": "이적 소식 라이브: 아스널, 누사 영입에 탄력, 비니시우스 주니어 이적에 변수 발생; 오심헨, 맨유 이적; 첼시, 리버풀 최신 소식"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPcmxyUHpyUE5ZRW5UMjBWVEFFRE1wM3JaTEtoN0ZKM1ZsNm9xTmxoSEhsZXhteklZU0Z4Sk90NGI0TlZNUjJJckkzaGdJdjJnTlEzS25BZFJIS0VFVk1nREo2WTc0UmtFcTl6dTU3WW92ZEFLUG5lZjZxMGZxX09ZdmVQSVNaRjZTaGRzRWlzbHNlSHhZemtYVXRfM1hHQmhuZ2c?oc=5",
+   "title": "Chavarria confident Blues hard work is starting to pay off",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPcmxyUHpyUE5ZRW5UMjBWVEFFRE1wM3JaTEtoN0ZKM1ZsNm9xTmxoSEhsZXhteklZU0Z4Sk90NGI0TlZNUjJJckkzaGdJdjJnTlEzS25BZFJIS0VFVk1nREo2WTc0UmtFcTl6dTU3WW92ZEFLUG5lZjZxMGZxX09ZdmVQSVNaRjZTaGRzRWlzbHNlSHhZemtYVXRfM1hHQmhuZ2c?oc=5",
+   "source": "첼시 공식",
+   "group": "공식·FotMob",
+   "date": 1797235200000,
+   "added": 1797245636843,
+   "cat": null,
+   "titleKo": "차바리아, 첼시의 노력이 결실을 맺기 시작했다고 확신"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPcW41SUVxQlFXekhMMmZsMlRqVXJBRGdvVTVyaXVSN2hJU1VZX0FSNmMyN25TTExORlNtVUZwb1NYMC1MM2JYWHZ2VnlrUG95ZUpZVmN0bTZVcFJoMlNhQVlQdVFDRldtYkVKUjE1RllndFVJMTVrcUFjWjduOE1fbS1KMmIxcl9hT0VkZGExLTBHUnJzRzJiblhIVFpuemc2V2VmNjNZVXVwYl9mMlJNSFExT25DYUZJQXBzM1kxQ2VtQjh2anlBbmt2cVN2dWx2Y3BNNlctQUtscjg1Q2s3amMya3phaE9yUWJQRl9mREJ3Zw?oc=5",
+   "title": "Premier League predictions & Jones Knows' best bets: Manchester City vs Chelsea, Arsenal vs Bournemouth and more!",
+   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPcW41SUVxQlFXekhMMmZsMlRqVXJBRGdvVTVyaXVSN2hJU1VZX0FSNmMyN25TTExORlNtVUZwb1NYMC1MM2JYWHZ2VnlrUG95ZUpZVmN0bTZVcFJoMlNhQVlQdVFDRldtYkVKUjE1RllndFVJMTVrcUFjWjduOE1fbS1KMmIxcl9hT0VkZGExLTBHUnJzRzJiblhIVFpuemc2V2VmNjNZVXVwYl9mMlJNSFExT25DYUZJQXBzM1kxQ2VtQjh2anlBbmt2cVN2dWx2Y3BNNlctQUtscjg1Q2s3amMya3phaE9yUWJQRl9mREJ3Zw?oc=5",
+   "source": "Sky Sports",
+   "group": "영국 언론",
+   "date": 1797234074000,
+   "added": 1797245636842,
+   "cat": null,
+   "titleKo": "프리미어리그 예측 및 존스 노우스(Jones Knows)의 베스트 베팅: 맨체스터 시티 vs 첼시, 아스널 vs 본머스 등!"
   },
   {
    "id": "https://www.besteleven.com/news/articleView.html?idxno=314873",
@@ -1096,6 +1118,28 @@
    "titleKo": "알론소, 맨시티와의 3-3 무승부는 공정한 결과라고 말해"
   },
   {
+   "id": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBqSURqYkljRFJEQXZmOTd6Vmhaa2ppcEdQeDVjYWxtR0JlT091aGNac01FSWJyVGZvZTNTY2RpcjlhTG1uUGR6dHN2Wkh5MVE?oc=5",
+   "title": "Alonso calls Chelsea's 3-3 draw at Man City a fair point after Colwill own goal",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBqSURqYkljRFJEQXZmOTd6Vmhaa2ppcEdQeDVjYWxtR0JlT091aGNac01FSWJyVGZvZTNTY2RpcjlhTG1uUGR6dHN2Wkh5MVE?oc=5",
+   "source": "懂球帝",
+   "group": "영국 언론",
+   "date": 1797182580000,
+   "added": 1797245636842,
+   "cat": null,
+   "titleKo": "알론소, 콜윌의 자책골 이후 맨시티와의 3-3 무승부는 공정한 결과라고 평가"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE95THlGZWt0QjFsWVFLNmJOR3I1b3RhYk04YmxOejM4VTVxOWh3Z2hiRE1VazlsV2lfOGFtUzh2Z1VDRXdVMDV0dmsybUVvNUE?oc=5",
+   "title": "Alonso says point fair as Chelsea draw 3-3 at Man City",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE95THlGZWt0QjFsWVFLNmJOR3I1b3RhYk04YmxOejM4VTVxOWh3Z2hiRE1VazlsV2lfOGFtUzh2Z1VDRXdVMDV0dmsybUVvNUE?oc=5",
+   "source": "懂球帝",
+   "group": "영국 언론",
+   "date": 1797182580000,
+   "added": 1797245636842,
+   "cat": "인터뷰",
+   "titleKo": "알론소, 첼시가 맨시티와 3-3 무승부를 거둔 것에 대해 공정한 결과라고 말하다"
+  },
+  {
    "id": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5rdjBXWlRrbkM2TDFxdnlXSmdNTk4tc2JENHFqTGhnaE5waWM1UDZPN1BKdjJDQlNHSlZXYnhQMDhIQkdHalY5a090MVl2OHM?oc=5",
    "title": "Xabi Alonso calls Chelsea's 3-3 draw at Manchester City a fair point",
    "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5rdjBXWlRrbkM2TDFxdnlXSmdNTk4tc2JENHFqTGhnaE5waWM1UDZPN1BKdjJDQlNHSlZXYnhQMDhIQkdHalY5a090MVl2OHM?oc=5",
@@ -1138,6 +1182,17 @@
    "added": 1797201644998,
    "cat": "오피셜",
    "titleKo": "알리사 톰프슨: 첼시 선수로 활약하는 것은 영광입니다 | 뉴스 | 공식 사이트"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5IMnVXNl94eGdmdU5fbWlnQUN2ajRVTEtRN3JoQmhYaUxSUi1INVFQRkptU2lMZjVQWl8xTHhvc1VpdzdvaFR4elpURHZjdlBoMTlrVE55WTZ5emItdUNNY3NfQmlhcjYwOEdCV3U0cTROSVlJ?oc=5",
+   "title": "WSL: Chelsea turn London derby hype vs London City Lionesses into 5-1 statement win",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5IMnVXNl94eGdmdU5fbWlnQUN2ajRVTEtRN3JoQmhYaUxSUi1INVFQRkptU2lMZjVQWl8xTHhvc1VpdzdvaFR4elpURHZjdlBoMTlrVE55WTZ5emItdUNNY3NfQmlhcjYwOEdCV3U0cTROSVlJ?oc=5",
+   "source": "Her Football Hub",
+   "group": "영국 언론",
+   "date": 1797179667000,
+   "added": 1797245636842,
+   "cat": null,
+   "titleKo": "WSL: 첼시, 런던 더비에서 런던 시티 라이오네스를 상대로 5-1 대승을 거두며 우승 가능성을 입증"
   },
   {
    "id": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBSMmpuYzBxSUlvMmY2T0dCM2JoMW5RbVVpZmFSQWFyM1o4c1hFOVJDU2RQVzhWWUVCX3QtLTBQRTM1NEc4LTF4by1NZw?oc=5",
@@ -1693,6 +1748,17 @@
    "added": 1797161267540,
    "cat": null,
    "titleKo": "공개: 맨체스터 시티와의 경기에서 선정된 '오늘의 선수'!"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9FSGR2MU5vcGIzSTlMeDBaZE5Xd2RVRXo0LXZ0UkJGNmVuVkpYVTNnUUc0RmFoOHF0OTF4cVMtQ0ZtTDlsaWVtVmZnd21MVHM?oc=5",
+   "title": "Chelsea thrash London City Lionesses 5-1 as Elene Lete's own goal and tears follow",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9FSGR2MU5vcGIzSTlMeDBaZE5Xd2RVRXo0LXZ0UkJGNmVuVkpYVTNnUUc0RmFoOHF0OTF4cVMtQ0ZtTDlsaWVtVmZnd21MVHM?oc=5",
+   "source": "懂球帝",
+   "group": "영국 언론",
+   "date": 1797151860000,
+   "added": 1797245636842,
+   "cat": null,
+   "titleKo": "엘레네 레테의 자책골과 눈물에 이어 첼시가 런던 시티 라이오네스를 5-1로 대파했습니다."
   },
   {
    "id": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB2TW1GSXkwWTlQOHpSRmhCNkRna00zQU5lRHh3ZnVOWGQ1dmZJS28tM0o4aWVMWWU4OWg4U2JqbzZoZkNwemhBMkl6WW9yS2c?oc=5",
@@ -2892,6 +2958,17 @@
    "added": 1797112146793,
    "cat": null,
    "titleKo": "'힘든 싸움이었습니다' | 동영상"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9IN2I5UUlrWFhmbzZ0WVBfQ2ZZWWJnbFhRVjRKb1NlZk04VnAwLVo5bUw2SVZuSVpIejdSMEF4MU1uUHFwZWpWeUs4RXNnakU?oc=5",
+   "title": "Chelsea, Manchester City와 3-3 무승부…선두 Arsenal에 간접 이익",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9IN2I5UUlrWFhmbzZ0WVBfQ2ZZWWJnbFhRVjRKb1NlZk04VnAwLVo5bUw2SVZuSVpIejdSMEF4MU1uUHFwZWpWeUs4RXNnakU?oc=5",
+   "source": "懂球帝",
+   "group": "한국 언론",
+   "date": 1797110280000,
+   "added": 1797245636842,
+   "cat": null,
+   "titleKo": "Chelsea, Manchester City와 3-3 무승부…선두 Arsenal에 간접 이익"
   },
   {
    "id": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1rRkRvNnFid2JoWHhLdUxJc05DbjNKTUJuN2szLUFLZDdzbXVmMzZHYXFpMmkyS1czQlN1dzI3U19OWTkxR3RFN0FiSGFBNFE?oc=5",
@@ -4155,84 +4232,6 @@
    "added": 1797099550671,
    "cat": null,
    "titleKo": "맨체스터 시티가 첼시를 홈으로 맞이하는 가운데, 돈나룸마와 팔레스트라가 선발 출전합니다."
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMieEFVX3lxTFAzSTlUUXR1Rkg2QVhvbXZuaGFmMkVkR1M0M0IxcXd2VnotS1J3TzZCNzNMdC1oUlZWMFlqQ3RCa0NYOWtJN2NZVEpZMmtmUzQwTXd2NVN5dzVLdTlwMVBNU1hkUzdYWTdWRUxvdWRDT2Y4U2lib2k3VA?oc=5",
-   "title": "맨체스터 시티 대 첼시 실시간 중계, TV 채널, 킥오프 & 선발 라인업 (프리미어리그) | All Football",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFAzSTlUUXR1Rkg2QVhvbXZuaGFmMkVkR1M0M0IxcXd2VnotS1J3TzZCNzNMdC1oUlZWMFlqQ3RCa0NYOWtJN2NZVEpZMmtmUzQwTXd2NVN5dzVLdTlwMVBNU1hkUzdYWTdWRUxvdWRDT2Y4U2lib2k3VA?oc=5",
-   "source": "懂球帝",
-   "group": "한국 언론",
-   "date": 1797094882000,
-   "added": 1797096099451,
-   "cat": "프리뷰",
-   "titleKo": "맨체스터 시티 대 첼시 실시간 중계, TV 채널, 킥오프 & 선발 라인업 (프리미어리그) | All Football"
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPYUo3OVY0am1mQ0Z6cjluc3FhZEE2SFYtSm5OUHlpRF91TXZDYmx3RUd3R1QxeGlwQ2JnRmVFM1Qyck5lRi1ZZE9RNGh5Q2FHeEdGU0RFS1lCaUZwMXpYZDBkMEFEMVc5dnZkcE9pZ1BZRm5mcVRVSmFRUTUtd25IZjJndTlJUlk?oc=5",
-   "title": "WSL Highlights: Chelsea Women 5-1 London City Lionesses | Video",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPYUo3OVY0am1mQ0Z6cjluc3FhZEE2SFYtSm5OUHlpRF91TXZDYmx3RUd3R1QxeGlwQ2JnRmVFM1Qyck5lRi1ZZE9RNGh5Q2FHeEdGU0RFS1lCaUZwMXpYZDBkMEFEMVc5dnZkcE9pZ1BZRm5mcVRVSmFRUTUtd25IZjJndTlJUlk?oc=5",
-   "source": "첼시 공식",
-   "group": "공식·FotMob",
-   "date": 1797094140000,
-   "added": 1797096099452,
-   "cat": null,
-   "titleKo": "WSL 하이라이트: 첼시 여자팀 5-1 런던 시티 라이오네스 | 동영상"
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOdW9nSEVVaVc4LTd1OEY3NjFMY0dGc20zUlBXZlFGQm5DdzZMLVRYNTR5aHBMbDhIMU9GMDRlemlhSlhqQm51LU5GbFRVQTdUQWJvWGtGRHRTWG9hUzQ3ckxZZDRfZXl4TVI4NV80Vk5NbUtEaEJaWVg0N0V3RS1uTFFmMzFBb3ZOWjZkNV9UUVRDZw?oc=5",
-   "title": "Alonso explains why Emegha starts and Lacroix doesn’t",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOdW9nSEVVaVc4LTd1OEY3NjFMY0dGc20zUlBXZlFGQm5DdzZMLVRYNTR5aHBMbDhIMU9GMDRlemlhSlhqQm51LU5GbFRVQTdUQWJvWGtGRHRTWG9hUzQ3ckxZZDRfZXl4TVI4NV80Vk5NbUtEaEJaWVg0N0V3RS1uTFFmMzFBb3ZOWjZkNV9UUVRDZw?oc=5",
-   "source": "첼시 공식",
-   "group": "공식·FotMob",
-   "date": 1797093900000,
-   "added": 1797112146792,
-   "cat": null,
-   "titleKo": "알론소 감독이 에메가가 선발 출전하고 라크루아가 선발 출전하지 않는 이유를 설명했습니다."
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE00OFliOTJxS1g2YXN3dFc5X2RrTjlOb2NpODJfVkRweDFDdktzY0dYdDhZS2lDSC1HUEloLWRHUG1PYUVFNDk0VGMyaWZSZjl0RlVOZjVTN3pjNkFaY1lKUmRyVThnX0Ut?oc=5",
-   "title": "Chelsea 5-1 London City Lionesses: Sonia Bompastor teaches Eder Maestre's upstarts a lesson",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE00OFliOTJxS1g2YXN3dFc5X2RrTjlOb2NpODJfVkRweDFDdktzY0dYdDhZS2lDSC1HUEloLWRHUG1PYUVFNDk0VGMyaWZSZjl0RlVOZjVTN3pjNkFaY1lKUmRyVThnX0Ut?oc=5",
-   "source": "BBC",
-   "group": "영국 언론",
-   "date": 1797093377000,
-   "added": 1797136168418,
-   "cat": null,
-   "titleKo": "첼시 5-1 런던 시티 라이오네스: 소니아 봄파스토르 감독이 에데르 마에스트레 감독의 신생팀에 한 수 가르치다"
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQQ1hLTENDQmNfSFFPRGhNR09PbUdsUmY5WFo1Wk9pNzVjbGZoNTI0QUxFcHhQV1I5akJiZUF4cVNhVHdxYWdwRUFCU2pzUjU5b3Y0elFDSjFqcEY1Ri1uTVlXeGptLV9GV1hTSEpLbDhFME8tWWhwMTM2aHJIdEViSW1pM19qSHFEZE9IOFBtcw?oc=5",
-   "title": "실시간 축구 경기: 맨체스터 시티 vs 첼시: 프리미어 리그 15라운드",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQQ1hLTENDQmNfSFFPRGhNR09PbUdsUmY5WFo1Wk9pNzVjbGZoNTI0QUxFcHhQV1I5akJiZUF4cVNhVHdxYWdwRUFCU2pzUjU5b3Y0elFDSjFqcEY1Ri1uTVlXeGptLV9GV1hTSEpLbDhFME8tWWhwMTM2aHJIdEViSW1pM19qSHFEZE9IOFBtcw?oc=5",
-   "source": "Vietnam.vn",
-   "group": "한국 언론",
-   "date": 1797092957000,
-   "added": 1797096099451,
-   "cat": null,
-   "titleKo": "실시간 축구 경기: 맨체스터 시티 vs 첼시: 프리미어 리그 15라운드"
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOMzNCcjVJenV0eE1LY1VUSjh4dGhKZEZ6X3hETG5zMG1KbDRBNW14STc3dHFUMUs4ZXRBTDEyX0FYNER4TEpvWDhJUENVc014RFBjbWJqSzNlZ0MyTkV3VEtkZnF2WjlERmxCQnZud0VWTVVTd0tIeWwteHZrSk5QZ2xpcmVwd0dLbzZJSk9FeVBOTEh0MzNGNTF1bXJlb1VTd0RaTXRldmlEV1Z0dDBzQmlOWGJGRUx3ZUREekVhYw?oc=5",
-   "title": "Manchester City vs Chelsea: Confirmed Lineups & Match Prediction",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOMzNCcjVJenV0eE1LY1VUSjh4dGhKZEZ6X3hETG5zMG1KbDRBNW14STc3dHFUMUs4ZXRBTDEyX0FYNER4TEpvWDhJUENVc014RFBjbWJqSzNlZ0MyTkV3VEtkZnF2WjlERmxCQnZud0VWTVVTd0tIeWwteHZrSk5QZ2xpcmVwd0dLbzZJSk9FeVBOTEh0MzNGNTF1bXJlb1VTd0RaTXRldmlEV1Z0dDBzQmlOWGJGRUx3ZUREekVhYw?oc=5",
-   "source": "Oddschecker",
-   "group": "영국 언론",
-   "date": 1797092880000,
-   "added": 1797096099451,
-   "cat": "오피셜",
-   "titleKo": "맨체스터 시티 vs 첼시: 확정된 선발 명단 및 경기 예측"
-  },
-  {
-   "id": "https://www.dailymail.com/sport/football/article-16364593/cole-palmer-morgan-rogers-man-city-start.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-   "title": "Chelsea stars Cole Palmer and Morgan Rogers START for Xabi Alonso's side against Man City days after Mayfair hotel row - as Gary Neville issues warning to partying best friends",
-   "link": "https://www.dailymail.com/sport/football/article-16364593/cole-palmer-morgan-rogers-man-city-start.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-   "source": "Daily Mail",
-   "group": "영국 언론",
-   "date": 1797092818000,
-   "image": "https://i.dailymail.com/1s/2026/12/12/16/113050665-0-image-a-2_1797092815191.jpg",
-   "added": 1797096099450,
-   "cat": null,
-   "titleKo": "첼시의 스타 선수인 콜 파머와 모건 로저스가 메이페어 호텔 사건 며칠 후 샤비 알론소 감독이 이끄는 팀의 맨시티전 선발 명단에 이름을 올렸습니다. 게리 네빌은 파티를 즐기는 절친한 친구들에게 경고를 보냈습니다."
   }
  ]
 }
