@@ -1,8 +1,8 @@
 {
- "updated": 1797367449546,
+ "updated": 1797371537722,
  "stats": {
   "BBC Sport": 24,
-  "Sky Sports": 1,
+  "Sky Sports": 2,
   "talkSPORT": 5,
   "The Guardian": "실패: 403",
   "football.london": 25,
@@ -17,18 +17,18 @@
   "CaughtOffside": 2,
   "90min": 1,
   "The Athletic": 5,
-  "구글뉴스(영어)": 57,
+  "구글뉴스(영어)": 58,
   "인터풋볼": 0,
   "풋볼리스트": 2,
   "베스트일레븐": 1,
-  "구글뉴스(한국어)": 11,
+  "구글뉴스(한국어)": 8,
   "Talk Chelsea": 10,
   "Chelsea News": 10,
   "The Chelsea Blog": 10,
   "Chelsea Supporters Trust": 10,
   "첼시 공식": 80,
   "FotMob": 10,
-  "이번 상대": "Aston Villa · 새 기사 106건"
+  "이번 상대": "Aston Villa · 새 기사 104건"
  },
  "match": {
   "id": "6135949337861911232",
@@ -40,6 +40,16 @@
   "kickoff": 1797883200000,
   "state": "pre",
   "items": [
+   {
+    "id": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOdEd3N1JxWGs4c2FmN0NIdy1TajBpeTBjMWN1WXVTektpLXFrMXZzNjktd0lQWWpHa2hzSHlURHdGdTZLNFRYSFdtNnNla2JYQVRiMFhjOUJoaXlxcEg1aVF2MU1GdEJNVGV2c3hQaXI1LVJpRmh4d0tIdXZuS3FJb0hnMTJyMDFlQ29DN2pvcUg?oc=5",
+    "title": "U21s: Aston Villa 1-1 Borussia Dortmund",
+    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOdEd3N1JxWGs4c2FmN0NIdy1TajBpeTBjMWN1WXVTektpLXFrMXZzNjktd0lQWWpHa2hzSHlURHdGdTZLNFRYSFdtNnNla2JYQVRiMFhjOUJoaXlxcEg1aVF2MU1GdEJNVGV2c3hQaXI1LVJpRmh4d0tIdXZuS3FJb0hnMTJyMDFlQ29DN2pvcUg?oc=5",
+    "source": "Aston Villa",
+    "date": 1797357841000,
+    "added": 1797371532656,
+    "tag": "상대 소식",
+    "titleKo": "U21: 아스톤 빌라 1-1 보루시아 도르트문트"
+   },
    {
     "id": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPbGlySWpvMmNVTlcyUkFkMmF1RGxuOEtSOTZ0TVQyd21LQkNhaEhwVUVJdUl6SlNUNnJyOVFkbk9BNml2dUQ0b0VxM2JaaXJScXBudllmbHdjTTMwRTB4WGV0REt3b2lObU1yakM5ZHNXcW9kSlA2MjFuY0h2NXk4UUVsVndGUTNkWXIyZlNzRV9rNzlhMXpxcnFlaV9TMk9LQ0I0djYxcGVrSWZBNU9FckMxdGpxMi1fWm1lenJB?oc=5",
     "title": "Premier League power rankings: Aston Villa up after lopsided victory",
@@ -829,20 +839,34 @@
     "added": 1797182075093,
     "tag": "라인업·팀뉴스",
     "titleKo": "코번트리 vs 아스톤 빌라 팀 소식: 잭슨, 만잠비, 음바예 선발 출전"
-   },
-   {
-    "id": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5BNF9xX3Bad25jUGpxa1Mxczc5YVFLWEp5SWtPdV9vRnZWOWgyNG5WSFRzal9WUUh5ZTllWHAwZXloMk1aLTlXR3hhczlOZ1U?oc=5",
-    "title": "Emery hands Ibrahim Mbaye first Premier League start for Aston Villa at Coventry",
-    "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5BNF9xX3Bad25jUGpxa1Mxczc5YVFLWEp5SWtPdV9vRnZWOWgyNG5WSFRzal9WUUh5ZTllWHAwZXloMk1aLTlXR3hhczlOZ1U?oc=5",
-    "source": "懂球帝",
-    "date": 1797178800000,
-    "added": 1797190140649,
-    "tag": "상대 소식",
-    "titleKo": "에메리 감독, 코번트리전에서 이브라힘 음바예에게 아스톤 빌라의 첫 프리미어리그 선발 출전 기회 부여"
    }
   ]
  },
  "items": [
+  {
+   "id": "https://www.skysports.com/football/news/11095/13624231/jarell-quansah-chelsea-and-man-utd-monitor-bayer-leverkusen-centreback",
+   "title": "Chelsea and Man Utd monitor Quansah",
+   "link": "https://www.skysports.com/football/news/11095/13624231/jarell-quansah-chelsea-and-man-utd-monitor-bayer-leverkusen-centreback",
+   "source": "Sky Sports",
+   "group": "영국 언론",
+   "date": 1797369360000,
+   "image": "https://e0.365dm.com/26/04/1920x1080/skysports-jarell-quansah-bundesliga_7226130.jpg?20260421121350",
+   "added": 1797371530509,
+   "cat": null,
+   "titleKo": "첼시와 맨유, 콴사 영입 주시"
+  },
+  {
+   "id": "https://www.caughtoffside.com/2026/12/15/chelsea-could-use-strasbourg-connection-to-gain-advantage-in-race-for-e40m-star/",
+   "title": "Chelsea could use Strasbourg connection to gain advantage in race for €40m star",
+   "link": "https://www.caughtoffside.com/2026/12/15/chelsea-could-use-strasbourg-connection-to-gain-advantage-in-race-for-e40m-star/",
+   "source": "CaughtOffside",
+   "group": "영국 언론",
+   "date": 1797368400000,
+   "image": "https://icdn.caughtoffside.com/2026/01/real-madrid-cf-v-real-betis-balompie-laliga-ea-sports-1.jpg",
+   "added": 1797371530510,
+   "cat": null,
+   "titleKo": "첼시, 스트라스부르와의 인연을 활용해 4천만 유로(약 590억 원)짜리 스타 영입 경쟁에서 우위를 점할 수 있을까?"
+  },
   {
    "id": "https://www.talkchelsea.net/transfers/chelsea-forced-make-unplanned-january/",
    "title": "Chelsea could be forced to make unplanned January striker signing by double injury",
@@ -876,6 +900,17 @@
    "added": 1797367438384,
    "cat": "오피셜",
    "titleKo": "OH 뢰벤 원정 경기에 나설 첼시 위민스 팀 명단 확정"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPQS1WVjJIZkYxcTYzWlhpcHRMVzJDdkxmYXhKbXNJd3dhcjRoUlAxRldHaEFpUDdJOWUyR3Zfd2JyTFFpU01OZ1hKd190cC1tV1ZsMFhkdUx0TVprT25qQ2hnX1lvRHRTdEZ0R1h3Z0VyV3RGVzhPSjRIbXdUOWdYbm9LN0ZVcTY1QUlkeXBRc00tenFQcjdkcEE5cWRRZmlsRld3VUNBMWVCLWlvUWVqelRqTmVPMFlaTkUxa2hTeWxVOTd2d0RiRDdwVjM4LURzRTJHbExXZ2c3UnBD?oc=5",
+   "title": "Chelsea Transfer News Today: Nico O’Reilly talks opened as green light received",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPQS1WVjJIZkYxcTYzWlhpcHRMVzJDdkxmYXhKbXNJd3dhcjRoUlAxRldHaEFpUDdJOWUyR3Zfd2JyTFFpU01OZ1hKd190cC1tV1ZsMFhkdUx0TVprT25qQ2hnX1lvRHRTdEZ0R1h3Z0VyV3RGVzhPSjRIbXdUOWdYbm9LN0ZVcTY1QUlkeXBRc00tenFQcjdkcEE5cWRRZmlsRld3VUNBMWVCLWlvUWVqelRqTmVPMFlaTkUxa2hTeWxVOTd2d0RiRDdwVjM4LURzRTJHbExXZ2c3UnBD?oc=5",
+   "source": "FootballTransfers.com",
+   "group": "영국 언론",
+   "date": 1797361260000,
+   "added": 1797371530510,
+   "cat": "이적",
+   "titleKo": "첼시 이적 소식 오늘: 니코 오'레일리 협상 시작, 그린라이트 획득"
   },
   {
    "id": "https://www.caughtoffside.com/2026/12/15/chelsea-target-premier-league-trio-after-joe-shields-reopens-connections-with-former-club/",
@@ -1004,6 +1039,17 @@
    "added": 1797353144523,
    "cat": null,
    "titleKo": "OH 뢰벤전을 앞둔 풀버전 훈련 영상 | 동영상"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQMjdHLVBBWEZKcVV3ckFVZ3FjcWxMQnQ4bEVZQi1Tbk81S3RtTWN6eGRDUUkxMHhvT1p2TG11MUt6U2E1MXJRei1fazd1OFkzTWxWOFFkSm9XWmtDdzFBTkUzOE9kRFNZRWRJbjBMYlVySUxyMWg0b1lUZGw3cE5pRHktNFpnQVRUc2xpUURjcWJPb0IzNVZFS043VkJrVkoxZ0huY0RmcWlBLVFqQ092RzlyQURnYXhpRUNSZ2t5aks2YjI4b05IUXhfNVJjY2xXN0tLRFJtMlJqelJINmVLVWRzb2NSUQ?oc=5",
+   "title": "Confirmed: Chelsea to rival Man Utd for €70m January signing",
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQMjdHLVBBWEZKcVV3ckFVZ3FjcWxMQnQ4bEVZQi1Tbk81S3RtTWN6eGRDUUkxMHhvT1p2TG11MUt6U2E1MXJRei1fazd1OFkzTWxWOFFkSm9XWmtDdzFBTkUzOE9kRFNZRWRJbjBMYlVySUxyMWg0b1lUZGw3cE5pRHktNFpnQVRUc2xpUURjcWJPb0IzNVZFS043VkJrVkoxZ0huY0RmcWlBLVFqQ092RzlyQURnYXhpRUNSZ2t5aks2YjI4b05IUXhfNVJjY2xXN0tLRFJtMlJqelJINmVLVWRzb2NSUQ?oc=5",
+   "source": "FootballTransfers.com",
+   "group": "영국 언론",
+   "date": 1797347100000,
+   "added": 1797371530510,
+   "cat": "오피셜",
+   "titleKo": "확인: 첼시, 1월 이적 시장에서 7천만 유로의 이적료를 놓고 맨유와 경쟁"
   },
   {
    "id": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQclo2TlBnNDJsTmYtaWFFR0IzM3hGVTB1RXdWMG1EOFktbFRVeUF1RXZJNTJKNE56em03LWpkV3JSNDNZenozM0hILVcyMzhlcEQ4c2RpU205Qk15cGViOXY1YjZkWno3eUpMR3BkOGpxT1hRX1JpQ3VaR1dlVFJVMEpWazhUcWpzR0xkZE1NV0J5MGpRV3c?oc=5",
@@ -4190,51 +4236,6 @@
    "added": 1797119125202,
    "cat": null,
    "titleKo": "와 마레스카 더비 진짜 미쳤다!…`0-1→2-1→2-3→3-3` 맨시티, 첼시와 무승부"
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNX2RIdjJzcWFtUHhRWmxTZ2E5cVVvQUg5UG9FSmRhcjFyS3Q3VGxUZjFKaDNZTGx2Q1hRdEgwZkVWcUxxUjg4emxMdDMtUXNlNHdZRlI2Rkg3ZzNzYlZkSTRMQzR0ckxNakdyNUh4TGl4U1BGcnA4YmxSM3dZV1d2OG1QcW5mMEQ0QUFtX01uWjY0WVlSOGIw0gGcAUFVX3lxTE91aFNqNXdid25heGwzQ0Rjb2RNQldPX1pvcnpyMXhKakZKZkhsQmpudGRmd25LYVhEOFpIcWJQeGZDeXl1TktpZWZONGRYUkRHM19VN3YzcjFJOVNPbzVBOTRXZ2dLLVpJWkc1bW4xZVRSOVhqNDZvaUg1dkVCMmRFWjd4cVp4Tk9rbDhzdmYxTDZ3R2ZNcmh1TE1TMg?oc=5",
-   "title": "Enzo Maresca aims dig at Chelsea tactics after Man City draw",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNX2RIdjJzcWFtUHhRWmxTZ2E5cVVvQUg5UG9FSmRhcjFyS3Q3VGxUZjFKaDNZTGx2Q1hRdEgwZkVWcUxxUjg4emxMdDMtUXNlNHdZRlI2Rkg3ZzNzYlZkSTRMQzR0ckxNakdyNUh4TGl4U1BGcnA4YmxSM3dZV1d2OG1QcW5mMEQ0QUFtX01uWjY0WVlSOGIw0gGcAUFVX3lxTE91aFNqNXdid25heGwzQ0Rjb2RNQldPX1pvcnpyMXhKakZKZkhsQmpudGRmd25LYVhEOFpIcWJQeGZDeXl1TktpZWZONGRYUkRHM19VN3YzcjFJOVNPbzVBOTRXZ2dLLVpJWkc1bW4xZVRSOVhqNDZvaUg1dkVCMmRFWjd4cVp4Tk9rbDhzdmYxTDZ3R2ZNcmh1TE1TMg?oc=5",
-   "source": "Metro.co.uk",
-   "group": "영국 언론",
-   "date": 1797116520000,
-   "added": 1797119125202,
-   "cat": null,
-   "titleKo": "엔조 마레스카 감독, 맨체스터 시티와의 무승부 후 첼시의 전술을 비판"
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5kNHhsTVVETUcteDN3RkZ3UHlBd0RFQjVVU1J2eFR1REJoejFjN2laekdpX3JqWkUtbGlneGlTMzVuUDk4X2IwQk0tbWJ4SGM?oc=5",
-   "title": "Xabi Alonso: Chelsea lost control in second half of 3-3 draw at Man City",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5kNHhsTVVETUcteDN3RkZ3UHlBd0RFQjVVU1J2eFR1REJoejFjN2laekdpX3JqWkUtbGlneGlTMzVuUDk4X2IwQk0tbWJ4SGM?oc=5",
-   "source": "懂球帝",
-   "group": "영국 언론",
-   "date": 1797116520000,
-   "added": 1797119125202,
-   "cat": null,
-   "titleKo": "사비 알론소: 맨시티와의 3-3 무승부 경기에서 첼시는 후반전에 주도권을 잃었습니다."
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE8zS2VMOGpxSk1FZThMelR4aUtySkdfSkl3R2F0YUppQWJXR010WFRwelRKYWE5SUpwWTVXSkt6Zk9zNnVhQmJsVjktUHBDaDQ?oc=5",
-   "title": "Xabi Alonso: Emmanuel Emegha Hamstring Injury 'A Big Blow' for Chelsea",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE8zS2VMOGpxSk1FZThMelR4aUtySkdfSkl3R2F0YUppQWJXR010WFRwelRKYWE5SUpwWTVXSkt6Zk9zNnVhQmJsVjktUHBDaDQ?oc=5",
-   "source": "懂球帝",
-   "group": "영국 언론",
-   "date": 1797116520000,
-   "added": 1797119125202,
-   "cat": "부상",
-   "titleKo": "사비 알론소: 에마뉘엘 에메가의 햄스트링 부상은 첼시에 '큰 타격'"
-  },
-  {
-   "id": "https://www.football.london/chelsea-fc/news/chelsea-man-city-palmer-rogers-35048815",
-   "title": "Morgan Rogers hits back at Gary Neville criticism after cheeky Chelsea celebration",
-   "link": "https://www.football.london/chelsea-fc/news/chelsea-man-city-palmer-rogers-35048815",
-   "source": "football.london",
-   "group": "영국 언론",
-   "date": 1797116374000,
-   "image": "https://i2-prod.chroniclelive.co.uk/incoming/article35048878.ece/ALTERNATES/s615/1_Manchester-City-v-Chelsea-FC-Premier-League-202627.jpg",
-   "added": 1797119125201,
-   "cat": null,
-   "titleKo": "모건 로저스, 첼시전에서 도발적인 세리머니를 펼친 후 게리 네빌의 비판에 반격"
   }
  ]
 }
