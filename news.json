@@ -1,5 +1,5 @@
 {
- "updated": 1797303630482,
+ "updated": 1797309399782,
  "stats": {
   "BBC Sport": 24,
   "Sky Sports": 0,
@@ -12,7 +12,7 @@
   "Daily Mail": 9,
   "Telegraph": 7,
   "Independent": 0,
-  "Express": "실패: 403",
+  "Express": 0,
   "Sports Mole": 8,
   "CaughtOffside": 5,
   "90min": 1,
@@ -20,15 +20,15 @@
   "구글뉴스(영어)": 64,
   "인터풋볼": 0,
   "풋볼리스트": 2,
-  "베스트일레븐": 2,
-  "구글뉴스(한국어)": 31,
+  "베스트일레븐": 1,
+  "구글뉴스(한국어)": 28,
   "Talk Chelsea": 10,
   "Chelsea News": 10,
   "The Chelsea Blog": 10,
   "Chelsea Supporters Trust": 10,
   "첼시 공식": 80,
   "FotMob": 10,
-  "이번 상대": "Aston Villa · 새 기사 119건"
+  "이번 상대": "Aston Villa · 새 기사 116건"
  },
  "match": {
   "id": "6135949337861911232",
@@ -40,6 +40,16 @@
   "kickoff": 1797883200000,
   "state": "pre",
   "items": [
+   {
+    "id": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1kVGo3dEVJOTFzTjgyNkNndlBXRHBfUWFfT19ncTdCZ1RESTZodVoyVHV2Q3BlMFZmY25fTGNJX1JJc3FxSENZXzljUDc4Y0VaQzdENHB3?oc=5",
+    "title": "Chelsea – Aston Villa: live · stream · lineups, pre-match breakdown & stats",
+    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1kVGo3dEVJOTFzTjgyNkNndlBXRHBfUWFfT19ncTdCZ1RESTZodVoyVHV2Q3BlMFZmY25fTGNJX1JJc3FxSENZXzljUDc4Y0VaQzdENHB3?oc=5",
+    "source": "懂球帝",
+    "date": 1797297961000,
+    "added": 1797309396734,
+    "tag": "라인업·팀뉴스",
+    "titleKo": "첼시 – 아스톤 빌라: 실시간 · 스트리밍 · 선발 명단, 경기 전 분석 및 통계"
+   },
    {
     "id": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNMERYVy1vZDVoQ01zMktiSWJhVlMwaVFIcHNxR3c1V1QxQVVMMWZTejZPZC1mVmVldUlzbmN5ZGh3ZGtSWXhuTWdKVjlIQmI1MkJqbzdmR2ZZYzRYREpFZ283eTltUDdQOThqWmx4Uk9wUmRaR0x5dVY4NTZjTmFPOTdja0xZZ2hRQ3Rzc1ZSdDM4Tnl0SV8tMzhfOXEyUWZJUnYxaHg0NzVsMmNR?oc=5",
     "title": "Chelsea vs Aston Villa Prediction, Stats & Lineups",
@@ -129,6 +139,16 @@
     "added": 1797270661537,
     "tag": "상대 소식",
     "titleKo": "U18: 레딩 1-2 아스톤 빌라"
+   },
+   {
+    "id": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQMEdJekRmdnNmX3IxWlUteU9QQWJIbVNIWk8waDQtUTdSdnlTUGFxQzV1SG5hM3FUamVib2FpYjlMZFFmZGtJM3FmM19yYnlTSXBCcjh3am1qUlFkMW5wV0ZKUVdmeUlWb0lSelRqd2wwZ05saUpCWTdYSlZ2ZU1lT3g0MWZnLTVzQUE?oc=5",
+    "title": "Coventry City 0-6 Aston Villa",
+    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQMEdJekRmdnNmX3IxWlUteU9QQWJIbVNIWk8waDQtUTdSdnlTUGFxQzV1SG5hM3FUamVib2FpYjlMZFFmZGtJM3FmM19yYnlTSXBCcjh3am1qUlFkMW5wV0ZKUVdmeUlWb0lSelRqd2wwZ05saUpCWTdYSlZ2ZU1lT3g0MWZnLTVzQUE?oc=5",
+    "source": "Aston Villa",
+    "date": 1797256707000,
+    "added": 1797309396734,
+    "tag": "상대 소식",
+    "titleKo": "코번트리 시티 0-6 아스톤 빌라"
    },
    {
     "id": "https://news.google.com/rss/articles/CBMid0FVX3lxTE13UWk2TEhqdnpBRjk3aU55M2xVS1FiNjNnVGhvNmRweWgwbGplMHJHRXpOc2RFdFFCdlh1emtqMG1ZejJ3OEFIeDJIX0xhWFp0cG1KWE1LR01Bc0llbENOX0trMzZQbzhPV19oYVpNRExQdmJEaTlB?oc=5",
@@ -819,26 +839,6 @@
     "added": 1797201647548,
     "tag": "상대 소식",
     "titleKo": "코번트리 시티와 아스톤 빌라의 마지막 프리미어리그 맞대결은 언제였나요?"
-   },
-   {
-    "id": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1FYnlvM0xBdUlDNHJDVnc3SUpBTm9Gb3BYcDAxSXhHVEJuT09GZTBscjhHT0dQNGFkN3V3NTNBeEliUmEzNE9wb3VPMHJnaXVQ?oc=5",
-    "title": "웨스트햄 위민 vs 아스톤 빌라 위민 중계 – 잉글랜드 여자 슈퍼리그 실시간 무료 생중계 | All Football",
-    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1FYnlvM0xBdUlDNHJDVnc3SUpBTm9Gb3BYcDAxSXhHVEJuT09GZTBscjhHT0dQNGFkN3V3NTNBeEliUmEzNE9wb3VPMHJnaXVQ?oc=5",
-    "source": "懂球帝",
-    "date": 1797158398000,
-    "added": 1797161269495,
-    "tag": "상대 소식",
-    "titleKo": "웨스트햄 위민 vs 아스톤 빌라 위민 중계 – 잉글랜드 여자 슈퍼리그 실시간 무료 생중계 | All Football"
-   },
-   {
-    "id": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZndJekowM0JkWUNoOUpNVXhqS3A0eklzdFFIcnY0b2xQb01oOGkzYUxlWTRhRGNvM1JaZHNQeXNCVW9XQ3RCc0I3dXlMTEUzYnA2QmVjalROLVJhQUNhOW5LRWxKYXEwZ2R1eHlHckptYWQyTS1lMnlaSGUzWnJNNGpMTk5TZElZUVdVUTRDZ2tUNm1zbnc?oc=5",
-    "title": "How to watch West Ham United v Aston Villa Women",
-    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZndJekowM0JkWUNoOUpNVXhqS3A0eklzdFFIcnY0b2xQb01oOGkzYUxlWTRhRGNvM1JaZHNQeXNCVW9XQ3RCc0I3dXlMTEUzYnA2QmVjalROLVJhQUNhOW5LRWxKYXEwZ2R1eHlHckptYWQyTS1lMnlaSGUzWnJNNGpMTk5TZElZUVdVUTRDZ2tUNm1zbnc?oc=5",
-    "source": "Aston Villa",
-    "date": 1797156480000,
-    "added": 1797161269495,
-    "tag": "상대 소식",
-    "titleKo": "웨스트햄 유나이티드 대 아스톤 빌라 여자팀 경기 시청 방법"
    }
   ]
  },
@@ -935,6 +935,17 @@
    "added": 1797284063653,
    "cat": null,
    "titleKo": "첼시, 아스널과 토트넘의 레이더에 포착된 6천만 유로 가치의 PSG 유망주 영입 경쟁에서 선두 차지"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOMVNXY0pmLW15R0EwYVpGODY5WVJ3d0p4aUlrLVZCWHlCOEhydnI1bnNKTG90SHJMRHJLeXlSdEV5WkZiTnZ5aWlzZVRsRERUZk5LTHdKRnlaY3FmaGdDaTJSeWhYZmNrbVhuRjJFX3ZqRjRvOW9kZzd2SFVxNC1IOXIwQnNlN1JHSjlCbGFlT0V1azF2NGYway1B?oc=5",
+   "title": "Chelsea should have had free kick against Man City - former referee Dermot Gallagher",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOMVNXY0pmLW15R0EwYVpGODY5WVJ3d0p4aUlrLVZCWHlCOEhydnI1bnNKTG90SHJMRHJLeXlSdEV5WkZiTnZ5aWlzZVRsRERUZk5LTHdKRnlaY3FmaGdDaTJSeWhYZmNrbVhuRjJFX3ZqRjRvOW9kZzd2SFVxNC1IOXIwQnNlN1JHSjlCbGFlT0V1azF2NGYway1B?oc=5",
+   "source": "ESPN",
+   "group": "영국 언론",
+   "date": 1797282032000,
+   "added": 1797309394650,
+   "cat": null,
+   "titleKo": "첼시가 맨시티를 상대로 프리킥을 얻었어야 했다 - 전직 심판 더모트 갤러거"
   },
   {
    "id": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxORFo4dHY3ZW01eWd2YjUxa1hUaWpweVFOVktrVzlfeWotaWlhVFd2VnFjN05YTXBfNXdUOFBsSDZFS0ZEN3Y4NmV5YnFLZjJFM1Npc2pUMUg5c25rVVE2RE1NVHhGTDNWMUNjVXBlekI2QnBSelM5VVF4ZC0tcVlxd0lpNEpDVHRneDdyeTRWU1hiVWU1TldnNDlZLWRPSUtwU0pSWmJsUlQ?oc=5",
@@ -4220,17 +4231,6 @@
    "added": 1797112146791,
    "cat": null,
    "titleKo": "실시간 해설 - 맨체스터 시티 vs 첼시 | 2026년 12월 12일"
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9iMEZwU1FhdGpPcV83R3NOTUxraHdhSUcxYlJNdVFsdU5aZG8tcGRwOTBHaUZyUDJGZ3k1YzFKTktBOGZySlVodGVIbzgyWmM?oc=5",
-   "title": "Gary Neville, Man City-Chelsea 3-3 무승부 중 Khusanov 반칙 미판정에 \"저건 반칙\"",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9iMEZwU1FhdGpPcV83R3NOTUxraHdhSUcxYlJNdVFsdU5aZG8tcGRwOTBHaUZyUDJGZ3k1YzFKTktBOGZySlVodGVIbzgyWmM?oc=5",
-   "source": "懂球帝",
-   "group": "한국 언론",
-   "date": 1797106680000,
-   "added": 1797258611078,
-   "cat": null,
-   "titleKo": "Gary Neville, Man City-Chelsea 3-3 무승부 중 Khusanov 반칙 미판정에 \"저건 반칙\""
   }
  ]
 }
