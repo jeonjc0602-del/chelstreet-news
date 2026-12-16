@@ -1,5 +1,5 @@
 {
- "updated": 1797444677339,
+ "updated": 1797447252116,
  "stats": {
   "BBC Sport": 24,
   "Sky Sports": 3,
@@ -12,7 +12,7 @@
   "Daily Mail": 3,
   "Telegraph": 7,
   "Independent": 0,
-  "Express": 0,
+  "Express": "실패: 403",
   "Sports Mole": 7,
   "CaughtOffside": 1,
   "90min": 1,
@@ -21,14 +21,14 @@
   "인터풋볼": 0,
   "풋볼리스트": 1,
   "베스트일레븐": 2,
-  "구글뉴스(한국어)": 16,
+  "구글뉴스(한국어)": 17,
   "Talk Chelsea": 10,
   "Chelsea News": 10,
   "The Chelsea Blog": 10,
   "Chelsea Supporters Trust": 10,
   "첼시 공식": 80,
   "FotMob": 10,
-  "이번 상대": "Aston Villa · 새 기사 91건"
+  "이번 상대": "Aston Villa · 새 기사 93건"
  },
  "match": {
   "id": "6135949337861911232",
@@ -69,6 +69,16 @@
     "added": 1797433739255,
     "tag": "라인업·팀뉴스",
     "titleKo": "첼시 부상자 명단: 아스톤 빌라전을 앞두고 우려되는 6명의 핵심 선수 관련 소식"
+   },
+   {
+    "id": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOY182MmhZcHBGWjhSMG8wQjVTZ01qbzNvbjViUGlSck1VNHU5SE1zSzRFSlU3WlhSdWJvZ253di10N3NyZFFfeVFQdTlZSHlIcE42dVI1NlB0d29wT2dSLWhlREJLSjVtUHI3dE1md1pYcVktWlJNdzFOMjhpd3JJTWVENGN1Y29CelpaTDlCeDFDMl91SG9n?oc=5",
+    "title": "Report: Inter offered Dortmund and former Chelsea midfielder Chuwuemeka",
+    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOY182MmhZcHBGWjhSMG8wQjVTZ01qbzNvbjViUGlSck1VNHU5SE1zSzRFSlU3WlhSdWJvZ253di10N3NyZFFfeVFQdTlZSHlIcE42dVI1NlB0d29wT2dSLWhlREJLSjVtUHI3dE1md1pYcVktWlJNdzFOMjhpd3JJTWVENGN1Y29CelpaTDlCeDFDMl91SG9n?oc=5",
+    "source": "Yahoo Sports",
+    "date": 1797429540000,
+    "added": 1797447248072,
+    "tag": "상대 소식",
+    "titleKo": "보도: 인터밀란, 도르트문트와 첼시 출신 미드필더 추우에메카 영입 제안"
    },
    {
     "id": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPMHpUVjRMQTdaQUVrWW5iTVZzNzAxc04taS1oSTlhXzNRZjI2WkNxNzBVSl9mZ2dUNU13U2FoOURwSkJ4WWxCU0I1VEJzZlpFWjRXbkpzYk9ielJvLW1HWXNJWVpCalBVZ216Y3hFeVNsaXozWUd3S3JpYnRqX3NkVGNaaVB5X1NDVTFwVG9vZndtbnQtbG1EVjRSNEFXMUdLM3ZoNlZ0bGg5azBfQ1JDUlpHVGJqUG4weGsyN1lUdGFPc2JUd2d5VF9OaThRT3dPYmVteW1wSjZiOUJBX2g2LUwxdF9vYmNldHprX2NXbkFYQQ?oc=5",
@@ -829,20 +839,33 @@
     "added": 1797279992730,
     "tag": "상대 소식",
     "titleKo": "맥긴, 잭슨, 그리고 애스턴 빌라가 코번트리를 상대로 대승을 거둘 것임을 보여준 패스 - 디 애슬레틱"
-   },
-   {
-    "id": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWlZjblZkeGFrMzdSVHYzZVJKaDNNb1Vjb2IyZHh6N2htTEgyYVdGR1FtM3VxT1NDOGJMMmR6TFFEaU5PMnZkLUFNbld5cnZjdEJGQjBJZnJiM0lRLTAzb1ZVYWVPNEd4dUlORkswbUUyVmxlOXFVU3l6UjZWdlMwemdNVlJaZkpybVQzR29LVTRRVnI3?oc=5",
-    "title": "West Ham United 2-1 Aston Villa",
-    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWlZjblZkeGFrMzdSVHYzZVJKaDNNb1Vjb2IyZHh6N2htTEgyYVdGR1FtM3VxT1NDOGJMMmR6TFFEaU5PMnZkLUFNbld5cnZjdEJGQjBJZnJiM0lRLTAzb1ZVYWVPNEd4dUlORkswbUUyVmxlOXFVU3l6UjZWdlMwemdNVlJaZkpybVQzR29LVTRRVnI3?oc=5",
-    "source": "Aston Villa",
-    "date": 1797218308000,
-    "added": 1797284066260,
-    "tag": "상대 소식",
-    "titleKo": "웨스트햄 유나이티드 2-1 아스톤 빌라"
    }
   ]
  },
  "items": [
+  {
+   "id": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNWklNQVB3VU5lbkdONWNlUnlxNHNoTTJ4dWV3clpoZ0dCYnVaWVl6ckhkTnVDcjItRXo2cVFWSWE4LXlSdFdhdC1aVDhweWpUYUdTUDJXRHVkSlhRV3R2VzhsRmhVeWd5VEE1Y0R5OUV0OUxVeW1GZWpRQ3U4T2FZYndDZ0xqcEU?oc=5",
+   "title": "Confirmed Chelsea line up vs OH Leuven | News | Official Site",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNWklNQVB3VU5lbkdONWNlUnlxNHNoTTJ4dWV3clpoZ0dCYnVaWVl6ckhkTnVDcjItRXo2cVFWSWE4LXlSdFdhdC1aVDhweWpUYUdTUDJXRHVkSlhRV3R2VzhsRmhVeWd5VEE1Y0R5OUV0OUxVeW1GZWpRQ3U4T2FZYndDZ0xqcEU?oc=5",
+   "source": "Chelsea Football Club",
+   "group": "영국 언론",
+   "date": 1797446700000,
+   "added": 1797447247244,
+   "cat": "오피셜",
+   "titleKo": "OH 뢰벤전 첼시 선발 명단 확정 | 뉴스 | 공식 사이트"
+  },
+  {
+   "id": "https://www.caughtoffside.com/2026/12/16/chelsea-close-in-on-50m-signing-after-agreement-in-principle-with-25-year-old-star/",
+   "title": "Chelsea close in on £50m signing after agreement in principle with 25-year-old star",
+   "link": "https://www.caughtoffside.com/2026/12/16/chelsea-close-in-on-50m-signing-after-agreement-in-principle-with-25-year-old-star/",
+   "source": "CaughtOffside",
+   "group": "영국 언론",
+   "date": 1797445800000,
+   "image": "https://icdn.caughtoffside.com/2025/10/everton-v-as-roma-pre-season-friendly.jpg",
+   "added": 1797447247244,
+   "cat": null,
+   "titleKo": "첼시, 25세 스타 선수와 원칙적 합의를 마치고 5천만 파운드에 영입 임박"
+  },
   {
    "id": "https://www.besteleven.com/news/articleView.html?idxno=314943",
    "title": "맨유·첼시가 탐내고 리버풀은 ‘1,016억 원’ 바이백 카드까지… 레버쿠젠, 콴사 영입 문의 전부 거절",
@@ -855,6 +878,17 @@
    "titleKo": "맨유·첼시가 탐내고 리버풀은 ‘1,016억 원’ 바이백 카드까지… 레버쿠젠, 콴사 영입 문의 전부 거절",
    "imgTried": true,
    "image": "https://cdn.besteleven.com/news/photo/202612/314943_247212_1650.jpg"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9uQ2VUV2xyVzY2eXV4LTNBNjBmS0xISlhWRWFTUEE5ZVNMRTA1Nll5blNoX25NdGZiNXpoNWZYemYyd0lsV0hMTXlfWkZ0RFU3TkpQN2xpUHpGazc0c0RBR2VKMG53a2VPTEx5Uw?oc=5",
+   "title": "고려 수막새·신라 기마토우가 회화로…김희경, 뉴욕 첼시서 초대 개인전",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9uQ2VUV2xyVzY2eXV4LTNBNjBmS0xISlhWRWFTUEE5ZVNMRTA1Nll5blNoX25NdGZiNXpoNWZYemYyd0lsV0hMTXlfWkZ0RFU3TkpQN2xpUHpGazc0c0RBR2VKMG53a2VPTEx5Uw?oc=5",
+   "source": "뉴스탭",
+   "group": "한국 언론",
+   "date": 1797444473000,
+   "added": 1797447247245,
+   "cat": null,
+   "titleKo": "고려 수막새·신라 기마토우가 회화로…김희경, 뉴욕 첼시서 초대 개인전"
   },
   {
    "id": "https://talksport.com/football/4771751/chelsea-transfer-moroccan-messi-ibrahim-rabbaj/",
@@ -1319,6 +1353,17 @@
    "added": 1797430858687,
    "cat": "오피셜",
    "titleKo": "영국 언론: 첼시, 17세 유망주 이브라힘 라바지 재계약 협상 개시"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5YNmhaOTJpcU5sMmxwQXlvLWR1YmM2cThNUl9IaXdLdU5xa3Z5U1NRVkptRXV0YThIaDF5UGJDSThPTHdoVHBVcDZBN01GbHl3YzFiSmdTb1RaMzRYNmExQ3h6M0FUZms?oc=5",
+   "title": "LIVE! Chelsea News Blog: WEDNESDAY!",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5YNmhaOTJpcU5sMmxwQXlvLWR1YmM2cThNUl9IaXdLdU5xa3Z5U1NRVkptRXV0YThIaDF5UGJDSThPTHdoVHBVcDZBN01GbHl3YzFiSmdTb1RaMzRYNmExQ3h6M0FUZms?oc=5",
+   "source": "Si Phillips Talks Chelsea",
+   "group": "영국 언론",
+   "date": 1797410787000,
+   "added": 1797447247245,
+   "cat": null,
+   "titleKo": "라이브! 첼시 뉴스 블로그: 수요일!"
   },
   {
    "id": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPS0VENlNCOGd4M0hBLUFQYWFDbG82eGZLTUdtWEhPVncwQldQX3VJZ1MtZGk1X2VuUy1iQWtNWV85cHAxb0ViRGNoSkFiWFRHaXVUUlVRNXpDWXVTTy1fY0dJN1p0STlYRkVKZVVfYUsyZWMwU0FxZ1J0YmlrMk9jV2hodThJUGVTcVoycC1xMGF1SXQteUwyUVc2cFlnR3REQmNtV01n?oc=5",
@@ -4212,50 +4257,6 @@
    "added": 1797161267539,
    "cat": null,
    "titleKo": "마레스카 감독, 맨시티가 첼시와 3-3 무승부를 거둔 가운데 홀란드의 기회 놓침을 비판"
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBRclc5dUFFbENVV2lwMTBveHdJa3FrZE9hX05KWGFKSFZFTm9vbVVxTGR0NXJMbGprb2plWlhpdUxRYTVSNmdVSUg0TDVtNkhmdVU0SkN0WTV3VFRYMmlVbDFtVnlZSlFhZkdlQWpRNjM?oc=5",
-   "title": "'체포하겠어' 골 넣고 두 손을 등 뒤로…여성 12명 논란 \"선 넘지 않았다\" 당당한 첼시 듀오, 맨시티 폭격 후 작정하고 '수갑 세리머니'",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBRclc5dUFFbENVV2lwMTBveHdJa3FrZE9hX05KWGFKSFZFTm9vbVVxTGR0NXJMbGprb2plWlhpdUxRYTVSNmdVSUg0TDVtNkhmdVU0SkN0WTV3VFRYMmlVbDFtVnlZSlFhZkdlQWpRNjM?oc=5",
-   "source": "SPOTV NEWS",
-   "group": "한국 언론",
-   "date": 1797153420000,
-   "added": 1797156505522,
-   "cat": null,
-   "titleKo": "'체포하겠어' 골 넣고 두 손을 등 뒤로…여성 12명 논란 \"선 넘지 않았다\" 당당한 첼시 듀오, 맨시티 폭격 후 작정하고 '수갑 세리머니'"
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOQmt6V05jVzNmdWZ6X0VVdHFjSi1XQkljZDA1cDF6bllXOTRkYkZCWFltM2kxR1JOck9GUXF5Z2F2U3hDbmtKUTNkd3NIQmNyVGk2TEluTjFQRHlMUnRTb2hfbDVObFIyMUpNeDRCTmZOLTNXeDN1M3VoVFlINnUxOGo1NHppUQ?oc=5",
-   "title": "Chelsea - Nottingham Forest",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOQmt6V05jVzNmdWZ6X0VVdHFjSi1XQkljZDA1cDF6bllXOTRkYkZCWFltM2kxR1JOck9GUXF5Z2F2U3hDbmtKUTNkd3NIQmNyVGk2TEluTjFQRHlMUnRTb2hfbDVObFIyMUpNeDRCTmZOLTNXeDN1M3VoVFlINnUxOGo1NHppUQ?oc=5",
-   "source": "Flashscore.com",
-   "group": "영국 언론",
-   "date": 1797153010000,
-   "added": 1797156505521,
-   "cat": null,
-   "titleKo": "첼시 - 노팅엄 포레스트"
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5ITmFXaDdXdXMtQ0lMVnoxYmZmSW02UFdpU0QzWFYwNG54bnVUQ1BUbzlUN2xDQ0dDd3ZBeUx5b19GcmdWR1Z3VTBaN2hNc1BhZHdRN2Vvd0JIMHJwWDN6MGNhaXZ6bTlVY0ZDa1UyV1NBQVRPbG5qSkZfcG42dw?oc=5",
-   "title": "英 축구계 단독 충격 폭로! 호텔로 성매매 여성 2명 불러…첼시 파머·로저스 사건 얼마 지났다고",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5ITmFXaDdXdXMtQ0lMVnoxYmZmSW02UFdpU0QzWFYwNG54bnVUQ1BUbzlUN2xDQ0dDd3ZBeUx5b19GcmdWR1Z3VTBaN2hNc1BhZHdRN2Vvd0JIMHJwWDN6MGNhaXZ6bTlVY0ZDa1UyV1NBQVRPbG5qSkZfcG42dw?oc=5",
-   "source": "스포츠조선",
-   "group": "한국 언론",
-   "date": 1797152952000,
-   "added": 1797156505522,
-   "cat": null,
-   "titleKo": "英 축구계 단독 충격 폭로! 호텔로 성매매 여성 2명 불러…첼시 파머·로저스 사건 얼마 지났다고"
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMioAFBVV95cUxONkJHVy12czdtQVRISnF2MEJJWU41YVRJOGx2aFVCb0Z2N210LXVYNXRjVzBHM3Vmc0FmUzRXYkZwMTVLRFpNa1pHdU0wb2hlWDZOTUtYR292akZOUTRJUXpfRDFENkZBVHdwT3hGTjVYdXFoNEdlUU5PMG1rdmFKVWVKcXU5dUdKMjc2MFhUQVJsd0NDSEV3SWFZaHNNT0ow?oc=5",
-   "title": "Revealed: Your Player of the Match against Manchester City!",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxONkJHVy12czdtQVRISnF2MEJJWU41YVRJOGx2aFVCb0Z2N210LXVYNXRjVzBHM3Vmc0FmUzRXYkZwMTVLRFpNa1pHdU0wb2hlWDZOTUtYR292akZOUTRJUXpfRDFENkZBVHdwT3hGTjVYdXFoNEdlUU5PMG1rdmFKVWVKcXU5dUdKMjc2MFhUQVJsd0NDSEV3SWFZaHNNT0ow?oc=5",
-   "source": "첼시 공식",
-   "group": "공식·FotMob",
-   "date": 1797152400000,
-   "added": 1797161267540,
-   "cat": null,
-   "titleKo": "공개: 맨체스터 시티와의 경기에서 선정된 '오늘의 선수'!"
   }
  ]
 }
