@@ -1,5 +1,5 @@
 {
- "updated": 1797460217986,
+ "updated": 1797462124204,
  "stats": {
   "BBC Sport": 24,
   "Sky Sports": 3,
@@ -17,18 +17,18 @@
   "CaughtOffside": 1,
   "90min": 1,
   "The Athletic": 5,
-  "구글뉴스(영어)": "실패: 503",
+  "구글뉴스(영어)": "실패: 429",
   "인터풋볼": 0,
   "풋볼리스트": 1,
   "베스트일레븐": 2,
-  "구글뉴스(한국어)": "실패: 503",
+  "구글뉴스(한국어)": 15,
   "Talk Chelsea": 10,
   "Chelsea News": 10,
   "The Chelsea Blog": 10,
   "Chelsea Supporters Trust": 10,
-  "첼시 공식": "실패: 503",
+  "첼시 공식": 80,
   "FotMob": 10,
-  "이번 상대": "Aston Villa · 새 기사 0건"
+  "이번 상대": "Aston Villa · 새 기사 35건"
  },
  "match": {
   "id": "6135949337861911232",
@@ -844,6 +844,18 @@
  },
  "items": [
   {
+   "id": "https://www.football.london/chelsea-fc/news/chelsea-transfer-news-xabi-alonso-35066908",
+   "title": "Chelsea's savvy transfer decision gives Xabi Alonso new attacking option for January window",
+   "link": "https://www.football.london/chelsea-fc/news/chelsea-transfer-news-xabi-alonso-35066908",
+   "source": "football.london",
+   "group": "영국 언론",
+   "date": 1797460508000,
+   "image": "https://i2-prod.football.london/incoming/article35066916.ece/ALTERNATES/s615/0_GettyImages-2309576798.jpg",
+   "added": 1797462121400,
+   "cat": "이적",
+   "titleKo": "첼시의 현명한 이적 결정으로 사비 알론소 감독은 1월 이적 시장에서 새로운 공격 옵션을 얻게 되었습니다."
+  },
+  {
    "id": "https://www.skysports.com/football/oud-heverlee-leuven-ladies-vs-chelsea-women/report/578281",
    "title": "Chelsea emphatically secure WCL quarters spot with big win in Belgium",
    "link": "https://www.skysports.com/football/oud-heverlee-leuven-ladies-vs-chelsea-women/report/578281",
@@ -852,7 +864,8 @@
    "date": 1797458400000,
    "image": "https://e2.365dm.com/26/12/1920x1080/skysports-lola-brown-chelsea_7435036.jpg?20261216215851",
    "added": 1797460207226,
-   "cat": null
+   "cat": null,
+   "titleKo": "첼시, 벨기에 원정에서 대승을 거두며 WCL 8강 진출을 확정하다"
   },
   {
    "id": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBOVGtHY2lXSDhvX1NRbURDQzd5Y0ZsaGpvTG5LV3Z2M1hycU02TV96aDA3MU5oaF80S2tKYUM4THFXWjNTWDZOMm9jbW9BLXpPejZMbzQ2OGZhdmxscDY4?oc=5",
@@ -4244,18 +4257,6 @@
    "added": 1797161267538,
    "cat": "이적",
    "titleKo": "이적 소식 라이브: 아스널, 윌디즈 영입 문의, 누사 이적; 맨유의 새로운 영입 대상; 첼시, 리버풀 최신 소식"
-  },
-  {
-   "id": "https://www.football.london/chelsea-fc/fixtures-results/chelseas-next-five-fixtures-compared-35041345",
-   "title": "Chelsea's next five fixtures compared with Liverpool and Brighton as top-four race intensifies",
-   "link": "https://www.football.london/chelsea-fc/fixtures-results/chelseas-next-five-fixtures-compared-35041345",
-   "source": "football.london",
-   "group": "영국 언론",
-   "date": 1797159600000,
-   "image": "https://i2-prod.football.london/incoming/article35041351.ece/ALTERNATES/s615/0_GettyImages-2308392442.jpg",
-   "added": 1797161267538,
-   "cat": null,
-   "titleKo": "첼시의 다음 5경기 일정, 빅4 경쟁이 치열해지는 가운데 리버풀과 브라이턴과의 경기 비교"
   }
  ]
 }
