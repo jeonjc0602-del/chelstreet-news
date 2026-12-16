@@ -1,5 +1,5 @@
 {
- "updated": 1797456011855,
+ "updated": 1797458295825,
  "stats": {
   "BBC Sport": 24,
   "Sky Sports": 3,
@@ -12,7 +12,7 @@
   "Daily Mail": 3,
   "Telegraph": 7,
   "Independent": 0,
-  "Express": 0,
+  "Express": "실패: 403",
   "Sports Mole": 7,
   "CaughtOffside": 1,
   "90min": 1,
@@ -28,7 +28,7 @@
   "Chelsea Supporters Trust": 10,
   "첼시 공식": 80,
   "FotMob": 10,
-  "이번 상대": "Aston Villa · 새 기사 95건"
+  "이번 상대": "Aston Villa · 새 기사 96건"
  },
  "match": {
   "id": "6135949337861911232",
@@ -49,6 +49,16 @@
     "added": 1797456008557,
     "tag": "상대 소식",
     "titleKo": "리버풀, 서브웨이 플레이어스컵 8강에서 아스톤 빌라와 맞대결"
+   },
+   {
+    "id": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBOVGtHY2lXSDhvX1NRbURDQzd5Y0ZsaGpvTG5LV3Z2M1hycU02TV96aDA3MU5oaF80S2tKYUM4THFXWjNTWDZOMm9jbW9BLXpPejZMbzQ2OGZhdmxscDY4?oc=5",
+    "title": "Watch Ipswich Town vs Chelsea FC",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBOVGtHY2lXSDhvX1NRbURDQzd5Y0ZsaGpvTG5LV3Z2M1hycU02TV96aDA3MU5oaF80S2tKYUM4THFXWjNTWDZOMm9jbW9BLXpPejZMbzQ2OGZhdmxscDY4?oc=5",
+    "source": "Fubo",
+    "date": 1797455370000,
+    "added": 1797458292597,
+    "tag": "상대 소식",
+    "titleKo": "입스위치 타운 vs 첼시 FC 경기 시청하기"
    },
    {
     "id": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5EM21ldENrbl9MQmpQb2VIVGhsb2V6T2NWZl8yZ21LMmZUOGpORWhxNXg2WXY4ZHVtaFl5ZGRmTk4yV2FqcERSeTAyYmFkX1JkV05nNllyeGJvdjZTR0hkbnByRlZfdw?oc=5",
@@ -209,6 +219,16 @@
     "added": 1797421316031,
     "tag": "상대 소식",
     "titleKo": "애스턴 빌라와 워릭 비즈니스 스쿨, 차세대 스포츠 리더 양성을 위한 파트너십 체결"
+   },
+   {
+    "id": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQ0FZdnJjMndjVHFwTU82UXZMNThRZmxJLU9kUXZWbDRHX1VIei1IOXJ2Z3p3THJsSFNzc2FESFZoQVRkcTJlb2pCWkJSUmVGU3dWUVgtWFE0a2hMbDVtLVJBREk1aUNpdEc2cDE2MmNNT0I1T2R3RDlUWkViVmdaWWQ3T0NjOThhM0J2TnNYSVZSTG5OLW5WenFvQlFOTHNLcUVVTlYwMmMzNk0wMzdOenFQOUc?oc=5",
+    "title": "Chelsea vs Aston Villa preview: TV channel, kick-off time and how to watch | News | Official Site",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQ0FZdnJjMndjVHFwTU82UXZMNThRZmxJLU9kUXZWbDRHX1VIei1IOXJ2Z3p3THJsSFNzc2FESFZoQVRkcTJlb2pCWkJSUmVGU3dWUVgtWFE0a2hMbDVtLVJBREk1aUNpdEc2cDE2MmNNT0I1T2R3RDlUWkViVmdaWWQ3T0NjOThhM0J2TnNYSVZSTG5OLW5WenFvQlFOTHNLcUVVTlYwMmMzNk0wMzdOenFQOUc?oc=5",
+    "source": "Chelsea Football Club",
+    "date": 1797414116000,
+    "added": 1797458292597,
+    "tag": "라인업·팀뉴스",
+    "titleKo": "첼시 vs 아스톤 빌라 경기 프리뷰: TV 채널, 킥오프 시간 및 시청 방법 | 뉴스 | 공식 사이트"
    },
    {
     "id": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQS1QwLXdLZzNiSTJRT2F6UktBTExuQU9WYzcwRkt1aUoxakZiRlA1ZFFBRjNYSVpwaXZUWHU2NjBCUzdRQUEtRjltbDBVN2lOb1VhVFZsdEJmMmNxcmM5ZDZ1M1hVb05mNDZKa1pjY1RvNlJtQWVfS1RhWWhDTlE4dktmNGpIU203dzY4NzhUMW1NOURpZ0pqQmNNS0VoVGVKbVln?oc=5",
@@ -819,30 +839,21 @@
     "added": 1797323190727,
     "tag": "상대 소식",
     "titleKo": "잭슨, 코번트리 원정에서 해트트릭을 기록하며 아스톤 빌라의 6경기 무득점 행진을 마감하다"
-   },
-   {
-    "id": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE56dlZCcDhibEVQc3NuRzBqQm0tVXc1ajhHRXFmS0xZckF2Z0VtWjJ2VWFnZWJyeV9xbFFWZFlPOXFGT2hzTFd4T2wxMHU3Nm5KaDltcTNCMU1ENTFIdXJ4cFZNay1aTWtx?oc=5",
-    "title": "Aston Villa news: Nicolas Jackson shows his quality with Premier League treble",
-    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE56dlZCcDhibEVQc3NuRzBqQm0tVXc1ajhHRXFmS0xZckF2Z0VtWjJ2VWFnZWJyeV9xbFFWZFlPOXFGT2hzTFd4T2wxMHU3Nm5KaDltcTNCMU1ENTFIdXJ4cFZNay1aTWtx?oc=5",
-    "source": "BBC",
-    "date": 1797236986000,
-    "added": 1797383912814,
-    "tag": "상대 소식",
-    "titleKo": "애스턴 빌라 뉴스: 니콜라스 잭슨, 프리미어리그 해트트릭으로 자신의 기량 입증"
-   },
-   {
-    "id": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOYjNxSmt0N0VIYlVuSk5IdUxSZWpMVjNnT2hzYlU2WmpObFF0SGNJam13YldPdnlqS2hfVTkweU1NNGZUeUR1V2NnMkR3bDJobE0zcFNVZWFlX0lBeUU5Mm9hYkN5VkxDVWF6WTV0MGJ2ZDBEWVhsU0FVQllidS1VVDQtczdUeTdMUWR1dzZaSGhyb3BhQlJrSG5aUlNBWldFSkJMVE92dFFDQTZ5alZkM3RCdmZWRmVTQ2tHa3FqUmU4NUtDZDhWd0Q4alRvanZVbGJ2aHA5TldkdmtjX2VnNkFkeUpUTGpsQmNvdGZCWlA?oc=5",
-    "title": "Arsenal lift the mood at the Emirates as Aston Villa finally flex their muscles - Premier League hits and misses",
-    "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOYjNxSmt0N0VIYlVuSk5IdUxSZWpMVjNnT2hzYlU2WmpObFF0SGNJam13YldPdnlqS2hfVTkweU1NNGZUeUR1V2NnMkR3bDJobE0zcFNVZWFlX0lBeUU5Mm9hYkN5VkxDVWF6WTV0MGJ2ZDBEWVhsU0FVQllidS1VVDQtczdUeTdMUWR1dzZaSGhyb3BhQlJrSG5aUlNBWldFSkJMVE92dFFDQTZ5alZkM3RCdmZWRmVTQ2tHa3FqUmU4NUtDZDhWd0Q4alRvanZVbGJ2aHA5TldkdmtjX2VnNkFkeUpUTGpsQmNvdGZCWlA?oc=5",
-    "source": "Sky Sports",
-    "date": 1797236419000,
-    "added": 1797440516882,
-    "tag": "상대 소식",
-    "titleKo": "아스널, 에미레이츠 스타디움에서 분위기 전환에 성공. 애스턴 빌라는 마침내 저력을 발휘 - 프리미어리그의 성공과 실패"
    }
   ]
  },
  "items": [
+  {
+   "id": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBOVGtHY2lXSDhvX1NRbURDQzd5Y0ZsaGpvTG5LV3Z2M1hycU02TV96aDA3MU5oaF80S2tKYUM4THFXWjNTWDZOMm9jbW9BLXpPejZMbzQ2OGZhdmxscDY4?oc=5",
+   "title": "Watch Ipswich Town vs Chelsea FC",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBOVGtHY2lXSDhvX1NRbURDQzd5Y0ZsaGpvTG5LV3Z2M1hycU02TV96aDA3MU5oaF80S2tKYUM4THFXWjNTWDZOMm9jbW9BLXpPejZMbzQ2OGZhdmxscDY4?oc=5",
+   "source": "Fubo",
+   "group": "영국 언론",
+   "date": 1797455370000,
+   "added": 1797458291931,
+   "cat": null,
+   "titleKo": "입스위치 타운 vs 첼시 FC 경기 시청하기"
+  },
   {
    "id": "https://www.mirror.co.uk/sport/football/transfer-news/transfer-news-live-man-utd-37974711",
    "title": "Transfer news LIVE: Man Utd's £60m priority, Liverpool chase Chelsea target, anger at Man City",
@@ -1583,6 +1594,17 @@
    "added": 1797387194517,
    "cat": "이적",
    "titleKo": "리버풀 이적 소식: 첼시, 1월 이적 시장에서 프리미어리그로의 이적이 점쳐지는 라민 카마라에 대한 '결정'을 내리다"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1PYS1GNTB5ai1CVDJKSFhBbFNNY3lMbl9DdGd5SmptXzJBamdxckZlQVR2UVFudm5lWFdVSWFFdVNpSHl6el9V?oc=5",
+   "title": "신라·고려 유물의 현대적 변신… 김희경 작가, 뉴욕 첼시서 한국적 조형미 선보여 > 뉴스",
+   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1PYS1GNTB5ai1CVDJKSFhBbFNNY3lMbl9DdGd5SmptXzJBamdxckZlQVR2UVFudm5lWFdVSWFFdVNpSHl6el9V?oc=5",
+   "source": "한밭일보",
+   "group": "한국 언론",
+   "date": 1797385800000,
+   "added": 1797458291932,
+   "cat": null,
+   "titleKo": "신라·고려 유물의 현대적 변신… 김희경 작가, 뉴욕 첼시서 한국적 조형미 선보여 > 뉴스"
   },
   {
    "id": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9yblZaaVlDZ05kNnZjNDJCaUhEeExxbkh0X0tLMzlqZFcwcXNFanhGVVNBaXRULWZjN0RIbWVueXJqUmNKVGZjeWp4b0NDSjVlR2x4MzR1azJCLW5hTlE?oc=5",
@@ -4235,30 +4257,6 @@
    "added": 1797161267539,
    "cat": null,
    "titleKo": "아스널과 첼시, 89경기에서 65골을 넣은 이적료 1억 유로의 스트라이커를 \"주목\""
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9EaVV1emNCSDMycDBDVy1MTkFZNXotX2I5MkE5WlVWLTdvYU52bmNqSHZDdHRTRDNQRTBHbEk1RW01b1JzY1R6Uk1KbUFPajA?oc=5",
-   "title": "Newcastle, Arsenal and Chelsea chase QPR's 17-year-old forward Leon Scarlett",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9EaVV1emNCSDMycDBDVy1MTkFZNXotX2I5MkE5WlVWLTdvYU52bmNqSHZDdHRTRDNQRTBHbEk1RW01b1JzY1R6Uk1KbUFPajA?oc=5",
-   "source": "懂球帝",
-   "group": "영국 언론",
-   "date": 1797158940000,
-   "added": 1797222088445,
-   "cat": null,
-   "titleKo": "뉴캐슬, 아스널, 첼시가 QPR의 17세 공격수 레온 스칼렛을 영입하기 위해 경쟁 중"
-  },
-  {
-   "id": "https://talksport.com/football/4764878/mauricio-pochettino-transfer-wishlist-man-united-rudiger-toney/",
-   "title": "Mauricio Pochettino told three players who must be on Christmas wishlist including ex-Chelsea star",
-   "link": "https://talksport.com/football/4764878/mauricio-pochettino-transfer-wishlist-man-united-rudiger-toney/",
-   "source": "talkSPORT",
-   "group": "영국 언론",
-   "date": 1797158048000,
-   "added": 1797161267538,
-   "cat": null,
-   "titleKo": "마우리시오 포체티노 감독이 크리스마스 위시리스트에 포함되어야 할 세 명의 선수로 전 첼시 스타를 언급했습니다.",
-   "imgTried": true,
-   "image": "https://talksport.com/wp-content/uploads/2026/12/2026-27-league-phase-md6-1128601585.jpg?strip=all&quality=100&w=1920&h=1080&crop=1"
   }
  ]
 }
