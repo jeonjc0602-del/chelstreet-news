@@ -1,5 +1,5 @@
 {
- "updated": 1797458295825,
+ "updated": 1797460217986,
  "stats": {
   "BBC Sport": 24,
   "Sky Sports": 3,
@@ -12,23 +12,23 @@
   "Daily Mail": 3,
   "Telegraph": 7,
   "Independent": 0,
-  "Express": "실패: 403",
-  "Sports Mole": 7,
+  "Express": 0,
+  "Sports Mole": 6,
   "CaughtOffside": 1,
   "90min": 1,
   "The Athletic": 5,
-  "구글뉴스(영어)": 61,
+  "구글뉴스(영어)": "실패: 503",
   "인터풋볼": 0,
   "풋볼리스트": 1,
   "베스트일레븐": 2,
-  "구글뉴스(한국어)": 16,
+  "구글뉴스(한국어)": "실패: 503",
   "Talk Chelsea": 10,
   "Chelsea News": 10,
   "The Chelsea Blog": 10,
   "Chelsea Supporters Trust": 10,
-  "첼시 공식": 80,
+  "첼시 공식": "실패: 503",
   "FotMob": 10,
-  "이번 상대": "Aston Villa · 새 기사 96건"
+  "이번 상대": "Aston Villa · 새 기사 0건"
  },
  "match": {
   "id": "6135949337861911232",
@@ -843,6 +843,17 @@
   ]
  },
  "items": [
+  {
+   "id": "https://www.skysports.com/football/oud-heverlee-leuven-ladies-vs-chelsea-women/report/578281",
+   "title": "Chelsea emphatically secure WCL quarters spot with big win in Belgium",
+   "link": "https://www.skysports.com/football/oud-heverlee-leuven-ladies-vs-chelsea-women/report/578281",
+   "source": "Sky Sports",
+   "group": "영국 언론",
+   "date": 1797458400000,
+   "image": "https://e2.365dm.com/26/12/1920x1080/skysports-lola-brown-chelsea_7435036.jpg?20261216215851",
+   "added": 1797460207226,
+   "cat": null
+  },
   {
    "id": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBOVGtHY2lXSDhvX1NRbURDQzd5Y0ZsaGpvTG5LV3Z2M1hycU02TV96aDA3MU5oaF80S2tKYUM4THFXWjNTWDZOMm9jbW9BLXpPejZMbzQ2OGZhdmxscDY4?oc=5",
    "title": "Watch Ipswich Town vs Chelsea FC",
@@ -4245,18 +4256,6 @@
    "added": 1797161267538,
    "cat": null,
    "titleKo": "첼시의 다음 5경기 일정, 빅4 경쟁이 치열해지는 가운데 리버풀과 브라이턴과의 경기 비교"
-  },
-  {
-   "id": "https://www.caughtoffside.com/2026/12/13/arsenal-and-chelsea-closely-monitoring-e100m-rated-striker-with-65-goals-in-89-matches/",
-   "title": "Arsenal and Chelsea “closely monitoring” €100m-rated striker with 65 goals in 89 matches",
-   "link": "https://www.caughtoffside.com/2026/12/13/arsenal-and-chelsea-closely-monitoring-e100m-rated-striker-with-65-goals-in-89-matches/",
-   "source": "CaughtOffside",
-   "group": "영국 언론",
-   "date": 1797159600000,
-   "image": "https://icdn.caughtoffside.com/2026/09/arsenal-fc-v-chelsea-fc-premier-league-2026-27-1-5.jpg",
-   "added": 1797161267539,
-   "cat": null,
-   "titleKo": "아스널과 첼시, 89경기에서 65골을 넣은 이적료 1억 유로의 스트라이커를 \"주목\""
   }
  ]
 }
