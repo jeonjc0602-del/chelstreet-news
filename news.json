@@ -1,5 +1,5 @@
 {
- "updated": 1797451239771,
+ "updated": 1797453569704,
  "stats": {
   "BBC Sport": 24,
   "Sky Sports": 3,
@@ -8,7 +8,7 @@
   "football.london": 25,
   "Evening Standard": 4,
   "The Sun": 1,
-  "Mirror": 1,
+  "Mirror": 2,
   "Daily Mail": 3,
   "Telegraph": 7,
   "Independent": 0,
@@ -17,7 +17,7 @@
   "CaughtOffside": 1,
   "90min": 1,
   "The Athletic": 5,
-  "구글뉴스(영어)": 61,
+  "구글뉴스(영어)": 59,
   "인터풋볼": 0,
   "풋볼리스트": 1,
   "베스트일레븐": 2,
@@ -28,7 +28,7 @@
   "Chelsea Supporters Trust": 10,
   "첼시 공식": 80,
   "FotMob": 10,
-  "이번 상대": "Aston Villa · 새 기사 92건"
+  "이번 상대": "Aston Villa · 새 기사 94건"
  },
  "match": {
   "id": "6135949337861911232",
@@ -47,7 +47,8 @@
     "source": "BBC",
     "date": 1797449573000,
     "added": 1797451239244,
-    "tag": "상대 소식"
+    "tag": "상대 소식",
+    "titleKo": "애스턴 빌라 vs 셰필드 유나이티드: 여자 플레이어스컵 통계 및 상대 전적"
    },
    {
     "id": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOQ1JuclMxZkthV2ZkaTJQdms4Smctc2R5d0QwTUZER1BsMzVqSG5YMEVtVUpxX0dqRFNVLVEzNUdFZ2FxX2FGbGRmdFAzeURhMUdfUzNISUFQeEFRdFRHODRiUlpnMmVjTGtIX19BbzVkZFhjZlZtTjBBNUxfbXVNdmxJd0RSVHVKejJ0WUFtWmRxbkpiR0VrM0Z3TG9CdXA2d3N5UHFTaGhyWldHd3VScVc0ZFdwTkV4OU5wMmNWQmptajRvWF80RWxEYzlRbkRU?oc=5",
@@ -300,6 +301,16 @@
     "titleKo": "아스톤 빌라와의 경기를 앞둔 첼시의 모이세스 카이세도 체력 상태 업데이트"
    },
    {
+    "id": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPUnhkODJUcTdWTTBnR0JBU1ZPVVZUa2NtMTlseEw2d29WdHpVU1ZTSmhva2VwXzBjSGppOEZuN0NFeVRWa1lsM2NyU0VIWFRKVmRZRXhMUTNxUF9seVlkaGZ3UVRyS2d4cDJ3dFhzRzNNeWFTYTJPc2RyM3JaWDJlNU5LLUJJaXdqZWtBSEx2UWd4ZnFnT1Q2dg?oc=5",
+    "title": "Valentin Barco (Chelsea) on Rennes' radar for January",
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPUnhkODJUcTdWTTBnR0JBU1ZPVVZUa2NtMTlseEw2d29WdHpVU1ZTSmhva2VwXzBjSGppOEZuN0NFeVRWa1lsM2NyU0VIWFRKVmRZRXhMUTNxUF9seVlkaGZ3UVRyS2d4cDJ3dFhzRzNNeWFTYTJPc2RyM3JaWDJlNU5LLUJJaXdqZWtBSEx2UWd4ZnFnT1Q2dg?oc=5",
+    "source": "Tu Futbolero",
+    "date": 1797352127000,
+    "added": 1797453561626,
+    "tag": "상대 소식",
+    "titleKo": "발렌틴 바르코(첼시), 1월 이적 시장에서 렌의 관심을 받고 있음"
+   },
+   {
     "id": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5uUzM3YWhUbjVfSXJ6a2VsTzktN1ZxbEJ4YnVLeG1XblJZXzdPUEZzQWlobzlDTGxTSVVkNXF5eUp3Z21fVHEzaWdrTk9rVHlsUDduV1BDczVBa1JEYVNGRER3bDVSQVI0ckNRbEZRYWNBaFVCZlZ0cA?oc=5",
     "title": "Chelsea vs Aston Villa: Total Corners",
     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5uUzM3YWhUbjVfSXJ6a2VsTzktN1ZxbEJ4YnVLeG1XblJZXzdPUEZzQWlobzlDTGxTSVVkNXF5eUp3Z21fVHEzaWdrTk9rVHlsUDduV1BDczVBa1JEYVNGRER3bDVSQVI0ckNRbEZRYWNBaFVCZlZ0cA?oc=5",
@@ -308,6 +319,16 @@
     "added": 1797437920982,
     "tag": "상대 소식",
     "titleKo": "첼시 vs 아스톤 빌라: 총 코너킥 수"
+   },
+   {
+    "id": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQdjUwN1BYVnJ6eDgxX2ZXeUF2R3ItbktpUjJkckRMNElzLUVaaDNTek93ZkJFdEFDcXViQXpUdXBEZ0dOQllKU1RUU29adS1hQ0gyMFlDYUlvMmVTRXBSQ1BwdktIODFybnVHc0dfdEtBdk05ejUwTTFveFdxV3dKeEdlSEZCUUFLb0U0WHdDdmc5TUVzZ1haclUtcUE5ODI3VmVqMm4zWWhoTDFv?oc=5",
+    "title": "Envious glances as player shines at Aston Villa – Transfer mistake question raised",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQdjUwN1BYVnJ6eDgxX2ZXeUF2R3ItbktpUjJkckRMNElzLUVaaDNTek93ZkJFdEFDcXViQXpUdXBEZ0dOQllKU1RUU29adS1hQ0gyMFlDYUlvMmVTRXBSQ1BwdktIODFybnVHc0dfdEtBdk05ejUwTTFveFdxV3dKeEdlSEZCUUFLb0U0WHdDdmc5TUVzZ1haclUtcUE5ODI3VmVqMm4zWWhoTDFv?oc=5",
+    "source": "Sport Witness",
+    "date": 1797348795000,
+    "added": 1797453561626,
+    "tag": "상대 소식",
+    "titleKo": "아스톤 빌라에서 활약하는 선수에 대한 부러운 시선 – 이적 실수 논란 제기"
    },
    {
     "id": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOVXA3U1JtcXRxZnRwSHRYajh1MW5ZNXJBN1Q5TDNPTGlCTlBMUmRTczhoa2ZfeFE0eno2NUd5eXlXREVPMGladmpsSmotWlNQS1hxUUtaVm05d3dQdWxUOEhrSTloalhSbXNmYjBKYU5SYzQydm9Db3kwaVhXdVJSbGMtUlFHckw3azdsWFBKNlFlVl9DZ0JWTTZubS1COGdiYktnNDZUNEEtNzlGX3hhR2NjQlpkbHVhejlpOHlaMzdWZkxfZFROOXlLSHhzU1l6eHl1SXZyRFVoR0xCdHlodUthZWxrYlBUZnFJ?oc=5",
@@ -656,7 +677,8 @@
     "source": "Football365",
     "date": 1797253587000,
     "added": 1797451239244,
-    "tag": "상대 소식"
+    "tag": "상대 소식",
+    "titleKo": "니콜라스 잭슨, 첼시, 셔우드, 바이에른 뮌헨의 '기회 없음' 발언에 대한 반격"
    },
    {
     "id": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE00T0Z1SkRBenhQNHMyekVCbDd5LTJKRUpGY1RqTUZ6TkxHY2NuYmxFNkh2Z0pPUFpqYkRIN0RhVnVFVnhLbFFfX2J6d284elIzZnFFNEYxUQ?oc=5",
@@ -817,30 +839,57 @@
     "added": 1797279992730,
     "tag": "상대 소식",
     "titleKo": "머슨이 '실망'을 표하며 잭슨의 이적을 아쉬워하는 첼시 팬들"
-   },
-   {
-    "id": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQUE5ZUTRaRWhqSjZtZDBxeDI0Ykt4SGdmd3dNa2tYbzFITzRJa1Y2Z3FGZmdtOERjc0VpVHZtbXVvVnJ3WDI0ZTl5V1kzY0VTeF9DcFBPdU11SmZlLUJ2U3NGZi14MjM5MDJ1ZGZLNndMZmg1OTN0alo5akFLbmdNUTZveF8?oc=5",
-    "title": "Aston Villa should agree new John McGinn deal before it's too late",
-    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQUE5ZUTRaRWhqSjZtZDBxeDI0Ykt4SGdmd3dNa2tYbzFITzRJa1Y2Z3FGZmdtOERjc0VpVHZtbXVvVnJ3WDI0ZTl5V1kzY0VTeF9DcFBPdU11SmZlLUJ2U3NGZi14MjM5MDJ1ZGZLNndMZmg1OTN0alo5akFLbmdNUTZveF8?oc=5",
-    "source": "Yahoo Sports",
-    "date": 1797234660000,
-    "added": 1797238914079,
-    "tag": "상대 소식",
-    "titleKo": "아스톤 빌라는 너무 늦기 전에 존 맥긴과의 새로운 계약에 합의해야 합니다."
-   },
-   {
-    "id": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQOUtrSlNJWWVpUEVXOHEtUkJzc1BfekdpVTloT1QyZ2hJWHdfb3VVWXBCTFlEOEIwWVgtSGlGNW1pU01VX0V2S0pCQ08xYW5ta0haSzBERjNUUVkwU3Q1ODBiMDZFV1FvYmI4WWVCclNGU3hMdW45RGE4Q0lpSlZnMzlvdUU0VHlDdFRPWWIwX3Vsa2tCZFAyYnBiNnJyTjNQVzNEdGJoNnJaX2VkQjdjWWxYcnNKYVpweTlHWlFLcndaaDJ2TnVfYWl3WEh6dFB1cUl3?oc=5",
-    "title": "Chelsea injury update: Caicedo, Joao Pedro, Emegha latest return dates",
-    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQOUtrSlNJWWVpUEVXOHEtUkJzc1BfekdpVTloT1QyZ2hJWHdfb3VVWXBCTFlEOEIwWVgtSGlGNW1pU01VX0V2S0pCQ08xYW5ta0haSzBERjNUUVkwU3Q1ODBiMDZFV1FvYmI4WWVCclNGU3hMdW45RGE4Q0lpSlZnMzlvdUU0VHlDdFRPWWIwX3Vsa2tCZFAyYnBiNnJyTjNQVzNEdGJoNnJaX2VkQjdjWWxYcnNKYVpweTlHWlFLcndaaDJ2TnVfYWl3WEh6dFB1cUl3?oc=5",
-    "source": "London Evening Standard",
-    "date": 1797234508000,
-    "added": 1797245638950,
-    "tag": "라인업·팀뉴스",
-    "titleKo": "첼시 부상자 소식: 카이세도, 주앙 페드로, 에메가의 최근 복귀일"
    }
   ]
  },
  "items": [
+  {
+   "id": "https://www.mirror.co.uk/sport/football/transfer-news/transfer-news-live-man-utd-37974711",
+   "title": "Transfer news LIVE: Man Utd's £60m priority, Liverpool chase Chelsea target, anger at Man City",
+   "link": "https://www.mirror.co.uk/sport/football/transfer-news/transfer-news-live-man-utd-37974711",
+   "source": "Mirror",
+   "group": "영국 언론",
+   "date": 1797453030000,
+   "image": "https://i2-prod.mirror.co.uk/incoming/article37982242.ece/ALTERNATES/s615/0_imagemaker-2026-12-16T072609788.jpg",
+   "added": 1797453559705,
+   "cat": "이적",
+   "titleKo": "이적 시장 뉴스 실시간: 맨유의 6천만 파운드 우선 영입 대상, 리버풀이 첼시의 영입 대상을 노리다, 맨시티에 대한 분노"
+  },
+  {
+   "id": "https://www.talkchelsea.net/transfers/chelsea-aiming-to-avoid-spending-on-central-midfielder-january/",
+   "title": "Chelsea aiming to avoid spending big on central midfielder in January – despite rumours to the contrary",
+   "link": "https://www.talkchelsea.net/transfers/chelsea-aiming-to-avoid-spending-on-central-midfielder-january/",
+   "source": "Talk Chelsea",
+   "group": "팬 블로그",
+   "date": 1797452800000,
+   "image": "https://icdn.talkchelsea.net/wp-content/uploads/2026/12/Chelsea-FC-via-Getty-Images-414x278.jpg",
+   "added": 1797453559706,
+   "cat": null,
+   "titleKo": "첼시, 반대되는 소문에도 불구하고 1월 이적 시장에서 중앙 미드필더 영입에 많은 비용을 들이지 않으려 함"
+  },
+  {
+   "id": "https://www.talkchelsea.net/news-now/chelsea-not-likely-recall-despite-clause/",
+   "title": "Chelsea not likely to consider loan recall despite clause",
+   "link": "https://www.talkchelsea.net/news-now/chelsea-not-likely-recall-despite-clause/",
+   "source": "Talk Chelsea",
+   "group": "팬 블로그",
+   "date": 1797451680000,
+   "image": "https://icdn.talkchelsea.net/wp-content/uploads/2026/06/chelsea-fc-v-djurgarden-uefa-conference-league-2024-25-semi-final-second-leg-550x367.jpg",
+   "added": 1797453559706,
+   "cat": "이적",
+   "titleKo": "조항에도 불구하고 첼시가 임대 선수 복귀를 고려할 가능성은 낮음"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQeUE5eDZ6UmtkM1lYRnR6U0Y0Zm9YVWpMSWhfb1hQTFFuRGExdUpiT2FEQTlYY2o0eTNEM3N2TVNuSmthaXBfemJFSjVUc1JIODU2OXRZdDlvbjZWUE8zbU5mX1E4OVczWklkeTIxY2hmOG0takxrTE9GY0dJVUVvQVpaS01CWl9KVUNWbGJxT3JnM3lJLTlYalY4ZmJWdnhlMGVybGlNSjFtRm1PdkZtYUs4eUxDUE9CRmJiaXZIb0hfb2tkTkE?oc=5",
+   "title": "Watch Oud-Heverlee Leuven vs Chelsea FC Women live today: Who is broadcasting the match on TV and via live stream?",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQeUE5eDZ6UmtkM1lYRnR6U0Y0Zm9YVWpMSWhfb1hQTFFuRGExdUpiT2FEQTlYY2o0eTNEM3N2TVNuSmthaXBfemJFSjVUc1JIODU2OXRZdDlvbjZWUE8zbU5mX1E4OVczWklkeTIxY2hmOG0takxrTE9GY0dJVUVvQVpaS01CWl9KVUNWbGJxT3JnM3lJLTlYalY4ZmJWdnhlMGVybGlNSjFtRm1PdkZtYUs4eUxDUE9CRmJiaXZIb0hfb2tkTkE?oc=5",
+   "source": "Goal.com",
+   "group": "영국 언론",
+   "date": 1797450906000,
+   "added": 1797453559705,
+   "cat": null,
+   "titleKo": "오늘 열리는 아우드-헤버리 루벤 대 첼시 FC 여자팀 경기를 실시간으로 시청하세요. TV와 온라인 스트리밍으로 경기를 중계하는 곳은 어디인가요?"
+  },
   {
    "id": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQWWlneTE1Ml9pNG9udENmRjRQU1Jsdmw4UVBtUndvaE1VQldwSUpQaFZ5ZGVjMmdsa2hsQWNHaDFfSUV2Ny1HNDdaaXBDLVhmQWI3V3A0V0o3a3B4Y3dNRktBNVgzMzFHX29KdHByektBbm9vNEg3Y0o0cG5MNXpkUEd3endDUE5oTzZ1R2FrRGpGWlBmT0xrc0tVSENhbDJocVUwdlVHSWpCRmhFQ2NXdWlFbWxnZlJFT182VA?oc=5",
    "title": "Chelsea should reject Ishe Samuels-Smith offers, he is perfect for Xabi Alonso",
@@ -849,7 +898,8 @@
    "group": "영국 언론",
    "date": 1797450600000,
    "added": 1797451236398,
-   "cat": null
+   "cat": null,
+   "titleKo": "첼시는 이셰 사무엘스-스미스 영입 제안을 거절해야 합니다. 그는 사비 알론소 감독에게 완벽한 선수입니다."
   },
   {
    "id": "https://www.skysports.com/football/inter-milan-women-vs-arsenal-women/live/578279",
@@ -4209,51 +4259,6 @@
    "titleKo": "마우리시오 포체티노 감독이 크리스마스 위시리스트에 포함되어야 할 세 명의 선수로 전 첼시 스타를 언급했습니다.",
    "imgTried": true,
    "image": "https://talksport.com/wp-content/uploads/2026/12/2026-27-league-phase-md6-1128601585.jpg?strip=all&quality=100&w=1920&h=1080&crop=1"
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPdGJISjZFWnh4SjJ2U1VaZENZNE1XR3pOUW1MTHZ1TkFua3AzYnh2V2xRRi1QWFFza1dZajFtamM2clR6bS1TOHZDTEhrMnM4dmp5NnRrVDNTalVoMWR6aUNoMDJXVGZUc0JPb0t4UFJHWXZmZk9hbERiU0NrcHFuNjBKSW93Q0tlR25LcldDUzJIQXJSWno1WEdidWtVNnRhTGhJMkpuMWFxTHpMcTJDSzM3MmlMZHJOc0M3NzluNE5nLUlValp3?oc=5",
-   "title": "12월 13일 축구 속보: VAR 결정으로 첼시 - 맨시티 빅 매치 격화",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPdGJISjZFWnh4SjJ2U1VaZENZNE1XR3pOUW1MTHZ1TkFua3AzYnh2V2xRRi1QWFFza1dZajFtamM2clR6bS1TOHZDTEhrMnM4dmp5NnRrVDNTalVoMWR6aUNoMDJXVGZUc0JPb0t4UFJHWXZmZk9hbERiU0NrcHFuNjBKSW93Q0tlR25LcldDUzJIQXJSWno1WEdidWtVNnRhTGhJMkpuMWFxTHpMcTJDSzM3MmlMZHJOc0M3NzluNE5nLUlValp3?oc=5",
-   "source": "Laodong.vn",
-   "group": "한국 언론",
-   "date": 1797157559000,
-   "added": 1797222088446,
-   "cat": null,
-   "titleKo": "12월 13일 축구 속보: VAR 결정으로 첼시 - 맨시티 빅 매치 격화"
-  },
-  {
-   "id": "https://www.sportsmole.co.uk/football/chelsea/transfer-talk/feature/why-welbeck-still-has-chelsea-future-despite-clear-alonso-snub_611119.html",
-   "title": "Chelsea transfer news: Why Danny Welbeck still has Blues future despite clear Xabi Alonso snub",
-   "link": "https://www.sportsmole.co.uk/football/chelsea/transfer-talk/feature/why-welbeck-still-has-chelsea-future-despite-clear-alonso-snub_611119.html",
-   "source": "Sports Mole",
-   "group": "영국 언론",
-   "date": 1797157509000,
-   "image": "https://www.sportsmole.co.uk/thumbor/1W1s1OYsiqNcTNJYf5IFElP3Q8Q=/1200x0/smart/filters:format(webp)/https%3A%2F%2Fsportsmole-media-prod.s3.gra.io.cloud.ovh.net%2Fuploads%2F2026%2F12%2Ficonsport-373029-0008-6b1e688fe2b62682633165.jpg",
-   "added": 1797161267539,
-   "cat": "이적",
-   "titleKo": "첼시 이적 소식: 샤비 알론소가 명백히 거절했음에도 불구하고 대니 웰벡이 여전히 첼시에서 미래를 가질 수 있는 이유"
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPNG84dmJaMGFRek1RSVdtb2dVbXhWcGZsMDZxd3BxM0xuYXdWd0JILWlkUnQ1aUFwajQ1M204dF9Dd0RFLW12czliajltZVpaU0Zoa0FLUTI5enQ2ZGFZNnhjMmNPb01ELUJtRU1SX1dwd3E3RzNSZmIyV1RGQ0Q2NXlOVi0xM210aFFDSUIzQklNaTJVUTY5WnFJSGVDMEhEa3RiMnYwU1hsVHg3cXZCeXFpWm1Vakk1eHoxVFdNb2lCLUZSby1MV2hQM202ZkZPLVE?oc=5",
-   "title": "Sky Bet Man City v Chelsea Offer: Get 50/1 on Over 0.5 Goals",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPNG84dmJaMGFRek1RSVdtb2dVbXhWcGZsMDZxd3BxM0xuYXdWd0JILWlkUnQ1aUFwajQ1M204dF9Dd0RFLW12czliajltZVpaU0Zoa0FLUTI5enQ2ZGFZNnhjMmNPb01ELUJtRU1SX1dwd3E3RzNSZmIyV1RGQ0Q2NXlOVi0xM210aFFDSUIzQklNaTJVUTY5WnFJSGVDMEhEa3RiMnYwU1hsVHg3cXZCeXFpWm1Vakk1eHoxVFdNb2lCLUZSby1MV2hQM202ZkZPLVE?oc=5",
-   "source": "Oddschecker",
-   "group": "영국 언론",
-   "date": 1797156348000,
-   "added": 1797161267539,
-   "cat": null,
-   "titleKo": "Sky Bet 맨체스터 시티 vs 첼시 경기 오퍼: 0.5골 이상에 50/1 배당률 제공"
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOb1Zjck1SdWdjc3VZZzdIMTNFREVQanotb3ZVTkdqYnhjV0QtRmRQSVBjdHBxTFh0ZWVUUi1jQmJKbzhXT3R3LVJPcWEyZzk3aHNncjBmd2lIcTd0QWd2dE1jZlBJLTgyakFQVmwzNlgxVkhiYzVaUUpqbl81QmZmalRCMHBwbkMwMzhaTFlR?oc=5",
-   "title": "Bronze: We finally got the goals we deserved",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOb1Zjck1SdWdjc3VZZzdIMTNFREVQanotb3ZVTkdqYnhjV0QtRmRQSVBjdHBxTFh0ZWVUUi1jQmJKbzhXT3R3LVJPcWEyZzk3aHNncjBmd2lIcTd0QWd2dE1jZlBJLTgyakFQVmwzNlgxVkhiYzVaUUpqbl81QmZmalRCMHBwbkMwMzhaTFlR?oc=5",
-   "source": "첼시 공식",
-   "group": "공식·FotMob",
-   "date": 1797156000000,
-   "added": 1797264877781,
-   "cat": null,
-   "titleKo": "브론즈: 마침내 우리가 받을 자격이 있는 골을 넣었습니다."
   }
  ]
 }
