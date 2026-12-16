@@ -1,23 +1,23 @@
 {
- "updated": 1797430872392,
+ "updated": 1797433747786,
  "stats": {
   "BBC Sport": 24,
-  "Sky Sports": 2,
+  "Sky Sports": 3,
   "talkSPORT": 7,
   "The Guardian": "실패: 403",
   "football.london": 25,
   "Evening Standard": 4,
   "The Sun": 1,
-  "Mirror": 0,
+  "Mirror": 1,
   "Daily Mail": 2,
   "Telegraph": 7,
   "Independent": 0,
   "Express": 0,
-  "Sports Mole": 8,
+  "Sports Mole": 7,
   "CaughtOffside": 3,
   "90min": 1,
   "The Athletic": 5,
-  "구글뉴스(영어)": 64,
+  "구글뉴스(영어)": 63,
   "인터풋볼": 0,
   "풋볼리스트": 1,
   "베스트일레븐": 2,
@@ -26,9 +26,9 @@
   "Chelsea News": 10,
   "The Chelsea Blog": 10,
   "Chelsea Supporters Trust": 10,
-  "첼시 공식": "실패: 429",
+  "첼시 공식": 80,
   "FotMob": 10,
-  "이번 상대": "Aston Villa · 새 기사 96건"
+  "이번 상대": "Aston Villa · 새 기사 94건"
  },
  "match": {
   "id": "6135949337861911232",
@@ -40,6 +40,16 @@
   "kickoff": 1797883200000,
   "state": "pre",
   "items": [
+   {
+    "id": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBybWhaOGhfR3JNUHBRX3J3SU9xMTZqMzVKUjByaGpQcjktQURfd2lJYWNyQWQ2TlA4QWRfR1BUNThzRlhLSXhrbEE3M0tMVzk0OEstWWVmenNOeHlRcXl5OXBsN3JBNEI1STFLMjc5UHdfZHVsbHRzcDBB?oc=5",
+    "title": "Chelsea injury list: 6 essential updates amid Villa concerns",
+    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBybWhaOGhfR3JNUHBRX3J3SU9xMTZqMzVKUjByaGpQcjktQURfd2lJYWNyQWQ2TlA4QWRfR1BUNThzRlhLSXhrbEE3M0tMVzk0OEstWWVmenNOeHlRcXl5OXBsN3JBNEI1STFLMjc5UHdfZHVsbHRzcDBB?oc=5",
+    "source": "Dave.Sport",
+    "date": 1797432440000,
+    "added": 1797433739255,
+    "tag": "라인업·팀뉴스",
+    "titleKo": "첼시 부상자 명단: 아스톤 빌라전을 앞두고 우려되는 6명의 핵심 선수 관련 소식"
+   },
    {
     "id": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQbXQydVVzbGV4c0xaOVJwcFJ5RHBYejlldG9fVGpJU2RHNFdMZmZiTjBlRWM1LUtpUklnQ1YxRnNmbGJWcnFXcWd1S2dFRC1VRWtPV0h4aC1IWmFwVXBPU3BpaVlaSmV6X3RJWFJ0WS0tc3d4ZGxTa2Y1ZWtXY2ZYSENEOFNyVzJBVm55R3FPUkxxeTBvVTVLWE5KQQ?oc=5",
     "title": "William admits Aston Villa distracts him while George plays football",
@@ -829,16 +839,6 @@
     "added": 1797197765912,
     "tag": "상대 소식",
     "titleKo": "니콜라스 잭슨, 해트트릭 달성. 아스톤 빌라는 코번트리에 6골을 넣으며 승리"
-   },
-   {
-    "id": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE96WUJOcjdQQzhwNVN3SUhQY09BVTNTUGEwdFV4ZDFXYUVDajlLY3p3ZV9nQ0ZSSGMyOS1VbW1rWWE5SUpmVUdUakZsa0tzNW5PLUJXN0tPaW56Ym9XUlJtZWpPNk5QbmJI?oc=5",
-    "title": "Premier League: Coventry 0-6 Aston Villa - Frank Lampard post-match interview",
-    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE96WUJOcjdQQzhwNVN3SUhQY09BVTNTUGEwdFV4ZDFXYUVDajlLY3p3ZV9nQ0ZSSGMyOS1VbW1rWWE5SUpmVUdUakZsa0tzNW5PLUJXN0tPaW56Ym9XUlJtZWpPNk5QbmJI?oc=5",
-    "source": "BBC",
-    "date": 1797191042000,
-    "added": 1797215752017,
-    "tag": "상대 소식",
-    "titleKo": "프리미어리그: 코번트리 0-6 아스톤 빌라 - 프랭크 램퍼드 감독 경기 후 인터뷰"
    }
   ]
  },
@@ -857,6 +857,75 @@
    "image": "https://cdn.besteleven.com/news/photo/202612/314943_247212_1650.jpg"
   },
   {
+   "id": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQNU9DdmEzdVJKcElPeU85eUJYU3U3U240NmszY3ZJUmtVeDVzbDRnX2xRM2tHejdXY3ZVUl83QVRaZDVXZTFDSEdsVy1TM1dKWGhVNC1kdDM1RjZjQzFjMVB4bWpjTUhDN3pNUG5CQXNpd0lPYVNKQk5talk0eElwZzhoLXdkOE00Mm54WEI4V2RkT29wODFtb1I1a1g1YXVsWHlNbF82Tldac05mOHNpVFpUZzZkTC1xb3RWZXpzS3p2Q3dfMExsbmd1WldLNkhDNF9hMGl6Z28?oc=5",
+   "title": "Bandero Premium Tequila Takes Sports Marketing Strategy Global with Chelsea Football Club Agreement",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQNU9DdmEzdVJKcElPeU85eUJYU3U3U240NmszY3ZJUmtVeDVzbDRnX2xRM2tHejdXY3ZVUl83QVRaZDVXZTFDSEdsVy1TM1dKWGhVNC1kdDM1RjZjQzFjMVB4bWpjTUhDN3pNUG5CQXNpd0lPYVNKQk5talk0eElwZzhoLXdkOE00Mm54WEI4V2RkT29wODFtb1I1a1g1YXVsWHlNbF82Tldac05mOHNpVFpUZzZkTC1xb3RWZXpzS3p2Q3dfMExsbmd1WldLNkhDNF9hMGl6Z28?oc=5",
+   "source": "EIN News",
+   "group": "영국 언론",
+   "date": 1797433380000,
+   "added": 1797433737209,
+   "cat": null,
+   "titleKo": "반데로 프리미엄 테킬라, 첼시 축구 클럽과의 계약을 통해 스포츠 마케팅 전략을 전 세계로 확대"
+  },
+  {
+   "id": "https://www.bbc.co.uk/sport/football/articles/cqn4e9kmmd7ro?at_medium=RSS&at_campaign=rss",
+   "title": "Arsenal won title despite most injuries in Europe",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cqn4e9kmmd7ro?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "group": "영국 언론",
+   "date": 1797433209000,
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/e711/live/107f62c0-f95b-11f1-b36e-f5b06db2f034.jpg",
+   "added": 1797433737208,
+   "cat": null,
+   "titleKo": "아스널은 유럽에서 가장 많은 부상자가 있음에도 불구하고 우승을 차지했습니다."
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPSVdaUVZ2WGdvWUZuS2NGMnRUZGk2by1rUm55ZW9BWEY3Tm5uSGQzajhBa3ZTcXBaTDhyeUp6S2xFT2ZnbTdQcDZVcUF5MEJYVUJfS2hhYnNwal9zYnJybmFIYk1RbkFLSDJtemRhZmlSUEd5YkFoa1NEZmhTdE5kRFRZU1ZRRndMT1Z5em1ybUFiXzh2?oc=5",
+   "title": "Official: Wieke Kaptein signs new Chelsea FCW contract",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPSVdaUVZ2WGdvWUZuS2NGMnRUZGk2by1rUm55ZW9BWEY3Tm5uSGQzajhBa3ZTcXBaTDhyeUp6S2xFT2ZnbTdQcDZVcUF5MEJYVUJfS2hhYnNwal9zYnJybmFIYk1RbkFLSDJtemRhZmlSUEd5YkFoa1NEZmhTdE5kRFRZU1ZRRndMT1Z5em1ybUFiXzh2?oc=5",
+   "source": "Yahoo Sports",
+   "group": "영국 언론",
+   "date": 1797432914000,
+   "added": 1797433737209,
+   "cat": "오피셜",
+   "titleKo": "공식 발표: 비케 카프테인이 첼시 FCW와 새 계약 체결"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPY19XYU11S3l3Mm4zWjZWOWZzR21RdllncmNZaHRpaEozRmxWSDg3RmZndS0zaGdSM1M2Rl9EcjhQUFM3M0tmZEk2RklNOFhnaGhJRTZpZDUxMGtfOVNTaWNYVG1FdTM3RzdnckNUQTBkMVZ6eWJJWlc1WWIxbFJZRjhNamhJTHRIZGk0dThZQkV4VVFrZDFXdTlTdWlpTFNmZ1JZX2tNQnZrZ0lGZHc?oc=5",
+   "title": "Chelsea must now unleash Valentin Barco as midfield woes intensify",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPY19XYU11S3l3Mm4zWjZWOWZzR21RdllncmNZaHRpaEozRmxWSDg3RmZndS0zaGdSM1M2Rl9EcjhQUFM3M0tmZEk2RklNOFhnaGhJRTZpZDUxMGtfOVNTaWNYVG1FdTM3RzdnckNUQTBkMVZ6eWJJWlc1WWIxbFJZRjhNamhJTHRIZGk0dThZQkV4VVFrZDFXdTlTdWlpTFNmZ1JZX2tNQnZrZ0lGZHc?oc=5",
+   "source": "Football Insider",
+   "group": "영국 언론",
+   "date": 1797431781000,
+   "added": 1797433737209,
+   "cat": null,
+   "titleKo": "첼시, 미드필더진의 어려움이 심화됨에 따라 발렌틴 바르코를 투입해야"
+  },
+  {
+   "id": "https://www.football.london/chelsea-fc/news/chelsea-reminded-stamford-bridge-dilemma-35064118",
+   "title": "Chelsea reminded of Stamford Bridge dilemma as Newcastle make new stadium announcement",
+   "link": "https://www.football.london/chelsea-fc/news/chelsea-reminded-stamford-bridge-dilemma-35064118",
+   "source": "football.london",
+   "group": "영국 언론",
+   "date": 1797431066000,
+   "image": "https://i2-prod.football.london/incoming/article35064193.ece/ALTERNATES/s615/0_GettyImages-2305073109.jpg",
+   "added": 1797433737209,
+   "cat": "오피셜",
+   "titleKo": "뉴캐슬이 새로운 경기장 건설을 발표하면서 첼시에게 스탬퍼드 브리지 딜레마를 상기시킴"
+  },
+  {
+   "id": "https://www.mirror.co.uk/sport/football/news/elliot-anderson-moment-during-man-37984430",
+   "title": "Elliot Anderson moment during Man City vs Chelsea named as best of the weekend",
+   "link": "https://www.mirror.co.uk/sport/football/news/elliot-anderson-moment-during-man-37984430",
+   "source": "Mirror",
+   "group": "영국 언론",
+   "date": 1797430791000,
+   "image": "https://i2-prod.mirror.co.uk/incoming/article37984478.ece/ALTERNATES/s615/0_Manchester-City-v-Chelsea-FC-Premier-League-202627.jpg",
+   "added": 1797433737209,
+   "cat": null,
+   "titleKo": "맨체스터 시티와 첼시의 경기에서 엘리엇 앤더슨이 보여준 순간이 주말 최고의 순간으로 선정되었습니다."
+  },
+  {
    "id": "https://www.bbc.co.uk/sport/football/articles/c1kx39230dzo?at_medium=RSS&at_campaign=rss",
    "title": "When is the EFL Cup semi-final draw?",
    "link": "https://www.bbc.co.uk/sport/football/articles/c1kx39230dzo?at_medium=RSS&at_campaign=rss",
@@ -867,6 +936,18 @@
    "added": 1797430858686,
    "cat": null,
    "titleKo": "EFL컵 준결승 대진 추첨은 언제인가요?"
+  },
+  {
+   "id": "https://www.skysports.com/football/news/11095/13624483/liverpool-transfer-news-club-interested-in-monaco-midfielder-lamine-camara-ahead-of-january-window",
+   "title": "Liverpool eye Monaco midfielder previously targeted by Chelsea",
+   "link": "https://www.skysports.com/football/news/11095/13624483/liverpool-transfer-news-club-interested-in-monaco-midfielder-lamine-camara-ahead-of-january-window",
+   "source": "Sky Sports",
+   "group": "영국 언론",
+   "date": 1797429600000,
+   "image": "https://e1.365dm.com/26/09/1920x1080/skysports-lamine-camara-monaco_7338521.jpg?20260902095102",
+   "added": 1797433737209,
+   "cat": "이적",
+   "titleKo": "리버풀, 첼시가 관심을 보였던 AS 모나코 미드필더 영입 추진"
   },
   {
    "id": "https://www.thesun.co.uk/sport/41410430/chelsea-ezenwata-welbeck-emegha-joao-pedro/",
@@ -916,6 +997,17 @@
    "added": 1797430858687,
    "cat": "이적",
    "titleKo": "\"움직임이 있습니다\" – 파브리지오 로마노가 맨유와 첼시의 영입 대상에 대한 소식을 전합니다."
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZk9oSlRWV25EeTZwNTN4Y1JUdmlkTkliZVZlZE1NMUJfUGZjSVk1R1JEQ0tUdkZMLTl2cWNGMXZHZG5Ob003ZzdvVkJYbF82RlhHUHdMV3dXcWNtck1fYTJVaS1QNXlmWGZPa1NJd245b3VXUHF0aUZnQl8tczJiUFAwcmVJMjV3bXNlb3RXUkVDVHp2?oc=5",
+   "title": "Erin Cuthbert on Leuven: We know what is at stake",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZk9oSlRWV25EeTZwNTN4Y1JUdmlkTkliZVZlZE1NMUJfUGZjSVk1R1JEQ0tUdkZMLTl2cWNGMXZHZG5Ob003ZzdvVkJYbF82RlhHUHdMV3dXcWNtck1fYTJVaS1QNXlmWGZPa1NJd245b3VXUHF0aUZnQl8tczJiUFAwcmVJMjV3bXNlb3RXUkVDVHp2?oc=5",
+   "source": "첼시 공식",
+   "group": "공식·FotMob",
+   "date": 1797426000000,
+   "added": 1797433737210,
+   "cat": null,
+   "titleKo": "에린 커스버트, 루벤에 대해: 우리는 무엇이 걸려 있는지 알고 있습니다"
   },
   {
    "id": "https://talksport.com/football/4769222/chelsea-john-stones-transfer-inter-milan/",
@@ -1160,6 +1252,17 @@
    "added": 1797409368628,
    "cat": "이적",
    "titleKo": "첼시와 맨유, 1월 이적 시장을 앞두고 5,100만 파운드(약 850억 원)의 몸값을 자랑하는 잉글랜드 대표팀 수비수 영입에 '관심'"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOd0diUnZrS3gxWl9oS0Y3RU8yaWlidGxmbWd1TUloY280eFNUS2poYVg5VWIyWDJiU0x3aWpZd0k1ZE5fZ0Ric1VvQXIzVGV6WHZRZmgyNjZwT0ZUd0NQdkc5WGg3THdzSmZqU1FMbnEyZl9GVkFlX0ozOVozZW9EeFFTb0YtNHp0Y29GQXAzUk5SMEVsOVNvZ2pZZFdVNUxPVzc2V0NsRno1U1RUQzJGNnRCelk?oc=5",
+   "title": "Chelsea face Real Madrid and PSG fight for €40m Strasbourg star",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOd0diUnZrS3gxWl9oS0Y3RU8yaWlidGxmbWd1TUloY280eFNUS2poYVg5VWIyWDJiU0x3aWpZd0k1ZE5fZ0Ric1VvQXIzVGV6WHZRZmgyNjZwT0ZUd0NQdkc5WGg3THdzSmZqU1FMbnEyZl9GVkFlX0ozOVozZW9EeFFTb0YtNHp0Y29GQXAzUk5SMEVsOVNvZ2pZZFdVNUxPVzc2V0NsRno1U1RUQzJGNnRCelk?oc=5",
+   "source": "FootballTransfers.com",
+   "group": "영국 언론",
+   "date": 1797405900000,
+   "added": 1797433737209,
+   "cat": null,
+   "titleKo": "첼시, 레알 마드리드와 맞붙고 PSG는 스트라스부르의 4천만 유로 스타를 놓고 경쟁"
   },
   {
    "id": "https://chelsea.news/2026/12/colwills-opener-at-manchester-city-was-chelseas-7000th-league-goal/",
@@ -3343,6 +3446,17 @@
    "titleKo": "WSL: 첼시, 런던 더비에서 런던 시티 라이오네스를 상대로 5-1 대승을 거두며 우승 가능성을 입증"
   },
   {
+   "id": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOSGxjMWFtcm1BR21tWEIzaGN4X3FxQnNJYm91bVpWLUt2U2MtRXZYRWlhbXo0X3RrUmdZckd3Wm1iZDZBMmNqU1Y4eFd5UFNvZWNXMGsxbkdRbThtSTc1UDJXZl9WYndJOTFpSGZzZWZoYzJQU21LUlhmQjlmMTJ1aGw0VEx6MmE0aVctNzlHMDhBY3NOSUVQLXd2clFHSWpGWWN3UkI0cVk5bmxadGtiaE9MUThfYk5qYXJQNkUwcEp5eFlTTzdHb0JIVTZGMWpaQUFCb0VOeUhPYjg0RDBmTDhnQ01RODJLZjVCNzkwYWFjTFFDVk5Oa3AybVBPU2pCbFpkQUZubzkxdw?oc=5",
+   "title": "Chelsea WSL Nike Away Stadium Shirt 2026-27 with Girma 4 printing",
+   "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOSGxjMWFtcm1BR21tWEIzaGN4X3FxQnNJYm91bVpWLUt2U2MtRXZYRWlhbXo0X3RrUmdZckd3Wm1iZDZBMmNqU1Y4eFd5UFNvZWNXMGsxbkdRbThtSTc1UDJXZl9WYndJOTFpSGZzZWZoYzJQU21LUlhmQjlmMTJ1aGw0VEx6MmE0aVctNzlHMDhBY3NOSUVQLXd2clFHSWpGWWN3UkI0cVk5bmxadGtiaE9MUThfYk5qYXJQNkUwcEp5eFlTTzdHb0JIVTZGMWpaQUFCb0VOeUhPYjg0RDBmTDhnQ01RODJLZjVCNzkwYWFjTFFDVk5Oa3AybVBPU2pCbFpkQUZubzkxdw?oc=5",
+   "source": "첼시 공식",
+   "group": "공식·FotMob",
+   "date": 1797179020000,
+   "added": 1797433737210,
+   "cat": null,
+   "titleKo": "첼시 WSL 나이키 원정 경기장 유니폼 상의 2026-27, 기르마 4 프린트"
+  },
+  {
    "id": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBSMmpuYzBxSUlvMmY2T0dCM2JoMW5RbVVpZmFSQWFyM1o4c1hFOVJDU2RQVzhWWUVCX3QtLTBQRTM1NEc4LTF4by1NZw?oc=5",
    "title": "프리미어리그 15라운드, 맨시티·첼시 3-3 무승부",
    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBSMmpuYzBxSUlvMmY2T0dCM2JoMW5RbVVpZmFSQWFyM1o4c1hFOVJDU2RQVzhWWUVCX3QtLTBQRTM1NEc4LTF4by1NZw?oc=5",
@@ -4142,119 +4256,6 @@
    "titleKo": "엎치락뒤치락 어지러운 경기! 맨시티 3-3 첼시, 누구도 웃지 못한 승부",
    "imgTried": true,
    "image": "https://cdn.footballist.co.kr/news/thumbnail/202612/217931_184282_3234_v150.jpg"
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBaMWcyTG5jR3EwbnFiazZZYUs5c3FfMXNaZXhVRUdnWUdDS3ZzdDlyZ0hERkJvc2VRSExmcVVRcmlhUjhnby14WGljdWZ3U28?oc=5",
-   "title": "Alonso \"not happy at all\" with Chelsea draw at Man City as Emegha injury is \"a big blow\"",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBaMWcyTG5jR3EwbnFiazZZYUs5c3FfMXNaZXhVRUdnWUdDS3ZzdDlyZ0hERkJvc2VRSExmcVVRcmlhUjhnby14WGljdWZ3U28?oc=5",
-   "source": "懂球帝",
-   "group": "영국 언론",
-   "date": 1797148260000,
-   "added": 1797151421053,
-   "cat": "부상",
-   "titleKo": "알론소 감독, 맨시티와의 무승부에 \"전혀 만족하지 않는다\"며 에메가의 부상을 \"큰 타격\"이라고 표현"
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9wYTJjbEVQcWxzRVFsWUV2SFlqcEM5MW42R21JRjRINzZBemlsRGpTaE9qd1ZOd3k2eVhxUTItR0EyMWF6bFJxRVBobkxVRjQ?oc=5",
-   "title": "Bouaddi compared to Busquets and Rodri after 82 minutes in Man City's 3-3 draw with Chelsea",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9wYTJjbEVQcWxzRVFsWUV2SFlqcEM5MW42R21JRjRINzZBemlsRGpTaE9qd1ZOd3k2eVhxUTItR0EyMWF6bFJxRVBobkxVRjQ?oc=5",
-   "source": "懂球帝",
-   "group": "영국 언론",
-   "date": 1797148260000,
-   "added": 1797151421053,
-   "cat": null,
-   "titleKo": "부아디는 맨체스터 시티가 첼시와 3-3으로 비긴 경기에서 82분 동안 출전한 후 부스케츠와 로드리와 비교되었습니다."
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE4zc3BCSUJMNnZ5cE9qY3hvNFExNTVLLXoxcUZBaEEtalFUdXBwejdWWENGb3BqOUVVVGh2aG1XelhLVUpqVmdnSmhkWmM5a3c?oc=5",
-   "title": "Sam Barrott's four wrong calls in Man City 3-3 Chelsea, including allowed equaliser",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE4zc3BCSUJMNnZ5cE9qY3hvNFExNTVLLXoxcUZBaEEtalFUdXBwejdWWENGb3BqOUVVVGh2aG1XelhLVUpqVmdnSmhkWmM5a3c?oc=5",
-   "source": "懂球帝",
-   "group": "영국 언론",
-   "date": 1797148200000,
-   "added": 1797156505522,
-   "cat": null,
-   "titleKo": "샘 배럿 심판이 맨체스터 시티와 첼시의 3-3 무승부 경기에서 내린 네 가지 잘못된 판정(동점골 인정 포함)"
-  },
-  {
-   "id": "https://thechelseablog.com/2026/12/13/injury-blow-for-chelsea-as-emmanuel-emegha-forced-off-injured-against-man-city/",
-   "title": "Injury blow for Chelsea as Emmanuel Emegha forced off injured against Man City",
-   "link": "https://thechelseablog.com/2026/12/13/injury-blow-for-chelsea-as-emmanuel-emegha-forced-off-injured-against-man-city/",
-   "source": "The Chelsea Blog",
-   "group": "팬 블로그",
-   "date": 1797148066000,
-   "added": 1797151421053,
-   "cat": "부상",
-   "imgTried": true,
-   "image": "https://thechelseablog.com/wp-content/uploads/2026/12/manchester-city-v-chelsea-fc-premier-league-2026-27-1000x600.jpg",
-   "titleKo": "에마뉘엘 에메가가 맨체스터 시티와의 경기에서 부상으로 교체 아웃되면서 첼시에 타격"
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMibkFVX3lxTE80XzF2QWhzZmQ0RHdHOTNvWkk4b05rSmlBX0lkWVR2VVFOS0VrNXBPMUtaNnFCa1pWWk1Ic2p1MGRjS0pSalhpTlFnTXlfUzVlNFlETThfQXF3emszajJiaXJfWlM3cHNTRkFaYnJB?oc=5",
-   "title": "[26/27 프리미어리그 15R] 맨체스터 시티, 첼시와의 경기에서 3대 3 무승부",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE80XzF2QWhzZmQ0RHdHOTNvWkk4b05rSmlBX0lkWVR2VVFOS0VrNXBPMUtaNnFCa1pWWk1Ic2p1MGRjS0pSalhpTlFnTXlfUzVlNFlETThfQXF3emszajJiaXJfWlM3cHNTRkFaYnJB?oc=5",
-   "source": "데일리25",
-   "group": "한국 언론",
-   "date": 1797147587000,
-   "added": 1797151421053,
-   "cat": null,
-   "titleKo": "[26/27 프리미어리그 15R] 맨체스터 시티, 첼시와의 경기에서 3대 3 무승부"
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB4SFdLNlVIeldkaXlRNENBNUpsMEp3MV9NbVRUM0Q3WThQLXlGNWVBMzZFa3Q3Uktxbml5dGV1ay1JelBCcnYxSlVFZllyVjg?oc=5",
-   "title": "Man City vs Chelsea lineups: Maresca makes two changes, Alonso one for Etihad clash",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB4SFdLNlVIeldkaXlRNENBNUpsMEp3MV9NbVRUM0Q3WThQLXlGNWVBMzZFa3Q3Uktxbml5dGV1ay1JelBCcnYxSlVFZllyVjg?oc=5",
-   "source": "懂球帝",
-   "group": "영국 언론",
-   "date": 1797146400000,
-   "added": 1797151421053,
-   "cat": "프리뷰",
-   "titleKo": "맨체스터 시티 vs 첼시 선발 명단: 마레스카 감독, 에티하드 경기에서 두 명 교체, 알론소 감독은 한 명 교체"
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9Pb2Nwdkk3WVpYYUZqQkZhQUtCbUtRcDgzM0JUYjJwaXNwQmpURG9zZlgyN25kWWZQNDJxQ25sREtUeWxXZERPWEVmdmZaa2RmbFhmWmlLVQ?oc=5",
-   "title": "맨시티-첼시 3-3 무승부, 2023년 4-4 이후 첫 6골 난타전",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9Pb2Nwdkk3WVpYYUZqQkZhQUtCbUtRcDgzM0JUYjJwaXNwQmpURG9zZlgyN25kWWZQNDJxQ25sREtUeWxXZERPWEVmdmZaa2RmbFhmWmlLVQ?oc=5",
-   "source": "懂球帝",
-   "group": "한국 언론",
-   "date": 1797146100000,
-   "added": 1797182074113,
-   "cat": null,
-   "titleKo": "맨시티-첼시 3-3 무승부, 2023년 4-4 이후 첫 6골 난타전"
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQOEFSQ1FTTHB0T2VfVENOb0Y3NW1ZTlNiUG5iUWFwb1VUcUZ2UTBPRzR6YnVWVVVYdWlpSGVoODZKS21KTktWQzFlX1NWRnVaaXdZU2c2dEoyd213RzNiZUVjdUVaZElCVXZ0cDhaYUl4VzZaTnd3OEFVLWdQM2F6a2ZmZTBFQ2w0Zk83MjlZYVV1VTZFRFc5WFJCNDdyQ1RmWkFXc2E0S2FHVkMxYzJScWc1blJ2aC0ya2pMM0dDc2I1am9nSWp3?oc=5",
-   "title": "Ref Watch: Wrongly allowed goal among four Sam Barrott stinkers in Man City vs Chelsea",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQOEFSQ1FTTHB0T2VfVENOb0Y3NW1ZTlNiUG5iUWFwb1VUcUZ2UTBPRzR6YnVWVVVYdWlpSGVoODZKS21KTktWQzFlX1NWRnVaaXdZU2c2dEoyd213RzNiZUVjdUVaZElCVXZ0cDhaYUl4VzZaTnd3OEFVLWdQM2F6a2ZmZTBFQ2w0Zk83MjlZYVV1VTZFRFc5WFJCNDdyQ1RmWkFXc2E0S2FHVkMxYzJScWc1blJ2aC0ya2pMM0dDc2I1am9nSWp3?oc=5",
-   "source": "Football Insider",
-   "group": "영국 언론",
-   "date": 1797146100000,
-   "added": 1797156505522,
-   "cat": null,
-   "titleKo": "심판 관찰: 맨체스터 시티와 첼시의 경기에서 샘 배럿이 저지른 네 가지 실수 중 하나인 득점 오심"
-  },
-  {
-   "id": "https://www.football.london/chelsea-fc/news/cole-palmers-pointed-message-joao-35048905",
-   "title": "Cole Palmer's pointed message, Joao Pedro injury boost and a huge Chelsea week for Xabi Alonso",
-   "link": "https://www.football.london/chelsea-fc/news/cole-palmers-pointed-message-joao-35048905",
-   "source": "football.london",
-   "group": "영국 언론",
-   "date": 1797145200000,
-   "image": "https://i2-prod.football.london/incoming/article35048910.ece/ALTERNATES/s615/0_GettyImages-2309570882.jpg",
-   "added": 1797151421052,
-   "cat": "부상",
-   "titleKo": "콜 파머의 날카로운 메시지, 주앙 페드로의 부상 회복, 사비 알론소에게 있어 중요한 첼시와의 한 주"
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxORWY3dUZUdzZ4NVg0REhDZnU5N0djYlJlbjFlUW1jQldCREJIem0tUGVMaEdkYXBSYzQ3WmNJSTNUQlR5UnVWTC1sdWJkYTZOaERyZ19FWkJNSkM1ODBTaGZoS1pBQkFWa1AxS1AxZ0pZTV9ZVTJTSm5ZcHdKanpQbEtOQW5oa2owc3Jv?oc=5",
-   "title": "홀란드가 경기 종료 직전 페널티킥을 실축하면서 맨시티는 첼시와 극적인 무승부를 기록했다.",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxORWY3dUZUdzZ4NVg0REhDZnU5N0djYlJlbjFlUW1jQldCREJIem0tUGVMaEdkYXBSYzQ3WmNJSTNUQlR5UnVWTC1sdWJkYTZOaERyZ19FWkJNSkM1ODBTaGZoS1pBQkFWa1AxS1AxZ0pZTV9ZVTJTSm5ZcHdKanpQbEtOQW5oa2owc3Jv?oc=5",
-   "source": "Vietnam.vn",
-   "group": "한국 언론",
-   "date": 1797145185000,
-   "added": 1797151421053,
-   "cat": null,
-   "titleKo": "홀란드가 경기 종료 직전 페널티킥을 실축하면서 맨시티는 첼시와 극적인 무승부를 기록했다."
   }
  ]
 }
