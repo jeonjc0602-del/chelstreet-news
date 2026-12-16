@@ -1,5 +1,5 @@
 {
- "updated": 1797427705721,
+ "updated": 1797430872392,
  "stats": {
   "BBC Sport": 24,
   "Sky Sports": 2,
@@ -7,28 +7,28 @@
   "The Guardian": "실패: 403",
   "football.london": 25,
   "Evening Standard": 4,
-  "The Sun": 0,
+  "The Sun": 1,
   "Mirror": 0,
   "Daily Mail": 2,
   "Telegraph": 7,
   "Independent": 0,
   "Express": 0,
   "Sports Mole": 8,
-  "CaughtOffside": 2,
+  "CaughtOffside": 3,
   "90min": 1,
   "The Athletic": 5,
-  "구글뉴스(영어)": 63,
+  "구글뉴스(영어)": 64,
   "인터풋볼": 0,
   "풋볼리스트": 1,
   "베스트일레븐": 2,
-  "구글뉴스(한국어)": 14,
+  "구글뉴스(한국어)": 15,
   "Talk Chelsea": 10,
   "Chelsea News": 10,
   "The Chelsea Blog": 10,
   "Chelsea Supporters Trust": 10,
-  "첼시 공식": 80,
-  "FotMob": "실패: 403",
-  "이번 상대": "Aston Villa · 새 기사 97건"
+  "첼시 공식": "실패: 429",
+  "FotMob": 10,
+  "이번 상대": "Aston Villa · 새 기사 96건"
  },
  "match": {
   "id": "6135949337861911232",
@@ -57,7 +57,8 @@
     "source": "Sports Mole",
     "date": 1797420390000,
     "added": 1797427705002,
-    "tag": "상대 소식"
+    "tag": "상대 소식",
+    "titleKo": "애스턴 빌라 이적 소식: 우나이 에메리 감독이 '협상 시작'한 라리가 구단 소속의 방출 선수 영입에 박차를 가하다"
    },
    {
     "id": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQeDJGTmZCSmhYOE5DTWdsd01xNkc0Y25fN1dsNXJxSFNDT2M1UWR0OWJtdHk0RWFzNHBzMDY3VG9WUlB6bFBEYVBQck1FSmJxN3dQNDg4UTlPNjExaU1mQ1ZsYWwtM2FCbHNHUHdzeTBlV0VNZGhfbUNpRktSekRNSTllTQ?oc=5",
@@ -856,6 +857,42 @@
    "image": "https://cdn.besteleven.com/news/photo/202612/314943_247212_1650.jpg"
   },
   {
+   "id": "https://www.bbc.co.uk/sport/football/articles/c1kx39230dzo?at_medium=RSS&at_campaign=rss",
+   "title": "When is the EFL Cup semi-final draw?",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c1kx39230dzo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "group": "영국 언론",
+   "date": 1797429759000,
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/71fa/live/dc712160-a09c-11f1-8a1f-314a01485cf4.jpg",
+   "added": 1797430858686,
+   "cat": null,
+   "titleKo": "EFL컵 준결승 대진 추첨은 언제인가요?"
+  },
+  {
+   "id": "https://www.thesun.co.uk/sport/41410430/chelsea-ezenwata-welbeck-emegha-joao-pedro/",
+   "title": "Chelsea files: Wonderkid Chizzy Ezenwata knocking on first-team door and fans face festive fixture travel chaos",
+   "link": "https://www.thesun.co.uk/sport/41410430/chelsea-ezenwata-welbeck-emegha-joao-pedro/",
+   "source": "The Sun",
+   "group": "영국 언론",
+   "date": 1797429573000,
+   "image": "https://www.thesun.co.uk/wp-content%2Fuploads%2F2026%2F12%2FKS-Chelsea-files-161226-OP.png",
+   "added": 1797430858687,
+   "cat": null,
+   "titleKo": "첼시 소식: 원더키드 치지 에젠와타가 1군 진출을 노리고 있으며, 팬들은 연말연시 경기 일정으로 인한 이동 혼란에 직면해 있습니다."
+  },
+  {
+   "id": "https://www.standard.co.uk/sport/football/chelsea-fc-liverpool-penalty-var-b1309257.html",
+   "title": "Chelsea get review after Liverpool controversy as new verdict revealed",
+   "link": "https://www.standard.co.uk/sport/football/chelsea-fc-liverpool-penalty-var-b1309257.html",
+   "source": "Evening Standard",
+   "group": "영국 언론",
+   "date": 1797429349000,
+   "image": "https://static.standard.co.uk/2026/12/16/13/2302430597..?width=1200&auto=webp&crop=3%3A2",
+   "added": 1797430858687,
+   "cat": null,
+   "titleKo": "리버풀과의 논란 이후 새로운 판정이 내려지면서 첼시가 재심을 받게 되었습니다."
+  },
+  {
    "id": "http://www.footballist.co.kr/news/articleView.html?idxno=218001",
    "title": "‘서브 필요’ 첼시 대 ‘수비 전멸’ 맨유, PL 출신 센터백 영입전… “1월엔 안 팔아” 난항 예고",
    "link": "http://www.footballist.co.kr/news/articleView.html?idxno=218001",
@@ -869,6 +906,18 @@
    "image": "https://cdn.footballist.co.kr/news/thumbnail/202612/218001_184396_4539_v150.jpg"
   },
   {
+   "id": "https://www.caughtoffside.com/2026/12/16/nicolo-tresoldi-transfer-update-from-fabrizio-romano/",
+   "title": "“There is movement” – Fabrizio Romano provides update on Man United & Chelsea transfer target",
+   "link": "https://www.caughtoffside.com/2026/12/16/nicolo-tresoldi-transfer-update-from-fabrizio-romano/",
+   "source": "CaughtOffside",
+   "group": "영국 언론",
+   "date": 1797428735000,
+   "image": "https://icdn.caughtoffside.com/2026/12/COS-FeaturedHero-Image-Templates-8-1.jpg",
+   "added": 1797430858687,
+   "cat": "이적",
+   "titleKo": "\"움직임이 있습니다\" – 파브리지오 로마노가 맨유와 첼시의 영입 대상에 대한 소식을 전합니다."
+  },
+  {
    "id": "https://talksport.com/football/4769222/chelsea-john-stones-transfer-inter-milan/",
    "title": "Chelsea can fix major issue by signing 94-cap England international",
    "link": "https://talksport.com/football/4769222/chelsea-john-stones-transfer-inter-milan/",
@@ -878,7 +927,8 @@
    "added": 1797427703773,
    "cat": null,
    "imgTried": true,
-   "image": "https://talksport.com/wp-content/uploads/2026/12/2026-27-match-manchester-city-1129601644.jpg?strip=all&quality=100&w=1920&h=1080&crop=1"
+   "image": "https://talksport.com/wp-content/uploads/2026/12/2026-27-match-manchester-city-1129601644.jpg?strip=all&quality=100&w=1920&h=1080&crop=1",
+   "titleKo": "첼시, 잉글랜드 대표팀 94경기 출전 선수를 영입하여 주요 문제를 해결할 수 있다"
   },
   {
    "id": "https://www.sportsmole.co.uk/football/chelsea/news/kmi-panel-acknowledges-referee-var-errors-in-chelsea-liverpool-pl-game_611291.html",
@@ -889,7 +939,8 @@
    "date": 1797424953000,
    "image": "https://www.sportsmole.co.uk/thumbor/ZHHROFXndK7RfmSzFG9CkPFAIak=/1200x0/smart/filters:format(webp)/https%3A%2F%2Fsportsmole-media-prod.s3.gra.io.cloud.ovh.net%2Fuploads%2F2026%2F10%2Fxabi-alonso-alex-scott-email-sportmole-6acdd45daf58f530188022.png",
    "added": 1797427703773,
-   "cat": null
+   "cat": null,
+   "titleKo": "첼시 뉴스: KMI 패널, 리버풀과의 프리미어리그 경기에서 심판과 VAR의 중대한 실수 인정"
   },
   {
    "id": "https://www.standard.co.uk/sport/football/chelsea-fc-tottenham-liverpool-stars-risk-ban-b1309241.html",
@@ -900,7 +951,8 @@
    "date": 1797424383000,
    "image": "https://static.standard.co.uk/2026/12/16/12/24/mickyvandevenlevicolwillbradleybarcola.jpeg?width=1200&auto=webp&crop=3%3A2",
    "added": 1797427703773,
-   "cat": null
+   "cat": null,
+   "titleKo": "첼시, 토트넘, 리버풀의 스타 선수들이 중요한 경기를 앞두고 출전 정지 징계를 받을 위험에 처했습니다."
   },
   {
    "id": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQYmxMb0RGT1g4UHdIbW5MWkRGSTZjbDhMSmFTakNRTGN4Ymx0aDM3cGh5SjVsd2dDbnRYWmNydXl4UEhpUVhyU1d6UTdZTjVlTlZrVFZnMmdQR2p1cXFJNWJJYVAtaWtEWU5fVWtqcEtmSEVvTG8yVWYtWThUZXd3LThPRThwdDlnMFpRckxKcy10SjJTUi1sUDVpZHNzT3MtM2dN?oc=5",
@@ -910,7 +962,8 @@
    "group": "영국 언론",
    "date": 1797424383000,
    "added": 1797427703773,
-   "cat": null
+   "cat": null,
+   "titleKo": "첼시, 토트넘, 리버풀의 스타 선수들이 중요한 경기를 앞두고 출전 정지 징계를 받을 위험에 처했습니다."
   },
   {
    "id": "https://news.google.com/rss/articles/CBMilwFBVV95cUxObWxfVkdVSFBIYmlLV1JTQWplZkU5djJ3eVRqRl9FVVYzVFRIYnRBM3pDMW90cUpVLU5LM2FNWWRCM1diNnU3cmxyNWJxNHdIMkkwZFFlejdwZl8zNTNaQ3J4S0dFSWZ4cEpvY2pzeHhkN0VaSThVemJzSDVXQ2dFdEtIM1VmSEx6SE9HYy0xc0JiNUNCZERJ?oc=5",
@@ -920,7 +973,8 @@
    "group": "영국 언론",
    "date": 1797424320000,
    "added": 1797427703773,
-   "cat": "이적"
+   "cat": "이적",
+   "titleKo": "코모, 첼시 공격수 에메가 1월 임대 영입에 관심"
   },
   {
    "id": "https://www.besteleven.com/news/articleView.html?idxno=314936",
@@ -1037,6 +1091,17 @@
    "added": 1797415954062,
    "cat": "이적",
    "titleKo": "이적 시장 뉴스 라이브: 레알 마드리드가 킬리안 음바페 영입 협상을 시작할 예정이며, 첼시는 마누 코네 영입을 노리고 있습니다."
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBfWE1ER1JuLWFVQVZFXy1FcWF4X0N5X2tZclZGc2lVcXJpdlFJMHJQSE5CNzlaQXpxTXdmQzRnRzVOa242b0JkbkZXMkwwNm9JV19DWkg5MEM2cjE4UFBPUkcycw?oc=5",
+   "title": "영국 언론: 첼시, 17세 유망주 이브라힘 라바지 재계약 협상 개시",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBfWE1ER1JuLWFVQVZFXy1FcWF4X0N5X2tZclZGc2lVcXJpdlFJMHJQSE5CNzlaQXpxTXdmQzRnRzVOa242b0JkbkZXMkwwNm9JV19DWkg5MEM2cjE4UFBPUkcycw?oc=5",
+   "source": "AllFootball",
+   "group": "한국 언론",
+   "date": 1797411286000,
+   "added": 1797430858687,
+   "cat": "오피셜",
+   "titleKo": "영국 언론: 첼시, 17세 유망주 이브라힘 라바지 재계약 협상 개시"
   },
   {
    "id": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPS0VENlNCOGd4M0hBLUFQYWFDbG82eGZLTUdtWEhPVncwQldQX3VJZ1MtZGk1X2VuUy1iQWtNWV85cHAxb0ViRGNoSkFiWFRHaXVUUlVRNXpDWXVTTy1fY0dJN1p0STlYRkVKZVVfYUsyZWMwU0FxZ1J0YmlrMk9jV2hodThJUGVTcVoycC1xMGF1SXQteUwyUVc2cFlnR3REQmNtV01n?oc=5",
@@ -1366,7 +1431,8 @@
    "group": "영국 언론",
    "date": 1797360419000,
    "added": 1797427703773,
-   "cat": null
+   "cat": null,
+   "titleKo": "첼시와 아스널, 옥스퍼드 유소년 선수 영입 경쟁 선두 | 더 데일리 텔레그래프 - 스포츠"
   },
   {
    "id": "https://www.skysports.com/football/live-blog/11095/13208899/wsl-news-transfers-rumours-gossip-and-womens-football-latest",
@@ -4189,61 +4255,6 @@
    "added": 1797151421053,
    "cat": null,
    "titleKo": "홀란드가 경기 종료 직전 페널티킥을 실축하면서 맨시티는 첼시와 극적인 무승부를 기록했다."
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNVjZkdVhVaE9CME1qU2lQLWUyU09lREEweWNaaF9HYTV0ZTdQb3NmbjZ4eE9FdzBuOEp1N3FYbHdjemRNcHNJRTlzc2EwdDNia3JKbHNIejV0UHQ5MU02TjJZeUFEbFFDWFVpWXlSdVV4OWlodUxwUFVmVktxQzBabldFVVhsNUR3bkRGanIzLTJEdEdSSzhfcFdiZTFaQ0dVazRxVlp2ZlFEaVVuODJnZ0xXR2QwTU9GUHc5cDhqODFVRTV0ZHhLcE1lVHZGQnNU?oc=5",
-   "title": "How to watch Man City vs Chelsea: TV channel and live stream for Premier League today",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNVjZkdVhVaE9CME1qU2lQLWUyU09lREEweWNaaF9HYTV0ZTdQb3NmbjZ4eE9FdzBuOEp1N3FYbHdjemRNcHNJRTlzc2EwdDNia3JKbHNIejV0UHQ5MU02TjJZeUFEbFFDWFVpWXlSdVV4OWlodUxwUFVmVktxQzBabldFVVhsNUR3bkRGanIzLTJEdEdSSzhfcFdiZTFaQ0dVazRxVlp2ZlFEaVVuODJnZ0xXR2QwTU9GUHc5cDhqODFVRTV0ZHhLcE1lVHZGQnNU?oc=5",
-   "source": "London Evening Standard",
-   "group": "영국 언론",
-   "date": 1797144030000,
-   "added": 1797208766704,
-   "cat": null,
-   "titleKo": "맨체스터 시티 대 첼시 경기 시청 방법: 오늘 프리미어리그 경기 TV 채널 및 라이브 스트리밍"
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNRzlkZC0zTlJ5OEljM09Dbms4Y1Y4V3hvOEJMVDA0ZXZrWHQ4UmdUblpPLThJTkxoSFdjOXJCQS0zTGxCdUY5LWx3QTY4S0h2SExTeXNRWmxwZGZRbEZTeHJybVpoa0JUclVvSUpfbFhIQmJSYmtXQXkydWRuVWpTLXJLbC1IbjE4aFB3NjBKRQ?oc=5",
-   "title": "맨시티와 첼시의 경기는 3-3 무승부로 끝났고, 마레스카는 옛 소속팀을 상대로 승리할 기회를 놓쳤다.",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNRzlkZC0zTlJ5OEljM09Dbms4Y1Y4V3hvOEJMVDA0ZXZrWHQ4UmdUblpPLThJTkxoSFdjOXJCQS0zTGxCdUY5LWx3QTY4S0h2SExTeXNRWmxwZGZRbEZTeHJybVpoa0JUclVvSUpfbFhIQmJSYmtXQXkydWRuVWpTLXJLbC1IbjE4aFB3NjBKRQ?oc=5",
-   "source": "Vietnam.vn",
-   "group": "한국 언론",
-   "date": 1797143991000,
-   "added": 1797144089350,
-   "cat": null,
-   "titleKo": "맨시티와 첼시의 경기는 3-3 무승부로 끝났고, 마레스카는 옛 소속팀을 상대로 승리할 기회를 놓쳤다."
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9kUXFqWHhEZUVSNldLMjh1ZFVSUU9qREVtZW1KZUZ3VHV3bEhfSUxyZUdtdWR0cENpaVJEcWR2bU1BZEs0RWZNRldsVk5YSlU?oc=5",
-   "title": "Maresca, 맨시티-첼시 3-3 무승부 후 \"VAR, 두 골 판정 모두 정확했다\"",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9kUXFqWHhEZUVSNldLMjh1ZFVSUU9qREVtZW1KZUZ3VHV3bEhfSUxyZUdtdWR0cENpaVJEcWR2bU1BZEs0RWZNRldsVk5YSlU?oc=5",
-   "source": "懂球帝",
-   "group": "한국 언론",
-   "date": 1797143640000,
-   "added": 1797190138618,
-   "cat": null,
-   "titleKo": "Maresca, 맨시티-첼시 3-3 무승부 후 \"VAR, 두 골 판정 모두 정확했다\""
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFAyQ1Z0U3EwRmpJeENwRE10YW9NV2FBUG1KTjdfUUM2TVV0VThncU1ud2R4RUp3NEsyYzl3TkhJSXhnMEsxWmxScGtIZlVOT1k?oc=5",
-   "title": "Maresca: VAR told me both Chelsea and Man City goals in 3-3 draw were correct",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFAyQ1Z0U3EwRmpJeENwRE10YW9NV2FBUG1KTjdfUUM2TVV0VThncU1ud2R4RUp3NEsyYzl3TkhJSXhnMEsxWmxScGtIZlVOT1k?oc=5",
-   "source": "懂球帝",
-   "group": "영국 언론",
-   "date": 1797143640000,
-   "added": 1797144089350,
-   "cat": null,
-   "titleKo": "마레스카: VAR은 3-3 무승부 경기에서 첼시와 맨시티의 골이 모두 정당했다고 말했습니다."
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9tVC1TTGpod0IzT3UzaE1wb2d2RlYwM3BLR2Mya05PaTROZkRiVTFXclR3anRjS24tR3JzWWdrTkZpczFMVkpSNHZSeTRPS1E?oc=5",
-   "title": "Elliot Anderson, 맨체스터 시티 3-3 첼시 무승부 후 VAR 불만 대신 반등 다짐",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9tVC1TTGpod0IzT3UzaE1wb2d2RlYwM3BLR2Mya05PaTROZkRiVTFXclR3anRjS24tR3JzWWdrTkZpczFMVkpSNHZSeTRPS1E?oc=5",
-   "source": "懂球帝",
-   "group": "한국 언론",
-   "date": 1797141900000,
-   "added": 1797177963745,
-   "cat": null,
-   "titleKo": "Elliot Anderson, 맨체스터 시티 3-3 첼시 무승부 후 VAR 불만 대신 반등 다짐"
   }
  ]
 }
