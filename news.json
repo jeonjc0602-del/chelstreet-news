@@ -1,5 +1,5 @@
 {
- "updated": 1797506789752,
+ "updated": 1797509081989,
  "stats": {
   "BBC Sport": 24,
   "Sky Sports": 2,
@@ -7,17 +7,17 @@
   "The Guardian": "실패: 403",
   "football.london": 25,
   "Evening Standard": 7,
-  "The Sun": 2,
+  "The Sun": 3,
   "Mirror": 1,
   "Daily Mail": 3,
   "Telegraph": 7,
   "Independent": 1,
-  "Express": 0,
+  "Express": "실패: 403",
   "Sports Mole": 4,
   "CaughtOffside": 0,
   "90min": 1,
   "The Athletic": 5,
-  "구글뉴스(영어)": 60,
+  "구글뉴스(영어)": 58,
   "인터풋볼": 0,
   "풋볼리스트": 1,
   "베스트일레븐": 3,
@@ -28,7 +28,7 @@
   "Chelsea Supporters Trust": 10,
   "첼시 공식": 80,
   "FotMob": 10,
-  "이번 상대": "Aston Villa · 새 기사 103건"
+  "이번 상대": "Aston Villa · 새 기사 98건"
  },
  "match": {
   "id": "6135949337861911232",
@@ -857,6 +857,40 @@
    "image": "https://cdn.besteleven.com/news/photo/202612/314981_247310_2035.jpg"
   },
   {
+   "id": "https://news.google.com/rss/articles/CBMingFBVV95cUxQX1NHSGpYZXM0aHJEZkN3NjRKd3ZpR0JQbUxoOVZmWWdWWExuNWFDSnVvOUluWTJUekpfdEV1U1RDWE90WWEtSmlIM0xzblBoYzNBVjJ1MFBFdDVFWFZWWWFZOUxFZ2p2dThwRUhqMmNoa3BEU2dBR2VtVWc1Szh0eEJOc2hNTXJNaHNGWndsWE9VTlVpTzNNa0RjRnNaQQ?oc=5",
+   "title": "Classic Match: Everton 2-3 Chelsea | Video | Official Site",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQX1NHSGpYZXM0aHJEZkN3NjRKd3ZpR0JQbUxoOVZmWWdWWExuNWFDSnVvOUluWTJUekpfdEV1U1RDWE90WWEtSmlIM0xzblBoYzNBVjJ1MFBFdDVFWFZWWWFZOUxFZ2p2dThwRUhqMmNoa3BEU2dBR2VtVWc1Szh0eEJOc2hNTXJNaHNGWndsWE9VTlVpTzNNa0RjRnNaQQ?oc=5",
+   "source": "Chelsea Football Club",
+   "group": "영국 언론",
+   "date": 1797508900000,
+   "added": 1797509077418,
+   "cat": "오피셜",
+   "titleKo": "클래식 매치: 에버턴 2-3 첼시 | 동영상 | 공식 사이트"
+  },
+  {
+   "id": "https://www.thesun.co.uk/sport/41419804/chelsea-wonderkid-moroccan-messi-four-teams-transfer/",
+   "title": "Chelsea face fight to keep wonderkid, 17, dubbed the ‘Moroccan Messi’ as ‘four teams circle for transfer’",
+   "link": "https://www.thesun.co.uk/sport/41419804/chelsea-wonderkid-moroccan-messi-four-teams-transfer/",
+   "source": "The Sun",
+   "group": "영국 언론",
+   "date": 1797508019000,
+   "image": "https://www.thesun.co.uk/wp-content%2Fuploads%2F2026%2F12%2Fibrahim-rabbaj-chelsea-fc-u19-1129930785.jpg?quality%3D90%26strip%3Dall",
+   "added": 1797509077418,
+   "cat": "이적",
+   "titleKo": "첼시, '모로코의 메시'로 불리는 17세 원더키드를 지키기 위한 싸움에 직면. '4개 팀이 이적을 노리고 있음'"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1Yem00ZGF0Y3I1Rlpib0N1a2Z2ekNETUpQRV9iR3ZYUDRGcnJ5MkNZaWhBZlZ6bHI5b2h5cUQ2US1VbWlkR282RkMzZ3RMU1FaX1FEcUVOOXlPQnNkRGdyWkNSdFk4dVFkZHh5UTB0RTNDYlVxREpHVkhDLXN0dw?oc=5",
+   "title": "Top Lampard Goals | Video",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1Yem00ZGF0Y3I1Rlpib0N1a2Z2ekNETUpQRV9iR3ZYUDRGcnJ5MkNZaWhBZlZ6bHI5b2h5cUQ2US1VbWlkR282RkMzZ3RMU1FaX1FEcUVOOXlPQnNkRGdyWkNSdFk4dVFkZHh5UTB0RTNDYlVxREpHVkhDLXN0dw?oc=5",
+   "source": "첼시 공식",
+   "group": "공식·FotMob",
+   "date": 1797507905000,
+   "added": 1797509077419,
+   "cat": null,
+   "titleKo": "램퍼드의 최고 골 | 동영상"
+  },
+  {
    "id": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNWDVKd1FpUmd2a096OE91bkNHVm9pTS1lOGg3ZEg1dUZGREtqTnpNT01CRHBFNDU0eEpoWmJhV3o4NUQ3LVdiX3IyN3NJUFZ5aTlRZEZmN0YwaklXV1dNQ2dMMl9hRmxSNWpYZ1RqcDNoYUhVeXhmdjdjRzJYM1M5MWxObHFHZmlqX29ITnIzakxJeVEyMFBVV3duQVhMUTA?oc=5",
    "title": "Linglong and Azpilicueta host third Chelsea FC event in Chengdu",
    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNWDVKd1FpUmd2a096OE91bkNHVm9pTS1lOGg3ZEg1dUZGREtqTnpNT01CRHBFNDU0eEpoWmJhV3o4NUQ3LVdiX3IyN3NJUFZ5aTlRZEZmN0YwaklXV1dNQ2dMMl9hRmxSNWpYZ1RqcDNoYUhVeXhmdjdjRzJYM1M5MWxObHFHZmlqX29ITnIzakxJeVEyMFBVV3duQVhMUTA?oc=5",
@@ -1043,6 +1077,17 @@
    "added": 1797490461639,
    "cat": null,
    "titleKo": "프리미어 리그 16라운드 경기 일정: 리버풀 vs 토트넘, 아스널 vs 맨체스터 유나이티드, 첼시 vs 아스톤 빌라"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNSWJ1OTA3TnhnamN6QWgzV19la1VmN3dYX2VsZFJSV21XbGdTenV6anZxellEc2IxTzljNGRnNjdydmhMdkthNkJZU2ttQlVMcExSTzR1Tmxwb1JfX0U2QnhzVHZQV3pFYVhWc2ZMUHBlNUpRR1JOdlVwVkhMcUF0LVJvZ0dRS00?oc=5",
+   "title": "Cuthbert: I'm buzzing for Nelly and Lola",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNSWJ1OTA3TnhnamN6QWgzV19la1VmN3dYX2VsZFJSV21XbGdTenV6anZxellEc2IxTzljNGRnNjdydmhMdkthNkJZU2ttQlVMcExSTzR1Tmxwb1JfX0U2QnhzVHZQV3pFYVhWc2ZMUHBlNUpRR1JOdlVwVkhMcUF0LVJvZ0dRS00?oc=5",
+   "source": "첼시 공식",
+   "group": "공식·FotMob",
+   "date": 1797487282000,
+   "added": 1797509077419,
+   "cat": null,
+   "titleKo": "커스버트: 넬리와 롤라가 정말 기대되네요."
   },
   {
    "id": "https://www.football.london/chelsea-fc/news/joao-pedro-latest-january-transfer-35064649",
@@ -1891,6 +1936,17 @@
    "added": 1797415954062,
    "cat": "이적",
    "titleKo": "이적 시장 뉴스 라이브: 레알 마드리드가 킬리안 음바페 영입 협상을 시작할 예정이며, 첼시는 마누 코네 영입을 노리고 있습니다."
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE02RW1xOTRNRjl5cFhqUmhJcTZRcGJmdlpiY3RmMzBPOGctMFowSFlVVnZLbGhaVmNjMWtGYzk1dkRnUnU4Uzg5bHZaOGJodlU?oc=5",
+   "title": "Chelsea's £288m summer spend assessed: Morgan Rogers rated best signing",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE02RW1xOTRNRjl5cFhqUmhJcTZRcGJmdlpiY3RmMzBPOGctMFowSFlVVnZLbGhaVmNjMWtGYzk1dkRnUnU4Uzg5bHZaOGJodlU?oc=5",
+   "source": "懂球帝",
+   "group": "영국 언론",
+   "date": 1797411900000,
+   "added": 1797509077418,
+   "cat": null,
+   "titleKo": "첼시의 2억 8,800만 파운드 여름 이적 시장 지출 평가: 모건 로저스가 최고의 영입으로 평가받음"
   },
   {
    "id": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBfWE1ER1JuLWFVQVZFXy1FcWF4X0N5X2tZclZGc2lVcXJpdlFJMHJQSE5CNzlaQXpxTXdmQzRnRzVOa242b0JkbkZXMkwwNm9JV19DWkg5MEM2cjE4UFBPUkcycw?oc=5",
@@ -4207,61 +4263,6 @@
    "added": 1797197763493,
    "cat": "인터뷰",
    "titleKo": "로메오 라비아, 첼시가 맨체스터 시티와의 경기에서 3-3 무승부를 거둔 것은 팀의 성격을 보여준 것이라고 말함"
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNcUhjNWRZVFFtT3h6bkJhYzRzZkp0YmFQWm9Ya1ZEOHNEdzl3a0tGWUlUMDhTbXBGTFc0UGtUenZaZzNSTVljYXE2bE5FNXNGX0N5blN3M0xPcFdldVJFenlwdk5JNE1la2I3aGZUUDdTakQ3OUJSVG0tc0d6dVBiS1RGbVhnQktoZXc4aG9TWTdHckE5YWRaMA?oc=5",
-   "title": "Alyssa Thompson: Being a Chelsea player is an honour | News | Official Site",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNcUhjNWRZVFFtT3h6bkJhYzRzZkp0YmFQWm9Ya1ZEOHNEdzl3a0tGWUlUMDhTbXBGTFc0UGtUenZaZzNSTVljYXE2bE5FNXNGX0N5blN3M0xPcFdldVJFenlwdk5JNE1la2I3aGZUUDdTakQ3OUJSVG0tc0d6dVBiS1RGbVhnQktoZXc4aG9TWTdHckE5YWRaMA?oc=5",
-   "source": "Chelsea Football Club",
-   "group": "영국 언론",
-   "date": 1797181200000,
-   "added": 1797201644998,
-   "cat": "오피셜",
-   "titleKo": "알리사 톰프슨: 첼시 선수로 활약하는 것은 영광입니다 | 뉴스 | 공식 사이트"
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5IMnVXNl94eGdmdU5fbWlnQUN2ajRVTEtRN3JoQmhYaUxSUi1INVFQRkptU2lMZjVQWl8xTHhvc1VpdzdvaFR4elpURHZjdlBoMTlrVE55WTZ5emItdUNNY3NfQmlhcjYwOEdCV3U0cTROSVlJ?oc=5",
-   "title": "WSL: Chelsea turn London derby hype vs London City Lionesses into 5-1 statement win",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5IMnVXNl94eGdmdU5fbWlnQUN2ajRVTEtRN3JoQmhYaUxSUi1INVFQRkptU2lMZjVQWl8xTHhvc1VpdzdvaFR4elpURHZjdlBoMTlrVE55WTZ5emItdUNNY3NfQmlhcjYwOEdCV3U0cTROSVlJ?oc=5",
-   "source": "Her Football Hub",
-   "group": "영국 언론",
-   "date": 1797179667000,
-   "added": 1797245636842,
-   "cat": null,
-   "titleKo": "WSL: 첼시, 런던 더비에서 런던 시티 라이오네스를 상대로 5-1 대승을 거두며 우승 가능성을 입증"
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOSGxjMWFtcm1BR21tWEIzaGN4X3FxQnNJYm91bVpWLUt2U2MtRXZYRWlhbXo0X3RrUmdZckd3Wm1iZDZBMmNqU1Y4eFd5UFNvZWNXMGsxbkdRbThtSTc1UDJXZl9WYndJOTFpSGZzZWZoYzJQU21LUlhmQjlmMTJ1aGw0VEx6MmE0aVctNzlHMDhBY3NOSUVQLXd2clFHSWpGWWN3UkI0cVk5bmxadGtiaE9MUThfYk5qYXJQNkUwcEp5eFlTTzdHb0JIVTZGMWpaQUFCb0VOeUhPYjg0RDBmTDhnQ01RODJLZjVCNzkwYWFjTFFDVk5Oa3AybVBPU2pCbFpkQUZubzkxdw?oc=5",
-   "title": "Chelsea WSL Nike Away Stadium Shirt 2026-27 with Girma 4 printing",
-   "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOSGxjMWFtcm1BR21tWEIzaGN4X3FxQnNJYm91bVpWLUt2U2MtRXZYRWlhbXo0X3RrUmdZckd3Wm1iZDZBMmNqU1Y4eFd5UFNvZWNXMGsxbkdRbThtSTc1UDJXZl9WYndJOTFpSGZzZWZoYzJQU21LUlhmQjlmMTJ1aGw0VEx6MmE0aVctNzlHMDhBY3NOSUVQLXd2clFHSWpGWWN3UkI0cVk5bmxadGtiaE9MUThfYk5qYXJQNkUwcEp5eFlTTzdHb0JIVTZGMWpaQUFCb0VOeUhPYjg0RDBmTDhnQ01RODJLZjVCNzkwYWFjTFFDVk5Oa3AybVBPU2pCbFpkQUZubzkxdw?oc=5",
-   "source": "첼시 공식",
-   "group": "공식·FotMob",
-   "date": 1797179020000,
-   "added": 1797433737210,
-   "cat": null,
-   "titleKo": "첼시 WSL 나이키 원정 경기장 유니폼 상의 2026-27, 기르마 4 프린트"
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBSMmpuYzBxSUlvMmY2T0dCM2JoMW5RbVVpZmFSQWFyM1o4c1hFOVJDU2RQVzhWWUVCX3QtLTBQRTM1NEc4LTF4by1NZw?oc=5",
-   "title": "프리미어리그 15라운드, 맨시티·첼시 3-3 무승부",
-   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBSMmpuYzBxSUlvMmY2T0dCM2JoMW5RbVVpZmFSQWFyM1o4c1hFOVJDU2RQVzhWWUVCX3QtLTBQRTM1NEc4LTF4by1NZw?oc=5",
-   "source": "재경일보",
-   "group": "한국 언론",
-   "date": 1797177840000,
-   "added": 1797182074113,
-   "cat": null,
-   "titleKo": "프리미어리그 15라운드, 맨시티·첼시 3-3 무승부"
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNWkxXeEZQQl9TNlBWMlN6dDNQRWRPQ0JNTHZPbHFKb3ZNZWcyTWxRRzhMUFZyOUtDc0dkZVA5SE9ZSjlhdmJOR3dxc1MwNFZIOWNMa2xKVk55STBPN1JuM3pIRGJ2LVlQLXdPQVN4Q3k4LUViUGR0Zk1UWkhNdXVTN1dBZlNyRkR3d3JHUDRIREZMQ0szeGVWNl8yT0M0dUEwSldpTmhoN3VQQmd4aU8yMjFfMkYzdw?oc=5",
-   "title": "Women's FA Cup fourth-round draw 2026/27: How to watch, Chelsea's ball number and fixture dates",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNWkxXeEZQQl9TNlBWMlN6dDNQRWRPQ0JNTHZPbHFKb3ZNZWcyTWxRRzhMUFZyOUtDc0dkZVA5SE9ZSjlhdmJOR3dxc1MwNFZIOWNMa2xKVk55STBPN1JuM3pIRGJ2LVlQLXdPQVN4Q3k4LUViUGR0Zk1UWkhNdXVTN1dBZlNyRkR3d3JHUDRIREZMQ0szeGVWNl8yT0M0dUEwSldpTmhoN3VQQmd4aU8yMjFfMkYzdw?oc=5",
-   "source": "Chelsea Football Club",
-   "group": "영국 언론",
-   "date": 1797177600000,
-   "added": 1797201644998,
-   "cat": null,
-   "titleKo": "2026/27 여자 FA컵 4라운드 대진 추첨: 시청 방법, 첼시의 공 번호 및 경기 일정"
   }
  ]
 }
