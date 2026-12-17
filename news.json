@@ -1,5 +1,5 @@
 {
- "updated": 1797496538695,
+ "updated": 1797499555841,
  "stats": {
   "BBC Sport": 24,
   "Sky Sports": 2,
@@ -7,12 +7,12 @@
   "The Guardian": "실패: 403",
   "football.london": 25,
   "Evening Standard": 5,
-  "The Sun": 1,
+  "The Sun": 2,
   "Mirror": 1,
   "Daily Mail": 3,
   "Telegraph": 7,
-  "Independent": 0,
-  "Express": "실패: 403",
+  "Independent": 1,
+  "Express": 0,
   "Sports Mole": 4,
   "CaughtOffside": 1,
   "90min": 1,
@@ -21,14 +21,14 @@
   "인터풋볼": 0,
   "풋볼리스트": 1,
   "베스트일레븐": 3,
-  "구글뉴스(한국어)": 19,
+  "구글뉴스(한국어)": 21,
   "Talk Chelsea": 10,
   "Chelsea News": 10,
   "The Chelsea Blog": 10,
   "Chelsea Supporters Trust": 10,
   "첼시 공식": 80,
-  "FotMob": 10,
-  "이번 상대": "Aston Villa · 새 기사 105건"
+  "FotMob": "실패: 403",
+  "이번 상대": "Aston Villa · 새 기사 106건"
  },
  "match": {
   "id": "6135949337861911232",
@@ -40,6 +40,15 @@
   "kickoff": 1797883200000,
   "state": "pre",
   "items": [
+   {
+    "id": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1RcDI4M3RKLWQ0RDFjSUlwc2tPUW1pVDRSSjdmbk9JNjRNcFU1WTNQRUY5SFc2SkFJeXA2N2V0T0xZZjZSTmxvY3Q1Y1U1WGVESDhBWGR5QTFuT3B0MWd3?oc=5",
+    "title": "Watch Aston Villa vs Leeds United",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1RcDI4M3RKLWQ0RDFjSUlwc2tPUW1pVDRSSjdmbk9JNjRNcFU1WTNQRUY5SFc2SkFJeXA2N2V0T0xZZjZSTmxvY3Q1Y1U1WGVESDhBWGR5QTFuT3B0MWd3?oc=5",
+    "source": "Fubo",
+    "date": 1797495900000,
+    "added": 1797499555468,
+    "tag": "상대 소식"
+   },
    {
     "id": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOUDJBWGUzeFY3SzV2QU5TQkZFRDJ3R3dtNFFJdkxsalZaNW5JU3pqWnNxTGxKXzRqYThIOXdMLWxnWG8tYXhWUUd1MWtDTG1LeDF0RHFnQk5CZFRfTFFTdmtGcTZobFFuVlZzbUNtTGZzeVNxdFlTdGRDRGk0aWpMVjB4anRnWE51WUE?oc=5",
     "title": "Chelsea, Villa and Leeds mistakes among eight summer signings who could already move again in January",
@@ -369,6 +378,15 @@
     "added": 1797415955961,
     "tag": "라인업·팀뉴스",
     "titleKo": "애스턴 빌라 오늘자 뉴스: 잭슨 해트트릭, 에메리 감독 계약 및 선수단 컨디션 점검(12월 16일)"
+   },
+   {
+    "id": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE80c3N2QW9tZ0hUYmJNSm9SeF8wTDVBMEQyNWU5dFc2YVNpcktuNnJpNXpSN2FtNFNvOC0zandEMkd1Q0JNNllaZlplbEhsYklYbG1KWDA0bUM4RFdFaGdr?oc=5",
+    "title": "Watch Chelsea FC vs Aston Villa",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE80c3N2QW9tZ0hUYmJNSm9SeF8wTDVBMEQyNWU5dFc2YVNpcktuNnJpNXpSN2FtNFNvOC0zandEMkd1Q0JNNllaZlplbEhsYklYbG1KWDA0bUM4RFdFaGdr?oc=5",
+    "source": "Fubo",
+    "date": 1797374282000,
+    "added": 1797499555468,
+    "tag": "상대 소식"
    },
    {
     "id": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPdzhQZEJLZnd3UThnUzgyRGc4Z0JITE1XZ0E1THdXSTc4Q2UtN0I0Tmk5b3U3R3pKVE1mUkZWMTMzU2xkYnM0eE9XTVdYRmZXa2tQcjRzN1VhR0pvV0QxOU56aEp5YS1PUmdqaE1LLXNLY2VDUXFERHN3RE9WX3NGYWVHaWVvR1lSSjduLURCZ0VORmxBVjJMRXZvRHdZbmc?oc=5",
@@ -819,26 +837,6 @@
     "added": 1797309396734,
     "tag": "상대 소식",
     "titleKo": "코번트리 시티 0-6 아스톤 빌라"
-   },
-   {
-    "id": "https://news.google.com/rss/articles/CBMid0FVX3lxTE13UWk2TEhqdnpBRjk3aU55M2xVS1FiNjNnVGhvNmRweWgwbGplMHJHRXpOc2RFdFFCdlh1emtqMG1ZejJ3OEFIeDJIX0xhWFp0cG1KWE1LR01Bc0llbENOX0trMzZQbzhPV19oYVpNRExQdmJEaTlB?oc=5",
-    "title": "Highlights | West Ham United women's team 2-1 Aston Villa",
-    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE13UWk2TEhqdnpBRjk3aU55M2xVS1FiNjNnVGhvNmRweWgwbGplMHJHRXpOc2RFdFFCdlh1emtqMG1ZejJ3OEFIeDJIX0xhWFp0cG1KWE1LR01Bc0llbENOX0trMzZQbzhPV19oYVpNRExQdmJEaTlB?oc=5",
-    "source": "West Ham United",
-    "date": 1797256267000,
-    "added": 1797258613220,
-    "tag": "상대 소식",
-    "titleKo": "하이라이트 | 웨스트햄 유나이티드 여자팀 2-1 아스톤 빌라"
-   },
-   {
-    "id": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPUXZ1OGV0UENhaVM1WURKaGRDUXl3N0E2Y0RlU2tFQTRqeGlkY1ZhS1RGRTlkSE5mMFNHMl9TSHZUbzVXdU4tNTV6VG9RdkJIdVhHNU1ucXJPcEJ3MzVvOW4yUDZXNHhybzFvN0pRVENxM2VGUWpqTF83OGwyWEZlb2RacVVUd3RNSWFVOTZGWl9ZeGkwM3NlOThWbkV5d2NPdmZ3Tm5ubU5HeDd2UmFqbkd4TG9nXzFodFo5eHFsSnZtMk55X2pxemp3YTFwVEJNeFFrdWxCYmJSVkxxSG9jWWN2LTc5dGNKZ3J3?oc=5",
-    "title": "What is Unai Emery's 'false counter'? Inside the unnamed tactical trick Aston Villa might have perfected after 15 years",
-    "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPUXZ1OGV0UENhaVM1WURKaGRDUXl3N0E2Y0RlU2tFQTRqeGlkY1ZhS1RGRTlkSE5mMFNHMl9TSHZUbzVXdU4tNTV6VG9RdkJIdVhHNU1ucXJPcEJ3MzVvOW4yUDZXNHhybzFvN0pRVENxM2VGUWpqTF83OGwyWEZlb2RacVVUd3RNSWFVOTZGWl9ZeGkwM3NlOThWbkV5d2NPdmZ3Tm5ubU5HeDd2UmFqbkd4TG9nXzFodFo5eHFsSnZtMk55X2pxemp3YTFwVEJNeFFrdWxCYmJSVkxxSG9jWWN2LTc5dGNKZ3J3?oc=5",
-    "source": "FourFourTwo",
-    "date": 1797256263000,
-    "added": 1797442546934,
-    "tag": "상대 소식",
-    "titleKo": "우나이 에메리의 '가짜 역습'이란 무엇인가? 애스턴 빌라가 15년 만에 완성했을지도 모르는 이름 없는 전술적 트릭의 내막"
    }
   ]
  },
@@ -855,6 +853,39 @@
    "titleKo": "진통제 먹고 뛰었는데 앞으로도 뛰어야 할 판… ‘허리 부상’ 첼시 MF 카이세도, 회복에만 몇 주 걸린다",
    "imgTried": true,
    "image": "https://cdn.besteleven.com/news/photo/202612/314981_247310_2035.jpg"
+  },
+  {
+   "id": "https://www.independent.co.uk/tv/acfc/how-alonso-might-finally-make-chelsea-elite-b3104380.html",
+   "title": "How Alonso Might FINALLY Make Chelsea Elite",
+   "link": "https://www.independent.co.uk/tv/acfc/how-alonso-might-finally-make-chelsea-elite-b3104380.html",
+   "source": "Independent",
+   "group": "영국 언론",
+   "date": 1797499129000,
+   "image": "https://static.independent.co.uk/2026/12/12/20/2026-12-12T193847Z_1734342672_UP1EMCC1IKMOQ_RTRMADP_3_SOCCER-ENGLAND-MCI-CHE.JPG?width=1200&auto=webp&trim=52%2C0%2C52%2C0",
+   "added": 1797499554257,
+   "cat": null
+  },
+  {
+   "id": "https://www.thesun.co.uk/sport/41418488/cole-palmer-girlfriend-olivia-holder-hotel-dress/",
+   "title": "Cole Palmer’s girlfriend Olivia Holder sprawls on bed in sexy red dress at hotel days after Chelsea star’s 5am antics",
+   "link": "https://www.thesun.co.uk/sport/41418488/cole-palmer-girlfriend-olivia-holder-hotel-dress/",
+   "source": "The Sun",
+   "group": "영국 언론",
+   "date": 1797498967000,
+   "image": "https://www.thesun.co.uk/wp-content%2Fuploads%2F2026%2F12%2FDF-OP-HOLDER.jpg?quality%3D90%26strip%3Dall",
+   "added": 1797499554257,
+   "cat": null
+  },
+  {
+   "id": "https://chelsea.news/2026/12/rotated-liverpool-beat-bournemouth-4-2-to-reach-semis-but-mcconnell-banned-for-first-leg/",
+   "title": "Rotated Liverpool beat Bournemouth 4-2 to reach semis, but McConnell banned for first leg",
+   "link": "https://chelsea.news/2026/12/rotated-liverpool-beat-bournemouth-4-2-to-reach-semis-but-mcconnell-banned-for-first-leg/",
+   "source": "Chelsea News",
+   "group": "팬 블로그",
+   "date": 1797496433000,
+   "image": "https://chelsea.news/wp-content/uploads/2026/12/match-261691.jpg",
+   "added": 1797499554258,
+   "cat": null
   },
   {
    "id": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBlcVhaX2hldHdpZFdGUmxmTkR5bGw4VWJVRU5CM0p6eTVDWlpJMzkya0Z5NVNHZnpDRUN1ZDg2cGlDWjgwa196STAyQXdSN2ltek45b1FrQTctQUpfb1VjSHZnU3YtUTBIb3FfX9IBckFVX3lxTE5qMV9mMXhEOWhITWU1WWRyRFZzVU9aU01sQ1hIaDJ0TzUxVE41NVlaMExjczFtYjhIUW11eXQxQ3Utc0NNdElLd3JROW9CVG5nSzEwNVdFMWVHODdXMnNhb1BHNm1BV29kUFpjQXJmQ3pXZw?oc=5",
@@ -972,6 +1003,17 @@
    "titleKo": "사비 알론소, 첼시가 맨시티에서 필 포든 영입 원해"
   },
   {
+   "id": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE8zSHBQZVhPZ2t3U0NnRVNXNDNHS0xKb3F3eFhCRWVybndHallNOVgzcEZ0Q2E5M2l1QTg4WTdxV3ZWaXhBRmd5OHVYUTlLTjdXUDl3dw?oc=5",
+   "title": "英 언론, \"상대 중원 질주하는 손흥민-알리-모우라, 첼시에 까다로운 문제\"",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE8zSHBQZVhPZ2t3U0NnRVNXNDNHS0xKb3F3eFhCRWVybndHallNOVgzcEZ0Q2E5M2l1QTg4WTdxV3ZWaXhBRmd5OHVYUTlLTjdXUDl3dw?oc=5",
+   "source": "OSEN",
+   "group": "한국 언론",
+   "date": 1797473393000,
+   "added": 1797499554258,
+   "cat": null,
+   "titleKo": "英 언론, \"상대 중원 질주하는 손흥민-알리-모우라, 첼시에 까다로운 문제\""
+  },
+  {
    "id": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZ1FDaDhMOUJpaGpkNDhhdDd1a1paS3F0QWY1cnJDcFo3c0ZHZkpqTXc4YTY4LWMtTkJQelktX1pyM09WWlVZd0sxOWszSjJwU1ZiMW9RLTVXQ2J3TnpMNnJCQmFVN2FWMkpWbGY3UUhjV1I4ekVKckZtZ2IxU0tJdDkwd1VlWk5sdERhQg?oc=5",
    "title": "UWCL Extended: OH Leuven 0-4 Chelsea | Video | Official Site",
    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZ1FDaDhMOUJpaGpkNDhhdDd1a1paS3F0QWY1cnJDcFo3c0ZHZkpqTXc4YTY4LWMtTkJQelktX1pyM09WWlVZd0sxOWszSjJwU1ZiMW9RLTVXQ2J3TnpMNnJCQmFVN2FWMkpWbGY3UUhjV1I4ekVKckZtZ2IxU0tJdDkwd1VlWk5sdERhQg?oc=5",
@@ -1059,6 +1101,16 @@
    "added": 1797462121400,
    "cat": "이적",
    "titleKo": "첼시의 현명한 이적 결정으로 사비 알론소 감독은 1월 이적 시장에서 새로운 공격 옵션을 얻게 되었습니다."
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBZWUNWUk9rdnhHaF9uaHNrNzlPWXlIVUh1VjMwWEc1RGZ2aFlOVjEzT2RoYVdEQVBDaXNHaXd6eVlaeDJHSzBVSmxEQ1RRamVZ?oc=5",
+   "title": "Chelsea FC W Beat Oud-Heverlee Leuven W 4-0 Result",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBZWUNWUk9rdnhHaF9uaHNrNzlPWXlIVUh1VjMwWEc1RGZ2aFlOVjEzT2RoYVdEQVBDaXNHaXd6eVlaeDJHSzBVSmxEQ1RRamVZ?oc=5",
+   "source": "Football.com",
+   "group": "영국 언론",
+   "date": 1797460300000,
+   "added": 1797499554257,
+   "cat": null
   },
   {
    "id": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQbFZ5X0V4WFNmNER5bE1FSUFWR04yTFp6QVh3ZVB3RVV4UC1aRzdWUjJ3WjhWYWl1MjVGa0FoN1VpRkVPQ0t5VUpoU3lBR21kcjZwZS1RNG5oNW1TbFZGSnVreDJjTld1VkQ0cHdzcThVVXNuSWZudk9HYlZTTEVmNlFfSzNYaFVtNUFTeHIzVnRjd2Y1RDFZdVJzUUVDUVNIVzVTb3BuVDBDZw?oc=5",
@@ -4200,61 +4252,6 @@
    "added": 1797323189050,
    "cat": "이적",
    "titleKo": "로마, 첼시의 기텐스 및 레알 마드리드의 카레라스 임대 영입 추진"
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPN0F1SFZPa2N6SW9sY1pnbUdLSk5EVS1DZEcwQVdTc0hmeGJZUlZYN0NjSGVTcElobFdyR2ZuTVBIT2VRUzBTcEJPaEJiSzVWQ0dOVFRYR3VEemZJWTV0ampOY1NSTDJha1ZuOHNITzNZWnVLYXhMVkpyYTJCYXFtNjlnWFNkMkVjaGFkaUZZaWVkM0xmbkdnamZoNk9yR2h1QjlUaUhFZkRZdWRkZ1VkdGg1dzBRMTlfQ2hhQ0FXVHNPSXVBd0thOEY0SS11VGNkSEtKdTF3ZkdhWV90bDkwZ0RVVWEtQXdDczBSWXlINDk0RUNQZzVvbFU3LTR6b0RQTU8xU0V1Tl8wb0tDMzF6VVAtRQ?oc=5",
-   "title": "Chelsea Cup Nike Home Stadium Shirt 2026-27 - Womens with Estêvão 41 printing",
-   "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPN0F1SFZPa2N6SW9sY1pnbUdLSk5EVS1DZEcwQVdTc0hmeGJZUlZYN0NjSGVTcElobFdyR2ZuTVBIT2VRUzBTcEJPaEJiSzVWQ0dOVFRYR3VEemZJWTV0ampOY1NSTDJha1ZuOHNITzNZWnVLYXhMVkpyYTJCYXFtNjlnWFNkMkVjaGFkaUZZaWVkM0xmbkdnamZoNk9yR2h1QjlUaUhFZkRZdWRkZ1VkdGg1dzBRMTlfQ2hhQ0FXVHNPSXVBd0thOEY0SS11VGNkSEtKdTF3ZkdhWV90bDkwZ0RVVWEtQXdDczBSWXlINDk0RUNQZzVvbFU3LTR6b0RQTU8xU0V1Tl8wb0tDMzF6VVAtRQ?oc=5",
-   "source": "첼시 공식",
-   "group": "공식·FotMob",
-   "date": 1797174271000,
-   "added": 1797335811910,
-   "cat": null,
-   "titleKo": "첼시컵 나이키 홈경기장 유니폼 상의 2026/27 - 여성용, 에스투아우 41 프린트"
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMimwFBVV95cUxONDVvd3hpdXp4WTJuSmJQQWZEWnA3YTZVOVVkajgxZUNidC1aT0FxRlUyZEh5X29DT1RPTEJiYmR4TlZ4UC1QQnotNFlleksxVTItLXZBdmlTQnYtODNsX2FVYnlfaEE2MjY4ajB2U0FKb2hGMVhtOVc0NzhsOUdfT1dZM2toSVNYQWQ0WERFX1p4S0IxcFJwTTZNbw?oc=5",
-   "title": "Emmanuel Emegha Injury: Progress, Potential Return Date for Chelsea Striker",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxONDVvd3hpdXp4WTJuSmJQQWZEWnA3YTZVOVVkajgxZUNidC1aT0FxRlUyZEh5X29DT1RPTEJiYmR4TlZ4UC1QQnotNFlleksxVTItLXZBdmlTQnYtODNsX2FVYnlfaEE2MjY4ajB2U0FKb2hGMVhtOVc0NzhsOUdfT1dZM2toSVNYQWQ0WERFX1p4S0IxcFJwTTZNbw?oc=5",
-   "source": "Sports Illustrated",
-   "group": "영국 언론",
-   "date": 1797174002000,
-   "added": 1797177963745,
-   "cat": "부상",
-   "titleKo": "에마뉘엘 에메가 부상: 회복 진행 상황, 첼시 스트라이커의 잠재적 복귀일"
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOR0FfbE9TZU5ack8wRTBrWHdPMVlMRl9qakJodzJwWjFsbHQ5TGlFbzRwYkNnS3MzVGRDRkh4dkxxVkt4ei1WOEc1RVBuaTJCM20yUnRJQmpTeUprUjFIeFB3bGlodHFxRmM1ZHQwQUVtdHAzaUh3cHFacDZJbTRobzRzaVRIOWtScm9QMWh5dm5FZzRwVXNxTUZvLVM4X21KTURpTDA0UzRjd0s5TUpNMUZhbzFHeV9kdXc?oc=5",
-   "title": "Match gallery: 25 pictures from our six-goal thriller against Manchester City",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOR0FfbE9TZU5ack8wRTBrWHdPMVlMRl9qakJodzJwWjFsbHQ5TGlFbzRwYkNnS3MzVGRDRkh4dkxxVkt4ei1WOEc1RVBuaTJCM20yUnRJQmpTeUprUjFIeFB3bGlodHFxRmM1ZHQwQUVtdHAzaUh3cHFacDZJbTRobzRzaVRIOWtScm9QMWh5dm5FZzRwVXNxTUZvLVM4X21KTURpTDA0UzRjd0s5TUpNMUZhbzFHeV9kdXc?oc=5",
-   "source": "첼시 공식",
-   "group": "공식·FotMob",
-   "date": 1797174000000,
-   "added": 1797185617699,
-   "cat": null,
-   "titleKo": "경기 갤러리: 맨체스터 시티와의 6골이 터진 박진감 넘치는 경기 사진 25장"
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZDJrZDF4OHZMVHBOVWdPQ094eGFfS2lYY0FaU2V4dkxWUG5GNXI4X2FEVVU3T1N5UWhYN0xDMTlCeTBteWJ5UlZfQVJUeHRTVFo5bXJyeldyWVdoWFNsa1N2TlZOdXBVYUpKalRQQ3F3SDNEVktKd3ZzR2I3UGd6R2RMcHlSRW5rVnh0WTl6ekExdVo0d18zMWI1Y3ZsOFZMV01ZTA?oc=5",
-   "title": "Romeo Lavia praises Chelsea character after Man City display | News | Official Site",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZDJrZDF4OHZMVHBOVWdPQ094eGFfS2lYY0FaU2V4dkxWUG5GNXI4X2FEVVU3T1N5UWhYN0xDMTlCeTBteWJ5UlZfQVJUeHRTVFo5bXJyeldyWVdoWFNsa1N2TlZOdXBVYUpKalRQQ3F3SDNEVktKd3ZzR2I3UGd6R2RMcHlSRW5rVnh0WTl6ekExdVo0d18zMWI1Y3ZsOFZMV01ZTA?oc=5",
-   "source": "Chelsea Football Club",
-   "group": "영국 언론",
-   "date": 1797174000000,
-   "added": 1797177963744,
-   "cat": "오피셜",
-   "titleKo": "로메오 라비아, 맨체스터 시티전에서의 첼시의 투지를 칭찬 | 뉴스 | 공식 사이트"
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE93Yl9DMHRzSFliaG9NNWZzYm5MUEh4Ym5McE9KOVlaVm5OV29UX3VCUFgzcUU2MDM0ZGJDcGtFb2Z3b2pHMGpLaFdSZkFzZXc?oc=5",
-   "title": "Man City women draw 2-2 at Crystal Palace to miss chance to close on Chelsea",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE93Yl9DMHRzSFliaG9NNWZzYm5MUEh4Ym5McE9KOVlaVm5OV29UX3VCUFgzcUU2MDM0ZGJDcGtFb2Z3b2pHMGpLaFdSZkFzZXc?oc=5",
-   "source": "懂球帝",
-   "group": "영국 언론",
-   "date": 1797172560000,
-   "added": 1797182074112,
-   "cat": null,
-   "titleKo": "맨체스터 시티 여자팀, 크리스털 팰리스와 2-2 무승부로 첼시와의 격차를 좁힐 기회 놓쳐"
   }
  ]
 }
