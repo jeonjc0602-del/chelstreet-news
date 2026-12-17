@@ -1,5 +1,5 @@
 {
- "updated": 1797493724396,
+ "updated": 1797496538695,
  "stats": {
   "BBC Sport": 24,
   "Sky Sports": 2,
@@ -12,12 +12,12 @@
   "Daily Mail": 3,
   "Telegraph": 7,
   "Independent": 0,
-  "Express": 0,
-  "Sports Mole": 5,
+  "Express": "실패: 403",
+  "Sports Mole": 4,
   "CaughtOffside": 1,
   "90min": 1,
   "The Athletic": 5,
-  "구글뉴스(영어)": 59,
+  "구글뉴스(영어)": 60,
   "인터풋볼": 0,
   "풋볼리스트": 1,
   "베스트일레븐": 3,
@@ -28,7 +28,7 @@
   "Chelsea Supporters Trust": 10,
   "첼시 공식": 80,
   "FotMob": 10,
-  "이번 상대": "Aston Villa · 새 기사 103건"
+  "이번 상대": "Aston Villa · 새 기사 105건"
  },
  "match": {
   "id": "6135949337861911232",
@@ -309,6 +309,16 @@
     "added": 1797415955961,
     "tag": "상대 소식",
     "titleKo": "아스톤 빌라의 유소년 선수들이 에메리의 최고의 팀이 될 수 있는 이유"
+   },
+   {
+    "id": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZ1BSQnZSWXpYc3p0VUdsTnpqelJZZlVXZFJmcWlnOF9qNms1ZEtKRFlabXpkSngtRnZMb0YzN1BCVGtuYUpfRnB3R2xTR0llcDVxdkVEbnRfV2o4UWNqbHlOakZYTzhPQUtqNExVTlZ4TGlKQkRTYjNXanA1RHRBcENBN3FHYXp1cUpYTg?oc=5",
+    "title": "When Chelsea and Aston Villa closed the old Wembley",
+    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZ1BSQnZSWXpYc3p0VUdsTnpqelJZZlVXZFJmcWlnOF9qNms1ZEtKRFlabXpkSngtRnZMb0YzN1BCVGtuYUpfRnB3R2xTR0llcDVxdkVEbnRfV2o4UWNqbHlOakZYTzhPQUtqNExVTlZ4TGlKQkRTYjNXanA1RHRBcENBN3FHYXp1cUpYTg?oc=5",
+    "source": "AVillaFan.com",
+    "date": 1797407936000,
+    "added": 1797496536691,
+    "tag": "상대 소식",
+    "titleKo": "첼시와 아스톤 빌라가 구 웸블리 경기장을 떠나던 날"
    },
    {
     "id": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNekVDRmxKMjlHY1E1cVRtV1V3djVFNnhmLW9xZHVCcjBIbEhIbFFRX1p0MHlGUEJMSVp4ZW1CZlpBTGc1Tml4TDRtelFHd0NfZ0Y4YWx0ZF9QWm5pdm81YUNkMWx0RGNZR2x6U095MHVzTlhyNE0yTTY5S3VEOHdCSXlIY0cyNXZiVmFLZU5mc1FVNGRRc3VjdjVRMEtwbTkzVk0wbUJhdW0yclRuelBsVkZfZw?oc=5",
@@ -829,16 +839,6 @@
     "added": 1797442546934,
     "tag": "상대 소식",
     "titleKo": "우나이 에메리의 '가짜 역습'이란 무엇인가? 애스턴 빌라가 15년 만에 완성했을지도 모르는 이름 없는 전술적 트릭의 내막"
-   },
-   {
-    "id": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPeHQ4WWNBVWN5TFFmT01WWmhxNzVsMVRmSDc0bkVfeXdBN0VzNEI1WkRMc1RkSTBRUTNXR0hlTHFCcWVTZVF4ZFdiSGZFVlN0TXFvNmpwVGkyWmJwQ2V5dTdVM01Ib0xfUW5NZjl1SFI5dVd3enYwUmF1c2lNSlNpMTFOZnc5bnR2TUxMSWZ2NHpfdTQ?oc=5",
-    "title": "Nicolas Jackson sticking it to Chelsea, Sherwood and Bayern Munich after their 'no chance' dig",
-    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPeHQ4WWNBVWN5TFFmT01WWmhxNzVsMVRmSDc0bkVfeXdBN0VzNEI1WkRMc1RkSTBRUTNXR0hlTHFCcWVTZVF4ZFdiSGZFVlN0TXFvNmpwVGkyWmJwQ2V5dTdVM01Ib0xfUW5NZjl1SFI5dVd3enYwUmF1c2lNSlNpMTFOZnc5bnR2TUxMSWZ2NHpfdTQ?oc=5",
-    "source": "Football365",
-    "date": 1797253587000,
-    "added": 1797451239244,
-    "tag": "상대 소식",
-    "titleKo": "니콜라스 잭슨, 첼시, 셔우드, 바이에른 뮌헨의 '기회 없음' 발언에 대한 반격"
    }
   ]
  },
@@ -855,6 +855,29 @@
    "titleKo": "진통제 먹고 뛰었는데 앞으로도 뛰어야 할 판… ‘허리 부상’ 첼시 MF 카이세도, 회복에만 몇 주 걸린다",
    "imgTried": true,
    "image": "https://cdn.besteleven.com/news/photo/202612/314981_247310_2035.jpg"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBlcVhaX2hldHdpZFdGUmxmTkR5bGw4VWJVRU5CM0p6eTVDWlpJMzkya0Z5NVNHZnpDRUN1ZDg2cGlDWjgwa196STAyQXdSN2ltek45b1FrQTctQUpfb1VjSHZnU3YtUTBIb3FfX9IBckFVX3lxTE5qMV9mMXhEOWhITWU1WWRyRFZzVU9aU01sQ1hIaDJ0TzUxVE41NVlaMExjczFtYjhIUW11eXQxQ3Utc0NNdElLd3JROW9CVG5nSzEwNVdFMWVHODdXMnNhb1BHNm1BV29kUFpjQXJmQ3pXZw?oc=5",
+   "title": "김희경 작가, 뉴욕 첼시 초대 개인전 'BLANKET THE SOIL' 성료",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBlcVhaX2hldHdpZFdGUmxmTkR5bGw4VWJVRU5CM0p6eTVDWlpJMzkya0Z5NVNHZnpDRUN1ZDg2cGlDWjgwa196STAyQXdSN2ltek45b1FrQTctQUpfb1VjSHZnU3YtUTBIb3FfX9IBckFVX3lxTE5qMV9mMXhEOWhITWU1WWRyRFZzVU9aU01sQ1hIaDJ0TzUxVE41NVlaMExjczFtYjhIUW11eXQxQ3Utc0NNdElLd3JROW9CVG5nSzEwNVdFMWVHODdXMnNhb1BHNm1BV29kUFpjQXJmQ3pXZw?oc=5",
+   "source": "머니투데이",
+   "group": "한국 언론",
+   "date": 1797494580000,
+   "added": 1797496534732,
+   "cat": null,
+   "titleKo": "김희경 작가, 뉴욕 첼시 초대 개인전 'BLANKET THE SOIL' 성료"
+  },
+  {
+   "id": "https://www.thesun.co.uk/sport/41418367/jorginho-failed-drug-test-ban-football-news/",
+   "title": "Former Chelsea and Arsenal star Jorginho handed shock ban after failing drug test",
+   "link": "https://www.thesun.co.uk/sport/41418367/jorginho-failed-drug-test-ban-football-news/",
+   "source": "The Sun",
+   "group": "영국 언론",
+   "date": 1797493731000,
+   "image": "https://www.thesun.co.uk/wp-content%2Fuploads%2F2026%2F10%2FRB-24-10-STROM-jorginho_OP.jpg?quality%3D90%26strip%3Dall",
+   "added": 1797496534731,
+   "cat": null,
+   "titleKo": "첼시와 아스널의 전 스타 선수인 조르지뉴가 도핑 테스트에 불합격한 후 충격적인 징계를 받았습니다."
   },
   {
    "id": "https://www.caughtoffside.com/2026/12/17/four-european-clubs-track-chelsea-teenager-displays/",
@@ -4232,28 +4255,6 @@
    "added": 1797182074112,
    "cat": null,
    "titleKo": "맨체스터 시티 여자팀, 크리스털 팰리스와 2-2 무승부로 첼시와의 격차를 좁힐 기회 놓쳐"
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBjZVUtdDhZZkZOWERLVHMtaWVaQ2ZVZHBUOVE1WGFwd3BRYjZFRFhWUkV4UHd4WjlId2R1SFlDaUZ1SHQ1WksycWsybC02ckE?oc=5",
-   "title": "Emegha injured as Chelsea draw 3-3 with Man City, leaving striker shortage",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBjZVUtdDhZZkZOWERLVHMtaWVaQ2ZVZHBUOVE1WGFwd3BRYjZFRFhWUkV4UHd4WjlId2R1SFlDaUZ1SHQ1WksycWsybC02ckE?oc=5",
-   "source": "懂球帝",
-   "group": "영국 언론",
-   "date": 1797171600000,
-   "added": 1797174127271,
-   "cat": "부상",
-   "titleKo": "첼시, 맨시티와 3-3 무승부로 스트라이커 부족 현상 심화... 에메가 부상"
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNNEpEeUlMV3d2LThBWTN5c09YVTFxWXZQWGd5YmtsNHBxZWdYb3VUSWN3ckp3ZzJhRFJyNmpmRWZaYzhWSUFlRElCTTZwaWgybHdlZ1B4Zk1CM2JyejM4UVMybVVoM1BzcjJhQjRsSE54eFBUdUFjMWZtMHJ4MmhFOFREbG5BcmpCU0JhZFlQbjg?oc=5",
-   "title": "VAR sucked the life out of Man City vs Chelsea. It undermines what people love about the sport - The Athletic",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNNEpEeUlMV3d2LThBWTN5c09YVTFxWXZQWGd5YmtsNHBxZWdYb3VUSWN3ckp3ZzJhRFJyNmpmRWZaYzhWSUFlRElCTTZwaWgybHdlZ1B4Zk1CM2JyejM4UVMybVVoM1BzcjJhQjRsSE54eFBUdUFjMWZtMHJ4MmhFOFREbG5BcmpCU0JhZFlQbjg?oc=5",
-   "source": "The New York Times",
-   "group": "영국 언론",
-   "date": 1797171529000,
-   "added": 1797288644108,
-   "cat": null,
-   "titleKo": "VAR이 맨체스터 시티와 첼시 경기에서 재미를 완전히 빼앗아 갔습니다. VAR은 사람들이 이 스포츠에서 좋아하는 부분을 훼손합니다 - The Athletic"
   }
  ]
 }
