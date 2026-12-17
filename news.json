@@ -1,12 +1,12 @@
 {
- "updated": 1797502399448,
+ "updated": 1797504888604,
  "stats": {
   "BBC Sport": 24,
   "Sky Sports": 2,
   "talkSPORT": 6,
   "The Guardian": "실패: 403",
   "football.london": 25,
-  "Evening Standard": 5,
+  "Evening Standard": 7,
   "The Sun": 2,
   "Mirror": 1,
   "Daily Mail": 3,
@@ -14,21 +14,21 @@
   "Independent": 1,
   "Express": 0,
   "Sports Mole": 4,
-  "CaughtOffside": 1,
+  "CaughtOffside": 0,
   "90min": 1,
   "The Athletic": 5,
-  "구글뉴스(영어)": 58,
+  "구글뉴스(영어)": 60,
   "인터풋볼": 0,
   "풋볼리스트": 1,
   "베스트일레븐": 3,
-  "구글뉴스(한국어)": 21,
+  "구글뉴스(한국어)": 20,
   "Talk Chelsea": 10,
   "Chelsea News": 10,
   "The Chelsea Blog": 10,
   "Chelsea Supporters Trust": 10,
   "첼시 공식": 80,
   "FotMob": 10,
-  "이번 상대": "Aston Villa · 새 기사 104건"
+  "이번 상대": "Aston Villa · 새 기사 102건"
  },
  "match": {
   "id": "6135949337861911232",
@@ -40,6 +40,16 @@
   "kickoff": 1797883200000,
   "state": "pre",
   "items": [
+   {
+    "id": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5hMlhWeExPTE03SnBjaTRrTlJGNG1CU0I5Y1F3NEE5OFZzTExjNUgwaVFGZGpOV2NZRTl3WnJnc01SZGpDeHE3cVhUQ0YxdUI3bHRaWDRRY0hkd1lLNXJRb1VMOHYzeW80d3V5SDVQYmRMUGNQT25wQTA4d2ZEdkE?oc=5",
+    "title": "Chelsea XI vs Aston Villa: Confirmed team news, predicted lineup and injury latest for Premier League",
+    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5hMlhWeExPTE03SnBjaTRrTlJGNG1CU0I5Y1F3NEE5OFZzTExjNUgwaVFGZGpOV2NZRTl3WnJnc01SZGpDeHE3cVhUQ0YxdUI3bHRaWDRRY0hkd1lLNXJRb1VMOHYzeW80d3V5SDVQYmRMUGNQT25wQTA4d2ZEdkE?oc=5",
+    "source": "Yahoo Sports",
+    "date": 1797504333000,
+    "added": 1797504885463,
+    "tag": "라인업·팀뉴스",
+    "titleKo": "첼시 XI vs 아스톤 빌라: 확정된 팀 소식, 예상 선발 명단 및 프리미어리그 부상자 최신 소식"
+   },
    {
     "id": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1RcDI4M3RKLWQ0RDFjSUlwc2tPUW1pVDRSSjdmbk9JNjRNcFU1WTNQRUY5SFc2SkFJeXA2N2V0T0xZZjZSTmxvY3Q1Y1U1WGVESDhBWGR5QTFuT3B0MWd3?oc=5",
     "title": "Watch Aston Villa vs Leeds United",
@@ -829,16 +839,6 @@
     "added": 1797367439182,
     "tag": "상대 소식",
     "titleKo": "머슨, 니콜라스 잭슨이 아스톤 빌라에서 두각을 나타내는 이유를 설명하다"
-   },
-   {
-    "id": "https://news.google.com/rss/articles/CBMickFVX3lxTE9XSS00WjFJX0RHZ1BwOC1BeDhqbG1JSG54dDNlSGt0bUhHU1MxQkUwczkwXzZlUGk4R0FqVmZocHdtdGNZWGtEb182R2VDdm90MTlhOTRiYno4V1JrOEI5TThpVnNwblhXTXZEbEx6aGF0Zw?oc=5",
-    "title": "Merson Explains Why Jackson Failed to Impress at Chelsea",
-    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9XSS00WjFJX0RHZ1BwOC1BeDhqbG1JSG54dDNlSGt0bUhHU1MxQkUwczkwXzZlUGk4R0FqVmZocHdtdGNZWGtEb182R2VDdm90MTlhOTRiYno4V1JrOEI5TThpVnNwblhXTXZEbEx6aGF0Zw?oc=5",
-    "source": "cwibc.co.id",
-    "date": 1797261446000,
-    "added": 1797367439182,
-    "tag": "상대 소식",
-    "titleKo": "머슨, 잭슨이 첼시에서 인상적인 활약을 펼치지 못한 이유를 설명하다"
    }
   ]
  },
@@ -855,6 +855,30 @@
    "titleKo": "진통제 먹고 뛰었는데 앞으로도 뛰어야 할 판… ‘허리 부상’ 첼시 MF 카이세도, 회복에만 몇 주 걸린다",
    "imgTried": true,
    "image": "https://cdn.besteleven.com/news/photo/202612/314981_247310_2035.jpg"
+  },
+  {
+   "id": "https://www.standard.co.uk/sport/football/chelsea-fc-xi-vs-aston-villa-confirmed-team-news-predicted-lineup-injury-latest-premier-league-2026-b1309363.html",
+   "title": "Chelsea XI vs Aston Villa: Confirmed team news, predicted lineup and injury latest for Premier League",
+   "link": "https://www.standard.co.uk/sport/football/chelsea-fc-xi-vs-aston-villa-confirmed-team-news-predicted-lineup-injury-latest-premier-league-2026-b1309363.html",
+   "source": "Evening Standard",
+   "group": "영국 언론",
+   "date": 1797504333000,
+   "image": "https://static.standard.co.uk/2026/10/30/15/15/ChelseapredictedXI2627.png?width=1200&auto=webp&crop=3%3A2",
+   "added": 1797504883889,
+   "cat": "오피셜",
+   "titleKo": "첼시 XI vs 아스톤 빌라: 확정된 팀 소식, 예상 선발 명단 및 프리미어리그 부상자 최신 소식"
+  },
+  {
+   "id": "https://www.standard.co.uk/sport/football/chelsea-fc-transfer-news-fofana-gittens-b1309352.html",
+   "title": "Four players Chelsea should sell in January transfer plan",
+   "link": "https://www.standard.co.uk/sport/football/chelsea-fc-transfer-news-fofana-gittens-b1309352.html",
+   "source": "Evening Standard",
+   "group": "영국 언론",
+   "date": 1797503184000,
+   "image": "https://static.standard.co.uk/2026/12/17/10/2306317155..?width=1200&auto=webp&crop=3%3A2",
+   "added": 1797504883889,
+   "cat": "이적",
+   "titleKo": "첼시가 1월 이적 시장에서 매각해야 할 선수 4명"
   },
   {
    "id": "https://www.bbc.co.uk/sport/football/videos/crn800443g1yo?at_medium=RSS&at_campaign=rss",
@@ -4237,29 +4261,6 @@
    "added": 1797264877780,
    "cat": null,
    "titleKo": "맨체스터 시티와의 재회가 팔머의 주춤하는 첼시 커리어를 다시 불붙일 수 있는 방법"
-  },
-  {
-   "id": "https://chelsea.news/2026/12/liverpool-held-0-0-by-leeds-as-winless-run-reaches-three-games-before-chelsea-host-villa/",
-   "title": "Liverpool held 0-0 by Leeds as winless run reaches three games before Chelsea host Villa",
-   "link": "https://chelsea.news/2026/12/liverpool-held-0-0-by-leeds-as-winless-run-reaches-three-games-before-chelsea-host-villa/",
-   "source": "Chelsea News",
-   "group": "팬 블로그",
-   "date": 1797175115000,
-   "image": "https://chelsea.news/wp-content/uploads/2026/12/anfield.jpg",
-   "added": 1797182074113,
-   "cat": null,
-   "titleKo": "리버풀, 첼시와의 홈경기 전 3경기 무승 행진을 이어가며 리즈와 0-0 무승부"
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9SZXVzQmFpUXNJSDdWZjB0cXA1MTZ6NW1DbmppMXpVSEFyVzlINWRyTk5VZ05mWTJXWFlIdmRMOEY1MlhRUWJ5ZnNJSQ?oc=5",
-   "title": "첼시 로저스·파머 수갑 세리머니…맨시티전 3대3 무승부",
-   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9SZXVzQmFpUXNJSDdWZjB0cXA1MTZ6NW1DbmppMXpVSEFyVzlINWRyTk5VZ05mWTJXWFlIdmRMOEY1MlhRUWJ5ZnNJSQ?oc=5",
-   "source": "재경일보",
-   "group": "한국 언론",
-   "date": 1797174600000,
-   "added": 1797177963745,
-   "cat": null,
-   "titleKo": "첼시 로저스·파머 수갑 세리머니…맨시티전 3대3 무승부"
   }
  ]
 }
