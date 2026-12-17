@@ -1,5 +1,5 @@
 {
- "updated": 1797499555841,
+ "updated": 1797502399448,
  "stats": {
   "BBC Sport": 24,
   "Sky Sports": 2,
@@ -17,7 +17,7 @@
   "CaughtOffside": 1,
   "90min": 1,
   "The Athletic": 5,
-  "구글뉴스(영어)": 60,
+  "구글뉴스(영어)": 58,
   "인터풋볼": 0,
   "풋볼리스트": 1,
   "베스트일레븐": 3,
@@ -27,8 +27,8 @@
   "The Chelsea Blog": 10,
   "Chelsea Supporters Trust": 10,
   "첼시 공식": 80,
-  "FotMob": "실패: 403",
-  "이번 상대": "Aston Villa · 새 기사 106건"
+  "FotMob": 10,
+  "이번 상대": "Aston Villa · 새 기사 104건"
  },
  "match": {
   "id": "6135949337861911232",
@@ -47,7 +47,8 @@
     "source": "Fubo",
     "date": 1797495900000,
     "added": 1797499555468,
-    "tag": "상대 소식"
+    "tag": "상대 소식",
+    "titleKo": "애스턴 빌라 vs 리즈 유나이티드 경기 시청하기"
    },
    {
     "id": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOUDJBWGUzeFY3SzV2QU5TQkZFRDJ3R3dtNFFJdkxsalZaNW5JU3pqWnNxTGxKXzRqYThIOXdMLWxnWG8tYXhWUUd1MWtDTG1LeDF0RHFnQk5CZFRfTFFTdmtGcTZobFFuVlZzbUNtTGZzeVNxdFlTdGRDRGk0aWpMVjB4anRnWE51WUE?oc=5",
@@ -178,6 +179,16 @@
     "added": 1797449319428,
     "tag": "상대 소식",
     "titleKo": "요한 만잠비가 이미 아스톤 빌라의 모건 로저스보다 더 '영향력'이 있는 이유"
+   },
+   {
+    "id": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBaeTJ2XzdrS0FvQ3RxRFNObjN3V2NQYzNiaGh4d2xtOEVaSjQzbHFQM0NYLUExS3ROT1I1cHNYOG5LRDB5Rk9wTFNoejZSZ25DQS0zTllEZXNsdw?oc=5",
+    "title": "Chelsea vs Aston Villa Kick-off Time – Premier League, 22 December 2026",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBaeTJ2XzdrS0FvQ3RxRFNObjN3V2NQYzNiaGh4d2xtOEVaSjQzbHFQM0NYLUExS3ROT1I1cHNYOG5LRDB5Rk9wTFNoejZSZ25DQS0zTllEZXNsdw?oc=5",
+    "source": "Aktualita.co",
+    "date": 1797436804000,
+    "added": 1797502390246,
+    "tag": "상대 소식",
+    "titleKo": "첼시 vs 아스톤 빌라 킥오프 시간 – 프리미어리그, 2026년 12월 22일"
    },
    {
     "id": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNVkhsWWRSU0xkbjA1aVVVVlhUSE9yMFRLSHI2dHIwbE5rS01pejZ4ZE5ZOEJySl9fYTZ3NEp0Tm1fSnQ1VlZsd09xOHp2amNPb3N1TlBRaTRGODBWSkh4M2JHdXUyMjBfdjgxYnlReUpNak1XYlNwZEx1NGFQOXd6NFY4X0lmUGd0Yk9iQ1Bob2VWNkJudk1wbzF5c2M1eEFBM013?oc=5",
@@ -386,7 +397,8 @@
     "source": "Fubo",
     "date": 1797374282000,
     "added": 1797499555468,
-    "tag": "상대 소식"
+    "tag": "상대 소식",
+    "titleKo": "첼시 FC 대 아스톤 빌라 경기 시청하기"
    },
    {
     "id": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPdzhQZEJLZnd3UThnUzgyRGc4Z0JITE1XZ0E1THdXSTc4Q2UtN0I0Tmk5b3U3R3pKVE1mUkZWMTMzU2xkYnM0eE9XTVdYRmZXa2tQcjRzN1VhR0pvV0QxOU56aEp5YS1PUmdqaE1LLXNLY2VDUXFERHN3RE9WX3NGYWVHaWVvR1lSSjduLURCZ0VORmxBVjJMRXZvRHdZbmc?oc=5",
@@ -719,6 +731,16 @@
     "titleKo": "첼시와 아스톤 빌라의 경기에서 페드로와 에메가를 대체할 세 가지 옵션"
    },
    {
+    "id": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVGF6U1ctdXJQdWpCVDFyV0ZyRmU3Y0VUcUdwRGs4Z0Fmbk05Z3JQYXVQbTdlR2hhRGJweEhiQXRZZUZtR0toWjF0b282amo5cHlPOFU1V2pkZWNGTGQxN3pBNU1EMDVadGJKQ19HUTJrb3hTZENhR0NaWDVwamJLMWhydnVpaE1aVkc4NVlCakxwQndJMEFuV0tWTS1oY214R3NnWVpqd3BNcDRXazMtR0hPSkVMWk04UTdGOVYxVXB2dw?oc=5",
+    "title": "Brentford's derby win at Fulham puts another west London rival between Chelsea and the top four",
+    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVGF6U1ctdXJQdWpCVDFyV0ZyRmU3Y0VUcUdwRGs4Z0Fmbk05Z3JQYXVQbTdlR2hhRGJweEhiQXRZZUZtR0toWjF0b282amo5cHlPOFU1V2pkZWNGTGQxN3pBNU1EMDVadGJKQ19HUTJrb3hTZENhR0NaWDVwamJLMWhydnVpaE1aVkc4NVlCakxwQndJMEFuV0tWTS1oY214R3NnWVpqd3BNcDRXazMtR0hPSkVMWk04UTdGOVYxVXB2dw?oc=5",
+    "source": "chelsea.news",
+    "date": 1797274713000,
+    "added": 1797502390246,
+    "tag": "상대 소식",
+    "titleKo": "브렌트포드가 풀럼과의 더비에서 승리하며 첼시와 상위 4팀 사이에 또 다른 서런던 라이벌이 끼어들었습니다."
+   },
+   {
     "id": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOdVF5TVJPRlhaSmV6a3ZpTzMtbG8yMGx0V1ZNZGVKUWFCZktGdjZtX3R2NC1CbDNtekZxQW9CSzVsUnpJZTY1TTJ1Zl9hS045VHZsWFFxY0VDWmVkRWlzRVZhblB5WDR1NlJEYmh6Q2pua1VUSWJlc1NMc2piaGlOM1RjRG1qX0g4b3BLNXdIWTFiNWFUclFrLXNyQ1ZjaDFaUi1OdHgwNGxmMEdFbjZLN04zTnplNjRnUk5tOHI4eU1JWEJfaDJCbQ?oc=5",
     "title": "Joao Gomes is quietly becoming Aston Villa's game-changer with 95th percentile stat",
     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOdVF5TVJPRlhaSmV6a3ZpTzMtbG8yMGx0V1ZNZGVKUWFCZktGdjZtX3R2NC1CbDNtekZxQW9CSzVsUnpJZTY1TTJ1Zl9hS045VHZsWFFxY0VDWmVkRWlzRVZhblB5WDR1NlJEYmh6Q2pua1VUSWJlc1NMc2piaGlOM1RjRG1qX0g4b3BLNXdIWTFiNWFUclFrLXNyQ1ZjaDFaUi1OdHgwNGxmMEdFbjZLN04zTnplNjRnUk5tOHI4eU1JWEJfaDJCbQ?oc=5",
@@ -817,26 +839,6 @@
     "added": 1797367439182,
     "tag": "상대 소식",
     "titleKo": "머슨, 잭슨이 첼시에서 인상적인 활약을 펼치지 못한 이유를 설명하다"
-   },
-   {
-    "id": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMFlfV25palk2MkEzYkNmTGlKOFJVTFFXSGdscVpwaEV4eElsQVcxNUxPLWpXbTVxX2c4MVd5RjJFUXA3alZKdTNKUVJWTmJydUxZb19WUlhLS3ctaDZULTRGZTkxcTlHUUVGdDhheE9wYkRtMFR4RkdKOG1DR0YwQ3RUNEdKdVBZcEp3VzBHaTF3SnRRX1FBSHk0ajhEeDBhRW0yYk04Ym9xZUU?oc=5",
-    "title": "Sources: Aston Villa plot January move for Tatsuhiro Sakamoto",
-    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMFlfV25palk2MkEzYkNmTGlKOFJVTFFXSGdscVpwaEV4eElsQVcxNUxPLWpXbTVxX2c4MVd5RjJFUXA3alZKdTNKUVJWTmJydUxZb19WUlhLS3ctaDZULTRGZTkxcTlHUUVGdDhheE9wYkRtMFR4RkdKOG1DR0YwQ3RUNEdKdVBZcEp3VzBHaTF3SnRRX1FBSHk0ajhEeDBhRW0yYk04Ym9xZUU?oc=5",
-    "source": "Football Insider",
-    "date": 1797258119000,
-    "added": 1797397160716,
-    "tag": "상대 소식",
-    "titleKo": "출처: 아스톤 빌라, 1월 이적 시장에서 사카모토 다쓰히로 영입 계획"
-   },
-   {
-    "id": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQMEdJekRmdnNmX3IxWlUteU9QQWJIbVNIWk8waDQtUTdSdnlTUGFxQzV1SG5hM3FUamVib2FpYjlMZFFmZGtJM3FmM19yYnlTSXBCcjh3am1qUlFkMW5wV0ZKUVdmeUlWb0lSelRqd2wwZ05saUpCWTdYSlZ2ZU1lT3g0MWZnLTVzQUE?oc=5",
-    "title": "Coventry City 0-6 Aston Villa",
-    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQMEdJekRmdnNmX3IxWlUteU9QQWJIbVNIWk8waDQtUTdSdnlTUGFxQzV1SG5hM3FUamVib2FpYjlMZFFmZGtJM3FmM19yYnlTSXBCcjh3am1qUlFkMW5wV0ZKUVdmeUlWb0lSelRqd2wwZ05saUpCWTdYSlZ2ZU1lT3g0MWZnLTVzQUE?oc=5",
-    "source": "Aston Villa",
-    "date": 1797256707000,
-    "added": 1797309396734,
-    "tag": "상대 소식",
-    "titleKo": "코번트리 시티 0-6 아스톤 빌라"
    }
   ]
  },
@@ -855,6 +857,30 @@
    "image": "https://cdn.besteleven.com/news/photo/202612/314981_247310_2035.jpg"
   },
   {
+   "id": "https://www.bbc.co.uk/sport/football/videos/crn800443g1yo?at_medium=RSS&at_campaign=rss",
+   "title": "Chelsea ease past OH Leuven to reach Champions League quarter-finals",
+   "link": "https://www.bbc.co.uk/sport/football/videos/crn800443g1yo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "group": "영국 언론",
+   "date": 1797500971000,
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/b9be/live/1df14f50-f9fa-11f1-857b-116d6e26972c.jpg",
+   "added": 1797502388236,
+   "cat": null,
+   "titleKo": "첼시, 루벤을 가볍게 제치고 챔피언스리그 8강 진출"
+  },
+  {
+   "id": "https://www.football.london/arsenal-fc/news/jorginho-ban-failed-drugs-test-35067638",
+   "title": "Ex-Arsenal and Chelsea star Jorginho handed ban after failed drugs test",
+   "link": "https://www.football.london/arsenal-fc/news/jorginho-ban-failed-drugs-test-35067638",
+   "source": "football.london",
+   "group": "영국 언론",
+   "date": 1797499893000,
+   "image": "https://i2-prod.football.london/arsenal-fc/news/article35067637.ece/ALTERNATES/s615/0_Catherine-Harding.jpg",
+   "added": 1797502388236,
+   "cat": null,
+   "titleKo": "아스널과 첼시의 전 스타 선수 조르지뉴, 도핑 테스트 실패로 출장 정지 징계 받음"
+  },
+  {
    "id": "https://www.independent.co.uk/tv/acfc/how-alonso-might-finally-make-chelsea-elite-b3104380.html",
    "title": "How Alonso Might FINALLY Make Chelsea Elite",
    "link": "https://www.independent.co.uk/tv/acfc/how-alonso-might-finally-make-chelsea-elite-b3104380.html",
@@ -863,7 +889,8 @@
    "date": 1797499129000,
    "image": "https://static.independent.co.uk/2026/12/12/20/2026-12-12T193847Z_1734342672_UP1EMCC1IKMOQ_RTRMADP_3_SOCCER-ENGLAND-MCI-CHE.JPG?width=1200&auto=webp&trim=52%2C0%2C52%2C0",
    "added": 1797499554257,
-   "cat": null
+   "cat": null,
+   "titleKo": "알론소가 마침내 첼시를 엘리트 구단으로 만들 수 있는 방법"
   },
   {
    "id": "https://www.thesun.co.uk/sport/41418488/cole-palmer-girlfriend-olivia-holder-hotel-dress/",
@@ -874,7 +901,8 @@
    "date": 1797498967000,
    "image": "https://www.thesun.co.uk/wp-content%2Fuploads%2F2026%2F12%2FDF-OP-HOLDER.jpg?quality%3D90%26strip%3Dall",
    "added": 1797499554257,
-   "cat": null
+   "cat": null,
+   "titleKo": "첼시 스타 콜 파머의 여자친구 올리비아 홀더가 파머의 새벽 5시 소동 사흘 만에 호텔 침대에 섹시한 빨간 드레스를 입고 누워 있습니다."
   },
   {
    "id": "https://chelsea.news/2026/12/rotated-liverpool-beat-bournemouth-4-2-to-reach-semis-but-mcconnell-banned-for-first-leg/",
@@ -885,7 +913,8 @@
    "date": 1797496433000,
    "image": "https://chelsea.news/wp-content/uploads/2026/12/match-261691.jpg",
    "added": 1797499554258,
-   "cat": null
+   "cat": null,
+   "titleKo": "리버풀, 보루넴스를 4-2로 꺾고 준결승 진출. 하지만 맥코넬은 1차전 출장 정지"
   },
   {
    "id": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBlcVhaX2hldHdpZFdGUmxmTkR5bGw4VWJVRU5CM0p6eTVDWlpJMzkya0Z5NVNHZnpDRUN1ZDg2cGlDWjgwa196STAyQXdSN2ltek45b1FrQTctQUpfb1VjSHZnU3YtUTBIb3FfX9IBckFVX3lxTE5qMV9mMXhEOWhITWU1WWRyRFZzVU9aU01sQ1hIaDJ0TzUxVE41NVlaMExjczFtYjhIUW11eXQxQ3Utc0NNdElLd3JROW9CVG5nSzEwNVdFMWVHODdXMnNhb1BHNm1BV29kUFpjQXJmQ3pXZw?oc=5",
@@ -1110,7 +1139,8 @@
    "group": "영국 언론",
    "date": 1797460300000,
    "added": 1797499554257,
-   "cat": null
+   "cat": null,
+   "titleKo": "첼시 FC 여자팀, 오우드-헤버리 루벤 여자팀을 4-0으로 이기다"
   },
   {
    "id": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQbFZ5X0V4WFNmNER5bE1FSUFWR04yTFp6QVh3ZVB3RVV4UC1aRzdWUjJ3WjhWYWl1MjVGa0FoN1VpRkVPQ0t5VUpoU3lBR21kcjZwZS1RNG5oNW1TbFZGSnVreDJjTld1VkQ0cHdzcThVVXNuSWZudk9HYlZTTEVmNlFfSzNYaFVtNUFTeHIzVnRjd2Y1RDFZdVJzUUVDUVNIVzVTb3BuVDBDZw?oc=5",
@@ -4230,28 +4260,6 @@
    "added": 1797177963745,
    "cat": null,
    "titleKo": "첼시 로저스·파머 수갑 세리머니…맨시티전 3대3 무승부"
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1sMWRKSm1Odk5mMzZLd1JnUjQtQkhwMGw3SGpOb0Yzay1VWEE0UHJRYXNaRlRWT0JHOWRVVC1LcHp3WnRGSC1Ka3JaNk4ybDY2eWxmRTF5WQ?oc=5",
-   "title": "디 애슬레틱: VAR이 맨시티-첼시전 훼방, 실제 경기 시간은 단 49초",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1sMWRKSm1Odk5mMzZLd1JnUjQtQkhwMGw3SGpOb0Yzay1VWEE0UHJRYXNaRlRWT0JHOWRVVC1LcHp3WnRGSC1Ka3JaNk4ybDY2eWxmRTF5WQ?oc=5",
-   "source": "懂球帝",
-   "group": "한국 언론",
-   "date": 1797174420000,
-   "added": 1797288644108,
-   "cat": null,
-   "titleKo": "디 애슬레틱: VAR이 맨시티-첼시전 훼방, 실제 경기 시간은 단 49초"
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBIYUxHSjF2bEZvWFB3aGZoZldGc3A3Zm9zbTBlVkJKVXJ6azh0eV81VG1oVUp1eW9Na1JIYk1UOUJWS1NsY0VpZUI1OXJ1WkE?oc=5",
-   "title": "Roma eye loan moves for Chelsea's Gittens and Real Madrid's Carreras",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBIYUxHSjF2bEZvWFB3aGZoZldGc3A3Zm9zbTBlVkJKVXJ6azh0eV81VG1oVUp1eW9Na1JIYk1UOUJWS1NsY0VpZUI1OXJ1WkE?oc=5",
-   "source": "懂球帝",
-   "group": "영국 언론",
-   "date": 1797174300000,
-   "added": 1797323189050,
-   "cat": "이적",
-   "titleKo": "로마, 첼시의 기텐스 및 레알 마드리드의 카레라스 임대 영입 추진"
   }
  ]
 }
