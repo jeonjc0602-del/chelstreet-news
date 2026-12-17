@@ -1,5 +1,5 @@
 {
- "updated": 1797529877824,
+ "updated": 1797531709090,
  "stats": {
   "BBC Sport": 24,
   "Sky Sports": 2,
@@ -7,8 +7,8 @@
   "The Guardian": "실패: 403",
   "football.london": 25,
   "Evening Standard": 6,
-  "The Sun": 4,
-  "Mirror": 1,
+  "The Sun": 3,
+  "Mirror": 2,
   "Daily Mail": 4,
   "Telegraph": 7,
   "Independent": 2,
@@ -17,7 +17,7 @@
   "CaughtOffside": 3,
   "90min": 1,
   "The Athletic": 5,
-  "구글뉴스(영어)": "실패: 429",
+  "구글뉴스(영어)": 60,
   "인터풋볼": 0,
   "풋볼리스트": 1,
   "베스트일레븐": 3,
@@ -28,7 +28,7 @@
   "Chelsea Supporters Trust": 10,
   "첼시 공식": 80,
   "FotMob": 10,
-  "이번 상대": "Aston Villa · 새 기사 94건"
+  "이번 상대": "Aston Villa · 새 기사 90건"
  },
  "match": {
   "id": "6135949337861911232",
@@ -40,6 +40,26 @@
   "kickoff": 1797883200000,
   "state": "pre",
   "items": [
+   {
+    "id": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNX0N5QjQwT2JJZUx1eTJ1UXVZaHN5ZklfMlkxdTdRQW54cDVmNXZKS3ZqV2tvdkxZNkE0UnlSd0dMREx1ZEJTU2UzdFNsUzBIX2trRERtTXFaeUZWMzFoLWR1MUlXN2R5Q0pZSTNXU0hTSWtqN3BEWFltc2E5cnZZZFdOSDRlVWxxS3kxenQwYmlCLTBNOUxZd2tBcXNGSExFRVpYU3V0Qm41SzdwdlB1MU9MOA?oc=5",
+    "title": "Xabi Alonso gives injury update on João Pedro ahead of Aston Villa clash",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNX0N5QjQwT2JJZUx1eTJ1UXVZaHN5ZklfMlkxdTdRQW54cDVmNXZKS3ZqV2tvdkxZNkE0UnlSd0dMREx1ZEJTU2UzdFNsUzBIX2trRERtTXFaeUZWMzFoLWR1MUlXN2R5Q0pZSTNXU0hTSWtqN3BEWFltc2E5cnZZZFdOSDRlVWxxS3kxenQwYmlCLTBNOUxZd2tBcXNGSExFRVpYU3V0Qm41SzdwdlB1MU9MOA?oc=5",
+    "source": "Playmakerstats",
+    "date": 1797530724000,
+    "added": 1797531703769,
+    "tag": "라인업·팀뉴스",
+    "titleKo": "사비 알론소 감독, 아스톤 빌라와의 맞대결을 앞두고 주앙 페드로의 부상 소식 전해"
+   },
+   {
+    "id": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9RdWg2MG9SUnV3cWsxWVVNVlF5NHRuejNqMmdscXNLZmdZcGhTbVo5VHFtaFVjVWVKcVdGYnFWdkZua2FGTEZXVTJlV01IR29WVFE4RU9ELWl4RGJQek9Ga05hbw?oc=5",
+    "title": "PRESS CONFERENCE | EDER MAESTRE PREVIEWS ASTON VILLA",
+    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9RdWg2MG9SUnV3cWsxWVVNVlF5NHRuejNqMmdscXNLZmdZcGhTbVo5VHFtaFVjVWVKcVdGYnFWdkZua2FGTEZXVTJlV01IR29WVFE4RU9ELWl4RGJQek9Ga05hbw?oc=5",
+    "source": "London City Lionesses",
+    "date": 1797529676000,
+    "added": 1797531703769,
+    "tag": "라인업·팀뉴스",
+    "titleKo": "기자회견 | 에데르 마에스트레, 아스톤 빌라전을 앞두고"
+   },
    {
     "id": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPcGZPSVQtWC01Q3dBbXg3cEZraG9xWVA3bzRWWXBjUW4wLUtUWl9QUHcwUXdrNlRaNnczcHVzM2hNalJaME45Y2V6NkV2RzJ6b3RqRzJUNzRYa01qV2VNeW1sQXBoNldnRllBUVNPT19sczRxOHVWUlpZcGJHbVJTODc3X3ZFdmZKaVVQVTMzaVBKa1BpSkx4eDdUZ3p2MVZUcEpOU1E5cXFrcnJyXzdVWUNOSU90aEMyOEdjQ1BiOVRkbE15MjFHX3ZrQkhBTFVLM1FmdnU3bko?oc=5",
     "title": "Joao Pedro expected to return from injury when Chelsea take on Aston Villa",
@@ -819,30 +839,44 @@
     "added": 1797418744216,
     "tag": "상대 소식",
     "titleKo": "애스턴 빌라와의 경기 전 휴식: 사비 알론소가 실제로 개선할 수 있는 것"
-   },
-   {
-    "id": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNWEdCZkNQLUlXRU1xMkpHUFZlRlFpYXVkY1M4RTVHanFFQ09uY1F1YmsySUdCTXA1ZlhuYktoczBIMWExZHJPSkRoUTh2aTJyM05LOEdHMTh0Nm9RZXhVRzdsRmRRWWF5RmZ4OXVyX1dCUzFDMjFNNnlPTVg0aHByNDZrRGpqSmxSYm5CQ3ZXQTZuUQ?oc=5",
-    "title": "Aston Villa Transfer News: Emery Rules Out Conor Gallagher Move",
-    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNWEdCZkNQLUlXRU1xMkpHUFZlRlFpYXVkY1M4RTVHanFFQ09uY1F1YmsySUdCTXA1ZlhuYktoczBIMWExZHJPSkRoUTh2aTJyM05LOEdHMTh0Nm9RZXhVRzdsRmRRWWF5RmZ4OXVyX1dCUzFDMjFNNnlPTVg0aHByNDZrRGpqSmxSYm5CQ3ZXQTZuUQ?oc=5",
-    "source": "Read Aston Villa",
-    "date": 1797331572000,
-    "added": 1797409369347,
-    "tag": "상대 소식",
-    "titleKo": "애스턴 빌라 이적 소식: 에메리 감독, 코너 갤러거 영입 가능성 배제"
-   },
-   {
-    "id": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNTEpDYUFJWVk1NWtSNExiMXVFYXB0TDBBQXpEZEhtd3VtYXFqVG5ZQlFVaWNTRFhPTVdrRG9fWkxVWS1hSnhHbnFCSXhVY0dQNk9TQU9ZWEhKaFBHQ2otSVV6Q25rdmtGT3VfUVFycFFTTXZDbjEta2hnR2tobUdjNXhCdGEzd0gyN0lIYjdTelJlZk1FRVlGR1hzV25meTFGbk1uTUtBZDdoWXd6?oc=5",
-    "title": "Moises Caicedo injury: Chelsea check midfielder after Man City draw ahead of Aston Villa game",
-    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNTEpDYUFJWVk1NWtSNExiMXVFYXB0TDBBQXpEZEhtd3VtYXFqVG5ZQlFVaWNTRFhPTVdrRG9fWkxVWS1hSnhHbnFCSXhVY0dQNk9TQU9ZWEhKaFBHQ2otSVV6Q25rdmtGT3VfUVFycFFTTXZDbjEta2hnR2tobUdjNXhCdGEzd0gyN0lIYjdTelJlZk1FRVlGR1hzV25meTFGbk1uTUtBZDdoWXd6?oc=5",
-    "source": "Read Chelsea",
-    "date": 1797330600000,
-    "added": 1797367439182,
-    "tag": "라인업·팀뉴스",
-    "titleKo": "모이세스 카이세도 부상: 첼시, 맨시티와의 무승부 이후 아스톤 빌라와의 경기를 앞두고 미드필더 상태 점검"
    }
   ]
  },
  "items": [
+  {
+   "id": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMlh4dl9MeVRZWjQ1c1hYU1F5R0ZMdGV1cndkMVU1YkFPWHpBYzZ1MjlhMkl5Y1ZOZEowSS1NTkNlcWxBUzFSaGR3OUNLc2tyWFdNejA0WDJVLURnck1DTkx4bkV4aktFb3ZNV0Q3OTBacmhoaGxna3dZWVgxWW4zUm0zMWx1REVYREdEakM0djI1OUFZMDVqS0plXzREejBCMFJ3cDdUcFY4cGZQVllsal9kZw?oc=5",
+   "title": "Levi Colwill and Timothee Chalamet discuss their shared love of Chelsea | News | Official Site",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMlh4dl9MeVRZWjQ1c1hYU1F5R0ZMdGV1cndkMVU1YkFPWHpBYzZ1MjlhMkl5Y1ZOZEowSS1NTkNlcWxBUzFSaGR3OUNLc2tyWFdNejA0WDJVLURnck1DTkx4bkV4aktFb3ZNV0Q3OTBacmhoaGxna3dZWVgxWW4zUm0zMWx1REVYREdEakM0djI1OUFZMDVqS0plXzREejBCMFJ3cDdUcFY4cGZQVllsal9kZw?oc=5",
+   "source": "Chelsea Football Club",
+   "group": "영국 언론",
+   "date": 1797530400000,
+   "added": 1797531702198,
+   "cat": "오피셜",
+   "titleKo": "레비 콜윌과 티모시 샬라메, 첼시에 대한 공통된 애정을 이야기하다 | 뉴스 | 공식 사이트"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNazVfdWtfdjMyN0ROVGYwaWFtTEhXLVNWNVhDMkM5M3VZeVF6dzZvT29sc051MzdOOFd4cFptRVN1Y2lmZWtOSDBIZlBhemdaUnlOdzNJXzkzTUw3VXZ3ajZpLUh4c3JMTTF1X0hSVkNCT05nR284ZlUwMUFmYTI4SzUyazF2Y1dDUEtJYjEwZG0wWVk0SVYxTA?oc=5",
+   "title": "Bandero named ‘official tequila supplier’ of Chelsea FC in UK",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNazVfdWtfdjMyN0ROVGYwaWFtTEhXLVNWNVhDMkM5M3VZeVF6dzZvT29sc051MzdOOFd4cFptRVN1Y2lmZWtOSDBIZlBhemdaUnlOdzNJXzkzTUw3VXZ3ajZpLUh4c3JMTTF1X0hSVkNCT05nR284ZlUwMUFmYTI4SzUyazF2Y1dDUEtJYjEwZG0wWVk0SVYxTA?oc=5",
+   "source": "Global Drinks Intel",
+   "group": "영국 언론",
+   "date": 1797530371000,
+   "added": 1797531702198,
+   "cat": "오피셜",
+   "titleKo": "Bandero, 영국 첼시 FC의 '공식 테킬라 공급업체'로 선정"
+  },
+  {
+   "id": "https://www.mirror.co.uk/sport/football/news/arsenal-chelsea-jorginho-drugs-ban-37989722",
+   "title": "Former Arsenal and Chelsea star Jorginho discovers ban after positive drugs test",
+   "link": "https://www.mirror.co.uk/sport/football/news/arsenal-chelsea-jorginho-drugs-ban-37989722",
+   "source": "Mirror",
+   "group": "영국 언론",
+   "date": 1797530199000,
+   "image": "https://i2-prod.mirror.co.uk/incoming/article37989771.ece/ALTERNATES/s615/0_GettyImages-2305236475.jpg",
+   "added": 1797531702198,
+   "cat": null,
+   "titleKo": "아스널과 첼시의 전 스타 선수 조르지뉴, 도핑 검사 양성 판정 후 출장 정지 처분"
+  },
   {
    "id": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQdTh0ZWU5OXcydVZmZUJrS1BjRjFuMlRyWERBcTFiSXFjLXgxbWFkdXdyYkkzNkVLWElLcUo5dlBoa01LSENEQVI1dUFYQms1a0p5Mjc0NmtEUEpTaWs0SThKMVpVZVpHZ1ZvTzB5VDhlMjdjWENLQWdoTDNuOUlMMi1ERVdSak1kbzlJY0R3ckZYWWN4NU1jX01ZLUxQeVZtYV9oRkJUTQ?oc=5",
    "title": "Xabi Alonso on what Danny Welbeck brings to the Chelsea attack | News | Official Site",
@@ -4241,41 +4275,6 @@
    "added": 1797279991770,
    "cat": null,
    "titleKo": "조던 헨더슨, '퇴장당하지 않은 것이 행운' - 전 심판 위원장이 맨체스터 시티 대 첼시 경기 영상을 재분석하다"
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPLTlGZHJoX283Vm1sUEdVcmFTaUJucjdBT0F6OTJtNmU5cjlvdVBLSld4blFjSFpoVGdlMlh5cnlUb00tLU1zSFpKTzR2b0hNMmFIeFFld1BablM3RDBDN2F4U2h3V3BxMmlmQ0FycGJqQnp5TkkzWXVXMm9qWFRfS3FuRmY0a0lMZUxadVAxRkpNQVd4WTJCUUdiMDl2alM3c0RZZkVXajZlSlV3NF9qcmcxQ3VOdnM?oc=5",
-   "title": "Chelsea Diary: Women's European trip, Brighton clash and Aston Villa build-up | News | Official Site",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPLTlGZHJoX283Vm1sUEdVcmFTaUJucjdBT0F6OTJtNmU5cjlvdVBLSld4blFjSFpoVGdlMlh5cnlUb00tLU1zSFpKTzR2b0hNMmFIeFFld1BablM3RDBDN2F4U2h3V3BxMmlmQ0FycGJqQnp5TkkzWXVXMm9qWFRfS3FuRmY0a0lMZUxadVAxRkpNQVd4WTJCUUdiMDl2alM3c0RZZkVXajZlSlV3NF9qcmcxQ3VOdnM?oc=5",
-   "source": "Chelsea Football Club",
-   "group": "영국 언론",
-   "date": 1797249300000,
-   "added": 1797251295205,
-   "cat": "오피셜",
-   "titleKo": "첼시 다이어리: 여자팀의 유럽 원정, 브라이턴과의 맞대결, 아스톤 빌라전을 앞둔 준비 | 뉴스 | 공식 사이트"
-  },
-  {
-   "id": "https://www.football.london/chelsea-fc/news/chelsea-handed-crucial-58m-boost-35051717",
-   "title": "Chelsea handed crucial £58m boost with Xabi Alonso pulling star out of 'difficult situation'",
-   "link": "https://www.football.london/chelsea-fc/news/chelsea-handed-crucial-58m-boost-35051717",
-   "source": "football.london",
-   "group": "영국 언론",
-   "date": 1797248166000,
-   "image": "https://i2-prod.football.london/incoming/article35051751.ece/ALTERNATES/s615/0_GettyImages-2309655741.jpg",
-   "added": 1797251295204,
-   "cat": null,
-   "titleKo": "첼시, 사비 알론소가 '어려운 상황'에서 스타 선수를 영입하며 5,800만 파운드의 막대한 자금 지원을 받았습니다."
-  },
-  {
-   "id": "https://www.football.london/chelsea-fc/news/chelsea-disagreement-verdicts-reached-three-35052202",
-   "title": "Chelsea disagreement as verdicts reached on three Man City VAR controversies",
-   "link": "https://www.football.london/chelsea-fc/news/chelsea-disagreement-verdicts-reached-three-35052202",
-   "source": "football.london",
-   "group": "영국 언론",
-   "date": 1797247992000,
-   "image": "https://i2-prod.football.london/incoming/article35052368.ece/ALTERNATES/s615/0_GettyImages-2308987066.jpg",
-   "added": 1797251295204,
-   "cat": null,
-   "titleKo": "맨체스터 시티의 세 차례 VAR 논란에 대한 판정이 내려지자 첼시가 반발"
   }
  ]
 }
