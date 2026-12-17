@@ -1,12 +1,12 @@
 {
- "updated": 1797487218489,
+ "updated": 1797490466161,
  "stats": {
   "BBC Sport": 24,
   "Sky Sports": 2,
   "talkSPORT": 7,
   "The Guardian": "실패: 403",
   "football.london": 25,
-  "Evening Standard": 4,
+  "Evening Standard": 5,
   "The Sun": 1,
   "Mirror": 2,
   "Daily Mail": 3,
@@ -14,10 +14,10 @@
   "Independent": 0,
   "Express": 0,
   "Sports Mole": 5,
-  "CaughtOffside": 1,
+  "CaughtOffside": 0,
   "90min": 1,
   "The Athletic": 5,
-  "구글뉴스(영어)": 57,
+  "구글뉴스(영어)": 59,
   "인터풋볼": 0,
   "풋볼리스트": 1,
   "베스트일레븐": 2,
@@ -26,9 +26,9 @@
   "Chelsea News": 10,
   "The Chelsea Blog": 10,
   "Chelsea Supporters Trust": 10,
-  "첼시 공식": "실패: 429",
+  "첼시 공식": 80,
   "FotMob": 10,
-  "이번 상대": "Aston Villa · 새 기사 34건"
+  "이번 상대": "Aston Villa · 새 기사 101건"
  },
  "match": {
   "id": "6135949337861911232",
@@ -40,6 +40,16 @@
   "kickoff": 1797883200000,
   "state": "pre",
   "items": [
+   {
+    "id": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNcm1zXzluVGlRZUpDUGppWElBNlhIMldxT3ZXZ1RzaURKTGpTMkZaTWlNaC1kNlQzcExiYnhPZ2tRQ0FwbGR3RjZQV1dQX2d1b0dyMHRNMlhBeTVicU5QYTRUeDM0aDI1cXdGSlNwdmZ4QjNZYWJkSHFkU3RNYnZiMUZDSk1Yd1B5aG9vMDdYTFNheUdZVER2X2dGQUNqQlV0VjJiaUl3aGpqc3pfbnlDQnJKVWk3YTA5ZTRXY0Vn?oc=5",
+    "title": "프리미어 리그 16라운드 경기 일정: 리버풀 vs 토트넘, 아스널 vs 맨체스터 유나이티드, 첼시 vs 아스톤 빌라",
+    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNcm1zXzluVGlRZUpDUGppWElBNlhIMldxT3ZXZ1RzaURKTGpTMkZaTWlNaC1kNlQzcExiYnhPZ2tRQ0FwbGR3RjZQV1dQX2d1b0dyMHRNMlhBeTVicU5QYTRUeDM0aDI1cXdGSlNwdmZ4QjNZYWJkSHFkU3RNYnZiMUZDSk1Yd1B5aG9vMDdYTFNheUdZVER2X2dGQUNqQlV0VjJiaUl3aGpqc3pfbnlDQnJKVWk3YTA5ZTRXY0Vn?oc=5",
+    "source": "Vietnam.vn",
+    "date": 1797488332000,
+    "added": 1797490462405,
+    "tag": "상대 소식",
+    "titleKo": "프리미어 리그 16라운드 경기 일정: 리버풀 vs 토트넘, 아스널 vs 맨체스터 유나이티드, 첼시 vs 아스톤 빌라"
+   },
    {
     "id": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQbWEyaGpFXzRTNWhhMzN0NkEwTy1qUGQ1YzNlVl80eVp4b1d0bXJxUlJjeHVBY2VIcVZsVzRsNWVFNExYRVIwSFRFNEZoTjVvUThsY3BRU2hjZS11SUMtM0N0WTk0bkxXLWVBTHJUNEdWLWNNcTJ4T3RVYnM5TnJuOHl4Sk5qaWVnV0lTUGNKWEVzWGtmT2xyeGhjZk04X1ZIY3Nacg?oc=5",
     "title": "Liverpool to face Aston Villa in Subway Players Cup quarter-finals",
@@ -829,20 +839,44 @@
     "added": 1797279992730,
     "tag": "상대 소식",
     "titleKo": "머슨: 첼시는 압박 더 커, 잭슨은 빌라에서 자유롭게 뛰어"
-   },
-   {
-    "id": "https://news.google.com/rss/articles/CBMingFBVV95cUxNMXNwZEhIenowaHBpNFhabEhaZTFzLTc1Yi1ZSjhUeU54ZENQUjRWZ3lGdUUxRzRXTnUwTkJzSW1jajlFYTlqcXZFYTd1ZDNnQktUTXJ5NmdWaVNxT2JGc2tFUmx6bDJqbjBtSE9ROUF6X1dVY1p4cHZuNDZhWHRyc3lNSlhueHROZEVIc0NzTEN2X0dMaDFQQUJoeEE4UQ?oc=5",
-    "title": "Chelsea's £65m transfer decision and why Xabi Alonso could pay for it before Christmas",
-    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNMXNwZEhIenowaHBpNFhabEhaZTFzLTc1Yi1ZSjhUeU54ZENQUjRWZ3lGdUUxRzRXTnUwTkJzSW1jajlFYTlqcXZFYTd1ZDNnQktUTXJ5NmdWaVNxT2JGc2tFUmx6bDJqbjBtSE9ROUF6X1dVY1p4cHZuNDZhWHRyc3lNSlhueHROZEVIc0NzTEN2X0dMaDFQQUJoeEE4UQ?oc=5",
-    "source": "Football London",
-    "date": 1797252115000,
-    "added": 1797279992730,
-    "tag": "상대 소식",
-    "titleKo": "첼시의 6,500만 파운드 이적 결정과 크리스마스 전에 사비 알론소가 그 대가를 치를 수 있는 이유"
    }
   ]
  },
  "items": [
+  {
+   "id": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNcm1zXzluVGlRZUpDUGppWElBNlhIMldxT3ZXZ1RzaURKTGpTMkZaTWlNaC1kNlQzcExiYnhPZ2tRQ0FwbGR3RjZQV1dQX2d1b0dyMHRNMlhBeTVicU5QYTRUeDM0aDI1cXdGSlNwdmZ4QjNZYWJkSHFkU3RNYnZiMUZDSk1Yd1B5aG9vMDdYTFNheUdZVER2X2dGQUNqQlV0VjJiaUl3aGpqc3pfbnlDQnJKVWk3YTA5ZTRXY0Vn?oc=5",
+   "title": "프리미어 리그 16라운드 경기 일정: 리버풀 vs 토트넘, 아스널 vs 맨체스터 유나이티드, 첼시 vs 아스톤 빌라",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNcm1zXzluVGlRZUpDUGppWElBNlhIMldxT3ZXZ1RzaURKTGpTMkZaTWlNaC1kNlQzcExiYnhPZ2tRQ0FwbGR3RjZQV1dQX2d1b0dyMHRNMlhBeTVicU5QYTRUeDM0aDI1cXdGSlNwdmZ4QjNZYWJkSHFkU3RNYnZiMUZDSk1Yd1B5aG9vMDdYTFNheUdZVER2X2dGQUNqQlV0VjJiaUl3aGpqc3pfbnlDQnJKVWk3YTA5ZTRXY0Vn?oc=5",
+   "source": "Vietnam.vn",
+   "group": "한국 언론",
+   "date": 1797488332000,
+   "added": 1797490461639,
+   "cat": null,
+   "titleKo": "프리미어 리그 16라운드 경기 일정: 리버풀 vs 토트넘, 아스널 vs 맨체스터 유나이티드, 첼시 vs 아스톤 빌라"
+  },
+  {
+   "id": "https://www.football.london/chelsea-fc/news/joao-pedro-latest-january-transfer-35064649",
+   "title": "Joao Pedro latest, January transfer window plans and five more Chelsea injury updates",
+   "link": "https://www.football.london/chelsea-fc/news/joao-pedro-latest-january-transfer-35064649",
+   "source": "football.london",
+   "group": "영국 언론",
+   "date": 1797487200000,
+   "image": "https://i2-prod.football.london/incoming/article35048568.ece/ALTERNATES/s615/0_GettyImages-2308974095.jpg",
+   "added": 1797490461638,
+   "cat": "부상",
+   "titleKo": "주앙 페드로 최신 소식, 1월 이적 시장 계획 및 첼시 부상자 5명에 대한 추가 소식"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5pZUFwXzdpaWFNUTJnMU9vMWJ6c2hQQnl5S0Vfd2xJV2tadjNXdFR5aHBTR25mX2xiUzJz?oc=5",
+   "title": "Chelsea consider January Shim Mheuka recall after Emegha injury | Football Presse",
+   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5pZUFwXzdpaWFNUTJnMU9vMWJ6c2hQQnl5S0Vfd2xJV2tadjNXdFR5aHBTR25mX2xiUzJz?oc=5",
+   "source": "Howl.Link",
+   "group": "영국 언론",
+   "date": 1797486951000,
+   "added": 1797490461638,
+   "cat": "부상",
+   "titleKo": "첼시, 에메가의 부상으로 1월에 심므헤우카를 복귀시킬지 고려 중 | Football Presse"
+  },
   {
    "id": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQU1RHelpjMFBfSU1NVlB5Tkg0Z05keHQ4T3h1U1ZTMWVJYk52TnB3Xy0tNlpVRGhnOTd5OFhVWnJHbzF4ZEhWaVZKU2RjZVl1UDk4Y3hLcVM3c1haWGVGeHZEM0l6QW5pNzJiUXd4R0tHYnpQZkg5WVBZOXE1SlJya3JMQ1V3VHVMcTZKdjNsSnNial9IUTN0VlpnamVWTXc2?oc=5",
    "title": "사비 알론소, 첼시가 맨시티에서 필 포든 영입 원해",
@@ -908,6 +942,17 @@
    "added": 1797463995215,
    "cat": null,
    "titleKo": "라스: '할 말을 잃었어요' | 동영상"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOaTdIOHV2VlA4emZRMEd5cVNNbnhqZ3RFT3NPdXU1cHhkMmRJOWlYSTh5SnM3TW9mcG5UOUlFbVFFZE40MEpYejJ3VlZOejBtUW5lTDdfdVk3R0pOai1kMGRYel85WjFMYTl2bWdYNkxDQko1ODhCU2JsYlRVVExLZkNwNGRMYVdxQ1BEMDBFOTlsZU0wUW1IenM2Wnh2VEQ1Ukk1WjFWMA?oc=5",
+   "title": "Bompastor on sealing quarter-final spot and bonus for Brighton",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOaTdIOHV2VlA4emZRMEd5cVNNbnhqZ3RFT3NPdXU1cHhkMmRJOWlYSTh5SnM3TW9mcG5UOUlFbVFFZE40MEpYejJ3VlZOejBtUW5lTDdfdVk3R0pOai1kMGRYel85WjFMYTl2bWdYNkxDQko1ODhCU2JsYlRVVExLZkNwNGRMYVdxQ1BEMDBFOTlsZU0wUW1IenM2Wnh2VEQ1Ukk1WjFWMA?oc=5",
+   "source": "첼시 공식",
+   "group": "공식·FotMob",
+   "date": 1797463800000,
+   "added": 1797490461640,
+   "cat": null,
+   "titleKo": "봄파스토르 감독, 8강 진출 확정과 브라이턴에 대한 보너스에 대해 언급"
   },
   {
    "id": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQazhBRENmVHZDTEtTTTNlZVg0ZC1nNVFGbDRSWllvRmZveTNaNWxlcGdFM1oxdDZrSF9VZU9zb01xaWN6LWRrWGgtX1V6UzlHRDAxRTBVNWxhWDlMY1dwdlJhNWRZLVFOb3hKMWdzN3hWNmFndzZTdGhGUGU2bjV0LXV5clZMeWhzX08zSVlqUmZGWFN6LXY2Q19DUWVBdjl2OEc2V0pieEJzU3ZzeU52aTBSNGVOZ0FYUnR2UW1xc3RFX1ZqSUEwWkhneldwOG1DUUJKQ09sbkQtWDNC?oc=5",
@@ -3218,6 +3263,17 @@
    "titleKo": "TOP 3 UFABET เว็บตรง แบรนด์หลัก หนึ่งเดียวที่คุณมั่นใจได้ทุกการเดิมพัน 2026"
   },
   {
+   "id": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOSFhXZkI5YUgzZElXbkI5SEJ4anA4bElMRU9lcFhyTDktdDJpTG9TU3pzWW5CX0NDWThSUjViYTUzNjh4QmFkUFJ0T3hoYUJxQ1d6SDR6SEZremtlWVNyY3k4SE5OcHNpYzR3SGRlWGpKRmQ4X0xCR3NVV2VGSGdkcjlUSEtFMlZ1OUpPMTNTenA3ekd3RGpYaElvMnJXOG9BUGJjeUdaZU9mQQ?oc=5",
+   "title": "‘Wonderful, warm evening’ as Chanukah celebrated at Stamford Bridge",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOSFhXZkI5YUgzZElXbkI5SEJ4anA4bElMRU9lcFhyTDktdDJpTG9TU3pzWW5CX0NDWThSUjViYTUzNjh4QmFkUFJ0T3hoYUJxQ1d6SDR6SEZremtlWVNyY3k4SE5OcHNpYzR3SGRlWGpKRmQ4X0xCR3NVV2VGSGdkcjlUSEtFMlZ1OUpPMTNTenA3ekd3RGpYaElvMnJXOG9BUGJjeUdaZU9mQQ?oc=5",
+   "source": "첼시 공식",
+   "group": "공식·FotMob",
+   "date": 1797254100000,
+   "added": 1797490461640,
+   "cat": null,
+   "titleKo": "스탬퍼드 브리지에서 하누카를 기념하며 '멋지고 따뜻한 저녁'을 보냈습니다."
+  },
+  {
    "id": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPR3lYS0RNWlNOZG5TTHh1MERfMWU4QmxpLTl6eVF4NUhFYTFrSXpLbTNnWUJwX0hwUk5HdVR1bVlvZVZ3eklWOEFZRk1kNkEwcHdVWjdPcW1OT0ZvSm9td0J4RGdQTjUweUEwaUMyeFpPbUxCWUJqcXN4STRyeHQwbDJkZFRFNkd0SFY4dENBMGdCTVgzVVE?oc=5",
    "title": "Chelsea Striker Injury Crisis - What to Do in January",
    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPR3lYS0RNWlNOZG5TTHh1MERfMWU4QmxpLTl6eVF4NUhFYTFrSXpLbTNnWUJwX0hwUk5HdVR1bVlvZVZ3eklWOEFZRk1kNkEwcHdVWjdPcW1OT0ZvSm9td0J4RGdQTjUweUEwaUMyeFpPbUxCWUJqcXN4STRyeHQwbDJkZFRFNkd0SFY4dENBMGdCTVgzVVE?oc=5",
@@ -4196,62 +4252,6 @@
    "added": 1797323189050,
    "cat": "부상",
    "titleKo": "첼시가 맨시티와의 경기에서 3-3 무승부를 거둔 가운데, 에메가가 부상을 당하자 알론소 감독이 \"큰 타격\"이라고 표현했습니다."
-  },
-  {
-   "id": "https://www.sportsmole.co.uk/football/chelsea/transfer-talk/news/arsenal-chelsea-battling-newcastle-for-championship-17-year-old_611133.html",
-   "title": "Chelsea transfer news: Arsenal, Blues 'battling' Newcastle United for Championship 17-year-old",
-   "link": "https://www.sportsmole.co.uk/football/chelsea/transfer-talk/news/arsenal-chelsea-battling-newcastle-for-championship-17-year-old_611133.html",
-   "source": "Sports Mole",
-   "group": "영국 언론",
-   "date": 1797167416000,
-   "image": "https://www.sportsmole.co.uk/thumbor/_kS4fDVf7lKNFS0r3HuVM-GRaL8=/1200x0/smart/filters:format(webp)/https%3A%2F%2Fsportsmole-media-prod.s3.gra.io.cloud.ovh.net%2Fuploads%2F2026%2F12%2Fimago1085554632h-6b1e95c8c0cd7654322681.jpg",
-   "added": 1797174127270,
-   "cat": "이적",
-   "titleKo": "첼시 이적 소식: 아스널, 첼시가 챔피언십 리그 17세 선수 영입을 위해 뉴캐슬 유나이티드와 '경쟁' 중"
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5TdV9zTzUxelQ2OVNlQncwajdaUlp5T3I0YWlXTXVzUVR0THRVajFsbHpramRRa3d4QUlKeE5PY1ppLUt1UTR1VFpNMHc1Vk0?oc=5",
-   "title": "Morgan Rogers: handcuff celebration with Cole Palmer in Chelsea 3-3 draw was just a joke",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5TdV9zTzUxelQ2OVNlQncwajdaUlp5T3I0YWlXTXVzUVR0THRVajFsbHpramRRa3d4QUlKeE5PY1ppLUt1UTR1VFpNMHc1Vk0?oc=5",
-   "source": "懂球帝",
-   "group": "영국 언론",
-   "date": 1797167100000,
-   "added": 1797190138618,
-   "cat": null,
-   "titleKo": "모건 로저스: 첼시와의 3-3 무승부 경기에서 콜 파머와 함께한 수갑 세리머니는 그냥 장난이었어요"
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQNURZckpDQ2xhZ3RrQlI1WF9la0xFejNPWDlwcW9uR3Etc05TUjZ1NU9OaW9mcEQ1RHIwOTdNZ2g2a0k2bHpLS0owV1g1anpaQldjbFl2ZkZJa1NoRjVuT0pibnVVUHFGMHRpMEZtT0JQeEdWbDF6NTJVMDh0bXFlTXVwdmRsNEwxWHRxMTYwN0k1dDdNLW5Z?oc=5",
-   "title": "Alonso: Blues hard work paid off at Manchester City",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQNURZckpDQ2xhZ3RrQlI1WF9la0xFejNPWDlwcW9uR3Etc05TUjZ1NU9OaW9mcEQ1RHIwOTdNZ2g2a0k2bHpLS0owV1g1anpaQldjbFl2ZkZJa1NoRjVuT0pibnVVUHFGMHRpMEZtT0JQeEdWbDF6NTJVMDh0bXFlTXVwdmRsNEwxWHRxMTYwN0k1dDdNLW5Z?oc=5",
-   "source": "첼시 공식",
-   "group": "공식·FotMob",
-   "date": 1797166800000,
-   "added": 1797174127272,
-   "cat": null,
-   "titleKo": "알론소: 맨체스터 시티전에서 첼시의 헌신적인 플레이가 결실을 맺었습니다"
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPTFd3bkM5M21JWHRRNkxGc0d3SzJJMk1hQmx6VFFQTmcwNjR4MTRMWklVUkwxcmJDS01DMzFfQVBudTEtcjdHVkxFZ0wxb0JJQkJTYVhpOGlKTTIzRTZkUGpnNW1PNXhoS2VnS0xydU5MbjN1YWwwTWs5ZTE0OXl1R0cyWmozVUIyV3hYUW1hVElsWkJicE4ycENMSEJRN1IyWXBZYw?oc=5",
-   "title": "Alonso drops Chelsea transfer hint amid Fernandez sale admission",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPTFd3bkM5M21JWHRRNkxGc0d3SzJJMk1hQmx6VFFQTmcwNjR4MTRMWklVUkwxcmJDS01DMzFfQVBudTEtcjdHVkxFZ0wxb0JJQkJTYVhpOGlKTTIzRTZkUGpnNW1PNXhoS2VnS0xydU5MbjN1YWwwTWs5ZTE0OXl1R0cyWmozVUIyV3hYUW1hVElsWkJicE4ycENMSEJRN1IyWXBZYw?oc=5",
-   "source": "London Evening Standard",
-   "group": "영국 언론",
-   "date": 1797166285000,
-   "added": 1797284063654,
-   "cat": "이적",
-   "titleKo": "알론소, 페르난데스 이적 인정 속 첼시 이적 힌트 흘림"
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQcE5BaVQtRWJnMldNTGE3XzJhdTc4MXJMU1gzLUNhY3hLdHVSVGxtcDhGYW1QN0QwWFhqVVpWX29FTzRJY3RGeWw1S1pjMEJtVXV3dlNwWjlfekpDMG9BVV91enp1S2ZramFlRkl1NUJ3aGJHZTdITlFjeTBQVHBXcFphMWlSMW5pOV9LWG9SWW5xVUhCY1FrcGl4bkVGNkF1c2lRc2dNUVByMGFiMzBZ?oc=5",
-   "title": "사비 알론소, 첼시 문제 속에서 밝은 면 발견",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQcE5BaVQtRWJnMldNTGE3XzJhdTc4MXJMU1gzLUNhY3hLdHVSVGxtcDhGYW1QN0QwWFhqVVpWX29FTzRJY3RGeWw1S1pjMEJtVXV3dlNwWjlfekpDMG9BVV91enp1S2ZramFlRkl1NUJ3aGJHZTdITlFjeTBQVHBXcFphMWlSMW5pOV9LWG9SWW5xVUhCY1FrcGl4bkVGNkF1c2lRc2dNUVByMGFiMzBZ?oc=5",
-   "source": "Laodong.vn",
-   "group": "한국 언론",
-   "date": 1797165513000,
-   "added": 1797170349303,
-   "cat": null,
-   "titleKo": "사비 알론소, 첼시 문제 속에서 밝은 면 발견"
   }
  ]
 }
