@@ -1,5 +1,5 @@
 {
- "updated": 1797584229868,
+ "updated": 1797586754740,
  "stats": {
   "BBC Sport": 24,
   "Sky Sports": 2,
@@ -7,17 +7,17 @@
   "The Guardian": "실패: 403",
   "football.london": 25,
   "Evening Standard": 5,
-  "The Sun": 2,
+  "The Sun": 1,
   "Mirror": 1,
   "Daily Mail": 4,
   "Telegraph": 7,
-  "Independent": 2,
+  "Independent": 1,
   "Express": 0,
   "Sports Mole": 7,
-  "CaughtOffside": 2,
+  "CaughtOffside": 1,
   "90min": 1,
   "The Athletic": 4,
-  "구글뉴스(영어)": 57,
+  "구글뉴스(영어)": 58,
   "인터풋볼": 1,
   "풋볼리스트": 0,
   "베스트일레븐": 2,
@@ -28,7 +28,7 @@
   "Chelsea Supporters Trust": 10,
   "첼시 공식": 80,
   "FotMob": 10,
-  "이번 상대": "Aston Villa · 새 기사 54건"
+  "이번 상대": "Aston Villa · 새 기사 76건"
  },
  "match": {
   "id": "6135949337861911232",
@@ -40,6 +40,16 @@
   "kickoff": 1797883200000,
   "state": "pre",
   "items": [
+   {
+    "id": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNVzdZcWliaXIzTXdkaGtjQnVTaHRCRnE3enFYSV9FOENONFAxZlZNQ0VTeENvVWVKdVQ4NEZNeUJjdlpFUUdBY1pmX3VvTHIyTlR0aUVQQzUxMUJWNXJqelJOWVB5TGY5V2xEUTNQTHJNYWdIOWtrQ2dtYlF4SEwyNi1ZQ0dxMDZZaVFJYVU5V0tyTEM0cVVtSzZNc2dwV21ReVZUR3JGMndjVlJ0TjhwSm9sQjVON2dtUERhMWdIX1J2UQ?oc=5",
+    "title": "Joao Pedro's number of goals vs Aston Villa with return close",
+    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNVzdZcWliaXIzTXdkaGtjQnVTaHRCRnE3enFYSV9FOENONFAxZlZNQ0VTeENvVWVKdVQ4NEZNeUJjdlpFUUdBY1pmX3VvTHIyTlR0aUVQQzUxMUJWNXJqelJOWVB5TGY5V2xEUTNQTHJNYWdIOWtrQ2dtYlF4SEwyNi1ZQ0dxMDZZaVFJYVU5V0tyTEM0cVVtSzZNc2dwV21ReVZUR3JGMndjVlJ0TjhwSm9sQjVON2dtUERhMWdIX1J2UQ?oc=5",
+    "source": "The Chelsea Chronicle",
+    "date": 1797584400000,
+    "added": 1797586751723,
+    "tag": "상대 소식",
+    "titleKo": "아스톤 빌라를 상대로 한 주앙 페드로의 득점 수, 복귀 임박"
+   },
    {
     "id": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNd0NrNmdwVmR6N2J0cVlWX0xBTWU4amRDX3l6QkxEQXcyTlo1VVFuMjFnSnFYZTF6MGhXZWhISHFFQW5YNUNCWlVCVTVBNWYwUi13anh3clREV0lQZXRQRTQyS3hmMVFXMmdBWU5QNG9HaHp0V09MTi1kVV9XdE5adUYzSWFtV2dqZjg2RE4wUmthRERUN29tekNsZ3Q4VGE1N3ZRWmdwZExhU2h1NHpN?oc=5",
     "title": "첼시, 아스톤 빌라전 앞두고 주앙 페드로로부터 기쁜 소식 접수",
@@ -657,7 +667,8 @@
     "source": "Aston Villa",
     "date": 1797457077000,
     "added": 1797584228684,
-    "tag": "상대 소식"
+    "tag": "상대 소식",
+    "titleKo": "애스턴 빌라 4-0 셰필드 유나이티드"
    },
    {
     "id": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQbWEyaGpFXzRTNWhhMzN0NkEwTy1qUGQ1YzNlVl80eVp4b1d0bXJxUlJjeHVBY2VIcVZsVzRsNWVFNExYRVIwSFRFNEZoTjVvUThsY3BRU2hjZS11SUMtM0N0WTk0bkxXLWVBTHJUNEdWLWNNcTJ4T3RVYnM5TnJuOHl4Sk5qaWVnV0lTUGNKWEVzWGtmT2xyeGhjZk04X1ZIY3Nacg?oc=5",
@@ -828,16 +839,6 @@
     "added": 1797447248072,
     "tag": "상대 소식",
     "titleKo": "보도: 인터밀란, 도르트문트와 첼시 출신 미드필더 추우에메카 영입 제안"
-   },
-   {
-    "id": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPMHpUVjRMQTdaQUVrWW5iTVZzNzAxc04taS1oSTlhXzNRZjI2WkNxNzBVSl9mZ2dUNU13U2FoOURwSkJ4WWxCU0I1VEJzZlpFWjRXbkpzYk9ielJvLW1HWXNJWVpCalBVZ216Y3hFeVNsaXozWUd3S3JpYnRqX3NkVGNaaVB5X1NDVTFwVG9vZndtbnQtbG1EVjRSNEFXMUdLM3ZoNlZ0bGg5azBfQ1JDUlpHVGJqUG4weGsyN1lUdGFPc2JUd2d5VF9OaThRT3dPYmVteW1wSjZiOUJBX2g2LUwxdF9vYmNldHprX2NXbkFYQQ?oc=5",
-    "title": "Aston Villa news: BBC Radio WM's Mike Taylor on a fine week for Unai Emery",
-    "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPMHpUVjRMQTdaQUVrWW5iTVZzNzAxc04taS1oSTlhXzNRZjI2WkNxNzBVSl9mZ2dUNU13U2FoOURwSkJ4WWxCU0I1VEJzZlpFWjRXbkpzYk9ielJvLW1HWXNJWVpCalBVZ216Y3hFeVNsaXozWUd3S3JpYnRqX3NkVGNaaVB5X1NDVTFwVG9vZndtbnQtbG1EVjRSNEFXMUdLM3ZoNlZ0bGg5azBfQ1JDUlpHVGJqUG4weGsyN1lUdGFPc2JUd2d5VF9OaThRT3dPYmVteW1wSjZiOUJBX2g2LUwxdF9vYmNldHprX2NXbkFYQQ?oc=5",
-    "source": "BBC",
-    "date": 1797429010000,
-    "added": 1797436000243,
-    "tag": "상대 소식",
-    "titleKo": "애스턴 빌라 뉴스: BBC 라디오 WM의 마이크 테일러가 전하는 우나이 에메리의 좋은 한 주"
    }
   ]
  },
@@ -867,6 +868,17 @@
    "titleKo": "토트넘도 첼시도 영입 포기했는데…‘노르웨이 초신성’ 누사, 아스널 겨울 이적시장 최우선 타깃 등극→이제는 이적료만 1400억 이상",
    "imgTried": true,
    "image": "https://cdn.interfootball.co.kr/news/thumbnail/202612/700985_837204_325_v150.jpg"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1CaS1aaUlmYXBRd0pFYjd2NU5EN3VXU0I0NmFYX3BTdktYUWRRUmpwQlZNQjVGQUtvUFlxX2xoS2xqdnFCUUpIbXRmZjZXY2YwN3lLZUxza2pvZ0hERE5YV29ldkoxdw?oc=5",
+   "title": "\"개XX들아, 너희 소굴로 돌아가라\" 폭언 의혹…'前 첼시·토트넘 사령탑→황인범 소속팀 회장' 빌라스보아스, 자격 정지 징계+벌금 처분",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1CaS1aaUlmYXBRd0pFYjd2NU5EN3VXU0I0NmFYX3BTdktYUWRRUmpwQlZNQjVGQUtvUFlxX2xoS2xqdnFCUUpIbXRmZjZXY2YwN3lLZUxza2pvZ0hERE5YV29ldkoxdw?oc=5",
+   "source": "마이데일리",
+   "group": "한국 언론",
+   "date": 1797584580000,
+   "added": 1797586750089,
+   "cat": null,
+   "titleKo": "\"개XX들아, 너희 소굴로 돌아가라\" 폭언 의혹…'前 첼시·토트넘 사령탑→황인범 소속팀 회장' 빌라스보아스, 자격 정지 징계+벌금 처분"
   },
   {
    "id": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNd0NrNmdwVmR6N2J0cVlWX0xBTWU4amRDX3l6QkxEQXcyTlo1VVFuMjFnSnFYZTF6MGhXZWhISHFFQW5YNUNCWlVCVTVBNWYwUi13anh3clREV0lQZXRQRTQyS3hmMVFXMmdBWU5QNG9HaHp0V09MTi1kVV9XdE5adUYzSWFtV2dqZjg2RE4wUmthRERUN29tekNsZ3Q4VGE1N3ZRWmdwZExhU2h1NHpN?oc=5",
@@ -902,6 +914,17 @@
    "added": 1797577746567,
    "cat": null,
    "titleKo": "첼시의 트라이얼을 통해 블루스가 맨체스터 라이벌 구단의 레이더에 포착된 10대 선수를 자세히 살펴볼 수 있게 되었습니다."
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNdHZHVDQ5bXktM251NkpxQzVYTUMwZE93cjRreTlra05GRU5VcmZHcENvMXhsRnktZHRJS0FaUGItLTVmcUFkSWFlaE1qX0J1MmxxSmxBckYxRVNneHJpZ1lhWW95ell3NkRzNWtZNVI1VEtKSmFON19Db21IVXdCTFpWdDVrYS1zWGlUOVgxYzlHQWo3Zjhvc3hwdVJtOGExekVBMEtDREE4V1gza2NIdEtDZ1J6MllldExPZ3lPWQ?oc=5",
+   "title": "Cheeky Chelsea swap deal could scupper Arsenal plans as Man United chase £60m-rated top class defender",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNdHZHVDQ5bXktM251NkpxQzVYTUMwZE93cjRreTlra05GRU5VcmZHcENvMXhsRnktZHRJS0FaUGItLTVmcUFkSWFlaE1qX0J1MmxxSmxBckYxRVNneHJpZ1lhWW95ell3NkRzNWtZNVI1VEtKSmFON19Db21IVXdCTFpWdDVrYS1zWGlUOVgxYzlHQWo3Zjhvc3hwdVJtOGExekVBMEtDREE4V1gza2NIdEtDZ1J6MllldExPZ3lPWQ?oc=5",
+   "source": "3 Added Minutes",
+   "group": "영국 언론",
+   "date": 1797577200000,
+   "added": 1797586750089,
+   "cat": "이적",
+   "titleKo": "첼시의 대담한 스왑딜이 아스널의 계획을 무산시킬 수 있습니다. 맨유가 6천만 파운드(약 1,000억 원) 상당의 최고 수준 수비수를 영입하려 하고 있기 때문입니다."
   },
   {
    "id": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbnIxbTNjc1NQeVlieXdCbl9SOUhhSFVKSHJhOHhWWDRuNWc4N0I4bnVVdTlEbWRRWXBHRHl1cExQeUZ0TGM0MUQwektLaUFZUDJLY3dOUzFzM2VCMEl3SVQxdmRrMWk4WFNaZk1Bd3NxbGs5UTFjam1NMG1RZzFRaGZSWHlwNGhzWnZ5UHJLRkE5bkxVaDdvQVpTcXUzQWFMTmpOWXNUMkZMSXc?oc=5",
@@ -4251,28 +4274,6 @@
    "added": 1797279991770,
    "cat": null,
    "titleKo": "첼시가 런던 시티를 5-1로 대파한 후, 이렇게 큰 격차가 있을 때 어떻게 라이벌 관계를 홍보할 수 있을까요?"
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1odnQxOWQzRHVZWEpRRFBBVUVDYkpKOEZkbTZiUGpJZjAwSk1wT0Y0eUlyMVk0T205RG5XV194QjdaaUc3ZEQ1d0dDQVVpUms?oc=5",
-   "title": "바이에른, PSG 미드필더 Senny Mayulu 관찰 중…Chelsea 선두",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1odnQxOWQzRHVZWEpRRFBBVUVDYkpKOEZkbTZiUGpJZjAwSk1wT0Y0eUlyMVk0T205RG5XV194QjdaaUc3ZEQ1d0dDQVVpUms?oc=5",
-   "source": "懂球帝",
-   "group": "한국 언론",
-   "date": 1797274920000,
-   "added": 1797367438384,
-   "cat": null,
-   "titleKo": "바이에른, PSG 미드필더 Senny Mayulu 관찰 중…Chelsea 선두"
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPZURKRGg2c0dMX1Y3Q1JDOXJMOEFZZTlKMVg4Unp5c3JXVG5oeUtNLXJBeDhsaElMUXU3U1pzX2FYQ2pOcGQzS3daeU5jNmNyc3l3Vy1CZjZnSnQxMGtEdkk5dDZmSk5FaXRDajdkcHdabnB5T1E3VzV2Q2ZjRnFfNTlUUWhhSDQ3anhuX01ZeVAyekxWQndwdDhLNlNucWo0SGc?oc=5",
-   "title": "Women’s FA Cup draw reveals Chelsea’s fourth round opponents",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPZURKRGg2c0dMX1Y3Q1JDOXJMOEFZZTlKMVg4Unp5c3JXVG5oeUtNLXJBeDhsaElMUXU3U1pzX2FYQ2pOcGQzS3daeU5jNmNyc3l3Vy1CZjZnSnQxMGtEdkk5dDZmSk5FaXRDajdkcHdabnB5T1E3VzV2Q2ZjRnFfNTlUUWhhSDQ3anhuX01ZeVAyekxWQndwdDhLNlNucWo0SGc?oc=5",
-   "source": "첼시 공식",
-   "group": "공식·FotMob",
-   "date": 1797274800000,
-   "added": 1797279991771,
-   "cat": "인터뷰",
-   "titleKo": "여자 FA컵 대진 추첨 결과, 첼시의 4라운드 상대팀 결정"
   }
  ]
 }
