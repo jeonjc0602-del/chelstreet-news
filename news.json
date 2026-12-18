@@ -1,34 +1,34 @@
 {
- "updated": 1797616159357,
+ "updated": 1797618080345,
  "stats": {
   "BBC Sport": 24,
   "Sky Sports": 1,
-  "talkSPORT": 3,
+  "talkSPORT": "실패: 기사 목록 없음",
   "The Guardian": "실패: 403",
   "football.london": 25,
-  "Evening Standard": 3,
+  "Evening Standard": 4,
   "The Sun": 1,
-  "Mirror": 1,
+  "Mirror": 0,
   "Daily Mail": 4,
   "Telegraph": 7,
   "Independent": 0,
-  "Express": "실패: 403",
+  "Express": 0,
   "Sports Mole": 8,
   "CaughtOffside": 2,
   "90min": 1,
   "The Athletic": 2,
-  "구글뉴스(영어)": 54,
+  "구글뉴스(영어)": 55,
   "인터풋볼": 1,
   "풋볼리스트": 0,
   "베스트일레븐": 2,
-  "구글뉴스(한국어)": 18,
+  "구글뉴스(한국어)": 17,
   "Talk Chelsea": 10,
   "Chelsea News": 10,
   "The Chelsea Blog": 10,
   "Chelsea Supporters Trust": 10,
   "첼시 공식": 80,
   "FotMob": 10,
-  "이번 상대": "Aston Villa · 새 기사 74건"
+  "이번 상대": "Aston Villa · 새 기사 58건"
  },
  "match": {
   "id": "6135949337861911232",
@@ -844,6 +844,17 @@
  },
  "items": [
   {
+   "id": "https://www.standard.co.uk/sport/football/liverpool-fc-transfer-news-scott-iraola-chelsea-b1309588.html",
+   "title": "Andoni Iraola addresses Liverpool midfield signing as Chelsea make Alex Scott transfer decision",
+   "link": "https://www.standard.co.uk/sport/football/liverpool-fc-transfer-news-scott-iraola-chelsea-b1309588.html",
+   "source": "Evening Standard",
+   "group": "영국 언론",
+   "date": 1797616496000,
+   "image": "https://static.standard.co.uk/2026/12/18/17/24/AlexScottLiverpool18122026.png?width=1200&auto=webp&crop=3%3A2",
+   "added": 1797618077568,
+   "cat": "이적"
+  },
+  {
    "id": "https://www.besteleven.com/news/articleView.html?idxno=315008",
    "title": "6경기 5골 3도움 찍고 쓰러졌던 골잡이… 첼시가 두 달간 애타게 기다린 주앙 페드루가 돌아온다",
    "link": "https://www.besteleven.com/news/articleView.html?idxno=315008",
@@ -903,6 +914,16 @@
    "titleKo": "체력 문제, 벨기에 대표팀과의 '씁쓸한' 작별, 그리고 4개월 만에 페네르바체에서 방출 위기에 처한 로멜루 루카쿠. 첼시에서의 생활을 끝낸 인터뷰 이후 5년이 지난 지금, 골을 많이 넣는 것으로 유명한 그의 커리어는 시들어가고 있습니다."
   },
   {
+   "id": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNkNkN01taUFVUVhhM1RGRGxkOFdHd1pFaE1PR25LOHloa1FvYlJqNGtGMzd3dnY5X0wyaWVRSUFUTGtYVzdzNE9ta0I4S3FFM1BzMWhyRTFiUTlTMFhXR2FSTzNFLWZXN3FGUkhIeTFRRjloeDVVeWpMRXk2Q0s3Rkkzd3BvU2FOR1c4MG8xSjVaaXgycEJmdm5wUl9CYndXTGZUQ2k5ckVKUQ?oc=5",
+   "title": "Key talking points from Bompastor's pre-Brighton press conference",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNkNkN01taUFVUVhhM1RGRGxkOFdHd1pFaE1PR25LOHloa1FvYlJqNGtGMzd3dnY5X0wyaWVRSUFUTGtYVzdzNE9ta0I4S3FFM1BzMWhyRTFiUTlTMFhXR2FSTzNFLWZXN3FGUkhIeTFRRjloeDVVeWpMRXk2Q0s3Rkkzd3BvU2FOR1c4MG8xSjVaaXgycEJmdm5wUl9CYndXTGZUQ2k5ckVKUQ?oc=5",
+   "source": "첼시 공식",
+   "group": "공식·FotMob",
+   "date": 1797610200000,
+   "added": 1797618077569,
+   "cat": "인터뷰"
+  },
+  {
    "id": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPcXlrU3NHUFhGd00wd0xScm80WVV0aUJBcFZtblBHOVZDOE5pdThIMEpIUkFxNE1Da3BPVDRCRXEtRldBRHpfX0gtdG81SG9LclRiaWhhTXE5Vjhtd1R5MFVjcllhbVVWN0NIdTRISlhTaEI2d3B2aG9xSGhyQjdUd1VFcnJkczVaaUVjdDRsZzRyclUyTGJ2Z203M04tNzUzT3c0bg?oc=5",
    "title": "Women’s Super League ticket news: Manchester City away",
    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPcXlrU3NHUFhGd00wd0xScm80WVV0aUJBcFZtblBHOVZDOE5pdThIMEpIUkFxNE1Da3BPVDRCRXEtRldBRHpfX0gtdG81SG9LclRiaWhhTXE5Vjhtd1R5MFVjcllhbVVWN0NIdTRISlhTaEI2d3B2aG9xSGhyQjdUd1VFcnJkczVaaUVjdDRsZzRyclUyTGJ2Z203M04tNzUzT3c0bg?oc=5",
@@ -949,6 +970,16 @@
    "added": 1797605464178,
    "cat": "부상",
    "titleKo": "첼시, 아스톤 빌라전에서 세 명의 주축 선수 부상으로 트리플 부스트를 받다"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQm1LSzg1SkVlMGJyd0hnTUtIbDAzYzlaWllia3Y1cHdDRUpuNlh6NGctc051VnBuRVEyeGZjZWptRkFXbzRVc0pONTFDbmpDbThkZ29ONHhqRlRPYXV2T2ZJZnZQZmFsRkRIWWJ6Y1JGdkVSdHdxeUtWcWFiLTlYVDFRZERsNzRBNHJDQXpUU1k1VFp0RlpDN3dabjBVSUlCajF3ZEh4Nk1NTjB1Y1RuQQ?oc=5",
+   "title": "Freddy Bernal on growing up at Cobham and lessons learned this season",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQm1LSzg1SkVlMGJyd0hnTUtIbDAzYzlaWllia3Y1cHdDRUpuNlh6NGctc051VnBuRVEyeGZjZWptRkFXbzRVc0pONTFDbmpDbThkZ29ONHhqRlRPYXV2T2ZJZnZQZmFsRkRIWWJ6Y1JGdkVSdHdxeUtWcWFiLTlYVDFRZERsNzRBNHJDQXpUU1k1VFp0RlpDN3dabjBVSUlCajF3ZEh4Nk1NTjB1Y1RuQQ?oc=5",
+   "source": "첼시 공식",
+   "group": "공식·FotMob",
+   "date": 1797602400000,
+   "added": 1797618077569,
+   "cat": null
   },
   {
    "id": "https://www.talkchelsea.net/news-now/alonso-demands-more-from-midfielder/",
@@ -1258,6 +1289,16 @@
    "added": 1797581385110,
    "cat": "이적",
    "titleKo": "이적 시장 뉴스 실시간: 아스널, 누사 영입 합의, 첼시의 경쟁 입찰; 맨유, 4,500만 파운드 협상; 리버풀 최신 소식"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9icVBGMFFfZ2s0UWVLOXlNeGxoaUpKQ0JYbnl1djdBQ2ZXYXJnOW1XcVNjQU41V2xhX2lFUWstSm1aWkdVU2gwZUctR3EtNmM3OV9JN3F4VmNYb25CTDAtV0NObHB4QTJFUllV?oc=5",
+   "title": "Fantasy Premier League: Time to buy Chelsea attackers? Gameweek 16 dilemmas",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9icVBGMFFfZ2s0UWVLOXlNeGxoaUpKQ0JYbnl1djdBQ2ZXYXJnOW1XcVNjQU41V2xhX2lFUWstSm1aWkdVU2gwZUctR3EtNmM3OV9JN3F4VmNYb25CTDAtV0NObHB4QTJFUllV?oc=5",
+   "source": "BBC",
+   "group": "영국 언론",
+   "date": 1797577881000,
+   "added": 1797618077568,
+   "cat": null
   },
   {
    "id": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1YQTJLa1N4R1ZMZk5EQXhydFFyQzl1a211WEhLcHZUXzNwNm5FQXljNEN2VWFrSUd6cTRoc3F1cnR3cmpIWVhfZEVVeENydko1eDBiTU15OFZiS2ZTWFRaakFFTDY2Qkty?oc=5",
@@ -2266,6 +2307,16 @@
    "added": 1797504883889,
    "cat": "이적",
    "titleKo": "첼시가 1월 이적 시장에서 매각해야 할 선수 4명"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1GRFU5ejBGX3NQWDdFWDZGeXd3S2gtS0xfLXVGV2plUnZFZFhrLVVYVEliSGZ5WEpwYmkxNWJYUWRFdEw0ZmN4SS0xbU1FWW43SkhNbGZydnF0RFRjUWpqWnMyZHhLSVFv?oc=5",
+   "title": "Women's UEFA Champions League: OH Leuven 0-4 Chelsea - highlights",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1GRFU5ejBGX3NQWDdFWDZGeXd3S2gtS0xfLXVGV2plUnZFZFhrLVVYVEliSGZ5WEpwYmkxNWJYUWRFdEw0ZmN4SS0xbU1FWW43SkhNbGZydnF0RFRjUWpqWnMyZHhLSVFv?oc=5",
+   "source": "BBC",
+   "group": "영국 언론",
+   "date": 1797500971000,
+   "added": 1797618077569,
+   "cat": null
   },
   {
    "id": "https://www.bbc.co.uk/sport/football/videos/crn800443g1yo?at_medium=RSS&at_campaign=rss",
@@ -4219,62 +4270,6 @@
    "added": 1797329913180,
    "cat": null,
    "titleKo": "모 미상가는 누구인가요? 아스널과 첼시, EFL의 스타 선수를 영입하기 위해 '이적을 계획'하다"
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBVaklFd2RkZTVKcHJPMG04endwYklXU0tUQjE5VmVLSkRvVjhNZnVCeVV1SV9kUEhZMUNZUVhOc2tVNjZsYS1Na3RUVkYxTWVJQUpZVkFwdHVxVm5zNUpYSEtYZ3pFUlRjbzRKTlVvVDVrQXR3dHlhNm1RVWU?oc=5",
-   "title": "Watch OH Leuven vs Chelsea",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBVaklFd2RkZTVKcHJPMG04endwYklXU0tUQjE5VmVLSkRvVjhNZnVCeVV1SV9kUEhZMUNZUVhOc2tVNjZsYS1Na3RUVkYxTWVJQUpZVkFwdHVxVm5zNUpYSEtYZ3pFUlRjbzRKTlVvVDVrQXR3dHlhNm1RVWU?oc=5",
-   "source": "Fubo",
-   "group": "영국 언론",
-   "date": 1797327613000,
-   "added": 1797341094679,
-   "cat": null,
-   "titleKo": "OH 뢰벤 대 첼시 경기 시청하기"
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1OY3FHOWw1UnliLV9lZVdXNzNoZ0luaXdvaWY2QWNpM3pJTjVmcm1DTkRjUE1pRDFSMWgzVV9NOG5RSFAtNHg4LWg0amh1TDg?oc=5",
-   "title": "Rogers and Palmer mimic handcuffs in Chelsea equaliser at Manchester City",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1OY3FHOWw1UnliLV9lZVdXNzNoZ0luaXdvaWY2QWNpM3pJTjVmcm1DTkRjUE1pRDFSMWgzVV9NOG5RSFAtNHg4LWg0amh1TDg?oc=5",
-   "source": "懂球帝",
-   "group": "영국 언론",
-   "date": 1797326340000,
-   "added": 1797383910966,
-   "cat": null,
-   "titleKo": "맨체스터 시티와의 경기에서 첼시의 동점골을 넣은 로저스와 팔머가 수갑을 찬 듯한 동작을 취하고 있습니다."
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB4azY4YjRBV1REQ3N0LS1vYlVnN3Nra1NmQkFyMXJtdURuSVdsRGE3ZnU2SVllM3FEMmQ2LUt6YXRxdGJFUHVwU2YtSGUwWUk?oc=5",
-   "title": "Chelsea monitor Sevilla defender Kike Salas ahead of January move",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB4azY4YjRBV1REQ3N0LS1vYlVnN3Nra1NmQkFyMXJtdURuSVdsRGE3ZnU2SVllM3FEMmQ2LUt6YXRxdGJFUHVwU2YtSGUwWUk?oc=5",
-   "source": "懂球帝",
-   "group": "영국 언론",
-   "date": 1797322800000,
-   "added": 1797329913181,
-   "cat": null,
-   "titleKo": "첼시, 1월 이적을 앞두고 세비야 수비수 키케 살라스 주시"
-  },
-  {
-   "id": "https://www.caughtoffside.com/2026/12/15/five-goals-from-centre-back-chelsea-scout-arsenal-defender/",
-   "title": "Five goals from centre-back: Chelsea scout watches Arsenal-linked defender",
-   "link": "https://www.caughtoffside.com/2026/12/15/five-goals-from-centre-back-chelsea-scout-arsenal-defender/",
-   "source": "CaughtOffside",
-   "group": "영국 언론",
-   "date": 1797321823000,
-   "image": "https://icdn.caughtoffside.com/2026/11/COS-Featured_Hero-Image-Templates-69.jpg",
-   "added": 1797323189049,
-   "cat": null,
-   "titleKo": "센터백이 넣은 5골: 첼시 스카우트, 아스널과 연결된 수비수 관찰"
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNUF5NFZFN1U3VGVJM2lfazhjbm5pY3RESDNBWGpFMGdQTUg2U1hsMlNxb3loV3RUUnBEUU1veHY1STJHU0tHYnYzRjdxTDZGb3hQQkxZSVo0SWpsbEYwQ3lOX0RaYlZ5SXZEMHRwYkszTVYyZTdrTVZ3WWptTjN0RGxNMFpLbEZiaGNlN1lGRndnUnlUS2VpMkNuOHFiaUt1TV9oZTBUR2pJT0U?oc=5",
-   "title": "The complete midfielder: Five famous non-goalscoring Frank Lampard performances",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNUF5NFZFN1U3VGVJM2lfazhjbm5pY3RESDNBWGpFMGdQTUg2U1hsMlNxb3loV3RUUnBEUU1veHY1STJHU0tHYnYzRjdxTDZGb3hQQkxZSVo0SWpsbEYwQ3lOX0RaYlZ5SXZEMHRwYkszTVYyZTdrTVZ3WWptTjN0RGxNMFpLbEZiaGNlN1lGRndnUnlUS2VpMkNuOHFiaUt1TV9oZTBUR2pJT0U?oc=5",
-   "source": "첼시 공식",
-   "group": "공식·FotMob",
-   "date": 1797321600000,
-   "added": 1797529873421,
-   "cat": null,
-   "titleKo": "완벽한 미드필더: 득점 없이도 빛났던 프랭크 램퍼드의 5번의 경기"
   }
  ]
 }
