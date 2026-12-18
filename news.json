@@ -1,5 +1,5 @@
 {
- "updated": 1797627571200,
+ "updated": 1797629490601,
  "stats": {
   "BBC Sport": 24,
   "Sky Sports": 0,
@@ -8,7 +8,7 @@
   "football.london": 25,
   "Evening Standard": 5,
   "The Sun": 1,
-  "Mirror": 0,
+  "Mirror": "실패: fetch failed",
   "Daily Mail": 4,
   "Telegraph": 7,
   "Independent": 0,
@@ -17,7 +17,7 @@
   "CaughtOffside": 1,
   "90min": 1,
   "The Athletic": 1,
-  "구글뉴스(영어)": 55,
+  "구글뉴스(영어)": "실패: 429",
   "인터풋볼": 1,
   "풋볼리스트": 0,
   "베스트일레븐": 3,
@@ -28,7 +28,7 @@
   "Chelsea Supporters Trust": 10,
   "첼시 공식": 80,
   "FotMob": 10,
-  "이번 상대": "Aston Villa · 새 기사 73건"
+  "이번 상대": "Aston Villa · 새 기사 56건"
  },
  "match": {
   "id": "6135949337861911232",
@@ -219,6 +219,16 @@
     "added": 1797605465887,
     "tag": "라인업·팀뉴스",
     "titleKo": "애스턴 빌라 예상 선발 명단 vs 첼시 | 에메리 감독, 알리송 관련 딜레마에 직면"
+   },
+   {
+    "id": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNcjdXYWthZjE3ZWY0LXVtNzl0Ulg2T0ZlcEt5MnAtQURWWGpXOVlwQm53dUtxLTRBZDJNQXRSYzRDYmg5V2NsZmFjZGJVVjYtNlpXdnFqVU40U253dUppX2FqcEN5VGVlZkoxamdFakpFclFrZWFGWUxFOVRSNG1Sb3lhb2VxNW5OTHdZRHZzZGFPNUdJREFiUlYzckcyWkxTUW50TU5BMUxZeFVKMmpVVFl6SFM3S0t3cWlkUFk3UThlZmVhem80akl6S1ZVMzR4a3hYQVh4OG8xS3dFZ291OVdoeWY4MWxBeW1FbU5qd2c2QQ?oc=5",
+    "title": "Aston Villa transfer news, rumours and gossip: Live updates and latest on deals, signings, loans and contracts",
+    "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNcjdXYWthZjE3ZWY0LXVtNzl0Ulg2T0ZlcEt5MnAtQURWWGpXOVlwQm53dUtxLTRBZDJNQXRSYzRDYmg5V2NsZmFjZGJVVjYtNlpXdnFqVU40U253dUppX2FqcEN5VGVlZkoxamdFakpFclFrZWFGWUxFOVRSNG1Sb3lhb2VxNW5OTHdZRHZzZGFPNUdJREFiUlYzckcyWkxTUW50TU5BMUxZeFVKMmpVVFl6SFM3S0t3cWlkUFk3UThlZmVhem80akl6S1ZVMzR4a3hYQVh4OG8xS3dFZ291OVdoeWY4MWxBeW1FbU5qd2c2QQ?oc=5",
+    "source": "Sky Sports",
+    "date": 1797603776000,
+    "added": 1797629487979,
+    "tag": "상대 소식",
+    "titleKo": "애스턴 빌라 이적 소식, 루머 및 가십: 이적, 영입, 임대 및 계약에 대한 실시간 업데이트 및 최신 소식"
    },
    {
     "id": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPemdKczFIMjMwVUhVbEozQ0t3WnEwRndFT3NHNHBScWd5d2FDYU1zdEFRRFREc2xpTVQxaTZNVjhla3RlRl9FZG5vNW9ndG5nVmZxT1Eya3NQV0F2VzhqbkYtb0VBN1J6MXZiV2VyOVJGU25nTUVUczZJNzM0aVVQck5xTnJ0dTZ6cFE?oc=5",
@@ -829,16 +839,6 @@
     "added": 1797520719827,
     "tag": "도발·발언",
     "titleKo": "첼시 이적 소식: 사비 알론소, 첼시에 1월 이적 시장에서 새로운 스트라이커가 필요하지 않다고 주장하며 니콜라스 잭슨의 이적을 후회하지 않는다고 밝힘"
-   },
-   {
-    "id": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOa1hOS2x3R0s2ZlVqNEdnRE4wNnVOZkNpcnRQU2V4S3JCelI5RmFPclNtUFoxVW1LN1BCQTF5ZVR5cnZrMVBHT1NrWEUwd0dmS092Qkd0WnZRSlJxaC1XbkFselU0UXRBSlNRaXlIbFRKZTQxNWNPdjRfMU16SURGRTJua2RjNm01Z0hlQU41LXRaZw?oc=5",
-    "title": "Chelsea striker facing ‘a few weeks out’ – but Joao Pedro could return on Monday",
-    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOa1hOS2x3R0s2ZlVqNEdnRE4wNnVOZkNpcnRQU2V4S3JCelI5RmFPclNtUFoxVW1LN1BCQTF5ZVR5cnZrMVBHT1NrWEUwd0dmS092Qkd0WnZRSlJxaC1XbkFselU0UXRBSlNRaXlIbFRKZTQxNWNPdjRfMU16SURGRTJua2RjNm01Z0hlQU41LXRaZw?oc=5",
-    "source": "Yahoo Sports",
-    "date": 1797520020000,
-    "added": 1797571736071,
-    "tag": "상대 소식",
-    "titleKo": "첼시의 스트라이커, '몇 주간 결장' 전망 – 하지만 주앙 페드로는 월요일에 복귀할 수 있음"
    }
   ]
  },
@@ -889,6 +889,17 @@
    "added": 1797625432038,
    "cat": "오피셜",
    "titleKo": "첼시 이적 소식 오늘: 알렉스 스콧 영입 결정이 확정되고 거래가 발표됨"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRXpXWnBxTzFTMmZJdC16UDdrbzdIUllWMGlHSlR5YWstWnZSTVpCTm55VzJnOHo3QzRaeGt6WGlQakFseXpmRWFGWEdUb0drSVhMLUdVVTNrWDhSZlRubk9nS2lnRk9iMGh1TlJJSHZDUDE4SlJudXdlaGlwTEFCVlJzbzdyX1pEWXZZeHgtUkpldUNVMjJfSWdOQUs1WHBzZDdwRk9PRXA?oc=5",
+   "title": "Bjorn feeling 'confident and clear' ahead of tough Brighton clash",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRXpXWnBxTzFTMmZJdC16UDdrbzdIUllWMGlHSlR5YWstWnZSTVpCTm55VzJnOHo3QzRaeGt6WGlQakFseXpmRWFGWEdUb0drSVhMLUdVVTNrWDhSZlRubk9nS2lnRk9iMGh1TlJJSHZDUDE4SlJudXdlaGlwTEFCVlJzbzdyX1pEWXZZeHgtUkpldUNVMjJfSWdOQUs1WHBzZDdwRk9PRXA?oc=5",
+   "source": "첼시 공식",
+   "group": "공식·FotMob",
+   "date": 1797616800000,
+   "added": 1797629486339,
+   "cat": "이적",
+   "titleKo": "브라이턴과의 치열한 맞대결을 앞두고 '자신감과 명확한 목표 의식'을 느낀다고 밝힌 비외른"
   },
   {
    "id": "https://www.standard.co.uk/sport/football/liverpool-fc-transfer-news-scott-iraola-chelsea-b1309588.html",
@@ -4264,18 +4275,6 @@
    "added": 1797367438384,
    "cat": "이적",
    "titleKo": "첼시 이브닝 다이제스트(12월 15일): 첼시, 하코보 라몬 영입 관찰… 콴사 영입 경쟁에 맨유 합류"
-  },
-  {
-   "id": "https://chelsea.news/2026/12/chelseas-cobham-next-gen-return-to-top-of-premier-league-2-with-3-1-win-over-wolves/",
-   "title": "Chelsea’s Cobham Next Gen return to top of Premier League 2 with 3-1 win over Wolves",
-   "link": "https://chelsea.news/2026/12/chelseas-cobham-next-gen-return-to-top-of-premier-league-2-with-3-1-win-over-wolves/",
-   "source": "Chelsea News",
-   "group": "팬 블로그",
-   "date": 1797332134000,
-   "image": "https://chelsea.news/wp-content/uploads/2026/12/young-soccer-players-duel-38040049.jpg",
-   "added": 1797341094679,
-   "cat": null,
-   "titleKo": "첼시의 코밤 넥스트젠, 울버햄프턴을 3-1로 이기며 프리미어리그 2 선두 탈환"
   }
  ]
 }
