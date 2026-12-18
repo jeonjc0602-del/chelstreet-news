@@ -1,5 +1,5 @@
 {
- "updated": 1797594049691,
+ "updated": 1797596242157,
  "stats": {
   "BBC Sport": 24,
   "Sky Sports": 0,
@@ -9,7 +9,7 @@
   "Evening Standard": 5,
   "The Sun": 1,
   "Mirror": 1,
-  "Daily Mail": 4,
+  "Daily Mail": 3,
   "Telegraph": 7,
   "Independent": 1,
   "Express": 0,
@@ -17,18 +17,18 @@
   "CaughtOffside": 0,
   "90min": 1,
   "The Athletic": 3,
-  "구글뉴스(영어)": 55,
+  "구글뉴스(영어)": 54,
   "인터풋볼": 1,
   "풋볼리스트": 0,
   "베스트일레븐": 2,
   "구글뉴스(한국어)": 19,
   "Talk Chelsea": 10,
   "Chelsea News": 10,
-  "The Chelsea Blog": "실패: fetch failed",
+  "The Chelsea Blog": 10,
   "Chelsea Supporters Trust": 10,
   "첼시 공식": 80,
   "FotMob": 10,
-  "이번 상대": "Aston Villa · 새 기사 72건"
+  "이번 상대": "Aston Villa · 새 기사 71건"
  },
  "match": {
   "id": "6135949337861911232",
@@ -40,6 +40,16 @@
   "kickoff": 1797883200000,
   "state": "pre",
   "items": [
+   {
+    "id": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9ycVJLTnZqY2tDb2dXclgxVV9Gb1VhdlktelJ1c1hfT0ktTnZtS0FfTjFmM3ltTDRpeVhXZ2FIaVlhUFNTVDFDSTc1NFgxUUpCRmYwX282bHFUeEZlbzFtUWdjSXZnYnktRjBEWWt1WU5hcVFONzYwd2ZNN0x0Ykk?oc=5",
+    "title": "Chelsea FPL preview",
+    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9ycVJLTnZqY2tDb2dXclgxVV9Gb1VhdlktelJ1c1hfT0ktTnZtS0FfTjFmM3ltTDRpeVhXZ2FIaVlhUFNTVDFDSTc1NFgxUUpCRmYwX282bHFUeEZlbzFtUWdjSXZnYnktRjBEWWt1WU5hcVFONzYwd2ZNN0x0Ykk?oc=5",
+    "source": "Aston Villa",
+    "date": 1797595614000,
+    "added": 1797596240072,
+    "tag": "라인업·팀뉴스",
+    "titleKo": "첼시 FPL 프리뷰"
+   },
    {
     "id": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOLUpfdV9LSlZ2TENqN3J4VVFXbTF0dUVQQjBtcFVyVWhSM1hHZ1BfQVNxcGtfUUp1Mkp1ekRRSnlSdW5NUjZTT3BnN0dqMlZfZ3NrU0pYTUgtOExSVnFVRnJIRWVXOW10X3k0dlVQZUttUkd3WHc0MkN2QnF4Y1NvTWhRUVE?oc=5",
     "title": "Aston Villa (W) vs Halifax FC Women - live score, predicted lineups and H2H stats",
@@ -829,16 +839,6 @@
     "added": 1797451239244,
     "tag": "상대 소식",
     "titleKo": "애스턴 빌라 vs 셰필드 유나이티드: 여자 플레이어스컵 통계 및 상대 전적"
-   },
-   {
-    "id": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOQ1JuclMxZkthV2ZkaTJQdms4Smctc2R5d0QwTUZER1BsMzVqSG5YMEVtVUpxX0dqRFNVLVEzNUdFZ2FxX2FGbGRmdFAzeURhMUdfUzNISUFQeEFRdFRHODRiUlpnMmVjTGtIX19BbzVkZFhjZlZtTjBBNUxfbXVNdmxJd0RSVHVKejJ0WUFtWmRxbkpiR0VrM0Z3TG9CdXA2d3N5UHFTaGhyWldHd3VScVc0ZFdwTkV4OU5wMmNWQmptajRvWF80RWxEYzlRbkRU?oc=5",
-    "title": "Chelsea need Colwill and Neto to avoid yellows against Aston Villa",
-    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOQ1JuclMxZkthV2ZkaTJQdms4Smctc2R5d0QwTUZER1BsMzVqSG5YMEVtVUpxX0dqRFNVLVEzNUdFZ2FxX2FGbGRmdFAzeURhMUdfUzNISUFQeEFRdFRHODRiUlpnMmVjTGtIX19BbzVkZFhjZlZtTjBBNUxfbXVNdmxJd0RSVHVKejJ0WUFtWmRxbkpiR0VrM0Z3TG9CdXA2d3N5UHFTaGhyWldHd3VScVc0ZFdwTkV4OU5wMmNWQmptajRvWF80RWxEYzlRbkRU?oc=5",
-    "source": "The Chelsea Chronicle",
-    "date": 1797447600000,
-    "added": 1797449319428,
-    "tag": "상대 소식",
-    "titleKo": "첼시는 아스톤 빌라와의 경기에서 콜윌과 네투가 옐로 카드를 받지 않도록 해야 합니다."
    }
   ]
  },
@@ -879,6 +879,17 @@
    "added": 1797594041417,
    "cat": null,
    "titleKo": "12월 18일 축구 속보: 첼시, 아스톤 빌라전 앞두고 희소식 접해"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPdnhxS211Z3BaTF9MZWNCOUFoaWFLMkx4UUgzenU3Vkxlb3lTMWs3UW1EZjJBalRkamVhWGdGNDN5LWI3NFNOYUYzZXNNYmpSVFRFMW5ISnh0SE54S3VrYzV4dEtXOGk4OE5nZHg0MlNsWG1QVnBwNnBaclR0OHFoQ1V0VUtQeW5XRjl0cTdsY082eUE?oc=5",
+   "title": "Football Talking Points – Job After Chelsea, Cup Clean Sheets",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPdnhxS211Z3BaTF9MZWNCOUFoaWFLMkx4UUgzenU3Vkxlb3lTMWs3UW1EZjJBalRkamVhWGdGNDN5LWI3NFNOYUYzZXNNYmpSVFRFMW5ISnh0SE54S3VrYzV4dEtXOGk4OE5nZHg0MlNsWG1QVnBwNnBaclR0OHFoQ1V0VUtQeW5XRjl0cTdsY082eUE?oc=5",
+   "source": "Dave.Sport",
+   "group": "영국 언론",
+   "date": 1797592961000,
+   "added": 1797596239384,
+   "cat": null,
+   "titleKo": "축구 이야기 – 첼시 이후의 행보, 컵 대회 클린시트"
   },
   {
    "id": "https://www.football.london/chelsea-fc/news/nine-players-could-miss-chelsea-35073491",
@@ -4263,18 +4274,6 @@
    "added": 1797288644109,
    "cat": null,
    "titleKo": "PL2 하이라이트: 코범 넥스트젠 vs 울버햄프턴 U21 | 동영상"
-  },
-  {
-   "id": "https://www.caughtoffside.com/2026/12/14/chelsea-and-arsenal-battle-for-e50m-rated-la-liga-defender/",
-   "title": "Chelsea and Arsenal battle for €50m-rated La Liga defender",
-   "link": "https://www.caughtoffside.com/2026/12/14/chelsea-and-arsenal-battle-for-e50m-rated-la-liga-defender/",
-   "source": "CaughtOffside",
-   "group": "영국 언론",
-   "date": 1797285600000,
-   "image": "https://icdn.caughtoffside.com/2026/07/COS-FeaturedHero-Image-Templates-46-2.jpg",
-   "added": 1797288644107,
-   "cat": null,
-   "titleKo": "첼시와 아스널, 5천만 유로 가치의 라리가 수비수를 놓고 경쟁"
   }
  ]
 }
