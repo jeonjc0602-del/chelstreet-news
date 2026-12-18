@@ -1,5 +1,5 @@
 {
- "updated": 1797629490601,
+ "updated": 1797631548065,
  "stats": {
   "BBC Sport": 24,
   "Sky Sports": 0,
@@ -8,16 +8,16 @@
   "football.london": 25,
   "Evening Standard": 5,
   "The Sun": 1,
-  "Mirror": "실패: fetch failed",
+  "Mirror": 0,
   "Daily Mail": 4,
   "Telegraph": 7,
   "Independent": 0,
-  "Express": "실패: 403",
+  "Express": 0,
   "Sports Mole": 8,
   "CaughtOffside": 1,
   "90min": 1,
   "The Athletic": 1,
-  "구글뉴스(영어)": "실패: 429",
+  "구글뉴스(영어)": 56,
   "인터풋볼": 1,
   "풋볼리스트": 0,
   "베스트일레븐": 3,
@@ -28,7 +28,7 @@
   "Chelsea Supporters Trust": 10,
   "첼시 공식": 80,
   "FotMob": 10,
-  "이번 상대": "Aston Villa · 새 기사 56건"
+  "이번 상대": "Aston Villa · 새 기사 72건"
  },
  "match": {
   "id": "6135949337861911232",
@@ -857,6 +857,17 @@
    "image": "https://cdn.besteleven.com/news/photo/202612/315018_247404_1212.jpg"
   },
   {
+   "id": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZTBuWmt2MTladTZudWFLYjdrcTJDS2F1RExKZGN2Mk9VblVwZ0gwMFUxdXlYbW1NY1Zici1nUUU4TThwWW9HbmtJSWxKYTVxUy1xUkROZFVTdDZnSzhSNnRHYW83QUtraXNrZlNBSzlhc3Y0c0Mtckl5YjNsbFlXZzA5NGJoT0IyVW50aElwR3hfbGpDZ21ubEFMejZNdUJWa2hFWkF3?oc=5",
+   "title": "Chelsea Football Game Shooting: Diaz Held Without Bail",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZTBuWmt2MTladTZudWFLYjdrcTJDS2F1RExKZGN2Mk9VblVwZ0gwMFUxdXlYbW1NY1Zici1nUUU4TThwWW9HbmtJSWxKYTVxUy1xUkROZFVTdDZnSzhSNnRHYW83QUtraXNrZlNBSzlhc3Y0c0Mtckl5YjNsbFlXZzA5NGJoT0IyVW50aElwR3hfbGpDZ21ubEFMejZNdUJWa2hFWkF3?oc=5",
+   "source": "Hoodline",
+   "group": "영국 언론",
+   "date": 1797630282000,
+   "added": 1797631543943,
+   "cat": null,
+   "titleKo": "첼시 축구 경기 총격 사건: 디아스, 보석 없이 구금"
+  },
+  {
    "id": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOOVlKSV84bGM3UVFFaXd4UjF0VWFKUkh1NFc3VVI4QmFCTVpJN0Nfejd6TE56MlpnVWlGdGl6OFpfUi1TTTVfbzZQZVhrc0hKUVZtRHVUUHZkWGZ0R1VCVGxDT1EzOFotSHFpOVlUNkw5V3o1SUFWNlk1UndWM19PZEhOMmhnVkpFVC1FQnEwQWQ2cndjQXFJ?oc=5",
    "title": "Chelsea confirm triple boost after releasing new training footage",
    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOOVlKSV84bGM3UVFFaXd4UjF0VWFKUkh1NFc3VVI4QmFCTVpJN0Nfejd6TE56MlpnVWlGdGl6OFpfUi1TTTVfbzZQZVhrc0hKUVZtRHVUUHZkWGZ0R1VCVGxDT1EzOFotSHFpOVlUNkw5V3o1SUFWNlk1UndWM19PZEhOMmhnVkpFVC1FQnEwQWQ2cndjQXFJ?oc=5",
@@ -982,6 +993,17 @@
    "added": 1797618077569,
    "cat": "인터뷰",
    "titleKo": "브라이턴전 전 보파스토르 감독의 기자회견 주요 발언"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQTU9hLVRGTTZPc3F2LUZyRFkybElCU0ZERV9NdmswZXpGUkNQMWFIOXhEdnZwWnpVcEZ5WVBhWGtGNFVOWV8zbDFiUXZTT2JfRlR6cFRGWjY1YjVLRVl4YlpTQzI5RlluOUlpdnp2clcxeDBoVnlSS2FXandBU3JKOXdGVFpMN0VDdDh1UHBCTVNDSmtlLVFJME9LN1hwd0FBWTZqR3lLZnA2Mnc?oc=5",
+   "title": "Jack’s Encyclopaedia: The season’s top scorers, bad keepers and Chelsea assisters",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQTU9hLVRGTTZPc3F2LUZyRFkybElCU0ZERV9NdmswZXpGUkNQMWFIOXhEdnZwWnpVcEZ5WVBhWGtGNFVOWV8zbDFiUXZTT2JfRlR6cFRGWjY1YjVLRVl4YlpTQzI5RlluOUlpdnp2clcxeDBoVnlSS2FXandBU3JKOXdGVFpMN0VDdDh1UHBCTVNDSmtlLVFJME9LN1hwd0FBWTZqR3lLZnA2Mnc?oc=5",
+   "source": "Acast",
+   "group": "영국 언론",
+   "date": 1797609773000,
+   "added": 1797631543943,
+   "cat": null,
+   "titleKo": "잭의 백과사전: 이번 시즌 득점 선두, 부진한 골키퍼, 첼시 어시스트"
   },
   {
    "id": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPcXlrU3NHUFhGd00wd0xScm80WVV0aUJBcFZtblBHOVZDOE5pdThIMEpIUkFxNE1Da3BPVDRCRXEtRldBRHpfX0gtdG81SG9LclRiaWhhTXE5Vjhtd1R5MFVjcllhbVVWN0NIdTRISlhTaEI2d3B2aG9xSGhyQjdUd1VFcnJkczVaaUVjdDRsZzRyclUyTGJ2Z203M04tNzUzT3c0bg?oc=5",
@@ -4253,28 +4275,6 @@
    "added": 1797353144522,
    "cat": null,
    "titleKo": "네투의 해트트릭, 첼시의 FA컵 대승을 이끌다"
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPY1lQV0w2NFVnelB6NFk2YXRCTnF5eDI3TWRCbS0zTm8teHBEMlFtaUM5V1J4dzhVMUMwdTc4WTlFU3dhYzBaLVU5ZU0yRXFvRUJ4VmI5bmw3YTVSWng3Y05XUk5UUklkbGNFeURrVEpraUxMMkdsOVhEUS1sZkFnbXNwX3I3Q1lDdWl6dmtjNkVjSGFGVWZ1QUFQQm9YU2hGalQ3dw?oc=5",
-   "title": "Local charities receive surprise visits from Chelsea players | News | Official Site",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPY1lQV0w2NFVnelB6NFk2YXRCTnF5eDI3TWRCbS0zTm8teHBEMlFtaUM5V1J4dzhVMUMwdTc4WTlFU3dhYzBaLVU5ZU0yRXFvRUJ4VmI5bmw3YTVSWng3Y05XUk5UUklkbGNFeURrVEpraUxMMkdsOVhEUS1sZkFnbXNwX3I3Q1lDdWl6dmtjNkVjSGFGVWZ1QUFQQm9YU2hGalQ3dw?oc=5",
-   "source": "Chelsea Football Club",
-   "group": "영국 언론",
-   "date": 1797332400000,
-   "added": 1797335811908,
-   "cat": "오피셜",
-   "titleKo": "첼시 선수들이 지역 자선 단체를 깜짝 방문했습니다 | 뉴스 | 공식 사이트"
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1yV2gycC01NURJbWYxMkVmYzMyMmp5b3FCQkZoRi1RYTNaZGdPUkVUdkJYQVBXTnBUa3NZNXdTdUZqQnJxd0FTcEt5Q1p3TW12U21lTG1wUQ?oc=5",
-   "title": "첼시 이브닝 다이제스트(12월 15일): 첼시, 하코보 라몬 영입 관찰… 콴사 영입 경쟁에 맨유 합류",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1yV2gycC01NURJbWYxMkVmYzMyMmp5b3FCQkZoRi1RYTNaZGdPUkVUdkJYQVBXTnBUa3NZNXdTdUZqQnJxd0FTcEt5Q1p3TW12U21lTG1wUQ?oc=5",
-   "source": "懂球帝",
-   "group": "한국 언론",
-   "date": 1797332160000,
-   "added": 1797367438384,
-   "cat": "이적",
-   "titleKo": "첼시 이브닝 다이제스트(12월 15일): 첼시, 하코보 라몬 영입 관찰… 콴사 영입 경쟁에 맨유 합류"
   }
  ]
 }
