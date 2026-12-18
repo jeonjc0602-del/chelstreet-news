@@ -1,12 +1,12 @@
 {
- "updated": 1797591813751,
+ "updated": 1797594049691,
  "stats": {
   "BBC Sport": 24,
   "Sky Sports": 0,
   "talkSPORT": 3,
   "The Guardian": "실패: 403",
   "football.london": 25,
-  "Evening Standard": 4,
+  "Evening Standard": 5,
   "The Sun": 1,
   "Mirror": 1,
   "Daily Mail": 4,
@@ -24,7 +24,7 @@
   "구글뉴스(한국어)": 19,
   "Talk Chelsea": 10,
   "Chelsea News": 10,
-  "The Chelsea Blog": 10,
+  "The Chelsea Blog": "실패: fetch failed",
   "Chelsea Supporters Trust": 10,
   "첼시 공식": 80,
   "FotMob": 10,
@@ -40,6 +40,66 @@
   "kickoff": 1797883200000,
   "state": "pre",
   "items": [
+   {
+    "id": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOLUpfdV9LSlZ2TENqN3J4VVFXbTF0dUVQQjBtcFVyVWhSM1hHZ1BfQVNxcGtfUUp1Mkp1ekRRSnlSdW5NUjZTT3BnN0dqMlZfZ3NrU0pYTUgtOExSVnFVRnJIRWVXOW10X3k0dlVQZUttUkd3WHc0MkN2QnF4Y1NvTWhRUVE?oc=5",
+    "title": "Aston Villa (W) vs Halifax FC Women - live score, predicted lineups and H2H stats",
+    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOLUpfdV9LSlZ2TENqN3J4VVFXbTF0dUVQQjBtcFVyVWhSM1hHZ1BfQVNxcGtfUUp1Mkp1ekRRSnlSdW5NUjZTT3BnN0dqMlZfZ3NrU0pYTUgtOExSVnFVRnJIRWVXOW10X3k0dlVQZUttUkd3WHc0MkN2QnF4Y1NvTWhRUVE?oc=5",
+    "source": "FotMob",
+    "date": 1797593663000,
+    "added": 1797594043144,
+    "tag": "라인업·팀뉴스",
+    "titleKo": "애스턴 빌라(여자) vs 할리팩스 FC 여자 - 실시간 स्कोर, 예상 선발 명단 및 H2H 통계"
+   },
+   {
+    "id": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPSDZJa0tDYWdncTZrem9Lb1pCbGt0dS1ZeGxZaHNianJlbmZMai1XRDJfTEpVMHhDNDVNbkV5REtFQ2pnM3lTVVVBYzM2anJHaUxmM3dGZC1fRjNDOS1kek9kMEl0d3RXNlAwc1Y2b1VXYnA3UU4yeTBEa2dpR3cyRHhCRUJxQjQ?oc=5",
+    "title": "Aston Villa can exploit Chelsea weakness in Stamford Bridge test",
+    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPSDZJa0tDYWdncTZrem9Lb1pCbGt0dS1ZeGxZaHNianJlbmZMai1XRDJfTEpVMHhDNDVNbkV5REtFQ2pnM3lTVVVBYzM2anJHaUxmM3dGZC1fRjNDOS1kek9kMEl0d3RXNlAwc1Y2b1VXYnA3UU4yeTBEa2dpR3cyRHhCRUJxQjQ?oc=5",
+    "source": "Read Aston Villa",
+    "date": 1797593400000,
+    "added": 1797594043144,
+    "tag": "상대 소식",
+    "titleKo": "애스턴 빌라, 스탬퍼드 브리지 원정 경기에서 첼시의 약점을 공략할 수 있을까"
+   },
+   {
+    "id": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRFRoZVUySkFSeVlZTjZtVmRrdzRKRjNJMldLZW1xWUxhU0JRZFBlOEtaMHllWjV4dElRRWpYMnJJVHRUemplYkpQdjhMaXMxaWE4ZE9sa3hBaVVpdE9KWENhaXJvb19oQU1RTldkT0tvTmhNQW9XS0tIWWdmdTk4UEhGdjJYZDN1cmktbGFfbHdUMWh3N0xzcXlWbjVMZmNNTXN5UmR6QlN0Y1o5Uzc5TzYtZGhud1Bq?oc=5",
+    "title": "12월 18일 축구 속보: 첼시, 아스톤 빌라전 앞두고 희소식 접해",
+    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRFRoZVUySkFSeVlZTjZtVmRrdzRKRjNJMldLZW1xWUxhU0JRZFBlOEtaMHllWjV4dElRRWpYMnJJVHRUemplYkpQdjhMaXMxaWE4ZE9sa3hBaVVpdE9KWENhaXJvb19oQU1RTldkT0tvTmhNQW9XS0tIWWdmdTk4UEhGdjJYZDN1cmktbGFfbHdUMWh3N0xzcXlWbjVMZmNNTXN5UmR6QlN0Y1o5Uzc5TzYtZGhud1Bq?oc=5",
+    "source": "Laodong.vn",
+    "date": 1797593400000,
+    "added": 1797594043144,
+    "tag": "상대 소식",
+    "titleKo": "12월 18일 축구 속보: 첼시, 아스톤 빌라전 앞두고 희소식 접해"
+   },
+   {
+    "id": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBBNkpsMFRtNGwyZG1JTXRDQU05UHJPMzBEamFHajdRbFl6Z3VfTmdYenhNMUFtRHdCTE5McFhHZmlIb05kUnQ0cG1ZcTlsZlVHQklyU2pYWWRiR3FJX003WkV2a0ZMT3IyQkN3ZWJUMA?oc=5",
+    "title": "Chelsea team news: 3 updates bring boost and Emegha blow",
+    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBBNkpsMFRtNGwyZG1JTXRDQU05UHJPMzBEamFHajdRbFl6Z3VfTmdYenhNMUFtRHdCTE5McFhHZmlIb05kUnQ0cG1ZcTlsZlVHQklyU2pYWWRiR3FJX003WkV2a0ZMT3IyQkN3ZWJUMA?oc=5",
+    "source": "Dave.Sport",
+    "date": 1797592612000,
+    "added": 1797594043144,
+    "tag": "라인업·팀뉴스",
+    "titleKo": "첼시 팀 소식: 3가지 업데이트로 전력 강화, 에메가 이적 소식은 악재"
+   },
+   {
+    "id": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOMDVFSUpscUJ6eUdELWR5bEtqc05UZVgtWk5NNXJBQktWY1VDT3BiRFk4SThsYUVqNzdseDJYQTVJb19HWUZrU3lJMDlieFNabTBoMjlNazhOUml6N21ILXdVcXc3YUZnMzM1S3RSSW15Y3BzQXNpc1k3S3Zoby1IbDMwYw?oc=5",
+    "title": "Nine players could miss Chelsea vs Aston Villa but Xabi Alonso handed crucial injury boost",
+    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOMDVFSUpscUJ6eUdELWR5bEtqc05UZVgtWk5NNXJBQktWY1VDT3BiRFk4SThsYUVqNzdseDJYQTVJb19HWUZrU3lJMDlieFNabTBoMjlNazhOUml6N21ILXdVcXc3YUZnMzM1S3RSSW15Y3BzQXNpc1k3S3Zoby1IbDMwYw?oc=5",
+    "source": "AOL.co.uk",
+    "date": 1797592429000,
+    "added": 1797594043144,
+    "tag": "라인업·팀뉴스",
+    "titleKo": "첼시와 아스톤 빌라의 경기에 9명의 선수가 결장할 수 있지만, 사비 알론소는 중요한 부상 복귀 소식을 전했습니다."
+   },
+   {
+    "id": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQeF9KWlZzaldYVXVwcTNYc2NiZVNFejR0UEJ2a2VLTW1xWkxHeGNnX3BmUGl6aElIOXN6R2FxdmF3TDVMLWNSXzBoSFg3VXJJVHZ5cUg5YWYxb1RrYjZDSVpIVXJlLUVGcWNpaGRMMUh0SmtpRmVwTG9RY0FxZkw0MFQ3TUdmSGMxQU16YnJlYw?oc=5",
+    "title": "Xabi Alonso drops Danny Welbeck hint ahead of Aston Villa",
+    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQeF9KWlZzaldYVXVwcTNYc2NiZVNFejR0UEJ2a2VLTW1xWkxHeGNnX3BmUGl6aElIOXN6R2FxdmF3TDVMLWNSXzBoSFg3VXJJVHZ5cUg5YWYxb1RrYjZDSVpIVXJlLUVGcWNpaGRMMUh0SmtpRmVwTG9RY0FxZkw0MFQ3TUdmSGMxQU16YnJlYw?oc=5",
+    "source": "The Pride of London",
+    "date": 1797591601000,
+    "added": 1797594043144,
+    "tag": "상대 소식",
+    "titleKo": "사비 알론소 감독, 아스톤 빌라전을 앞두고 대니 웰벡에 대한 힌트 제공"
+   },
    {
     "id": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOeU1qdl9xbEdncy1BWUlUSDl0NkpMNUF6dzgtOG1mbVoyOEZhWkFzREVHckpubm5zWGVRaWdsRWxwSXYwYlRFajBTWFd2X01mUklNaE1oYURUMU1oS0kwTDM2dVZtUU9vYldEVEJJZTIycmptNWtTQ1ZjeHBrNUp4dE5IdThHNHFQeTJFRTBoUDBDSElGQ244OVdfQVhyYm1TOTNMV0NNVzh2N2Q5VndqeGt6UG02Vlh3bHF2TU5nZF8?oc=5",
     "title": "Why Aston Villa's festive fixtures could suit Unai Emery",
@@ -79,6 +139,16 @@
     "added": 1797589417018,
     "tag": "라인업·팀뉴스",
     "titleKo": "첼시 부상, 출장 정지 명단 및 복귀일(아스톤 빌라전): 주앙 페드로, 모이세스 카이세도, 에마뉘엘 에메가 최근 소식"
+   },
+   {
+    "id": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9xNFkzVDQtZ0N0QzU5OUFoY1ZQVFR5cXVFOG53RTZDM1l0UmVraEh1SnF2SU9ZNTNnSnJkdGFpN1dCZzlUclRnczFJaGFLR1VvYzI1eG9qZkRPN2NKQ1l1RVhLeUpjQVN0aVFDcmxoUE9JQzNqVFp3?oc=5",
+    "title": "Prediction: Chelsea vs Aston Villa",
+    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9xNFkzVDQtZ0N0QzU5OUFoY1ZQVFR5cXVFOG53RTZDM1l0UmVraEh1SnF2SU9ZNTNnSnJkdGFpN1dCZzlUclRnczFJaGFLR1VvYzI1eG9qZkRPN2NKQ1l1RVhLeUpjQVN0aVFDcmxoUE9JQzNqVFp3?oc=5",
+    "source": "Soccer News",
+    "date": 1797584885000,
+    "added": 1797594043144,
+    "tag": "라인업·팀뉴스",
+    "titleKo": "예측: 첼시 vs 아스톤 빌라"
    },
    {
     "id": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNVzdZcWliaXIzTXdkaGtjQnVTaHRCRnE3enFYSV9FOENONFAxZlZNQ0VTeENvVWVKdVQ4NEZNeUJjdlpFUUdBY1pmX3VvTHIyTlR0aUVQQzUxMUJWNXJqelJOWVB5TGY5V2xEUTNQTHJNYWdIOWtrQ2dtYlF4SEwyNi1ZQ0dxMDZZaVFJYVU5V0tyTEM0cVVtSzZNc2dwV21ReVZUR3JGMndjVlJ0TjhwSm9sQjVON2dtUERhMWdIX1J2UQ?oc=5",
@@ -769,76 +839,6 @@
     "added": 1797449319428,
     "tag": "상대 소식",
     "titleKo": "첼시는 아스톤 빌라와의 경기에서 콜윌과 네투가 옐로 카드를 받지 않도록 해야 합니다."
-   },
-   {
-    "id": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNLURMOFpzSHFNa3dPSmFhcExHenYxdUZqRS1IVUt3cTZXbzhLdFhDSll3SHFSQkhER0tqMDJfR0R5eElaOHVvbDhZUnlfdktXMlBKRmRFVkkwOHdoWFdwU21HMVNueFNfaTlwLWhCbnU1R2F0RmFNblI2NWhQUmdhV2RCYWk?oc=5",
-    "title": "Liverpool - Chelsea",
-    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNLURMOFpzSHFNa3dPSmFhcExHenYxdUZqRS1IVUt3cTZXbzhLdFhDSll3SHFSQkhER0tqMDJfR0R5eElaOHVvbDhZUnlfdktXMlBKRmRFVkkwOHdoWFdwU21HMVNueFNfaTlwLWhCbnU1R2F0RmFNblI2NWhQUmdhV2RCYWk?oc=5",
-    "source": "Flashscore.com",
-    "date": 1797445232000,
-    "added": 1797552615616,
-    "tag": "상대 소식",
-    "titleKo": "리버풀 - 첼시"
-   },
-   {
-    "id": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQMll0X1BGZXhQaVR4RjJsSU45eFcwc3BydnY1elExdmtTaDBSaVpNUGhGeDUxREVWZGx6cklOeXFGaVowcmdCYWc0enRVaDVaRGptdV9VSFdpdnVCaFNJVVNHWjJJSF9VQ0NSb1lEZ0R0X0RmLTFjTHpaUzFUTWdJMnYzWHZMSGtjdTlua3hWQXNlUWZBZndvb3dKRDA3SVBMSUJkWWpPSGZMblR5eWRZZm4tU3RtWkNSVEs0YlcySEJ1NWgyZXBxV1RnTGhhX05CRHlpY1VmUUVLbndnMGJZ?oc=5",
-    "title": "Why Unai Emery will rub his hands with glee at Premier League announcement for Aston Villa clash vs Chelsea",
-    "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQMll0X1BGZXhQaVR4RjJsSU45eFcwc3BydnY1elExdmtTaDBSaVpNUGhGeDUxREVWZGx6cklOeXFGaVowcmdCYWc0enRVaDVaRGptdV9VSFdpdnVCaFNJVVNHWjJJSF9VQ0NSb1lEZ0R0X0RmLTFjTHpaUzFUTWdJMnYzWHZMSGtjdTlua3hWQXNlUWZBZndvb3dKRDA3SVBMSUJkWWpPSGZMblR5eWRZZm4tU3RtWkNSVEs0YlcySEJ1NWgyZXBxV1RnTGhhX05CRHlpY1VmUUVLbndnMGJZ?oc=5",
-    "source": "Villa News",
-    "date": 1797444000000,
-    "added": 1797449319428,
-    "tag": "상대 소식",
-    "titleKo": "우나이 에메리가 아스톤 빌라와 첼시의 프리미어리그 맞대결 소식을 듣고 기뻐하는 이유"
-   },
-   {
-    "id": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQd0lrRWVQU2NROHd3dU0xYlNfcnR3enZnd1ZtYndBMG9MU2Q4Vlo1SEFJS3F0MzcyUmpkWGhXeUhJN2JCUnNkSVQycWdRUXl5TDhQbng2cUFWejJFVFdWM29xV19lUS1WcjNTM19KUWJLSWU4QUZ0V1p6cGhFUTJTeDBzV1A3X3JHajRFQVNsZkg5dF8yc3ROc1NxQ0UwcFhVQkdJQ1RiNzZnOUF2b3g1N2dSbWcyRUdJTWZnX0Q5MTdzWVVPaHlTN2E3b3hTZlRRS1pydlJRMXVndkFn?oc=5",
-    "title": "Tottenham's 'relationship' with Chelsea could have blocked Nicolas Jackson deal - ex-Spurs scout",
-    "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQd0lrRWVQU2NROHd3dU0xYlNfcnR3enZnd1ZtYndBMG9MU2Q4Vlo1SEFJS3F0MzcyUmpkWGhXeUhJN2JCUnNkSVQycWdRUXl5TDhQbng2cUFWejJFVFdWM29xV19lUS1WcjNTM19KUWJLSWU4QUZ0V1p6cGhFUTJTeDBzV1A3X3JHajRFQVNsZkg5dF8yc3ROc1NxQ0UwcFhVQkdJQ1RiNzZnOUF2b3g1N2dSbWcyRUdJTWZnX0Q5MTdzWVVPaHlTN2E3b3hTZlRRS1pydlJRMXVndkFn?oc=5",
-    "source": "Football Insider",
-    "date": 1797442200000,
-    "added": 1797444668890,
-    "tag": "상대 소식",
-    "titleKo": "토트넘의 첼시와의 '관계'가 니콜라스 잭슨 영입을 막았을 수 있다 - 전 토트넘 스카우트"
-   },
-   {
-    "id": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNSHNpTmdTeFIyaG9XWFNKYkpGMlZERkZxV2ctN2RjR2dPQ3ZHcXNfek5nbFpFNi1iRkFldDVQSXZNUVcxOEZRS0dpVEE5LUxNZkpMM0ZCMTU1VmZ0MU4tWngxdUJ2VjB2S19lNGhfM051N05Yc2kxVUdGRVIwQTBNcGlMQW05aEZiVXFIUFB1OVJ5Mm5TV3Vn?oc=5",
-    "title": "Chelsea vs Aston Villa predictions: Premier League tips & 6/1 Bet Builder",
-    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNSHNpTmdTeFIyaG9XWFNKYkpGMlZERkZxV2ctN2RjR2dPQ3ZHcXNfek5nbFpFNi1iRkFldDVQSXZNUVcxOEZRS0dpVEE5LUxNZkpMM0ZCMTU1VmZ0MU4tWngxdUJ2VjB2S19lNGhfM051N05Yc2kxVUdGRVIwQTBNcGlMQW05aEZiVXFIUFB1OVJ5Mm5TV3Vn?oc=5",
-    "source": "Ladbrokes",
-    "date": 1797440753000,
-    "added": 1797472052714,
-    "tag": "라인업·팀뉴스",
-    "titleKo": "첼시 vs 아스톤 빌라 경기 예측: 프리미어리그 베팅 팁 및 6/1 베트 빌더"
-   },
-   {
-    "id": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQOEs5QW8zX0dXcTNSRmo0VEtBZEFkMFlxT2R2Z013ZjZsT2hydm5kS3BCU0JZLUxWWWFlRVdBWFFlbndVdm9FRE9kUm1nNGxBUmZCT3hHYWFWNjh6RkM5cDFxMFhKLXhUYS14aTluYlF5QzJod25wVTlxbU1hRTQtbzlzV180ZlJPTXZQQmM5MVBxS2tVMi1lSG8ySVNRT2JkeWlBcUQyM193blAtSXlIOWltZ2pBeFpJN1hJdEhVdTQ?oc=5",
-    "title": "'Very good buy' - Ex-Villa scout seriously impressed by '£10.5m' Aston Villa signing",
-    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQOEs5QW8zX0dXcTNSRmo0VEtBZEFkMFlxT2R2Z013ZjZsT2hydm5kS3BCU0JZLUxWWWFlRVdBWFFlbndVdm9FRE9kUm1nNGxBUmZCT3hHYWFWNjh6RkM5cDFxMFhKLXhUYS14aTluYlF5QzJod25wVTlxbU1hRTQtbzlzV180ZlJPTXZQQmM5MVBxS2tVMi1lSG8ySVNRT2JkeWlBcUQyM193blAtSXlIOWltZ2pBeFpJN1hJdEhVdTQ?oc=5",
-    "source": "Football Insider",
-    "date": 1797440400000,
-    "added": 1797465862655,
-    "tag": "상대 소식",
-    "titleKo": "'매우 좋은 영입' - 전 아스톤 빌라 스카우트, '1,050만 파운드'에 영입된 아스톤 빌라 선수에게 크게 감명받음"
-   },
-   {
-    "id": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdXJqOXRCQm5XRUw3V1J1dWxsU2J3TmdvT0huN1drMjJucDFhb0NwUzhSVlVaaUwySENMbENjbFFsa3JqNmpteGEzUk9taDdoM1dEeS1nNk5fVmFzR1dJZ2tWUlY1ZDZMM3FWZEROZmttUXF6TXpDVFIzMGpxWGNhdEJsNjN2clBETXctUlRXWWQ3STJHYTJYUURBTkpxZUJ0bS1SVmhDMXY0QVJxQzJBSmU0S0xrSkhJ?oc=5",
-    "title": "Why Johan Manzambi is already more 'impactful' than Morgan Rogers at Aston Villa",
-    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdXJqOXRCQm5XRUw3V1J1dWxsU2J3TmdvT0huN1drMjJucDFhb0NwUzhSVlVaaUwySENMbENjbFFsa3JqNmpteGEzUk9taDdoM1dEeS1nNk5fVmFzR1dJZ2tWUlY1ZDZMM3FWZEROZmttUXF6TXpDVFIzMGpxWGNhdEJsNjN2clBETXctUlRXWWQ3STJHYTJYUURBTkpxZUJ0bS1SVmhDMXY0QVJxQzJBSmU0S0xrSkhJ?oc=5",
-    "source": "Villa News",
-    "date": 1797440400000,
-    "added": 1797449319428,
-    "tag": "상대 소식",
-    "titleKo": "요한 만잠비가 이미 아스톤 빌라의 모건 로저스보다 더 '영향력'이 있는 이유"
-   },
-   {
-    "id": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOckRvQnA3TnFVSy1qMTJtSUFzRVg3Q1Q3MGtFcmNxc1l3QnR4clc0YVh1S1hJQWdNOHZ4SkVjX2M1V29HeldWa1pmRDBjWHNENXEtYXRJdTZ0UWIzd2ZyaXNMQV96ZW5wTEJLcl9YSUtqN3ZDeXY4YXBzczZUWms1NlpSclNRSzNnWW0zWUdNWlFsTVVXTGNtaXcxUWZ1N1hHcTNCWkE4Nm41bXR4bkc4bC1pbW9hbG5NT0R1VHVEN0ZLNW5LM0dkWDVscldRV0pjYldQYjRSQkhqeWlaWS1WbWdoTQ?oc=5",
-    "title": "Aston Villa transfer news: Emiliano Buendia dilemma brewing as new club 'joins race' for Argentine",
-    "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOckRvQnA3TnFVSy1qMTJtSUFzRVg3Q1Q3MGtFcmNxc1l3QnR4clc0YVh1S1hJQWdNOHZ4SkVjX2M1V29HeldWa1pmRDBjWHNENXEtYXRJdTZ0UWIzd2ZyaXNMQV96ZW5wTEJLcl9YSUtqN3ZDeXY4YXBzczZUWms1NlpSclNRSzNnWW0zWUdNWlFsTVVXTGNtaXcxUWZ1N1hHcTNCWkE4Nm41bXR4bkc4bC1pbW9hbG5NT0R1VHVEN0ZLNW5LM0dkWDVscldRV0pjYldQYjRSQkhqeWlaWS1WbWdoTQ?oc=5",
-    "source": "Sports Mole",
-    "date": 1797437664000,
-    "added": 1797511997989,
-    "tag": "상대 소식",
-    "titleKo": "애스턴 빌라 이적 소식: 아르헨티나 출신 선수를 위한 새로운 구단의 '경쟁 가세'로 에밀리아노 부엔디아를 둘러싼 딜레마가 고조되고 있습니다."
    }
   ]
  },
@@ -868,6 +868,41 @@
    "titleKo": "토트넘도 첼시도 영입 포기했는데…‘노르웨이 초신성’ 누사, 아스널 겨울 이적시장 최우선 타깃 등극→이제는 이적료만 1400억 이상",
    "imgTried": true,
    "image": "https://cdn.interfootball.co.kr/news/thumbnail/202612/700985_837204_325_v150.jpg"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRFRoZVUySkFSeVlZTjZtVmRrdzRKRjNJMldLZW1xWUxhU0JRZFBlOEtaMHllWjV4dElRRWpYMnJJVHRUemplYkpQdjhMaXMxaWE4ZE9sa3hBaVVpdE9KWENhaXJvb19oQU1RTldkT0tvTmhNQW9XS0tIWWdmdTk4UEhGdjJYZDN1cmktbGFfbHdUMWh3N0xzcXlWbjVMZmNNTXN5UmR6QlN0Y1o5Uzc5TzYtZGhud1Bq?oc=5",
+   "title": "12월 18일 축구 속보: 첼시, 아스톤 빌라전 앞두고 희소식 접해",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRFRoZVUySkFSeVlZTjZtVmRrdzRKRjNJMldLZW1xWUxhU0JRZFBlOEtaMHllWjV4dElRRWpYMnJJVHRUemplYkpQdjhMaXMxaWE4ZE9sa3hBaVVpdE9KWENhaXJvb19oQU1RTldkT0tvTmhNQW9XS0tIWWdmdTk4UEhGdjJYZDN1cmktbGFfbHdUMWh3N0xzcXlWbjVMZmNNTXN5UmR6QlN0Y1o5Uzc5TzYtZGhud1Bq?oc=5",
+   "source": "Laodong.vn",
+   "group": "한국 언론",
+   "date": 1797593400000,
+   "added": 1797594041417,
+   "cat": null,
+   "titleKo": "12월 18일 축구 속보: 첼시, 아스톤 빌라전 앞두고 희소식 접해"
+  },
+  {
+   "id": "https://www.football.london/chelsea-fc/news/nine-players-could-miss-chelsea-35073491",
+   "title": "Nine players could miss Chelsea vs Aston Villa but Xabi Alonso handed crucial injury boost",
+   "link": "https://www.football.london/chelsea-fc/news/nine-players-could-miss-chelsea-35073491",
+   "source": "football.london",
+   "group": "영국 언론",
+   "date": 1797592429000,
+   "image": "https://i2-prod.football.london/incoming/article35073510.ece/ALTERNATES/s615/0_GettyImages-2309021985.jpg",
+   "added": 1797594041416,
+   "cat": "부상",
+   "titleKo": "첼시와 아스톤 빌라의 경기에 9명의 선수가 결장할 수 있지만, 사비 알론소는 중요한 부상 복귀 소식을 전했습니다."
+  },
+  {
+   "id": "https://www.standard.co.uk/sport/football/who-is-mohamed-simakan-man-utd-transfer-news-b1309439.html",
+   "title": "Who is Mohamed Simakan? Former Arsenal and Chelsea target now ‘in talks with Manchester United’",
+   "link": "https://www.standard.co.uk/sport/football/who-is-mohamed-simakan-man-utd-transfer-news-b1309439.html",
+   "source": "Evening Standard",
+   "group": "영국 언론",
+   "date": 1797592147000,
+   "image": "https://static.standard.co.uk/2026/12/18/11/38/Mohamed-Simakan.jpeg?width=1200&auto=webp&crop=3%3A2",
+   "added": 1797594041416,
+   "cat": "이적",
+   "titleKo": "모하메드 시마캉은 누구인가? 과거 아스널과 첼시의 영입 대상이었던 선수가 이제 '맨체스터 유나이티드와 협상 중'"
   },
   {
    "id": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1HdDNEc1o5YVBkbERpc015QnoxTWwydWl3NUlhYUYyendrUV9KQXZfc2V1bmtqRG51WTA3VElwU0xQSXdTR3ZoSkF6aVctZzhhYzUzdnF5dWhyNDFmU2JyZnR6Q1lhcWFscnZvZkVwMGpIZ29xVWl0WDI2NzFNQQ?oc=5",
@@ -4240,41 +4275,6 @@
    "added": 1797288644107,
    "cat": null,
    "titleKo": "첼시와 아스널, 5천만 유로 가치의 라리가 수비수를 놓고 경쟁"
-  },
-  {
-   "id": "https://www.sportsmole.co.uk/football/chelsea/transfer-talk/news/chelsea-among-clubs-chasing-18-year-old-efl-starlet_611204.html",
-   "title": "Chelsea transfer news: Arsenal, Blues among clubs 'chasing' 18-year-old EFL starlet",
-   "link": "https://www.sportsmole.co.uk/football/chelsea/transfer-talk/news/chelsea-among-clubs-chasing-18-year-old-efl-starlet_611204.html",
-   "source": "Sports Mole",
-   "group": "영국 언론",
-   "date": 1797283440000,
-   "image": "https://www.sportsmole.co.uk/thumbor/WXOs7iriBC5l_euEaE8w_dK2ImQ=/1200x0/smart/filters:format(webp)/https%3A%2F%2Fsportsmole-media-prod.s3.gra.io.cloud.ovh.net%2Fuploads%2F2026%2F12%2Fimago1087097844h-6b205ad3486de323989805.jpg",
-   "added": 1797288644107,
-   "cat": "이적",
-   "titleKo": "첼시 이적 소식: 아스널, 첼시를 비롯한 여러 구단이 18세 EFL 유망주를 '노리고' 있음"
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPdGRSVDhXRDFOU1dNakNvMkN4U1o1OGRtNzJLYUZuSDRiRFJBcHdfb3g0RktRQVVWdWU0NkxveUlyb3FWNTlHMl9iR2lxbFhfbmZPd0JWS3lqV2VMM29VZVZGSkxwQmlSUGFlSWV1U3kwMkZNUjlaQUoxLTVOckxxNlZyZjU1UkQtRlBSNXlXWnRpX09HVlFNMVlKbEtKMU1Hbnc?oc=5",
-   "title": "Premier League 2 report: Chelsea Cobham Next Gen 3-1 Wolves | News | Official Site",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPdGRSVDhXRDFOU1dNakNvMkN4U1o1OGRtNzJLYUZuSDRiRFJBcHdfb3g0RktRQVVWdWU0NkxveUlyb3FWNTlHMl9iR2lxbFhfbmZPd0JWS3lqV2VMM29VZVZGSkxwQmlSUGFlSWV1U3kwMkZNUjlaQUoxLTVOckxxNlZyZjU1UkQtRlBSNXlXWnRpX09HVlFNMVlKbEtKMU1Hbnc?oc=5",
-   "source": "Chelsea Football Club",
-   "group": "영국 언론",
-   "date": 1797283308000,
-   "added": 1797288644107,
-   "cat": "오피셜",
-   "titleKo": "프리미어리그 2 경기 결과: 첼시 코범 넥스트젠 3-1 울버햄프턴 | 뉴스 | 공식 사이트"
-  },
-  {
-   "id": "https://www.caughtoffside.com/2026/12/14/chelsea-lead-race-for-e60m-rated-psg-sensation-on-arsenal-and-tottenham-radar/",
-   "title": "Chelsea lead race for €60m-rated PSG sensation on Arsenal and Tottenham radar",
-   "link": "https://www.caughtoffside.com/2026/12/14/chelsea-lead-race-for-e60m-rated-psg-sensation-on-arsenal-and-tottenham-radar/",
-   "source": "CaughtOffside",
-   "group": "영국 언론",
-   "date": 1797282900000,
-   "image": "https://icdn.caughtoffside.com/2026/07/COS-FeaturedHero-Image-Templates-2-14.jpg",
-   "added": 1797284063653,
-   "cat": null,
-   "titleKo": "첼시, 아스널과 토트넘의 레이더에 포착된 6천만 유로 가치의 PSG 유망주 영입 경쟁에서 선두 차지"
   }
  ]
 }
