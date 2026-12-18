@@ -1,5 +1,5 @@
 {
- "updated": 1797621213769,
+ "updated": 1797623644031,
  "stats": {
   "BBC Sport": 24,
   "Sky Sports": 0,
@@ -12,12 +12,12 @@
   "Daily Mail": 4,
   "Telegraph": 7,
   "Independent": 0,
-  "Express": 0,
+  "Express": "실패: 403",
   "Sports Mole": 8,
-  "CaughtOffside": 2,
+  "CaughtOffside": 1,
   "90min": 1,
   "The Athletic": 1,
-  "구글뉴스(영어)": 54,
+  "구글뉴스(영어)": 55,
   "인터풋볼": 1,
   "풋볼리스트": 0,
   "베스트일레븐": 2,
@@ -28,7 +28,7 @@
   "Chelsea Supporters Trust": 10,
   "첼시 공식": 80,
   "FotMob": 10,
-  "이번 상대": "Aston Villa · 새 기사 75건"
+  "이번 상대": "Aston Villa · 새 기사 73건"
  },
  "match": {
   "id": "6135949337861911232",
@@ -40,6 +40,16 @@
   "kickoff": 1797883200000,
   "state": "pre",
   "items": [
+   {
+    "id": "https://news.google.com/rss/articles/CBMivwFBVV95cUxObmVzS3ZDREJmSkFReDlDR25hZU9waVZjbGgwVjZKMTRuLTdScXJJaDRPenUxUEQwSm5nUFlHdGJ1Uy15V2xvSTNWRnI0eTgwRW5pNzQ2bDJMdFRiMWhUSnZjQmI0TkQ5Mkk3V0V6dERnbTltUmNmMG1ocnd1N1dObGdULTR1TFFCbzg5amp5UnZSdklXNzRzeHk5X29tSWM3YUlLWkVhdlJyc0xnX3R5VzNJbjZrN0Q4czg1ejIzOA?oc=5",
+    "title": "Emery says Aston Villa 'have a lot of things to improve' amid 11-match unbeaten streak",
+    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxObmVzS3ZDREJmSkFReDlDR25hZU9waVZjbGgwVjZKMTRuLTdScXJJaDRPenUxUEQwSm5nUFlHdGJ1Uy15V2xvSTNWRnI0eTgwRW5pNzQ2bDJMdFRiMWhUSnZjQmI0TkQ5Mkk3V0V6dERnbTltUmNmMG1ocnd1N1dObGdULTR1TFFCbzg5amp5UnZSdklXNzRzeHk5X29tSWM3YUlLWkVhdlJyc0xnX3R5VzNJbjZrN0Q4czg1ejIzOA?oc=5",
+    "source": "DAZN",
+    "date": 1797622252000,
+    "added": 1797623641297,
+    "tag": "도발·발언",
+    "titleKo": "에메리 감독, 아스톤 빌라의 11경기 무패 행진 속에서도 '개선할 점이 많다'고 말해"
+   },
    {
     "id": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOeWk3UXdVSFFzMnhjVGtGXzE0ZHROdWFCa0ExcjA4RWlsWDFoa1cwT2JJakY2TmJrODJzSEVPZ3h0bm5KZW05Z2VQdmxURTRrSWhJdzBDWWlXUGdqR0NvZnBxRUdnRzhScFlrQ2ZwTFlnVDJ2Tk94aTQtTm8ybUlZVFo1WTZHUkk2QmtQWUQtZzlBaWo0TVp5aFNGdEJ2WjJIMnpwY2dWRHZxLVZGeWNCM3Y1VE91MnlGVFN1VXk0WHRpTXFWTjRZSXdnV3pEblppbjhGSkxvSm53Vk5uSHpvQjYtMnF0Rjg2aHRndWlYU1NyQUdfb3M4OTFTTDdOQQ?oc=5",
     "title": "Predicted Chelsea Line-Up vs Aston Villa: Two Key Players Back In Starting XI, Palestra Keeps His Spot",
@@ -761,6 +771,16 @@
     "titleKo": "사비 알론소, 주앙 페드로에 대한 긍정적인 소식으로 첼시에 조기 크리스마스 선물을 선사하다"
    },
    {
+    "id": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQVUhlT1g4bnpDcmdlbzJKOUdILV9oMDZWRGhEZHRjMnIxS0Zsa0t2Zkx2Q0pJdWt2NXRBU1hQNF9DMVdnUWxNN2xZWHhWbnBaay11bGZYSk5ULW5FVE1nUDVoMENkbS01bG9PbWdoQnFJa2Z2SmsyNzl0UmVINzNJaW4ySEFzVHlqSTRsTDFn?oc=5",
+    "title": "Chelsea ‘optimistic’ Joao Pedro will return against Aston Villa – Xabi Alonso - The Athletic",
+    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQVUhlT1g4bnpDcmdlbzJKOUdILV9oMDZWRGhEZHRjMnIxS0Zsa0t2Zkx2Q0pJdWt2NXRBU1hQNF9DMVdnUWxNN2xZWHhWbnBaay11bGZYSk5ULW5FVE1nUDVoMENkbS01bG9PbWdoQnFJa2Z2SmsyNzl0UmVINzNJaW4ySEFzVHlqSTRsTDFn?oc=5",
+    "source": "The New York Times",
+    "date": 1797521055000,
+    "added": 1797623641296,
+    "tag": "상대 소식",
+    "titleKo": "첼시, 조앙 페드로가 아스톤 빌라와의 경기에서 복귀할 것으로 '낙관적' – 사비 알론소 - The Athletic"
+   },
+   {
     "id": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOYjBzUnVydnJ2TG05OXhMTWNLZzQ3OGwyNWpVd2xxa1hmQi1LajNBR25FWm5wWWk3ZnVsVGs2VmdScktCam5ud0s3NGFPV3JvRi0wQy1qRVJFT3ZHellfR3BQQk9OSzY3c3RQblFoTXZBSUVVLUI1RWpJa0QzeU1QSXEtTVJ1QTNNN0FIalZEcUNIMTBNTU5pZ0owUlV0bUpDTDZxRFNvUjVSRW1HZjUxM2E2QnF0ZE1NNk1ubTF6ODdyQmpUMXJpUGNBR2VJa2df?oc=5",
     "title": "Chelsea team news: Xabi Alonso admits concern over duo's availability for upcoming Premier League matches",
     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOYjBzUnVydnJ2TG05OXhMTWNLZzQ3OGwyNWpVd2xxa1hmQi1LajNBR25FWm5wWWk3ZnVsVGs2VmdScktCam5ud0s3NGFPV3JvRi0wQy1qRVJFT3ZHellfR3BQQk9OSzY3c3RQblFoTXZBSUVVLUI1RWpJa0QzeU1QSXEtTVJ1QTNNN0FIalZEcUNIMTBNTU5pZ0owUlV0bUpDTDZxRFNvUjVSRW1HZjUxM2E2QnF0ZE1NNk1ubTF6ODdyQmpUMXJpUGNBR2VJa2df?oc=5",
@@ -819,26 +839,6 @@
     "added": 1797520719827,
     "tag": "라인업·팀뉴스",
     "titleKo": "EPL: 아스톤 빌라와의 경기를 앞두고 샤비 알론소가 첼시의 부상 악재를 확인했습니다."
-   },
-   {
-    "id": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQTEFQcERQOGVkV3ZsQjladWFxLURydGpJRE1fcnNHb21GY19VQWpVd1dIMUtMYm5iOWVQQlNHcVJkM2c1bTM1SzZZemZaRU1ROS1tN2w5azkyblBodWhpSnltZkFYOG9qNk9RREF0bEFmSXMzNGJzbGJPcHFsM0t5MEhuUGpFdk9neGNEUXpkOWx5U1FHaGhCQjNvZi15cUwxY0kzTWN5cE8wUTZTR0p3dk5tUGtOak9pakVLcXpKU19CcEhKeEMxYXU5Ni05UE56d0QzS19hUUMyelhfUFdyaG1kLU5fMDY3Q2gxLVB6RWJwdw?oc=5",
-    "title": "Xabi Alonso press conference: Chelsea vs Aston Villa",
-    "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQTEFQcERQOGVkV3ZsQjladWFxLURydGpJRE1fcnNHb21GY19VQWpVd1dIMUtMYm5iOWVQQlNHcVJkM2c1bTM1SzZZemZaRU1ROS1tN2w5azkyblBodWhpSnltZkFYOG9qNk9RREF0bEFmSXMzNGJzbGJPcHFsM0t5MEhuUGpFdk9neGNEUXpkOWx5U1FHaGhCQjNvZi15cUwxY0kzTWN5cE8wUTZTR0p3dk5tUGtOak9pakVLcXpKU19CcEhKeEMxYXU5Ni05UE56d0QzS19hUUMyelhfUFdyaG1kLU5fMDY3Q2gxLVB6RWJwdw?oc=5",
-    "source": "BBC",
-    "date": 1797519360000,
-    "added": 1797529874892,
-    "tag": "상대 소식",
-    "titleKo": "사비 알론소 기자회견: 첼시 vs 아스톤 빌라"
-   },
-   {
-    "id": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQelduU2JZUnNhcDJEYjJwOTRseUNUMUxIeTZWTUVTUWVRb0VVSVhaSXdCeW9XTTJLTGlVSkhjOHZpb281NGxsUmFSLXpNMkhBZjJGb2tDTHNxc2N0aU1fQlFoZ3F0bEd5c1RKdkhia3ZfX0JLUlV1VFgtZ1RXbUlOTmNQZVUxRnlwcGh0aTVCekZmOTlIYzNLTU5jaWtmZmM?oc=5",
-    "title": "Nicolas Jackson's stunning stats make mockery of Chelsea sale decision with even Joao Pedro outshone by £65m star",
-    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQelduU2JZUnNhcDJEYjJwOTRseUNUMUxIeTZWTUVTUWVRb0VVSVhaSXdCeW9XTTJLTGlVSkhjOHZpb281NGxsUmFSLXpNMkhBZjJGb2tDTHNxc2N0aU1fQlFoZ3F0bEd5c1RKdkhia3ZfX0JLUlV1VFgtZ1RXbUlOTmNQZVUxRnlwcGh0aTVCekZmOTlIYzNLTU5jaWtmZmM?oc=5",
-    "source": "The Irish Sun",
-    "date": 1797518993000,
-    "added": 1797520719827,
-    "tag": "상대 소식",
-    "titleKo": "니콜라스 잭슨의 놀라운 기록은 첼시의 매각 결정이 얼마나 어리석은지 보여줍니다. 심지어 6,500만 파운드의 스타인 주앙 페드로도 잭슨에게 가려졌습니다."
    }
   ]
  },
@@ -1348,6 +1348,17 @@
    "added": 1797577746567,
    "cat": null,
    "titleKo": "켄드리 파에스는 폭발할 준비가 되어 있습니다. 첼시는 곧 그를 풀어줘야 합니다."
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWGRHZTN3RXBCQzZyS1ZiR29WSk9tN1BFVFNkbDd0czBGNjc0S3RfNTl3bmpjOFZIZzNYYkZzNXRaakxWVFJ3ZDY1NzQ4VmtjTGpZdmZWNWhsWl9Pck5hUmNlMUU4a1JvOGtCWnpzNjktdmpTRG9PZDI3UVp4cTlweVBMSzVKcEV2elVZSVQyeXpJa3dWVFp1N3hha2I?oc=5",
+   "title": "Chelsea vs Aston Villa: Key statistics and facts",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWGRHZTN3RXBCQzZyS1ZiR29WSk9tN1BFVFNkbDd0czBGNjc0S3RfNTl3bmpjOFZIZzNYYkZzNXRaakxWVFJ3ZDY1NzQ4VmtjTGpZdmZWNWhsWl9Pck5hUmNlMUU4a1JvOGtCWnpzNjktdmpTRG9PZDI3UVp4cTlweVBMSzVKcEV2elVZSVQyeXpJa3dWVFp1N3hha2I?oc=5",
+   "source": "첼시 공식",
+   "group": "공식·FotMob",
+   "date": 1797576394000,
+   "added": 1797623640461,
+   "cat": null,
+   "titleKo": "첼시 vs 아스톤 빌라: 주요 통계 및 정보"
   },
   {
    "id": "https://www.caughtoffside.com/2026/12/18/chelsea-make-stance-on-a-new-striker-clear-january-transfer/",
@@ -4263,18 +4274,6 @@
    "added": 1797418742089,
    "cat": "이적",
    "titleKo": "첼시, 코모의 스타 라몬 스카우트... 레알 마드리드의 바이백 조항 금액 공개"
-  },
-  {
-   "id": "https://www.standard.co.uk/sport/football/who-is-mo-missanga-arsenal-fc-chelsea-transfer-news-b1309069.html",
-   "title": "Who is Mo Missanga? Arsenal and Chelsea ‘plot move’ for EFL sensation",
-   "link": "https://www.standard.co.uk/sport/football/who-is-mo-missanga-arsenal-fc-chelsea-transfer-news-b1309069.html",
-   "source": "Evening Standard",
-   "group": "영국 언론",
-   "date": 1797328844000,
-   "image": "https://static.standard.co.uk/2026/12/15/9/06/momissanga.jpeg?width=1200&auto=webp&crop=3%3A2",
-   "added": 1797329913180,
-   "cat": null,
-   "titleKo": "모 미상가는 누구인가요? 아스널과 첼시, EFL의 스타 선수를 영입하기 위해 '이적을 계획'하다"
   }
  ]
 }
