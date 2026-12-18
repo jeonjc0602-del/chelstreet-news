@@ -1,5 +1,5 @@
 {
- "updated": 1797569576343,
+ "updated": 1797571738244,
  "stats": {
   "BBC Sport": 24,
   "Sky Sports": 2,
@@ -12,7 +12,7 @@
   "Daily Mail": 4,
   "Telegraph": 7,
   "Independent": 2,
-  "Express": 0,
+  "Express": "실패: 403",
   "Sports Mole": 8,
   "CaughtOffside": 4,
   "90min": 1,
@@ -21,14 +21,14 @@
   "인터풋볼": 0,
   "풋볼리스트": 1,
   "베스트일레븐": 1,
-  "구글뉴스(한국어)": 20,
+  "구글뉴스(한국어)": 19,
   "Talk Chelsea": 10,
   "Chelsea News": 10,
   "The Chelsea Blog": 10,
   "Chelsea Supporters Trust": 10,
   "첼시 공식": 80,
   "FotMob": 10,
-  "이번 상대": "Aston Villa · 새 기사 81건"
+  "이번 상대": "Aston Villa · 새 기사 82건"
  },
  "match": {
   "id": "6135949337861911232",
@@ -40,6 +40,16 @@
   "kickoff": 1797883200000,
   "state": "pre",
   "items": [
+   {
+    "id": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPSWtfRkZaRFZTR095N2dxc0x5VGFWX2lGbWg0REFwNFRBeFVmY1ZjSzF2U3hGYVZ4WnhNUUF3aEpTeXVuSFBvMTVXR21KVjlGU3FRWEdpakNnT3lZRUx6QjhxYVFveUdpZE8tcmhTWVh6UFJkVGdWZjg3RUhyZ2EweldQSWJvbl9mdVdZSDBZbHg5WG5NUmpKQ1BXaXc?oc=5",
+    "title": "Nicolas Jackson may come back to haunt Chelsea, but nobody regrets his Aston Villa move",
+    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPSWtfRkZaRFZTR095N2dxc0x5VGFWX2lGbWg0REFwNFRBeFVmY1ZjSzF2U3hGYVZ4WnhNUUF3aEpTeXVuSFBvMTVXR21KVjlGU3FRWEdpakNnT3lZRUx6QjhxYVFveUdpZE8tcmhTWVh6UFJkVGdWZjg3RUhyZ2EweldQSWJvbl9mdVdZSDBZbHg5WG5NUmpKQ1BXaXc?oc=5",
+    "source": "The New York Times",
+    "date": 1797570515000,
+    "added": 1797571736070,
+    "tag": "상대 소식",
+    "titleKo": "니콜라스 잭슨이 첼시를 괴롭히러 돌아올지도 모르지만, 그의 아스톤 빌라 이적을 후회하는 사람은 아무도 없습니다."
+   },
    {
     "id": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPWTJRclgwdGxxOWtBeWVNZXhVYk1kbkNyRHJXdUtRYzRNWTRSZXRhcDY1NXZ3RkNCNjAwcU1LVTdPU3N2VzlacEFyclA3SmgzREtqbExWTWFXNGpfbTFHZFlIdF90Qzk5aVNieDg0NmQ1bWI4TXNkTDVLcEJKQnYyeXN2b2ZLLXJNcmpRNlpmbmM0X2kybS1ZV3ZTRDQxWmdB?oc=5",
     "title": "Chelsea FC - Aston Villa prediction & tips 21.12.2026",
@@ -269,6 +279,16 @@
     "added": 1797520719827,
     "tag": "도발·발언",
     "titleKo": "첼시 이적 소식: 사비 알론소, 첼시에 1월 이적 시장에서 새로운 스트라이커가 필요하지 않다고 주장하며 니콜라스 잭슨의 이적을 후회하지 않는다고 밝힘"
+   },
+   {
+    "id": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOa1hOS2x3R0s2ZlVqNEdnRE4wNnVOZkNpcnRQU2V4S3JCelI5RmFPclNtUFoxVW1LN1BCQTF5ZVR5cnZrMVBHT1NrWEUwd0dmS092Qkd0WnZRSlJxaC1XbkFselU0UXRBSlNRaXlIbFRKZTQxNWNPdjRfMU16SURGRTJua2RjNm01Z0hlQU41LXRaZw?oc=5",
+    "title": "Chelsea striker facing ‘a few weeks out’ – but Joao Pedro could return on Monday",
+    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOa1hOS2x3R0s2ZlVqNEdnRE4wNnVOZkNpcnRQU2V4S3JCelI5RmFPclNtUFoxVW1LN1BCQTF5ZVR5cnZrMVBHT1NrWEUwd0dmS092Qkd0WnZRSlJxaC1XbkFselU0UXRBSlNRaXlIbFRKZTQxNWNPdjRfMU16SURGRTJua2RjNm01Z0hlQU41LXRaZw?oc=5",
+    "source": "Yahoo Sports",
+    "date": 1797520020000,
+    "added": 1797571736071,
+    "tag": "상대 소식",
+    "titleKo": "첼시의 스트라이커, '몇 주간 결장' 전망 – 하지만 주앙 페드로는 월요일에 복귀할 수 있음"
    },
    {
     "id": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPRTgyUmpBdFQzeWNDMEVSMmw5UU96OE1KSFcwTGlsZUgtdEo4c0VEVWZxTE1iSHlRUWRYRGdNaVpvVkYwUVVkbm1ROVUwTDYtcnJfTU02QTlOVEhXRGdJb2hvLTlMRmd2WDF4RGtBYmhEamxzU2RENWFtV2xkM1l2Q29EdF84YUI5MHZVQ0k0b2d2WHkxaXVOMnlNNjdqVDNMOTRFQ0l0RE9FZF9oOFE?oc=5",
@@ -819,26 +839,6 @@
     "added": 1797472052715,
     "tag": "상대 소식",
     "titleKo": "에버턴 vs 아스톤 빌라 경기 티켓 구매 방법: 프리미어리그 티켓 가격, 경기 일정 정보, 막바지 할인 등"
-   },
-   {
-    "id": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQS1QwLXdLZzNiSTJRT2F6UktBTExuQU9WYzcwRkt1aUoxakZiRlA1ZFFBRjNYSVpwaXZUWHU2NjBCUzdRQUEtRjltbDBVN2lOb1VhVFZsdEJmMmNxcmM5ZDZ1M1hVb05mNDZKa1pjY1RvNlJtQWVfS1RhWWhDTlE4dktmNGpIU203dzY4NzhUMW1NOURpZ0pqQmNNS0VoVGVKbVln?oc=5",
-    "title": "Why Aston Villa’s youth movement could become Emery’s best side yet",
-    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQS1QwLXdLZzNiSTJRT2F6UktBTExuQU9WYzcwRkt1aUoxakZiRlA1ZFFBRjNYSVpwaXZUWHU2NjBCUzdRQUEtRjltbDBVN2lOb1VhVFZsdEJmMmNxcmM5ZDZ1M1hVb05mNDZKa1pjY1RvNlJtQWVfS1RhWWhDTlE4dktmNGpIU203dzY4NzhUMW1NOURpZ0pqQmNNS0VoVGVKbVln?oc=5",
-    "source": "DAZN",
-    "date": 1797408006000,
-    "added": 1797415955961,
-    "tag": "상대 소식",
-    "titleKo": "아스톤 빌라의 유소년 선수들이 에메리의 최고의 팀이 될 수 있는 이유"
-   },
-   {
-    "id": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZ1BSQnZSWXpYc3p0VUdsTnpqelJZZlVXZFJmcWlnOF9qNms1ZEtKRFlabXpkSngtRnZMb0YzN1BCVGtuYUpfRnB3R2xTR0llcDVxdkVEbnRfV2o4UWNqbHlOakZYTzhPQUtqNExVTlZ4TGlKQkRTYjNXanA1RHRBcENBN3FHYXp1cUpYTg?oc=5",
-    "title": "When Chelsea and Aston Villa closed the old Wembley",
-    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZ1BSQnZSWXpYc3p0VUdsTnpqelJZZlVXZFJmcWlnOF9qNms1ZEtKRFlabXpkSngtRnZMb0YzN1BCVGtuYUpfRnB3R2xTR0llcDVxdkVEbnRfV2o4UWNqbHlOakZYTzhPQUtqNExVTlZ4TGlKQkRTYjNXanA1RHRBcENBN3FHYXp1cUpYTg?oc=5",
-    "source": "AVillaFan.com",
-    "date": 1797407936000,
-    "added": 1797496536691,
-    "tag": "상대 소식",
-    "titleKo": "첼시와 아스톤 빌라가 구 웸블리 경기장을 떠나던 날"
    }
   ]
  },
