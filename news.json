@@ -1,9 +1,9 @@
 {
- "updated": 1797586754740,
+ "updated": 1797589417478,
  "stats": {
   "BBC Sport": 24,
-  "Sky Sports": 2,
-  "talkSPORT": 3,
+  "Sky Sports": 0,
+  "talkSPORT": "실패: 기사 목록 없음",
   "The Guardian": "실패: 403",
   "football.london": 25,
   "Evening Standard": 5,
@@ -13,22 +13,22 @@
   "Telegraph": 7,
   "Independent": 1,
   "Express": 0,
-  "Sports Mole": 7,
+  "Sports Mole": 9,
   "CaughtOffside": 1,
   "90min": 1,
   "The Athletic": 4,
-  "구글뉴스(영어)": 58,
+  "구글뉴스(영어)": 56,
   "인터풋볼": 1,
   "풋볼리스트": 0,
   "베스트일레븐": 2,
-  "구글뉴스(한국어)": 21,
+  "구글뉴스(한국어)": 19,
   "Talk Chelsea": 10,
   "Chelsea News": 10,
   "The Chelsea Blog": 10,
   "Chelsea Supporters Trust": 10,
   "첼시 공식": 80,
   "FotMob": 10,
-  "이번 상대": "Aston Villa · 새 기사 76건"
+  "이번 상대": "Aston Villa · 새 기사 79건"
  },
  "match": {
   "id": "6135949337861911232",
@@ -40,6 +40,33 @@
   "kickoff": 1797883200000,
   "state": "pre",
   "items": [
+   {
+    "id": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQZVNJdG1GaXhuemM5bWVyUzkzSUhPb2ZZaHJ5ajNEZFhlT1kyMWx4MC1XdGNCbzdLa1hDVHM2ZDMwN3FaTUNIQWFvb213UEZFUFBKTEhWMmtfbi0xWUZfTzNyY1dNX3EyYVlaZDJ5Q1hxTkFhUnhfeWRRQWlhd3hRNHBoSTNRdmxIN25vaGFyUDBwSmFwc2NpRVM2T3ROcXhvVldfVTN5MVJpYjJZd19MdDhtU3VONUZURGgzbWhFRG1zMzhHZHJz?oc=5",
+    "title": "Chelsea’s abysmal record without Joao Pedro as striker could make return vs Aston Villa",
+    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQZVNJdG1GaXhuemM5bWVyUzkzSUhPb2ZZaHJ5ajNEZFhlT1kyMWx4MC1XdGNCbzdLa1hDVHM2ZDMwN3FaTUNIQWFvb213UEZFUFBKTEhWMmtfbi0xWUZfTzNyY1dNX3EyYVlaZDJ5Q1hxTkFhUnhfeWRRQWlhd3hRNHBoSTNRdmxIN25vaGFyUDBwSmFwc2NpRVM2T3ROcXhvVldfVTN5MVJpYjJZd19MdDhtU3VONUZURGgzbWhFRG1zMzhHZHJz?oc=5",
+    "source": "The Chelsea Chronicle",
+    "date": 1797588000000,
+    "added": 1797589417018,
+    "tag": "상대 소식"
+   },
+   {
+    "id": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPWkVoM3RTX3NYejBtVXUzOUwwS1p1MURkdzB1RWZ3VTVTQzFhOVJ1RU5EcmE1ekUwRUt3WF9CVHNOMUxEUTJMalc3V1d3UkRURGlFWHpBUnlvOWs1NWlDaEw1RVo4c1YwTmcxZk1QamRiVFpuYWl4b2VMc1pvTVdocFlnalRvUEh3OElJMDNad3JxZV9CM0ptN3V0WEhQdDl4X2d6UG9BV01Xc3VWWlMyN2ZfRkdhaGsxc3o3RU0zYU1rWlBBSmRxZ0hSSm9salp1czVFUHlkZXFJY0lERFlkMURTTUs0TTdLMGY2bGhWcFUwdEJvVnBaZExUcw?oc=5",
+    "title": "Aston Villa injury, suspension news and return dates for Chelsea clash: Victor Lindelof, Leon Goretzka latest",
+    "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPWkVoM3RTX3NYejBtVXUzOUwwS1p1MURkdzB1RWZ3VTVTQzFhOVJ1RU5EcmE1ekUwRUt3WF9CVHNOMUxEUTJMalc3V1d3UkRURGlFWHpBUnlvOWs1NWlDaEw1RVo4c1YwTmcxZk1QamRiVFpuYWl4b2VMc1pvTVdocFlnalRvUEh3OElJMDNad3JxZV9CM0ptN3V0WEhQdDl4X2d6UG9BV01Xc3VWWlMyN2ZfRkdhaGsxc3o3RU0zYU1rWlBBSmRxZ0hSSm9salp1czVFUHlkZXFJY0lERFlkMURTTUs0TTdLMGY2bGhWcFUwdEJvVnBaZExUcw?oc=5",
+    "source": "Sports Mole",
+    "date": 1797586798000,
+    "added": 1797589417017,
+    "tag": "라인업·팀뉴스"
+   },
+   {
+    "id": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOY3ZjUDlDeFRDLWpQTGZQVkVnMV9aTWZWOU1mWWtENFBOSkcxdU9DT2dHT2M4RzdjZGlTanE2ZUxyaUczRHZBUGlPZVBHQnN4T0ZsXzdvN2FzNVVyQVFkT0xEWjM3NXBUaEtaUlFTQ1lBS2FFM2FTTkZzaFQyaTVpTDFWTFNOUHRzc1RFN2NqUWFSbGxWQnY0cnNidEtwbXUxdmFCcVVqRUw4ZVhCWFFtZmIzX1R6OWl0SHVRMDJGMWNnbnNfc2ozTEs2Zy0talRBY1lRdzF6WmFYSnRSUklZOGo0LXNQeGFyODRDVzNsUUVqdw?oc=5",
+    "title": "Chelsea injury, suspension list and return dates vs. Aston Villa: Joao Pedro, Moises Caicedo, Emmanuel Emegha latest",
+    "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOY3ZjUDlDeFRDLWpQTGZQVkVnMV9aTWZWOU1mWWtENFBOSkcxdU9DT2dHT2M4RzdjZGlTanE2ZUxyaUczRHZBUGlPZVBHQnN4T0ZsXzdvN2FzNVVyQVFkT0xEWjM3NXBUaEtaUlFTQ1lBS2FFM2FTTkZzaFQyaTVpTDFWTFNOUHRzc1RFN2NqUWFSbGxWQnY0cnNidEtwbXUxdmFCcVVqRUw4ZVhCWFFtZmIzX1R6OWl0SHVRMDJGMWNnbnNfc2ozTEs2Zy0talRBY1lRdzF6WmFYSnRSUklZOGo0LXNQeGFyODRDVzNsUUVqdw?oc=5",
+    "source": "Sports Mole",
+    "date": 1797586716000,
+    "added": 1797589417018,
+    "tag": "라인업·팀뉴스"
+   },
    {
     "id": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNVzdZcWliaXIzTXdkaGtjQnVTaHRCRnE3enFYSV9FOENONFAxZlZNQ0VTeENvVWVKdVQ4NEZNeUJjdlpFUUdBY1pmX3VvTHIyTlR0aUVQQzUxMUJWNXJqelJOWVB5TGY5V2xEUTNQTHJNYWdIOWtrQ2dtYlF4SEwyNi1ZQ0dxMDZZaVFJYVU5V0tyTEM0cVVtSzZNc2dwV21ReVZUR3JGMndjVlJ0TjhwSm9sQjVON2dtUERhMWdIX1J2UQ?oc=5",
     "title": "Joao Pedro's number of goals vs Aston Villa with return close",
@@ -531,6 +558,15 @@
     "titleKo": "알론소, 주앙 페드로와 카이세도의 최신 부상 소식 공개"
    },
    {
+    "id": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQc3BZcU1PaHJjeTVUbFNNajVCZGJZTlppRXZhNkd2VklqYzJUdWI1Nkl0Z1NTVGRldERGY0kzcDhvZFgwaXc2cHlTRi1RUThUdUNzWXl5bmRhdUhfU0RKXzlaRGhQaXJJNDFQY3lNSUtpcFE2bV83amFJeXhTZ2hFWjJHRUx6NExGa0h2X1hTLVE3dw?oc=5",
+    "title": "Joao Pedro Injury Update: Positive Signs He Will Play for Chelsea vs Aston Villa",
+    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQc3BZcU1PaHJjeTVUbFNNajVCZGJZTlppRXZhNkd2VklqYzJUdWI1Nkl0Z1NTVGRldERGY0kzcDhvZFgwaXc2cHlTRi1RUThUdUNzWXl5bmRhdUhfU0RKXzlaRGhQaXJJNDFQY3lNSUtpcFE2bV83amFJeXhTZ2hFWjJHRUx6NExGa0h2X1hTLVE3dw?oc=5",
+    "source": "Yahoo Sports",
+    "date": 1797515873000,
+    "added": 1797589417018,
+    "tag": "라인업·팀뉴스"
+   },
+   {
     "id": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQZkU4MG9yWXJYeWVQcVI0bEduN0l1VFVwR2lodTVtWXZ6ZHpHWUMyZjFob3RqbEZycE5wRXhKQ09KMW9QQ3pkR2d1LTFTMFYzVnRycmtLNGdreDhSczM2bDlJN1p1RndETHN0YWQ3cDhDV3gxUXRuMnJkZ0tVX2pmUVR2X2FiRzV1clZjOUNaLUxDbzA?oc=5",
     "title": "Joao Pedro Injury Update for Gameweek 16 vs Aston Villa",
     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQZkU4MG9yWXJYeWVQcVI0bEduN0l1VFVwR2lodTVtWXZ6ZHpHWUMyZjFob3RqbEZycE5wRXhKQ09KMW9QQ3pkR2d1LTFTMFYzVnRycmtLNGdreDhSczM2bDlJN1p1RndETHN0YWQ3cDhDV3gxUXRuMnJkZ0tVX2pmUVR2X2FiRzV1clZjOUNaLUxDbzA?oc=5",
@@ -799,46 +835,6 @@
     "added": 1797543240955,
     "tag": "상대 소식",
     "titleKo": "토트넘의 코너 갤러거 영입에 대한 아스톤 빌라의 결정이 공개되었습니다."
-   },
-   {
-    "id": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBaeTJ2XzdrS0FvQ3RxRFNObjN3V2NQYzNiaGh4d2xtOEVaSjQzbHFQM0NYLUExS3ROT1I1cHNYOG5LRDB5Rk9wTFNoejZSZ25DQS0zTllEZXNsdw?oc=5",
-    "title": "Chelsea vs Aston Villa Kick-off Time – Premier League, 22 December 2026",
-    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBaeTJ2XzdrS0FvQ3RxRFNObjN3V2NQYzNiaGh4d2xtOEVaSjQzbHFQM0NYLUExS3ROT1I1cHNYOG5LRDB5Rk9wTFNoejZSZ25DQS0zTllEZXNsdw?oc=5",
-    "source": "Aktualita.co",
-    "date": 1797436804000,
-    "added": 1797502390246,
-    "tag": "상대 소식",
-    "titleKo": "첼시 vs 아스톤 빌라 킥오프 시간 – 프리미어리그, 2026년 12월 22일"
-   },
-   {
-    "id": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNVkhsWWRSU0xkbjA1aVVVVlhUSE9yMFRLSHI2dHIwbE5rS01pejZ4ZE5ZOEJySl9fYTZ3NEp0Tm1fSnQ1VlZsd09xOHp2amNPb3N1TlBRaTRGODBWSkh4M2JHdXUyMjBfdjgxYnlReUpNak1XYlNwZEx1NGFQOXd6NFY4X0lmUGd0Yk9iQ1Bob2VWNkJudk1wbzF5c2M1eEFBM013?oc=5",
-    "title": "Prince William gets royal with it as Aston Villa’s financial woes test his patience",
-    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNVkhsWWRSU0xkbjA1aVVVVlhUSE9yMFRLSHI2dHIwbE5rS01pejZ4ZE5ZOEJySl9fYTZ3NEp0Tm1fSnQ1VlZsd09xOHp2amNPb3N1TlBRaTRGODBWSkh4M2JHdXUyMjBfdjgxYnlReUpNak1XYlNwZEx1NGFQOXd6NFY4X0lmUGd0Yk9iQ1Bob2VWNkJudk1wbzF5c2M1eEFBM013?oc=5",
-    "source": "The Guardian",
-    "date": 1797434460000,
-    "added": 1797437920982,
-    "tag": "상대 소식",
-    "titleKo": "애스턴 빌라의 재정적 어려움이 인내심을 시험하는 가운데, 윌리엄 왕자가 왕족다운 모습을 보입니다."
-   },
-   {
-    "id": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBybWhaOGhfR3JNUHBRX3J3SU9xMTZqMzVKUjByaGpQcjktQURfd2lJYWNyQWQ2TlA4QWRfR1BUNThzRlhLSXhrbEE3M0tMVzk0OEstWWVmenNOeHlRcXl5OXBsN3JBNEI1STFLMjc5UHdfZHVsbHRzcDBB?oc=5",
-    "title": "Chelsea injury list: 6 essential updates amid Villa concerns",
-    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBybWhaOGhfR3JNUHBRX3J3SU9xMTZqMzVKUjByaGpQcjktQURfd2lJYWNyQWQ2TlA4QWRfR1BUNThzRlhLSXhrbEE3M0tMVzk0OEstWWVmenNOeHlRcXl5OXBsN3JBNEI1STFLMjc5UHdfZHVsbHRzcDBB?oc=5",
-    "source": "Dave.Sport",
-    "date": 1797432440000,
-    "added": 1797433739255,
-    "tag": "라인업·팀뉴스",
-    "titleKo": "첼시 부상자 명단: 아스톤 빌라전을 앞두고 우려되는 6명의 핵심 선수 관련 소식"
-   },
-   {
-    "id": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOY182MmhZcHBGWjhSMG8wQjVTZ01qbzNvbjViUGlSck1VNHU5SE1zSzRFSlU3WlhSdWJvZ253di10N3NyZFFfeVFQdTlZSHlIcE42dVI1NlB0d29wT2dSLWhlREJLSjVtUHI3dE1md1pYcVktWlJNdzFOMjhpd3JJTWVENGN1Y29CelpaTDlCeDFDMl91SG9n?oc=5",
-    "title": "Report: Inter offered Dortmund and former Chelsea midfielder Chuwuemeka",
-    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOY182MmhZcHBGWjhSMG8wQjVTZ01qbzNvbjViUGlSck1VNHU5SE1zSzRFSlU3WlhSdWJvZ253di10N3NyZFFfeVFQdTlZSHlIcE42dVI1NlB0d29wT2dSLWhlREJLSjVtUHI3dE1md1pYcVktWlJNdzFOMjhpd3JJTWVENGN1Y29CelpaTDlCeDFDMl91SG9n?oc=5",
-    "source": "Yahoo Sports",
-    "date": 1797429540000,
-    "added": 1797447248072,
-    "tag": "상대 소식",
-    "titleKo": "보도: 인터밀란, 도르트문트와 첼시 출신 미드필더 추우에메카 영입 제안"
    }
   ]
  },
@@ -870,6 +866,58 @@
    "image": "https://cdn.interfootball.co.kr/news/thumbnail/202612/700985_837204_325_v150.jpg"
   },
   {
+   "id": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQZVNJdG1GaXhuemM5bWVyUzkzSUhPb2ZZaHJ5ajNEZFhlT1kyMWx4MC1XdGNCbzdLa1hDVHM2ZDMwN3FaTUNIQWFvb213UEZFUFBKTEhWMmtfbi0xWUZfTzNyY1dNX3EyYVlaZDJ5Q1hxTkFhUnhfeWRRQWlhd3hRNHBoSTNRdmxIN25vaGFyUDBwSmFwc2NpRVM2T3ROcXhvVldfVTN5MVJpYjJZd19MdDhtU3VONUZURGgzbWhFRG1zMzhHZHJz?oc=5",
+   "title": "Chelsea’s abysmal record without Joao Pedro as striker could make return vs Aston Villa",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQZVNJdG1GaXhuemM5bWVyUzkzSUhPb2ZZaHJ5ajNEZFhlT1kyMWx4MC1XdGNCbzdLa1hDVHM2ZDMwN3FaTUNIQWFvb213UEZFUFBKTEhWMmtfbi0xWUZfTzNyY1dNX3EyYVlaZDJ5Q1hxTkFhUnhfeWRRQWlhd3hRNHBoSTNRdmxIN25vaGFyUDBwSmFwc2NpRVM2T3ROcXhvVldfVTN5MVJpYjJZd19MdDhtU3VONUZURGgzbWhFRG1zMzhHZHJz?oc=5",
+   "source": "The Chelsea Chronicle",
+   "group": "영국 언론",
+   "date": 1797588000000,
+   "added": 1797589415612,
+   "cat": null
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOdWxGcHpFRXU3V0puVloyOHR6MjRndFM4VndZMjVLUHhsNWZvYXVBZktKN20wS3V3VlZ2Tm5MMVMzbTE1UG5laDNSa2NFNWlMbTd6d2Z4RElGUDFnMTB5NURpdjdqZnJXSS1yLXBJTk82Z0xSbDFrOHQ0S2hZMXJkalpvRWhMMHo1MkV5UQ?oc=5",
+   "title": "Bandero Tequila partners with Chelsea FC",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOdWxGcHpFRXU3V0puVloyOHR6MjRndFM4VndZMjVLUHhsNWZvYXVBZktKN20wS3V3VlZ2Tm5MMVMzbTE1UG5laDNSa2NFNWlMbTd6d2Z4RElGUDFnMTB5NURpdjdqZnJXSS1yLXBJTk82Z0xSbDFrOHQ0S2hZMXJkalpvRWhMMHo1MkV5UQ?oc=5",
+   "source": "The Spirits Business",
+   "group": "영국 언론",
+   "date": 1797587046000,
+   "added": 1797589415612,
+   "cat": null
+  },
+  {
+   "id": "https://www.sportsmole.co.uk/football/aston-villa/injury-news/injuries-and-suspensions/lindelof-goretzka-latest-aston-villa-injury-list-for-chelsea-fixture_611397.html",
+   "title": "Aston Villa injury, suspension news and return dates for Chelsea clash: Victor Lindelof, Leon Goretzka latest",
+   "link": "https://www.sportsmole.co.uk/football/aston-villa/injury-news/injuries-and-suspensions/lindelof-goretzka-latest-aston-villa-injury-list-for-chelsea-fixture_611397.html",
+   "source": "Sports Mole",
+   "group": "영국 언론",
+   "date": 1797586798000,
+   "image": "https://www.sportsmole.co.uk/thumbor/FAlyl3OPDJuBCOsnR0AaJh_sX8M=/1200x0/smart/filters:format(webp)/https%3A%2F%2Fsportsmole-media-prod.s3.gra.io.cloud.ovh.net%2Fuploads%2F2026%2F12%2Ficonsport-377943-0011-6b241f2b5e21b376810545.jpg",
+   "added": 1797589415612,
+   "cat": "부상"
+  },
+  {
+   "id": "https://www.sportsmole.co.uk/football/chelsea/injury-news/injuries-and-suspensions/pedro-caicedo-boost-chelsea-injury-suspension-list-vs-aston-villa_611394.html",
+   "title": "Chelsea injury, suspension list and return dates vs. Aston Villa: Joao Pedro, Moises Caicedo, Emmanuel Emegha latest",
+   "link": "https://www.sportsmole.co.uk/football/chelsea/injury-news/injuries-and-suspensions/pedro-caicedo-boost-chelsea-injury-suspension-list-vs-aston-villa_611394.html",
+   "source": "Sports Mole",
+   "group": "영국 언론",
+   "date": 1797586716000,
+   "image": "https://www.sportsmole.co.uk/thumbor/wEoeJz9YZGIz0FbdbTuitfSpkA4=/1200x0/smart/filters:format(webp)/https%3A%2F%2Fsportsmole-media-prod.s3.gra.io.cloud.ovh.net%2Fuploads%2F2026%2F09%2Fimago1083143740h-6aac0f639729b656348089.jpg",
+   "added": 1797589415612,
+   "cat": "부상"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPQnp0T0pSWXZOS2VrXy1XM1JVa3ZZN014M09zQ3JoWEZPempzQTNXSGtCMUxLcy10emJFZ3RXcU1jSkppaVRaNjVtdWFIQVdGa2FwM3g2Q2RZaDdBUXV6Tnd6aTlYZTNhSGYzTDUzR1Q2cl9XQjllRVFsTC00enZuNDBSdFc3d1kxRHNQb1F2VDFVMG5SdmZ5U2cxcFhtc1FfV1FVWUo1b3lUXzJPV0lsQTBPUGMyOVptVE1fZDFPNm45VmRKRDdwdGlvenRWRnh6cGY1VW1idzA4bDZvN1UtZjRka0V2cVNXRHZFQjJ1T05vZw?oc=5",
+   "title": "Chelsea news: Supporters' Trust survey shows fans unhappy with owners",
+   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPQnp0T0pSWXZOS2VrXy1XM1JVa3ZZN014M09zQ3JoWEZPempzQTNXSGtCMUxLcy10emJFZ3RXcU1jSkppaVRaNjVtdWFIQVdGa2FwM3g2Q2RZaDdBUXV6Tnd6aTlYZTNhSGYzTDUzR1Q2cl9XQjllRVFsTC00enZuNDBSdFc3d1kxRHNQb1F2VDFVMG5SdmZ5U2cxcFhtc1FfV1FVWUo1b3lUXzJPV0lsQTBPUGMyOVptVE1fZDFPNm45VmRKRDdwdGlvenRWRnh6cGY1VW1idzA4bDZvN1UtZjRka0V2cVNXRHZFQjJ1T05vZw?oc=5",
+   "source": "BBC",
+   "group": "영국 언론",
+   "date": 1797586557000,
+   "added": 1797589415612,
+   "cat": null
+  },
+  {
    "id": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1CaS1aaUlmYXBRd0pFYjd2NU5EN3VXU0I0NmFYX3BTdktYUWRRUmpwQlZNQjVGQUtvUFlxX2xoS2xqdnFCUUpIbXRmZjZXY2YwN3lLZUxza2pvZ0hERE5YV29ldkoxdw?oc=5",
    "title": "\"개XX들아, 너희 소굴로 돌아가라\" 폭언 의혹…'前 첼시·토트넘 사령탑→황인범 소속팀 회장' 빌라스보아스, 자격 정지 징계+벌금 처분",
    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1CaS1aaUlmYXBRd0pFYjd2NU5EN3VXU0I0NmFYX3BTdktYUWRRUmpwQlZNQjVGQUtvUFlxX2xoS2xqdnFCUUpIbXRmZjZXY2YwN3lLZUxza2pvZ0hERE5YV29ldkoxdw?oc=5",
@@ -890,6 +938,17 @@
    "added": 1797584226664,
    "cat": null,
    "titleKo": "첼시, 아스톤 빌라전 앞두고 주앙 페드로로부터 기쁜 소식 접수"
+  },
+  {
+   "id": "https://chelsea.news/2026/12/alonso-rules-out-a-january-striker-as-jackson-returns-to-stamford-bridge-with-villa/",
+   "title": "Alonso rules out a January striker as Jackson returns to Stamford Bridge with Villa",
+   "link": "https://chelsea.news/2026/12/alonso-rules-out-a-january-striker-as-jackson-returns-to-stamford-bridge-with-villa/",
+   "source": "Chelsea News",
+   "group": "팬 블로그",
+   "date": 1797582823000,
+   "image": "https://chelsea.news/wp-content/uploads/2026/12/match-266307.jpg",
+   "added": 1797589415612,
+   "cat": null
   },
   {
    "id": "https://www.standard.co.uk/sport/football/transfer-news-live-arsenal-fc-man-utd-chelsea-liverpool-nusa-alvarez-froholdt-b1303142.html",
@@ -1729,6 +1788,16 @@
    "added": 1797511995908,
    "cat": "부상",
    "titleKo": "사비 알론소 기자회견 생중계 - 첼시 감독이 전하는 팀 소식, 주앙 페드로 부상, 카이세도 체력"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMingFBVV95cUxQbU9RaHhZNkhaSjhjZVNFak9qSVc3a0JobjRDd0xqMlFFUVZvUGwzUl9iaGdTT29EcVI2ckpPbFdzTGo1YVZMTkdRYWlMSEtHN2ROZWFzTWs3M0pYcjNTQnBpQVc5cWZzWVAzUzFOUWl0TWRjcHUyTjJPcFFibmE3NldxV1hCbW9PdnEwd2t1QnRwWXVfSjgyRTVPS1FTdw?oc=5",
+   "title": "Man Utd: Jacobs confirms Red Devils interest in Chelsea star as key to January move revealed",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQbU9RaHhZNkhaSjhjZVNFak9qSVc3a0JobjRDd0xqMlFFUVZvUGwzUl9iaGdTT29EcVI2ckpPbFdzTGo1YVZMTkdRYWlMSEtHN2ROZWFzTWs3M0pYcjNTQnBpQVc5cWZzWVAzUzFOUWl0TWRjcHUyTjJPcFFibmE3NldxV1hCbW9PdnEwd2t1QnRwWXVfSjgyRTVPS1FTdw?oc=5",
+   "source": "Football365",
+   "group": "영국 언론",
+   "date": 1797510382000,
+   "added": 1797589415612,
+   "cat": "오피셜"
   },
   {
    "id": "https://www.sportsmole.co.uk/football/chelsea/transfer-talk/news/chelsea-ready-to-ruin-arsenals-january-transfer-plan-after-formal-enquiry_611357.html",
@@ -4195,85 +4264,6 @@
    "added": 1797292562257,
    "cat": null,
    "titleKo": "조시 아쳄퐁은 괴물 같은 선수이며, 첼시는 그를 보유하게 되어 행운입니다."
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9mOEJoeHhxVEFoZ3RMMTUxM2FRVVRwWE1OWEVMaG9kbnVGVUpISjZWSWhaWHloZXJIZzBsOHkzc2Y2WGRhSmU5YVVrZ3VYZlk?oc=5",
-   "title": "Chelsea women beat London City Lionesses 5-1 to extend WSL lead",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9mOEJoeHhxVEFoZ3RMMTUxM2FRVVRwWE1OWEVMaG9kbnVGVUpISjZWSWhaWHloZXJIZzBsOHkzc2Y2WGRhSmU5YVVrZ3VYZlk?oc=5",
-   "source": "懂球帝",
-   "group": "영국 언론",
-   "date": 1797280440000,
-   "added": 1797375433708,
-   "cat": null,
-   "titleKo": "첼시 여자팀, 런던 시티 라이오네스를 5-1로 꺾고 WSL 선두 자리를 지켰습니다."
-  },
-  {
-   "id": "https://www.caughtoffside.com/2026/12/14/chelsea-lead-premier-league-interest-in-striker-after-remarkable-36-goal-youth-campaign/",
-   "title": "Chelsea lead Premier League interest in striker after remarkable 36-goal youth campaign",
-   "link": "https://www.caughtoffside.com/2026/12/14/chelsea-lead-premier-league-interest-in-striker-after-remarkable-36-goal-youth-campaign/",
-   "source": "CaughtOffside",
-   "group": "영국 언론",
-   "date": 1797280200000,
-   "image": "https://icdn.caughtoffside.com/2026/06/COS-FeaturedHero-Image-Templates-2026-06-17T142950.684.jpg",
-   "added": 1797284063653,
-   "cat": "이적",
-   "titleKo": "첼시, 36골을 기록한 유소년 선수에게 프리미어리그 구단 중 가장 큰 관심을 보임"
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPMjNnYkc4QzYyaGJIamctdi1mX3hvc01RalpJbWxJQ0ltT3VCeG54VUFDTnBqYnRtc3hyOWVGM3NSQzdqQWlmZU9wSzYxaGZCeWI2ejZzUlRqbFNwVHlUYmpEdENqamw5U3JFaHVnYVRReW5Tb2E3YjYwTkdhZU13NzB0S3QxNk02aGFrbVhGWDVCejhVUUUyV0xIdHRyYzR1VU9YZVJhS2FuenpsdkNFaXlsbks3WWxfZzBBdlI0WQ?oc=5",
-   "title": "Chelsea confirm three-year contract extension for key midfielder Kaptein",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPMjNnYkc4QzYyaGJIamctdi1mX3hvc01RalpJbWxJQ0ltT3VCeG54VUFDTnBqYnRtc3hyOWVGM3NSQzdqQWlmZU9wSzYxaGZCeWI2ejZzUlRqbFNwVHlUYmpEdENqamw5U3JFaHVnYVRReW5Tb2E3YjYwTkdhZU13NzB0S3QxNk02aGFrbVhGWDVCejhVUUUyV0xIdHRyYzR1VU9YZVJhS2FuenpsdkNFaXlsbks3WWxfZzBBdlI0WQ?oc=5",
-   "source": "SportyTV",
-   "group": "영국 언론",
-   "date": 1797278544000,
-   "added": 1797323189049,
-   "cat": "오피셜",
-   "titleKo": "첼시, 핵심 미드필더 카프테인과 3년 계약 연장 확정"
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQV2dNQjVUeGRsVGlkRzBQeTk1MjQzSDlSanFvczFheUFXZzhaU203b3dqMk4zMl9vbmlBa3NScGNfSEZkUUtrV3Z3dFRMSVBGMVJCSE5abGxKemVDNzZEMjhzV0ZGUFNsS1RKLUozUXpialhuY3BQbmtzOTNKUFJpVUNRcm9pM1Z5WGFjeDBGZnhYR1U?oc=5",
-   "title": "Arsenal want unstoppable Spaniard who Arteta is intrigued by - but Chelsea are also serious",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQV2dNQjVUeGRsVGlkRzBQeTk1MjQzSDlSanFvczFheUFXZzhaU203b3dqMk4zMl9vbmlBa3NScGNfSEZkUUtrV3Z3dFRMSVBGMVJCSE5abGxKemVDNzZEMjhzV0ZGUFNsS1RKLUozUXpialhuY3BQbmtzOTNKUFJpVUNRcm9pM1Z5WGFjeDBGZnhYR1U?oc=5",
-   "source": "Football365",
-   "group": "영국 언론",
-   "date": 1797276780000,
-   "added": 1797335811908,
-   "cat": null,
-   "titleKo": "아스널, 아르테타 감독이 관심을 보이는 '멈출 수 없는' 스페인 선수를 원하지만, 첼시도 진지하게 영입을 추진 중"
-  },
-  {
-   "id": "https://www.caughtoffside.com/2026/12/14/chelsea-send-transfer-chief-to-portugal-again-amid-growing-interest-in-22-year-old-talent/",
-   "title": "Chelsea send transfer chief to Portugal again amid growing interest in 22-year-old talent",
-   "link": "https://www.caughtoffside.com/2026/12/14/chelsea-send-transfer-chief-to-portugal-again-amid-growing-interest-in-22-year-old-talent/",
-   "source": "CaughtOffside",
-   "group": "영국 언론",
-   "date": 1797276600000,
-   "image": "https://icdn.caughtoffside.com/2026/06/COS-FeaturedHero-Image-Templates-1-17.jpg",
-   "added": 1797279991770,
-   "cat": "이적",
-   "titleKo": "첼시, 22세 유망주에 대한 관심이 높아지면서 다시 포르투갈로 이적 담당자를 파견"
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1uZDZQY0lialY3cGxXVTBPMjJHTGplNGxBWk9XLXdSU1phcmplcXpERklZZkRPTEo3QkVPRGpITldnXzhTdWJkVzdIdlVVX0g2bEE?oc=5",
-   "title": "Chelsea's win over London City Lionesses, Man City's WSL run and Chawinga award on podcast",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1uZDZQY0lialY3cGxXVTBPMjJHTGplNGxBWk9XLXdSU1phcmplcXpERklZZkRPTEo3QkVPRGpITldnXzhTdWJkVzdIdlVVX0g2bEE?oc=5",
-   "source": "懂球帝",
-   "group": "영국 언론",
-   "date": 1797276420000,
-   "added": 1797279991770,
-   "cat": null,
-   "titleKo": "첼시의 런던 시티 라이오네스 승리, 맨시티의 WSL 연승 행진, 차윙가 수상 소식 - 팟캐스트"
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZGU1NjVVVzF0Y3hDZ0JYUEhrWlRjWlhiek5wd1lWSzFmZGE2YmM4U1ZlNy02SmlUYTV4eWRLbnJZYWxSYndtT0tZb05ldTZXSjJBOXNMREpKVGhsdV9hb3B2UTdvOFlwYVZpc251enJxSy1ydlF1R3RWcURlbVVENTlJNVZxTHhoTUw5MUxzUVpUQXEybE45VFV3VjNZbXI5LUJn?oc=5",
-   "title": "After Chelsea’s 5-1 rout of London City, how do you sell a rivalry when the gap is this wide?",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZGU1NjVVVzF0Y3hDZ0JYUEhrWlRjWlhiek5wd1lWSzFmZGE2YmM4U1ZlNy02SmlUYTV4eWRLbnJZYWxSYndtT0tZb05ldTZXSjJBOXNMREpKVGhsdV9hb3B2UTdvOFlwYVZpc251enJxSy1ydlF1R3RWcURlbVVENTlJNVZxTHhoTUw5MUxzUVpUQXEybE45VFV3VjNZbXI5LUJn?oc=5",
-   "source": "The New York Times",
-   "group": "영국 언론",
-   "date": 1797275957000,
-   "added": 1797279991770,
-   "cat": null,
-   "titleKo": "첼시가 런던 시티를 5-1로 대파한 후, 이렇게 큰 격차가 있을 때 어떻게 라이벌 관계를 홍보할 수 있을까요?"
   }
  ]
 }
