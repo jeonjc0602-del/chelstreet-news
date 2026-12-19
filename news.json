@@ -1,8 +1,8 @@
 {
- "updated": 1797707843344,
+ "updated": 1797709788866,
  "stats": {
   "BBC Sport": 24,
-  "Sky Sports": 1,
+  "Sky Sports": 0,
   "talkSPORT": 3,
   "The Guardian": "실패: 403",
   "football.london": 25,
@@ -16,7 +16,7 @@
   "Sports Mole": 4,
   "CaughtOffside": 0,
   "90min": 1,
-  "The Athletic": 1,
+  "The Athletic": 0,
   "구글뉴스(영어)": 56,
   "인터풋볼": 0,
   "풋볼리스트": 0,
@@ -28,7 +28,7 @@
   "Chelsea Supporters Trust": 10,
   "첼시 공식": 80,
   "FotMob": 10,
-  "이번 상대": "Aston Villa · 새 기사 61건"
+  "이번 상대": "Aston Villa · 새 기사 60건"
  },
  "match": {
   "id": "6135949337861911232",
@@ -179,6 +179,16 @@
     "added": 1797698087536,
     "tag": "상대 소식",
     "titleKo": "애스턴 빌라 vs 런던 시티 라이오네스 WSL: 메리 어프스가 애스턴 빌라를 상대로 결정적인 페널티킥 선방을 보여줍니다!"
+   },
+   {
+    "id": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNMERYVy1vZDVoQ01zMktiSWJhVlMwaVFIcHNxR3c1V1QxQVVMMWZTejZPZC1mVmVldUlzbmN5ZGh3ZGtSWXhuTWdKVjlIQmI1MkJqbzdmR2ZZYzRYREpFZ283eTltUDdQOThqWmx4Uk9wUmRaR0x5dVY4NTZjTmFPOTdja0xZZ2hRQ3Rzc1ZSdDM4Tnl0SV8tMzhfOXEyUWZJUnYxaHg0NzVsMmNR?oc=5",
+    "title": "Chelsea vs Aston Villa Prediction, Stats & Lineups",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNMERYVy1vZDVoQ01zMktiSWJhVlMwaVFIcHNxR3c1V1QxQVVMMWZTejZPZC1mVmVldUlzbmN5ZGh3ZGtSWXhuTWdKVjlIQmI1MkJqbzdmR2ZZYzRYREpFZ283eTltUDdQOThqWmx4Uk9wUmRaR0x5dVY4NTZjTmFPOTdja0xZZ2hRQ3Rzc1ZSdDM4Tnl0SV8tMzhfOXEyUWZJUnYxaHg0NzVsMmNR?oc=5",
+    "source": "Squawka",
+    "date": 1797687347000,
+    "added": 1797709786912,
+    "tag": "라인업·팀뉴스",
+    "titleKo": "첼시 vs 아스톤 빌라 전력 분석, 통계 및 선발 명단"
    },
    {
     "id": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPQkVHR2dKU1dZNjVNRzVXVHZkWWl2aDduVnRRbDlJNDFual83OElwbHkxdVJMd2V3VXVka1locGFmZGNKZ0NwOFlrclJKSGRpUmRFbEUtRVBNRlhycW9idUpDOUg0SFl5ejBvU2NQaUtMMFlaZmFQSzdneTdaemVscFpNSm1KZkJYUVhqRzJUeGV3cm1kclVldzNpcDA?oc=5",
@@ -829,16 +839,6 @@
     "added": 1797584228685,
     "tag": "상대 소식",
     "titleKo": "첼시, 아스톤 빌라전 앞두고 주앙 페드로로부터 기쁜 소식 접수"
-   },
-   {
-    "id": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQd0FrOUhkVHl6M1Z2Q0RJeWxoTVlVQmo4NEZsNlVhN3BrVkJpcmlsMUpLam5OSEJTRmpxQ25VUExjaTVJRGx6NXdqdjgyVEIxY0lCVVFNdnNzYjhiZkV3U3NLbngwY3hjTXFQbFc0cV9MNmFCZ05rcTJmWWhuMVpjQUNBMEVjdjFYWks1Ti1jb2drMmI0VGhvbm5seTFBOGhw?oc=5",
-    "title": "Alonso reveals Joao Pedro and Caicedo latest in Chelsea injury update",
-    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQd0FrOUhkVHl6M1Z2Q0RJeWxoTVlVQmo4NEZsNlVhN3BrVkJpcmlsMUpLam5OSEJTRmpxQ25VUExjaTVJRGx6NXdqdjgyVEIxY0lCVVFNdnNzYjhiZkV3U3NLbngwY3hjTXFQbFc0cV9MNmFCZ05rcTJmWWhuMVpjQUNBMEVjdjFYWks1Ti1jb2drMmI0VGhvbm5seTFBOGhw?oc=5",
-    "source": "London Evening Standard",
-    "date": 1797582698000,
-    "added": 1797621205572,
-    "tag": "라인업·팀뉴스",
-    "titleKo": "알론소, 주앙 페드로와 카이세도의 최신 부상 소식 공개"
    }
   ]
  },
@@ -876,6 +876,17 @@
    "added": 1797703253206,
    "cat": null,
    "titleKo": "사비 알론소가 훈련장에서 마르코 팔레스트라를 어떻게 발전시켰는지"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPY1pyTnJ2eXVWTHJpb2FsQ2NSb1R6bzZEaTc0UEdQSHRPbFRocFZrUXM5VF9ETUVYYTZLekxyRHNDakNwMlJYM3d5SG1uRDk0SmFVWDdpVWQza25XRTdpMXZFeXk0MDZKWXhFMHN1Q0s5LVdfZm1YaXY4UjRHc1VCN2R1VDBuVExXOGdKRm1NRldyb3NMVjUw?oc=5",
+   "title": "Blues looking to continue fine Monday night record",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPY1pyTnJ2eXVWTHJpb2FsQ2NSb1R6bzZEaTc0UEdQSHRPbFRocFZrUXM5VF9ETUVYYTZLekxyRHNDakNwMlJYM3d5SG1uRDk0SmFVWDdpVWQza25XRTdpMXZFeXk0MDZKWXhFMHN1Q0s5LVdfZm1YaXY4UjRHc1VCN2R1VDBuVExXOGdKRm1NRldyb3NMVjUw?oc=5",
+   "source": "첼시 공식",
+   "group": "공식·FotMob",
+   "date": 1797699600000,
+   "added": 1797709785153,
+   "cat": null,
+   "titleKo": "블루스가 월요일 밤의 좋은 성적을 이어가고자 합니다."
   },
   {
    "id": "https://www.talkchelsea.net/news-now/alonso-backs-struggling-star-succeed/",
@@ -4263,18 +4274,6 @@
    "added": 1797409368628,
    "cat": "오피셜",
    "titleKo": "이적 소식 라이브: 아스널, 스트라이커 접촉, 누사 영입 협상; 맨유, 영입 발표; 첼시, 리버풀 최신 소식"
-  },
-  {
-   "id": "https://www.sportsmole.co.uk/football/chelsea/transfer-talk/news/chelsea-man-utd-interested-in-gbp51m-england-defender-as-january-stance-emerges_611275.html",
-   "title": "Chelsea and Man Utd 'interested' in £51m England defender as January transfer stance now emerges",
-   "link": "https://www.sportsmole.co.uk/football/chelsea/transfer-talk/news/chelsea-man-utd-interested-in-gbp51m-england-defender-as-january-stance-emerges_611275.html",
-   "source": "Sports Mole",
-   "group": "영국 언론",
-   "date": 1797406438000,
-   "image": "https://www.sportsmole.co.uk/thumbor/cp42-0f2Fabu9m3AELI-bdfysok=/1200x0/smart/filters:format(webp)/https%3A%2F%2Fsportsmole-media-prod.s3.gra.io.cloud.ovh.net%2Fuploads%2F2026%2F12%2Fquansah-email-sportmole-6b223edbb4923699335223.png",
-   "added": 1797409368628,
-   "cat": "이적",
-   "titleKo": "첼시와 맨유, 1월 이적 시장을 앞두고 5,100만 파운드(약 850억 원)의 몸값을 자랑하는 잉글랜드 대표팀 수비수 영입에 '관심'"
   }
  ]
 }
