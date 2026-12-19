@@ -1,5 +1,5 @@
 {
- "updated": 1797688839032,
+ "updated": 1797690625400,
  "stats": {
   "BBC Sport": 24,
   "Sky Sports": 1,
@@ -12,12 +12,12 @@
   "Daily Mail": 4,
   "Telegraph": 7,
   "Independent": 0,
-  "Express": 0,
+  "Express": "실패: 403",
   "Sports Mole": 8,
   "CaughtOffside": 1,
   "90min": 1,
   "The Athletic": 1,
-  "구글뉴스(영어)": 56,
+  "구글뉴스(영어)": 54,
   "인터풋볼": 0,
   "풋볼리스트": 0,
   "베스트일레븐": 3,
@@ -40,6 +40,26 @@
   "kickoff": 1797883200000,
   "state": "pre",
   "items": [
+   {
+    "id": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNZ3dlc041WE5YWDl4NDJtSXNhemtRSFhSdzNveTNYSmliZVhRQWhDcmJjSjhqVlBoMWdnNlg1ODFDdlItQjctN0UybS1qQzl0MXFyZ0ZvRlhfVkVBbEd1YXlwV3JfdkhpenQ0QXB1OUJMMWtyQ01xVmVvemIxZlZqZE84SUd3TVhFeFptak1Rb3E0Nk4wenVrRGQweWNkTUlMbnJWUmJTbXF5Vm1pU1E?oc=5",
+    "title": "Chelsea vs Aston Villa predictions: Blues have the edge in a classic",
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNZ3dlc041WE5YWDl4NDJtSXNhemtRSFhSdzNveTNYSmliZVhRQWhDcmJjSjhqVlBoMWdnNlg1ODFDdlItQjctN0UybS1qQzl0MXFyZ0ZvRlhfVkVBbEd1YXlwV3JfdkhpenQ0QXB1OUJMMWtyQ01xVmVvemIxZlZqZE84SUd3TVhFeFptak1Rb3E0Nk4wenVrRGQweWNkTUlMbnJWUmJTbXF5Vm1pU1E?oc=5",
+    "source": "Goal.com",
+    "date": 1797690346000,
+    "added": 1797690622172,
+    "tag": "라인업·팀뉴스",
+    "titleKo": "첼시 vs 아스톤 빌라 경기 예측: 클래식 매치에서 우위를 점하는 블루스"
+   },
+   {
+    "id": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOMk5oajBWV0xfR2doc05td1UzMFRvc3NOU2Q1WXlnblhOOWRiNmdTc19uRkFfNlYwdWw3Zi1fTHcwd3BGZGdCSGlJRmVycHdjU2NfWmkzQUJBcUQyV3U1SC04SmNDRXY3V25Halhad1VGbEVLLVZmcHhVblJmQUFKUnlrSV9DMU55eHh5QTZTZ0Z0YUdRdkpvRnhBYUtmYzctX0s0VzlDaGRrQ1RDMTBfbVBaaC0yZVdDcGhGVg?oc=5",
+    "title": "U21s match report: Giovanni Leoni plays 90 minutes as Liverpool edged out by Aston Villa",
+    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOMk5oajBWV0xfR2doc05td1UzMFRvc3NOU2Q1WXlnblhOOWRiNmdTc19uRkFfNlYwdWw3Zi1fTHcwd3BGZGdCSGlJRmVycHdjU2NfWmkzQUJBcUQyV3U1SC04SmNDRXY3V25Halhad1VGbEVLLVZmcHhVblJmQUFKUnlrSV9DMU55eHh5QTZTZ0Z0YUdRdkpvRnhBYUtmYzctX0s0VzlDaGRrQ1RDMTBfbVBaaC0yZVdDcGhGVg?oc=5",
+    "source": "Liverpool FC",
+    "date": 1797689648000,
+    "added": 1797690622173,
+    "tag": "상대 소식",
+    "titleKo": "U-21 경기 보고서: 지오반니 레오니가 90분간 출전한 가운데, 리버풀이 아스톤 빌라에 아쉽게 패배"
+   },
    {
     "id": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPQkVHR2dKU1dZNjVNRzVXVHZkWWl2aDduVnRRbDlJNDFual83OElwbHkxdVJMd2V3VXVka1locGFmZGNKZ0NwOFlrclJKSGRpUmRFbEUtRVBNRlhycW9idUpDOUg0SFl5ejBvU2NQaUtMMFlaZmFQSzdneTdaemVscFpNSm1KZkJYUVhqRzJUeGV3cm1kclVldzNpcDA?oc=5",
     "title": "Unai Emery confirms double Aston Villa injury blow ahead of Chelsea",
@@ -819,26 +839,6 @@
     "added": 1797538815814,
     "tag": "상대 소식",
     "titleKo": "알리송, 우나이 에메리 감독의 문을 두드리며 아스톤 빌라에서 '더 큰' 역할을 원해"
-   },
-   {
-    "id": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQa1hndUxFYVZtMEdCOWN2UDMtbGdDWGYyenVEM2NOWEtFcjVMa1BFcWEzVnVrNGdvRkF4NDVsRzFxVmpwbWFjSzRxR0dVdDFfUjJmeEJobjR6Um5ndmhnbGcxTWlBQ1A2RThUUE9rTWdzWFFIdWZkZWJPbnJLM3dYQW1qSzVNYlhfVTdGWWhwSWdwd2RHckFnTktNQWxFUEMtazVMbk1SdDV5V3hlZG5pQS1Ub3pkM3RQRGRRUElydFQ2RmV2?oc=5",
-    "title": "The 10 players that could miss Chelsea v Aston Villa as Alonso delivers Caicedo news",
-    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQa1hndUxFYVZtMEdCOWN2UDMtbGdDWGYyenVEM2NOWEtFcjVMa1BFcWEzVnVrNGdvRkF4NDVsRzFxVmpwbWFjSzRxR0dVdDFfUjJmeEJobjR6Um5ndmhnbGcxTWlBQ1A2RThUUE9rTWdzWFFIdWZkZWJPbnJLM3dYQW1qSzVNYlhfVTdGWWhwSWdwd2RHckFnTktNQWxFUEMtazVMbk1SdDV5V3hlZG5pQS1Ub3pkM3RQRGRRUElydFQ2RmV2?oc=5",
-    "source": "The Chelsea Chronicle",
-    "date": 1797534000000,
-    "added": 1797534669101,
-    "tag": "상대 소식",
-    "titleKo": "알론소 감독이 카이세도 선수의 소식을 전하면서 첼시-애스턴 빌라전에 결장할 가능성이 있는 10명의 선수"
-   },
-   {
-    "id": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOczFfbXJoVW15cGlNQWQxQjdVSEhwSmV4QS1fazVWWU9MODQ3Y0gtNW82cFA5NWZVYU1fMlJ5bExEX0pJbWhudXBteEpyTi1kOWJ5Z1VNU0FodFF0QjJkTmJzcFA0YjQ4LXB1UGhBV2FRYWduRm5zYjJxa0hQdWxETkhjRkV1YUdZWHBST09ZWWctb3NHb2dPREYxMWIyOHprR2c?oc=5",
-    "title": "Joao Pedro in line for Chelsea return after injury lay-off",
-    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOczFfbXJoVW15cGlNQWQxQjdVSEhwSmV4QS1fazVWWU9MODQ3Y0gtNW82cFA5NWZVYU1fMlJ5bExEX0pJbWhudXBteEpyTi1kOWJ5Z1VNU0FodFF0QjJkTmJzcFA0YjQ4LXB1UGhBV2FRYWduRm5zYjJxa0hQdWxETkhjRkV1YUdZWHBST09ZWWctb3NHb2dPREYxMWIyOHprR2c?oc=5",
-    "source": "Arab News",
-    "date": 1797533571000,
-    "added": 1797541133424,
-    "tag": "라인업·팀뉴스",
-    "titleKo": "주앙 페드로, 부상으로 인한 결장 후 첼시 복귀를 앞두고 있음"
    }
   ]
  },
@@ -1348,6 +1348,17 @@
    "added": 1797611968603,
    "cat": "부상",
    "titleKo": "체력 문제, 벨기에 대표팀과의 '씁쓸한' 작별, 그리고 4개월 만에 페네르바체에서 방출 위기에 처한 로멜루 루카쿠. 첼시에서의 생활을 끝낸 인터뷰 이후 5년이 지난 지금, 골을 많이 넣는 것으로 유명한 그의 커리어는 시들어가고 있습니다."
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPb24tSXVlSndKU1AyZWJPc3FTeXVFdUtZMG5SanBiYU9SNlBQMWxQRTNGRFdhd2RscnlOdUJiaVB5OWpzS19tVm4yVVluSDF3aVNiUjY2RHlvR3UtMElkSVprM1dwb040b25PZnV5N2RCOWZhUWE4S2lRZ3NrQUIyWEJvTkpkMTJfdFgwWFFjT3JlcXFrdWM2Wm5R?oc=5",
+   "title": "Bompastor Press Conference 🎙️ | Video",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPb24tSXVlSndKU1AyZWJPc3FTeXVFdUtZMG5SanBiYU9SNlBQMWxQRTNGRFdhd2RscnlOdUJiaVB5OWpzS19tVm4yVVluSDF3aVNiUjY2RHlvR3UtMElkSVprM1dwb040b25PZnV5N2RCOWZhUWE4S2lRZ3NrQUIyWEJvTkpkMTJfdFgwWFFjT3JlcXFrdWM2Wm5R?oc=5",
+   "source": "첼시 공식",
+   "group": "공식·FotMob",
+   "date": 1797610327000,
+   "added": 1797690620900,
+   "cat": "인터뷰",
+   "titleKo": "봄파스토르 감독 기자회견 🎙️ | 동영상"
   },
   {
    "id": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNkNkN01taUFVUVhhM1RGRGxkOFdHd1pFaE1PR25LOHloa1FvYlJqNGtGMzd3dnY5X0wyaWVRSUFUTGtYVzdzNE9ta0I4S3FFM1BzMWhyRTFiUTlTMFhXR2FSTzNFLWZXN3FGUkhIeTFRRjloeDVVeWpMRXk2Q0s3Rkkzd3BvU2FOR1c4MG8xSjVaaXgycEJmdm5wUl9CYndXTGZUQ2k5ckVKUQ?oc=5",
@@ -4263,17 +4274,6 @@
    "added": 1797391793647,
    "cat": null,
    "titleKo": "몬테발로, 첼시 코치 제이미 스크럭스를 미식축구 감독으로 임명"
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPR2RpVGR1WnVlRWhYdUJySk1rNzRvRTFtWV94SV8td1JjNmhrWHpGS2w1YXdOWENISktrQ2k5eWlOMzJKUTJPV1M4alpzY01CdG5qYkpMTURUSlVYUWFLWVBINVZzSDNmQ3h5b0JtNjJQRE9oMXFRdmxwdWZ3X0xKZDFTalVpQlNnT0lTRElLYlJxVUhtV3VrYWVUMGdST01rTzNpSXpQY2hNRVg0Qm9RYw?oc=5",
-   "title": "Bompastor provides updates on Baltimore, Nusken and Ramirez for Leuven",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPR2RpVGR1WnVlRWhYdUJySk1rNzRvRTFtWV94SV8td1JjNmhrWHpGS2w1YXdOWENISktrQ2k5eWlOMzJKUTJPV1M4alpzY01CdG5qYkpMTURUSlVYUWFLWVBINVZzSDNmQ3h5b0JtNjJQRE9oMXFRdmxwdWZ3X0xKZDFTalVpQlNnT0lTRElLYlJxVUhtV3VrYWVUMGdST01rTzNpSXpQY2hNRVg0Qm9RYw?oc=5",
-   "source": "첼시 공식",
-   "group": "공식·FotMob",
-   "date": 1797368400000,
-   "added": 1797375433709,
-   "cat": null,
-   "titleKo": "봄파스토르 감독, 루벤 원정 경기를 앞두고 발티모어, 누스켄, 라미레스의 부상 상황 업데이트"
   }
  ]
 }
