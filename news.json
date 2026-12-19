@@ -1,8 +1,8 @@
 {
- "updated": 1797709788866,
+ "updated": 1797711240195,
  "stats": {
   "BBC Sport": 24,
-  "Sky Sports": 0,
+  "Sky Sports": 1,
   "talkSPORT": 3,
   "The Guardian": "실패: 403",
   "football.london": 25,
@@ -13,11 +13,11 @@
   "Telegraph": 7,
   "Independent": 1,
   "Express": 0,
-  "Sports Mole": 4,
+  "Sports Mole": 3,
   "CaughtOffside": 0,
   "90min": 1,
   "The Athletic": 0,
-  "구글뉴스(영어)": 56,
+  "구글뉴스(영어)": 57,
   "인터풋볼": 0,
   "풋볼리스트": 0,
   "베스트일레븐": 3,
@@ -28,7 +28,7 @@
   "Chelsea Supporters Trust": 10,
   "첼시 공식": 80,
   "FotMob": 10,
-  "이번 상대": "Aston Villa · 새 기사 60건"
+  "이번 상대": "Aston Villa · 새 기사 61건"
  },
  "match": {
   "id": "6135949337861911232",
@@ -40,6 +40,36 @@
   "kickoff": 1797883200000,
   "state": "pre",
   "items": [
+   {
+    "id": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQd00zS2dPemRXUm5LNl9uT18zdFBBb3dSbm1yY2tCSWltejJRUmJYc1NzOGk3WEhrb0xJcEpwcVUxM1NNM2xIMC13b1BWOXNxYVN2QU12RENfc2NxMUlVVGhSWkQ0dVppcFlyLVdMcTlsQ2hxZ1ozZ0RWdnpUaVNXX2RWMjNPMXdreGExc3U3djl2Rjc5a3h0U1NhekNBajViQklxY2oxQTQ3YTh1Tlk0YWljcFZ5V0JBSFFYUHNYUFNxVE0?oc=5",
+    "title": "PREVIEW | Chelsea vs Aston Villa: team news, lineups, predictions (Premier League 21/12)",
+    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQd00zS2dPemRXUm5LNl9uT18zdFBBb3dSbm1yY2tCSWltejJRUmJYc1NzOGk3WEhrb0xJcEpwcVUxM1NNM2xIMC13b1BWOXNxYVN2QU12RENfc2NxMUlVVGhSWkQ0dVppcFlyLVdMcTlsQ2hxZ1ozZ0RWdnpUaVNXX2RWMjNPMXdreGExc3U3djl2Rjc5a3h0U1NhekNBajViQklxY2oxQTQ3YTh1Tlk0YWljcFZ5V0JBSFFYUHNYUFNxVE0?oc=5",
+    "source": "Playmakerstats",
+    "date": 1797710594000,
+    "added": 1797711235298,
+    "tag": "라인업·팀뉴스",
+    "titleKo": "프리뷰 | 첼시 vs 아스톤 빌라: 팀 소식, 선발 명단, 예상(프리미어리그 12월 21일)"
+   },
+   {
+    "id": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPcU1GZ0hhaDFfcUdhbjdNWHNocUVrVEEtQTJNMmdJUFlndGdMbVhCTEd6TmdxYW1lTmxCUHBXaXZlR0ZPV1E2TmFtTlN4OG1Jd0lLYXozeW5qWjNjV3FNTDdLT21sVFFMa1NwVjdRd3FMMzdyWXFyU1E2Yk1XZmoxNU1KWUxMdktoSFA1MFIzb2o?oc=5",
+    "title": "Aston Villa vs Chelsea - Premier League",
+    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPcU1GZ0hhaDFfcUdhbjdNWHNocUVrVEEtQTJNMmdJUFlndGdMbVhCTEd6TmdxYW1lTmxCUHBXaXZlR0ZPV1E2TmFtTlN4OG1Jd0lLYXozeW5qWjNjV3FNTDdLT21sVFFMa1NwVjdRd3FMMzdyWXFyU1E2Yk1XZmoxNU1KWUxMdktoSFA1MFIzb2o?oc=5",
+    "source": "astonvilla.news",
+    "date": 1797710450000,
+    "added": 1797711235298,
+    "tag": "상대 소식",
+    "titleKo": "애스턴 빌라 vs 첼시 - 프리미어리그"
+   },
+   {
+    "id": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPQmFESl9uQnNUTUFVTXVSNkJJQXdGQm05RmxTV2M3NVlqVFQwRTBrSncyblpybEhOTjQ0Wm9VeGtzRHplbnZLNVdLbVVndkxZWGp1MTJYbmxXUVNMbjVwbVE0RG5YS2xEalpVRzdGRUxqOEcwZU9XSHJDUEFxckN1VFNneWpFbHJ1OWp2T2h3WElvU0Fxenp4eHNxcF9fN0wwZ3ZqQjIxc2NDenBU?oc=5",
+    "title": "Aston Villa (5W-7D-3L) vs Chelsea (7W-2D-6L): Premier League · Mon 21 Dec, 20:00 - Stamford Bridge",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPQmFESl9uQnNUTUFVTXVSNkJJQXdGQm05RmxTV2M3NVlqVFQwRTBrSncyblpybEhOTjQ0Wm9VeGtzRHplbnZLNVdLbVVndkxZWGp1MTJYbmxXUVNMbjVwbVE0RG5YS2xEalpVRzdGRUxqOEcwZU9XSHJDUEFxckN1VFNneWpFbHJ1OWp2T2h3WElvU0Fxenp4eHNxcF9fN0wwZ3ZqQjIxc2NDenBU?oc=5",
+    "source": "astonvilla.news",
+    "date": 1797710450000,
+    "added": 1797711235298,
+    "tag": "상대 소식",
+    "titleKo": "애스턴 빌라(5승-7무-3패) vs 첼시(7승-2무-6패): 프리미어리그 · 12월 21일 월요일, 20:00 - 스탬퍼드 브리지"
+   },
    {
     "id": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQQVhFRTRPLTBCZjJfbFlWVUg2eG9fSUk0Rk13YXVBNm9KVTY2al9HY1drbWNTOFB3NTZ6OEY1eFZfNkJKaVZNRnFTTmVIR0R3QXpRSFB5RHZ2dUFhR2dxTHRGQVRzblNRakNQLWpOWFBudkp1b0VHLXR5UUI5RFgyUWZzaWhfU2tyXy1qTVJUSQ?oc=5",
     "title": "Chelsea vs Aston Villa: Premier League Preview, Team News, Prediction & How To Watch",
@@ -809,36 +839,6 @@
     "added": 1797589417018,
     "tag": "라인업·팀뉴스",
     "titleKo": "첼시 부상, 출장 정지 명단 및 복귀일(아스톤 빌라전): 주앙 페드로, 모이세스 카이세도, 에마뉘엘 에메가 최근 소식"
-   },
-   {
-    "id": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9xNFkzVDQtZ0N0QzU5OUFoY1ZQVFR5cXVFOG53RTZDM1l0UmVraEh1SnF2SU9ZNTNnSnJkdGFpN1dCZzlUclRnczFJaGFLR1VvYzI1eG9qZkRPN2NKQ1l1RVhLeUpjQVN0aVFDcmxoUE9JQzNqVFp3?oc=5",
-    "title": "Prediction: Chelsea vs Aston Villa",
-    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9xNFkzVDQtZ0N0QzU5OUFoY1ZQVFR5cXVFOG53RTZDM1l0UmVraEh1SnF2SU9ZNTNnSnJkdGFpN1dCZzlUclRnczFJaGFLR1VvYzI1eG9qZkRPN2NKQ1l1RVhLeUpjQVN0aVFDcmxoUE9JQzNqVFp3?oc=5",
-    "source": "Soccer News",
-    "date": 1797584885000,
-    "added": 1797594043144,
-    "tag": "라인업·팀뉴스",
-    "titleKo": "예측: 첼시 vs 아스톤 빌라"
-   },
-   {
-    "id": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNVzdZcWliaXIzTXdkaGtjQnVTaHRCRnE3enFYSV9FOENONFAxZlZNQ0VTeENvVWVKdVQ4NEZNeUJjdlpFUUdBY1pmX3VvTHIyTlR0aUVQQzUxMUJWNXJqelJOWVB5TGY5V2xEUTNQTHJNYWdIOWtrQ2dtYlF4SEwyNi1ZQ0dxMDZZaVFJYVU5V0tyTEM0cVVtSzZNc2dwV21ReVZUR3JGMndjVlJ0TjhwSm9sQjVON2dtUERhMWdIX1J2UQ?oc=5",
-    "title": "Joao Pedro's number of goals vs Aston Villa with return close",
-    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNVzdZcWliaXIzTXdkaGtjQnVTaHRCRnE3enFYSV9FOENONFAxZlZNQ0VTeENvVWVKdVQ4NEZNeUJjdlpFUUdBY1pmX3VvTHIyTlR0aUVQQzUxMUJWNXJqelJOWVB5TGY5V2xEUTNQTHJNYWdIOWtrQ2dtYlF4SEwyNi1ZQ0dxMDZZaVFJYVU5V0tyTEM0cVVtSzZNc2dwV21ReVZUR3JGMndjVlJ0TjhwSm9sQjVON2dtUERhMWdIX1J2UQ?oc=5",
-    "source": "The Chelsea Chronicle",
-    "date": 1797584400000,
-    "added": 1797586751723,
-    "tag": "상대 소식",
-    "titleKo": "아스톤 빌라를 상대로 한 주앙 페드로의 득점 수, 복귀 임박"
-   },
-   {
-    "id": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNd0NrNmdwVmR6N2J0cVlWX0xBTWU4amRDX3l6QkxEQXcyTlo1VVFuMjFnSnFYZTF6MGhXZWhISHFFQW5YNUNCWlVCVTVBNWYwUi13anh3clREV0lQZXRQRTQyS3hmMVFXMmdBWU5QNG9HaHp0V09MTi1kVV9XdE5adUYzSWFtV2dqZjg2RE4wUmthRERUN29tekNsZ3Q4VGE1N3ZRWmdwZExhU2h1NHpN?oc=5",
-    "title": "첼시, 아스톤 빌라전 앞두고 주앙 페드로로부터 기쁜 소식 접수",
-    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNd0NrNmdwVmR6N2J0cVlWX0xBTWU4amRDX3l6QkxEQXcyTlo1VVFuMjFnSnFYZTF6MGhXZWhISHFFQW5YNUNCWlVCVTVBNWYwUi13anh3clREV0lQZXRQRTQyS3hmMVFXMmdBWU5QNG9HaHp0V09MTi1kVV9XdE5adUYzSWFtV2dqZjg2RE4wUmthRERUN29tekNsZ3Q4VGE1N3ZRWmdwZExhU2h1NHpN?oc=5",
-    "source": "Laodong.vn",
-    "date": 1797583142000,
-    "added": 1797584228685,
-    "tag": "상대 소식",
-    "titleKo": "첼시, 아스톤 빌라전 앞두고 주앙 페드로로부터 기쁜 소식 접수"
    }
   ]
  },
@@ -853,6 +853,17 @@
    "added": 1797707841406,
    "cat": "오피셜",
    "titleKo": "[오피셜]맨체스터 유나이티드 '공식발표', '강등 위기' 포체티노 원정 응원 사라질까 두렵나...FA컵 첼시전 티켓값 지원 \"팬들께 감사 전할 방식\""
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQREtwWEE4SnFDUmdxb0Y0NnFjVGR1eDMtV3hLX0tua0hkcEtST0kyaVNvMjBfbnU1blpURzFtMHZLV0R5SVBXLTBHbnNvVEgxUHV6bm11LWUtUENYS0hicl9iN3lBX3l1cmk5RjFJSXJsVzVYdGluYjhWQ2t6U1ZEMFF2MjRva1VxODE4?oc=5",
+   "title": "Football Live Scores: Chelsea vs Aston Villa, English Premier League, 2026/27 | Nine Wide World of Sports",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQREtwWEE4SnFDUmdxb0Y0NnFjVGR1eDMtV3hLX0tua0hkcEtST0kyaVNvMjBfbnU1blpURzFtMHZLV0R5SVBXLTBHbnNvVEgxUHV6bm11LWUtUENYS0hicl9iN3lBX3l1cmk5RjFJSXJsVzVYdGluYjhWQ2t6U1ZEMFF2MjRva1VxODE4?oc=5",
+   "source": "Nine.com.au",
+   "group": "영국 언론",
+   "date": 1797704976000,
+   "added": 1797711233758,
+   "cat": null,
+   "titleKo": "축구 실시간 스코어: 첼시 vs 아스톤 빌라, 잉글랜드 프리미어리그, 2026/27 | Nine Wide World of Sports"
   },
   {
    "id": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9NVHdSZndXUjNyeFI1ekNEdE9MRllDVXJZSWhiaUR5VU82YllvTjBHS09WRUtQX3FlY1RiWjIxai11TVI1SWllNDR0cTV4bEV1eWpJNzE3SV9XcExrWnQ4UTdKM0EwQUNkblBvMVlKU1RzZlE?oc=5",
@@ -876,6 +887,17 @@
    "added": 1797703253206,
    "cat": null,
    "titleKo": "사비 알론소가 훈련장에서 마르코 팔레스트라를 어떻게 발전시켰는지"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQTlkzdkJXcGpvQThiLTVJUDNfRVJsUXZRX1NRbWpDMWwwWE1Ld2lUZjVscWhKWWJTZ3NJLURjY0FFeV9ZUk9SNUJZWDhpVGdzVTBJY1ZlLTh0SFBWcWgzWHZlTlRBdXVaWHE2VVNDTUxuV2dzOVcxLVg5d1ZhVzFLd0dHUnJJaDdxbVRxcjRuZXQxTjBLejllelhleFdrS1o2cEZnNW9VNDJXWlN5a05STklBTE1YRGxiR1pucmFMY2h3S0didWhMWENtcGNnc29M0gHYAUFVX3lxTE15QnliNDFLaFJxUTFrX3dseE8xVDd0SV9mYUlVeDlMQWVOcEw4V1dNYlVXTzFTQ1FKdjI4b1BUUW8xZjRTMDBOWm5ZYUl4SGY5WFlYU3lVd3FkNmt6ZVlpWnJURlh3REVqOGRBcExTaEpfOVVBSGUyUHlBc2NHcWtVS2FGQ2dJY1VKLWNYaXBwbTFwaGN1NS1ySkpMdlJ0a3pDcWdoc0phNFpRNThsal9BZGRZMzh1a0xrbmNOLU42QmFNWXJQWW5xckZDaHd1NnFsNkhadG5GUg?oc=5",
+   "title": "Chelsea v Aston Villa: Go for goals and 16/1 Bet Builder in manic Monday showdown",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQTlkzdkJXcGpvQThiLTVJUDNfRVJsUXZRX1NRbWpDMWwwWE1Ld2lUZjVscWhKWWJTZ3NJLURjY0FFeV9ZUk9SNUJZWDhpVGdzVTBJY1ZlLTh0SFBWcWgzWHZlTlRBdXVaWHE2VVNDTUxuV2dzOVcxLVg5d1ZhVzFLd0dHUnJJaDdxbVRxcjRuZXQxTjBLejllelhleFdrS1o2cEZnNW9VNDJXWlN5a05STklBTE1YRGxiR1pucmFMY2h3S0didWhMWENtcGNnc29M0gHYAUFVX3lxTE15QnliNDFLaFJxUTFrX3dseE8xVDd0SV9mYUlVeDlMQWVOcEw4V1dNYlVXTzFTQ1FKdjI4b1BUUW8xZjRTMDBOWm5ZYUl4SGY5WFlYU3lVd3FkNmt6ZVlpWnJURlh3REVqOGRBcExTaEpfOVVBSGUyUHlBc2NHcWtVS2FGQ2dJY1VKLWNYaXBwbTFwaGN1NS1ySkpMdlJ0a3pDcWdoc0phNFpRNThsal9BZGRZMzh1a0xrbmNOLU42QmFNWXJQWW5xckZDaHd1NnFsNkhadG5GUg?oc=5",
+   "source": "Betfair",
+   "group": "영국 언론",
+   "date": 1797702432000,
+   "added": 1797711233758,
+   "cat": null,
+   "titleKo": "첼시 대 아스톤 빌라: 골을 기대하고 16/1 베트 빌더로 월요일 빅매치를 즐기세요"
   },
   {
    "id": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPY1pyTnJ2eXVWTHJpb2FsQ2NSb1R6bzZEaTc0UEdQSHRPbFRocFZrUXM5VF9ETUVYYTZLekxyRHNDakNwMlJYM3d5SG1uRDk0SmFVWDdpVWQza25XRTdpMXZFeXk0MDZKWXhFMHN1Q0s5LVdfZm1YaXY4UjRHc1VCN2R1VDBuVExXOGdKRm1NRldyb3NMVjUw?oc=5",
@@ -4251,29 +4273,6 @@
    "added": 1797409368629,
    "cat": null,
    "titleKo": "알론소 감독은 월요일에 중요한 팀 변화를 단행할 때 젊은 선수들에 대한 신뢰를 계속 보여줘야 합니다."
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE13ZnZKb083Nnlhc1V2a2ozZGwza0ttVjluWkpDa3Z3UnloZFdvNXBwUFRRQlJ5RmJ6YndvWlRuTmtzbkF0TXc?oc=5",
-   "title": "엔조 마레사, 첼시를 떠나 이전 클럽을 만날 이유를 밝히기를 거절하다",
-   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE13ZnZKb083Nnlhc1V2a2ozZGwza0ttVjluWkpDa3Z3UnloZFdvNXBwUFRRQlJ5RmJ6YndvWlRuTmtzbkF0TXc?oc=5",
-   "source": "VOI.ID",
-   "group": "한국 언론",
-   "date": 1797406655000,
-   "added": 1797442545889,
-   "cat": null,
-   "titleKo": "엔조 마레사, 첼시를 떠나 이전 클럽을 만날 이유를 밝히기를 거절하다"
-  },
-  {
-   "id": "https://www.standard.co.uk/sport/football/transfer-news-live-arsenal-fc-man-utd-chelsea-liverpool-malen-nusa-b1303142.html",
-   "title": "Transfer news LIVE: Arsenal contact striker, Nusa deal; Man Utd announce signing; Chelsea, Liverpool latest",
-   "link": "https://www.standard.co.uk/sport/football/transfer-news-live-arsenal-fc-man-utd-chelsea-liverpool-malen-nusa-b1303142.html",
-   "source": "Evening Standard",
-   "group": "영국 언론",
-   "date": 1797406470000,
-   "image": "https://static.standard.co.uk/2026/12/16/7/45/FotoJet.jpeg?width=1200&auto=webp&crop=3%3A2",
-   "added": 1797409368628,
-   "cat": "오피셜",
-   "titleKo": "이적 소식 라이브: 아스널, 스트라이커 접촉, 누사 영입 협상; 맨유, 영입 발표; 첼시, 리버풀 최신 소식"
   }
  ]
 }
