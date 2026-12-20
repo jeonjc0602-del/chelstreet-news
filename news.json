@@ -1,5 +1,5 @@
 {
- "updated": 1797801251189,
+ "updated": 1797803876464,
  "stats": {
   "BBC Sport": 24,
   "Sky Sports": 0,
@@ -12,7 +12,7 @@
   "Daily Mail": 3,
   "Telegraph": 7,
   "Independent": 1,
-  "Express": "실패: 403",
+  "Express": 0,
   "Sports Mole": 6,
   "CaughtOffside": 1,
   "90min": 1,
@@ -21,14 +21,14 @@
   "인터풋볼": 0,
   "풋볼리스트": 0,
   "베스트일레븐": 3,
-  "구글뉴스(한국어)": 8,
+  "구글뉴스(한국어)": 7,
   "Talk Chelsea": 10,
   "Chelsea News": 10,
   "The Chelsea Blog": 10,
   "Chelsea Supporters Trust": 10,
   "첼시 공식": 80,
   "FotMob": 10,
-  "이번 상대": "Aston Villa · 새 기사 50건"
+  "이번 상대": "Aston Villa · 새 기사 51건"
  },
  "match": {
   "id": "6135949337861911232",
@@ -40,6 +40,26 @@
   "kickoff": 1797883200000,
   "state": "pre",
   "items": [
+   {
+    "id": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBianl0dUJFVTRJRE1LblFCNWlrTWhoQ3M3ZTBYUUlHUU5abHZKZFpmVEE1c2I5THJVTjBTSFBiZ1pLMTQycktTNjZzanljQmY2bW1Xc0pOY0hTN2xhVlpkZFBPWmllVEVGT2ZrSWt0N1E?oc=5",
+    "title": "Chelsea vs Aston Villa: 3 Crucial Tests for Alonso",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBianl0dUJFVTRJRE1LblFCNWlrTWhoQ3M3ZTBYUUlHUU5abHZKZFpmVEE1c2I5THJVTjBTSFBiZ1pLMTQycktTNjZzanljQmY2bW1Xc0pOY0hTN2xhVlpkZFBPWmllVEVGT2ZrSWt0N1E?oc=5",
+    "source": "Dave.Sport",
+    "date": 1797802114000,
+    "added": 1797803874408,
+    "tag": "상대 소식",
+    "titleKo": "첼시 vs 아스톤 빌라: 알론소 감독에게 주어진 3가지 중요한 시험대"
+   },
+   {
+    "id": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPd29HSVNQcDRweWo4N21zZFN3RlczdFFyd2V6MVVtUUNLMS03OTRpUTg0bm1BZmFHR0dsNXRTTUhtdEotQUt3eWlXX2tkZ3lsQWxlY0NXNGJRczMxNXZmTEZDa0ZOdG15RWRDSzRVMnlFZVZLeVdOZzZiSWRrckZ4SFlWWmtZVkludzZLZ1dQaFNIb3RDal9uWl82RGVOZmFZVXdNQjRiR0c4Z2M?oc=5",
+    "title": "Chelsea vs Aston Villa: Where to Watch, Live Stream, TV Channel and Kick-off Time",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPd29HSVNQcDRweWo4N21zZFN3RlczdFFyd2V6MVVtUUNLMS03OTRpUTg0bm1BZmFHR0dsNXRTTUhtdEotQUt3eWlXX2tkZ3lsQWxlY0NXNGJRczMxNXZmTEZDa0ZOdG15RWRDSzRVMnlFZVZLeVdOZzZiSWRrckZ4SFlWWmtZVkludzZLZ1dQaFNIb3RDal9uWl82RGVOZmFZVXdNQjRiR0c4Z2M?oc=5",
+    "source": "Goal.com",
+    "date": 1797798826000,
+    "added": 1797803874408,
+    "tag": "상대 소식",
+    "titleKo": "첼시 vs 아스톤 빌라: 시청 방법, 실시간 스트리밍, TV 채널 및 킥오프 시간"
+   },
    {
     "id": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOOGN5aHJJNmFid2duanp2bm5rblFrNDFFem9GelFudWdEaW5lOG9jd0JnNjNqc3lXN19nMklyOW00Y2JrQW5jcTMxaDc5ZURQaU1sMWdDSVZYMWFrc0MtOGhTZHNCamJaZkdWeWpVbFF2UGlzRkhCd2xMcmYyOEpDQUk2UExtcHNwVHlWd3RENGs2Q2hBMWhRYkw1ald0SDRQd1hvTmJNbEkybkpnbklLT2FlbUVNRU5xYUQ1RkxVMTNfYnN3cm8yYmN4cC1GTm0tZXBfSF9n?oc=5",
     "title": "Team News: Chelsea vs. Aston Villa injury, suspension list, predicted XIs",
@@ -819,26 +839,6 @@
     "added": 1797665961823,
     "tag": "상대 소식",
     "titleKo": "주앙 페드로 해트트릭! | 아스톤 빌라 1-4 첼시 | 하이라이트 | 프리미어리그 2025/26"
-   },
-   {
-    "id": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPUmhKOGlUaGpOZ0FkMmdVT1c0Z3Fmanpza2N5X2NlQmF4alZHdmNkd212ckhNXzZaWnEwVUJGdC1vbk1uc1VUTnRWTFNCUzg4UkR2V2NoampTSWNQRTdjZ2FvbW4yQkMzcUZBUXFWSnpSVnpTUEFTNWJTT3VuWGMyeVlVcDV4Y2RyS0Q3eFJQTF9xUzB3bXk3b25RVUhQWnQ3SkpOdm5XUEFkZS1qbTNJcnVzZlBCZ3QxWlR5VFp2RG9tX0I3N1BWQXJZZGV0anQ4MDZLaGZ6QjBtTUJDREswS293?oc=5",
-    "title": "Aston Villa team news: Unai Emery reveals double injury blow ahead of Chelsea showdown",
-    "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPUmhKOGlUaGpOZ0FkMmdVT1c0Z3Fmanpza2N5X2NlQmF4alZHdmNkd212ckhNXzZaWnEwVUJGdC1vbk1uc1VUTnRWTFNCUzg4UkR2V2NoampTSWNQRTdjZ2FvbW4yQkMzcUZBUXFWSnpSVnpTUEFTNWJTT3VuWGMyeVlVcDV4Y2RyS0Q3eFJQTF9xUzB3bXk3b25RVUhQWnQ3SkpOdm5XUEFkZS1qbTNJcnVzZlBCZ3QxWlR5VFp2RG9tX0I3N1BWQXJZZGV0anQ4MDZLaGZ6QjBtTUJDREswS293?oc=5",
-    "source": "Sports Mole",
-    "date": 1797612057000,
-    "added": 1797616154219,
-    "tag": "라인업·팀뉴스",
-    "titleKo": "애스턴 빌라 팀 소식: 우나이 에메리 감독, 첼시와의 맞대결을 앞두고 이중 부상 악재를 공개"
-   },
-   {
-    "id": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPV3hWbXhDS0dDclNHeWR1VWluRWVMLTBwaXd2QnFiaWx6RnpPVFNTcUQyeDhpbTlXU1ZSblN5TTBHem1GVnN0WUVLbEU4TXA1UmpsY2R2S0F4VjZHM25BaXBINVBhSmxSTlVyNDVFQTNrMEkzZm5NM2RMdWRibHpFYTNZSGlZNXhnd0I5NlA4Y216NnV4SHdoNzFn?oc=5",
-    "title": "Liverpool v Aston Villa: Subway Players Cup fixture details",
-    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPV3hWbXhDS0dDclNHeWR1VWluRWVMLTBwaXd2QnFiaWx6RnpPVFNTcUQyeDhpbTlXU1ZSblN5TTBHem1GVnN0WUVLbEU4TXA1UmpsY2R2S0F4VjZHM25BaXBINVBhSmxSTlVyNDVFQTNrMEkzZm5NM2RMdWRibHpFYTNZSGlZNXhnd0I5NlA4Y216NnV4SHdoNzFn?oc=5",
-    "source": "Liverpool FC",
-    "date": 1797611441000,
-    "added": 1797611969673,
-    "tag": "상대 소식",
-    "titleKo": "리버풀 대 아스톤 빌라: 서브웨이 플레이어스 컵 경기 일정 세부 정보"
    }
   ]
  },
