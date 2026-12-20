@@ -1,12 +1,12 @@
 {
- "updated": 1797756324959,
+ "updated": 1797758283349,
  "stats": {
   "BBC Sport": 24,
   "Sky Sports": 0,
   "talkSPORT": 3,
   "The Guardian": "실패: 403",
   "football.london": 25,
-  "Evening Standard": 5,
+  "Evening Standard": 4,
   "The Sun": 0,
   "Mirror": 1,
   "Daily Mail": 1,
@@ -17,18 +17,18 @@
   "CaughtOffside": 1,
   "90min": 1,
   "The Athletic": 0,
-  "구글뉴스(영어)": 54,
+  "구글뉴스(영어)": 55,
   "인터풋볼": 0,
   "풋볼리스트": 0,
   "베스트일레븐": 3,
-  "구글뉴스(한국어)": 10,
+  "구글뉴스(한국어)": 9,
   "Talk Chelsea": 10,
   "Chelsea News": 10,
   "The Chelsea Blog": 10,
   "Chelsea Supporters Trust": 10,
   "첼시 공식": 80,
   "FotMob": 10,
-  "이번 상대": "Aston Villa · 새 기사 59건"
+  "이번 상대": "Aston Villa · 새 기사 60건"
  },
  "match": {
   "id": "6135949337861911232",
@@ -40,6 +40,16 @@
   "kickoff": 1797883200000,
   "state": "pre",
   "items": [
+   {
+    "id": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQRDZMV3h0cGlRUzRsblhRcVRvaGpVVVRpTnMxdUxrc3NLNnFpTHRkQ09IZVJSa3R1Yjlkd2Z4QVpEOTYzR0tXTHlxZng0R3dXbWVxQWxkZVJuMHJnMUdXZXhIQ2pUYW5iZzV2bHZONTJLUTJMdXE5ZExrdlR0VzNJMERwUFQ3Y0ZXTWNQdkZ6eWxOM2FhWXpibnJCS2J5Z1V1WGZUUEhyZ08xYzdOejl3Ug?oc=5",
+    "title": "How much Morgan Rogers has improved at Chelsea compared to Villa days",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQRDZMV3h0cGlRUzRsblhRcVRvaGpVVVRpTnMxdUxrc3NLNnFpTHRkQ09IZVJSa3R1Yjlkd2Z4QVpEOTYzR0tXTHlxZng0R3dXbWVxQWxkZVJuMHJnMUdXZXhIQ2pUYW5iZzV2bHZONTJLUTJMdXE5ZExrdlR0VzNJMERwUFQ3Y0ZXTWNQdkZ6eWxOM2FhWXpibnJCS2J5Z1V1WGZUUEhyZ08xYzdOejl3Ug?oc=5",
+    "source": "The Chelsea Chronicle",
+    "date": 1797757200000,
+    "added": 1797758279871,
+    "tag": "상대 소식",
+    "titleKo": "모건 로저스가 아스톤 빌라 시절에 비해 첼시에서 얼마나 향상되었는지"
+   },
    {
     "id": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOMVpRVkwydHU2SnV0UElMREVIaEt5UlZpc3R5MjN2Tno3aFUxbWlFdEtYODdPc0xTc0VQRDduUnlacW1OSW9HaVg2Z0VuRkpFN2l5TEVEQi00OTc3WWJpdTk1QWh3MmlsWEZvLWdNdE1mV2FYN2JvdlRZN1BMeVJBSHVfOXdVclE2SDBZTXR1bWFIdw?oc=5",
     "title": "How should Chelsea line up against Aston Villa?",
@@ -491,6 +501,16 @@
     "titleKo": "주앙 페드로 영입 합의 및 에스테바오 영입 결정 - 아스톤 빌라전 첼시 선발 명단"
    },
    {
+    "id": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQd0YzLS1JTGxLYVVVb1ZjbzF0V1VzZE5rek9EZEdGYVl2bnZyOGpHd3VqN19FQi1OYzlvdDBqUl9nUFZtQVBSaEhHb3N1UTNSOWdGQ0l0aEZSOWp0UE5KWTdWbTFPbnhjb0stYXp3NF9OVVVLTUhEVDhCZDAtLW0tdnV2RXlpLU0?oc=5",
+    "title": "Chelsea - Aston Villa",
+    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQd0YzLS1JTGxLYVVVb1ZjbzF0V1VzZE5rek9EZEdGYVl2bnZyOGpHd3VqN19FQi1OYzlvdDBqUl9nUFZtQVBSaEhHb3N1UTNSOWdGQ0l0aEZSOWp0UE5KWTdWbTFPbnhjb0stYXp3NF9OVVVLTUhEVDhCZDAtLW0tdnV2RXlpLU0?oc=5",
+    "source": "Flashscore.com",
+    "date": 1797661687000,
+    "added": 1797758279871,
+    "tag": "상대 소식",
+    "titleKo": "첼시 - 아스톤 빌라"
+   },
+   {
     "id": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOQjlUUmlfbThFOHp1NFNWcE15T1hHYTBqWW9yTzQ4dGNLNUNrMks0ZG1KVmM2czJzejFrVkdRQ0U0VHVSc01kYmdLZzdSRGRtblc2RjdJSlJCSDV5MEZiRldkMDY2dnVWNkxkc25sNXpFcEJ6S2xEMkVjcm5UNmIwQWtfaFpnZjhkdktKd2ZhWXZWRnBfbE1rVXlCOVY?oc=5",
     "title": "Aston Villa 0-1 London City Lionesses",
     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOQjlUUmlfbThFOHp1NFNWcE15T1hHYTBqWW9yTzQ4dGNLNUNrMks0ZG1KVmM2czJzejFrVkdRQ0U0VHVSc01kYmdLZzdSRGRtblc2RjdJSlJCSDV5MEZiRldkMDY2dnVWNkxkc25sNXpFcEJ6S2xEMkVjcm5UNmIwQWtfaFpnZjhkdktKd2ZhWXZWRnBfbE1rVXlCOVY?oc=5",
@@ -819,30 +839,22 @@
     "added": 1797609825059,
     "tag": "라인업·팀뉴스",
     "titleKo": "첼시 vs 아스톤 빌라 선발 명단, 2026/2027 프리미어리그"
-   },
-   {
-    "id": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPaGdwTHhBNm9QVFlHeW12Mm44SjBLZWFyUDZ2MGpHMWhCaUVldVhheE1IRWhkaGtVbzlsRjZjRWhIbTgwZHBjZ0dsSjB1WG83STMwcEhOUlhocGJiSk1kR1JBcDFlVWpZczFlYzlDWUV4UXIzbVlYVUhoMjdHUGpwUEdjN0JNQmJ4QkZWMEdfYWpPSVp3T25yTG1vYUhWQTdQQTFZLWJTNA?oc=5",
-    "title": "Chelsea - Aston Villa Live - Premier League: Football Scores & Highlights - 21/12/2026",
-    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPaGdwTHhBNm9QVFlHeW12Mm44SjBLZWFyUDZ2MGpHMWhCaUVldVhheE1IRWhkaGtVbzlsRjZjRWhIbTgwZHBjZ0dsSjB1WG83STMwcEhOUlhocGJiSk1kR1JBcDFlVWpZczFlYzlDWUV4UXIzbVlYVUhoMjdHUGpwUEdjN0JNQmJ4QkZWMEdfYWpPSVp3T25yTG1vYUhWQTdQQTFZLWJTNA?oc=5",
-    "source": "TNT Sports",
-    "date": 1797597300000,
-    "added": 1797605465887,
-    "tag": "상대 소식",
-    "titleKo": "첼시 - 아스톤 빌라 실시간 - 프리미어리그: 축구 स्कोर 및 하이라이트 - 2026년 12월 21일"
-   },
-   {
-    "id": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPMmg3TFBiVDJaeTdCeTQ1NGlWbkxUQndRMDg2dUl3UTB5dUJkZVRwZlV1VjVzUWFhLTRTNnNDdjlIQ3VPRG9Pc2xPU0hkT3dOOThlTnhIand6a1BSZHIzUHZKUl9fMHYxMWRkZ3BiZDFGTWQtSTB6OWFVY2JYc0Nxa1hfVVJjb2dPZWVhOXhGT2s5SjAySHBtR1FyaFc5Tk5wZlZfdmd5ZC1XdzB5NTBIZkNKck9BY1U?oc=5",
-    "title": "Prince William may be royal, but his Aston Villa bias comes from the people",
-    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPMmg3TFBiVDJaeTdCeTQ1NGlWbkxUQndRMDg2dUl3UTB5dUJkZVRwZlV1VjVzUWFhLTRTNnNDdjlIQ3VPRG9Pc2xPU0hkT3dOOThlTnhIand6a1BSZHIzUHZKUl9fMHYxMWRkZ3BiZDFGTWQtSTB6OWFVY2JYc0Nxa1hfVVJjb2dPZWVhOXhGT2s5SjAySHBtR1FyaFc5Tk5wZlZfdmd5ZC1XdzB5NTBIZkNKck9BY1U?oc=5",
-    "source": "The Observer",
-    "date": 1797596890000,
-    "added": 1797609825060,
-    "tag": "상대 소식",
-    "titleKo": "윌리엄 왕자는 왕족이지만, 애스턴 빌라에 대한 그의 편애는 일반인들과 마찬가지입니다."
    }
   ]
  },
  "items": [
+  {
+   "id": "https://www.football.london/chelsea-fc/news/cole-palmer-morgan-rogers-handed-35073878",
+   "title": "Cole Palmer and Morgan Rogers handed crucial Chelsea boost as Xabi Alonso finally granted wish",
+   "link": "https://www.football.london/chelsea-fc/news/cole-palmer-morgan-rogers-handed-35073878",
+   "source": "football.london",
+   "group": "영국 언론",
+   "date": 1797757200000,
+   "image": "https://i2-prod.football.london/incoming/article35074712.ece/ALTERNATES/s615/0_GettyImages-2309805345.jpg",
+   "added": 1797758277658,
+   "cat": null,
+   "titleKo": "콜 파머와 모건 로저스가 첼시에 중요한 힘을 실어주었습니다. 샤비 알론소가 마침내 그들의 소원을 들어주었기 때문입니다."
+  },
   {
    "id": "https://www.standard.co.uk/sport/football/transfer-news-live-arsenal-fc-man-utd-chelsea-liverpool-nusa-watkins-balde-b1303142.html",
    "title": "Transfer news LIVE: Arsenal in new striker talks, Nusa twist; Man Utd boost; Chelsea, Liverpool latest",
@@ -854,6 +866,18 @@
    "added": 1797756320794,
    "cat": "이적",
    "titleKo": "이적 시장 소식 실시간: 아스널, 새로운 스트라이커 영입 협상 중, 누사 관련 반전; 맨유, 전력 강화; 첼시, 리버풀 관련 최신 소식"
+  },
+  {
+   "id": "https://chelsea.news/2026/12/chelsea-women-win-2-1-at-brighton-to-go-seven-clear-before-the-winter-break/",
+   "title": "Chelsea Women win 2-1 at Brighton to go seven clear before the winter break",
+   "link": "https://chelsea.news/2026/12/chelsea-women-win-2-1-at-brighton-to-go-seven-clear-before-the-winter-break/",
+   "source": "Chelsea News",
+   "group": "팬 블로그",
+   "date": 1797751118000,
+   "image": "https://chelsea.news/wp-content/uploads/2026/12/match-266351.jpg",
+   "added": 1797758277659,
+   "cat": null,
+   "titleKo": "첼시 여자팀, 브라이턴 원정에서 2-1로 승리하며 겨울 휴식기 전 7점 차 선두 유지"
   },
   {
    "id": "https://news.google.com/rss/articles/CBMibkFVX3lxTE90dzUxaGY3ZUxvVk5oS0pMLXU4M1hMRTdMUm1sVENfQ0tNTmJIeVZZbnJsMWNnbWdFMXF0RGhfZkZJWVQ2TGowYklsRmRaaktVTjlCZk5UeFJxWk9oNDU1UWc1RFI3UVZUVUdONVBn?oc=5",
@@ -4249,30 +4273,6 @@
    "imgTried": true,
    "image": "https://talksport.com/wp-content/uploads/2026/12/2026-27-match-manchester-city-1129601644.jpg?strip=all&quality=100&w=1920&h=1080&crop=1",
    "titleKo": "첼시, 잉글랜드 대표팀 94경기 출전 선수를 영입하여 주요 문제를 해결할 수 있다"
-  },
-  {
-   "id": "https://www.sportsmole.co.uk/football/chelsea/news/kmi-panel-acknowledges-referee-var-errors-in-chelsea-liverpool-pl-game_611291.html",
-   "title": "Chelsea news: KMI Panel acknowledges major referee, VAR errors in Liverpool Premier League fixture",
-   "link": "https://www.sportsmole.co.uk/football/chelsea/news/kmi-panel-acknowledges-referee-var-errors-in-chelsea-liverpool-pl-game_611291.html",
-   "source": "Sports Mole",
-   "group": "영국 언론",
-   "date": 1797424953000,
-   "image": "https://www.sportsmole.co.uk/thumbor/ZHHROFXndK7RfmSzFG9CkPFAIak=/1200x0/smart/filters:format(webp)/https%3A%2F%2Fsportsmole-media-prod.s3.gra.io.cloud.ovh.net%2Fuploads%2F2026%2F10%2Fxabi-alonso-alex-scott-email-sportmole-6acdd45daf58f530188022.png",
-   "added": 1797427703773,
-   "cat": null,
-   "titleKo": "첼시 뉴스: KMI 패널, 리버풀과의 프리미어리그 경기에서 심판과 VAR의 중대한 실수 인정"
-  },
-  {
-   "id": "https://www.standard.co.uk/sport/football/chelsea-fc-tottenham-liverpool-stars-risk-ban-b1309241.html",
-   "title": "Chelsea, Tottenham and Liverpool stars at risk of ban before key fixtures",
-   "link": "https://www.standard.co.uk/sport/football/chelsea-fc-tottenham-liverpool-stars-risk-ban-b1309241.html",
-   "source": "Evening Standard",
-   "group": "영국 언론",
-   "date": 1797424383000,
-   "image": "https://static.standard.co.uk/2026/12/16/12/24/mickyvandevenlevicolwillbradleybarcola.jpeg?width=1200&auto=webp&crop=3%3A2",
-   "added": 1797427703773,
-   "cat": null,
-   "titleKo": "첼시, 토트넘, 리버풀의 스타 선수들이 중요한 경기를 앞두고 출전 정지 징계를 받을 위험에 처했습니다."
   }
  ]
 }
