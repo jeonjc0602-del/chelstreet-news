@@ -1,9 +1,9 @@
 {
- "updated": 1797780275849,
+ "updated": 1797782362524,
  "stats": {
   "BBC Sport": 24,
   "Sky Sports": 0,
-  "talkSPORT": "실패: 기사 목록 없음",
+  "talkSPORT": 3,
   "The Guardian": "실패: 403",
   "football.london": 25,
   "Evening Standard": 2,
@@ -11,8 +11,8 @@
   "Mirror": 1,
   "Daily Mail": 3,
   "Telegraph": 7,
-  "Independent": 2,
-  "Express": 0,
+  "Independent": 1,
+  "Express": "실패: 403",
   "Sports Mole": 5,
   "CaughtOffside": 1,
   "90min": 1,
@@ -27,8 +27,8 @@
   "The Chelsea Blog": 10,
   "Chelsea Supporters Trust": 10,
   "첼시 공식": 80,
-  "FotMob": "실패: 403",
-  "이번 상대": "Aston Villa · 새 기사 53건"
+  "FotMob": 10,
+  "이번 상대": "Aston Villa · 새 기사 52건"
  },
  "match": {
   "id": "6135949337861911232",
@@ -852,7 +852,8 @@
    "date": 1797778800000,
    "image": "https://icdn.talkchelsea.net/wp-content/uploads/2026/12/Getty-Images-22-414x280.jpg",
    "added": 1797780273281,
-   "cat": null
+   "cat": null,
+   "titleKo": "샤비 알론소 감독의 첼시, 안토니오 콘테 감독의 팀에만 뒤지는 한 가지 통계가 팀의 전략을 보여줍니다."
   },
   {
    "id": "https://www.independent.co.uk/sport/football/man-city-everton-result-wsl-arsenal-charlton-athletic-b3105926.html",
@@ -863,7 +864,19 @@
    "date": 1797777789000,
    "image": "https://static.independent.co.uk/2026/12/20/14/2026-12-20T121243Z_1748408011_UP1EMCK0XX5KB_RTRMADP_3_SOCCER-ENGLAND-MCI-EVE.JPG?width=1200&auto=webp&trim=33%2C0%2C33%2C0",
    "added": 1797780273281,
-   "cat": null
+   "cat": null,
+   "titleKo": "맨체스터 시티, 에버턴을 대파하며 WSL 선두 첼시에 대한 압박 유지"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5rWWZXMy1KUHYzTWpOdjV4UlIzRDJVY0Q0VkpITTA1UFptSHVkMy1tOGI3UkhpUE0wOFZmZ2Vja3dZeW9tYXV5UXBNWkNrTURGbE5rLVNjRllMVW1KM252cA?oc=5",
+   "title": "Chelsea Monitor Paris FC Midfielder Rudy Matondo",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5rWWZXMy1KUHYzTWpOdjV4UlIzRDJVY0Q0VkpITTA1UFptSHVkMy1tOGI3UkhpUE0wOFZmZ2Vja3dZeW9tYXV5UXBNWkNrTURGbE5rLVNjRllMVW1KM252cA?oc=5",
+   "source": "cwibc.co.id",
+   "group": "영국 언론",
+   "date": 1797775266000,
+   "added": 1797782353666,
+   "cat": null,
+   "titleKo": "첼시, 파리 FC 미드필더 루디 마톤도 모니터링"
   },
   {
    "id": "https://news.google.com/rss/articles/CBMitAFBVV95cUxONG9nS2Q0VlZseDlsSVYzVklFei1SUXc3cGE5cndKNGFlWC1uTDZxd2dieHQ1MkM1b3N5OWRqcmJhd25OOEFBR1pFMGgxeWxhOHlDUmtvQXduYm00SW43NTh5QlIyZW1NNjRVNTVkQ3laTUN5V1lQSkxJSWM5WjdjYW5pYkNiSkdGN0FhdEh0ajZyWnNkcDJZWWVoMjdMc0VaN28xTGo0NngzcGY5Y1dycjZwUnY?oc=5",
@@ -896,7 +909,8 @@
    "group": "영국 언론",
    "date": 1797770541000,
    "added": 1797780273281,
-   "cat": null
+   "cat": null,
+   "titleKo": "알론소, 첼시에게 아스톤 빌라와의 경기가 특별한 도전이 될 것이라고 경고"
   },
   {
    "id": "https://www.dailymail.com/sport/football/article-16374409/Emi-Martinez-Chelsea-Villa-team-mates.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
@@ -909,6 +923,17 @@
    "added": 1797769125908,
    "cat": null,
    "titleKo": "에미 마르티네스 수수께끼: 골칫거리, 괴롭힘, 불편한 팀 동료... 그리고 첼시와 아스톤 빌라 감독들이 왜 이 모든 것에 눈감고 싶어했는지"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNVThEMUpGUktJSVRFR1VBM1hDSExjSkIybXBFMUEwcUluRmMxZnJMTGVTdHMwZlNnVG1hc0J4ZEpqZlFOb2dscmloUW54TC1JeUNodkxlbGw4TC04N2VGUGpzcW5ZLVo3TXU2TzJvNjRESnVSampnaFNxR1R0T01lR1RKX01oVFUtczUxekRPdXNsUQ?oc=5",
+   "title": "Lampard's best Chelsea goal - as voted for by you!",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNVThEMUpGUktJSVRFR1VBM1hDSExjSkIybXBFMUEwcUluRmMxZnJMTGVTdHMwZlNnVG1hc0J4ZEpqZlFOb2dscmloUW54TC1JeUNodkxlbGw4TC04N2VGUGpzcW5ZLVo3TXU2TzJvNjRESnVSampnaFNxR1R0T01lR1RKX01oVFUtczUxekRPdXNsUQ?oc=5",
+   "source": "첼시 공식",
+   "group": "공식·FotMob",
+   "date": 1797768000000,
+   "added": 1797782353667,
+   "cat": null,
+   "titleKo": "여러분의 투표로 선정된 램퍼드의 최고의 첼시 골!"
   },
   {
    "id": "https://www.football.london/chelsea-fc/news/alan-shearer-gives-exciting-chelsea-35075529",
@@ -942,7 +967,19 @@
    "group": "영국 언론",
    "date": 1797766963000,
    "added": 1797780273281,
-   "cat": null
+   "cat": null,
+   "titleKo": "첼시 - 맨체스터 시티"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiekFVX3lxTE04R0JXc25raGQ0RDR0QmtyMjFER3pueUs1RzcxbVdvWUswcFVrQmhnOEdQdEhoeGJmd3M2dTJtUWh5YTJyYzcxaEhucXBkOHg0bVI0dkxCQlBqWElBa0lKQmg3RjJuWjF5OGhXMEVuMHNsOWVGeEdNV3d3?oc=5",
+   "title": "- Chelsea Football Club",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE04R0JXc25raGQ0RDR0QmtyMjFER3pueUs1RzcxbVdvWUswcFVrQmhnOEdQdEhoeGJmd3M2dTJtUWh5YTJyYzcxaEhucXBkOHg0bVI0dkxCQlBqWElBa0lKQmg3RjJuWjF5OGhXMEVuMHNsOWVGeEdNV3d3?oc=5",
+   "source": "첼시 공식",
+   "group": "공식·FotMob",
+   "date": 1797766795000,
+   "added": 1797782353667,
+   "cat": null,
+   "titleKo": "- 첼시 축구 클럽"
   },
   {
    "id": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOcUVFVnFROTVENk5IOVh4d3FadzlUN1dRN3RLQmhmdG1wa0dZY2wyYjlIMXVwMEZNdkR6UllSb3ZsZnBNWlBUc0lGRldYYUcyZXk1bmlxVUpOOW9Ua1E3MURfNk5Jd2dTaF9nb0pwNUs2LTl6U3M1Qm01OUhrUEs3THA2b19QeTMyZTJxWWJmQkNEcDlUazEzNm1B?oc=5",
@@ -1024,6 +1061,17 @@
    "titleKo": "첼시, 1월 이적 시장 전 이적 합의 완료 및 이적 확정"
   },
   {
+   "id": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQV2pTNE9IWVdwcnZuLXhGUFRCNjZBMFlMVDY1ZFpDMTBVck0zSUMweHpuZTVvYXE3dElBTUNMclMycVM2WFI1Wlp1TXdzU3hqYWUwUzRhUHl3Ry1Yc3pZTUoxR1lqOWZOZVVGS2ZzMWRSYUxOaEVoeWFJeUdwVzJsYVFPZGgydTM2VlBjQ2RtMUFNaDh2eHBuWlZSZ1diTEVCSjVuMDRsUQ?oc=5",
+   "title": "Sonia Bompastor explains key second-half change in Chelsea win",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQV2pTNE9IWVdwcnZuLXhGUFRCNjZBMFlMVDY1ZFpDMTBVck0zSUMweHpuZTVvYXE3dElBTUNMclMycVM2WFI1Wlp1TXdzU3hqYWUwUzRhUHl3Ry1Yc3pZTUoxR1lqOWZOZVVGS2ZzMWRSYUxOaEVoeWFJeUdwVzJsYVFPZGgydTM2VlBjQ2RtMUFNaDh2eHBuWlZSZ1diTEVCSjVuMDRsUQ?oc=5",
+   "source": "첼시 공식",
+   "group": "공식·FotMob",
+   "date": 1797760800000,
+   "added": 1797782353667,
+   "cat": null,
+   "titleKo": "소니아 봄파스토르 감독, 첼시전 승리의 원동력이 된 후반전의 핵심적인 변화에 대해 설명"
+  },
+  {
    "id": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNdEk2TzVsQ1UwV2N4eWRQTUkwRTZwUVA5UUF0eHVkeWV4b2VRbDVuSjZYRmx1bDM2eHJrZjFTUlNacWJ1QjZrLXlRNEtPU0pXMkJyZ0FQeE1UeGNYSkZORjlYWUMxUi1qMVVyeGJYazNVRWNKSTRyZWtRQ0hWWF9UQzd5TDYyY3U2a0RDaWYwY2FOQ0hucUwxdE16dWNvOFdDYVVJ?oc=5",
    "title": "Chelsea and Newcastle in five-way race to sign John Stones",
    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNdEk2TzVsQ1UwV2N4eWRQTUkwRTZwUVA5UUF0eHVkeWV4b2VRbDVuSjZYRmx1bDM2eHJrZjFTUlNacWJ1QjZrLXlRNEtPU0pXMkJyZ0FQeE1UeGNYSkZORjlYWUMxUi1qMVVyeGJYazNVRWNKSTRyZWtRQ0hWWF9UQzd5TDYyY3U2a0RDaWYwY2FOQ0hucUwxdE16dWNvOFdDYVVJ?oc=5",
@@ -1033,6 +1081,28 @@
    "added": 1797762052219,
    "cat": null,
    "titleKo": "첼시와 뉴캐슬, 존 스톤스 영입을 위한 5파전 경쟁에 합류"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5jdGIwN3pNWmFnVzgtWF82RDhXMW1BckNKTk8tZG9KNi1ZZ1FsbEt6cnNrNkZ4c28tYVRN?oc=5",
+   "title": "Isaac Badu signs professional contract | News | Official Site | Chelsea Football Club",
+   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5jdGIwN3pNWmFnVzgtWF82RDhXMW1BckNKTk8tZG9KNi1ZZ1FsbEt6cnNrNkZ4c28tYVRN?oc=5",
+   "source": "Howl.link",
+   "group": "영국 언론",
+   "date": 1797758400000,
+   "added": 1797782353666,
+   "cat": "오피셜",
+   "titleKo": "아이작 바두, 프로 계약 체결 | 뉴스 | 공식 사이트 | 첼시 풋볼 클럽"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNTTJhWUF2TUFsWVBYS2d4blBsMTJXamxwQTRHSVQ2bElraUdLLWFsOGlCclp0UXpucXg2Z2FJTS1xQUxxaTNlTlBiWklROXlSRl95c2ZrWUdzd0NybUQyRDVobUdzMjJwODA2ai0tNGxsNkJrOGo1NUJRdzJ1RFFRZlNZWlU3bkU?oc=5",
+   "title": "Isaac Badu signs professional contract",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNTTJhWUF2TUFsWVBYS2d4blBsMTJXamxwQTRHSVQ2bElraUdLLWFsOGlCclp0UXpucXg2Z2FJTS1xQUxxaTNlTlBiWklROXlSRl95c2ZrWUdzd0NybUQyRDVobUdzMjJwODA2ai0tNGxsNkJrOGo1NUJRdzJ1RFFRZlNZWlU3bkU?oc=5",
+   "source": "첼시 공식",
+   "group": "공식·FotMob",
+   "date": 1797758400000,
+   "added": 1797782353667,
+   "cat": "오피셜",
+   "titleKo": "아이작 바두, 프로 계약 체결"
   },
   {
    "id": "https://www.football.london/chelsea-fc/news/cole-palmer-morgan-rogers-handed-35073878",
@@ -1149,6 +1219,17 @@
    "added": 1797730229319,
    "cat": null,
    "titleKo": "아스널, 리버풀, 첼시는 1월에 맨체스터 유나이티드를 구하기 위해 전력 보강을 할까요?"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPYklXRFF3bWZ1blRQVTUzMWpXWExuVzhSSmlkcnhKOW1pZ0J1S3dYTW95TTRqRTQ1bTFYNlFzZFlFZk9UY091LUZsZ0ItNk5NdUVCdGxLQklpZDFvb3RrbThBaUtpbE41MEJuMW40Ym1ObzJUeDRzOFJvbTlVbkJVX2NOSG01Ql94WlNBWjJ5YzczcThGSXhqcUkxQW9iMVBKaEFNVEk0Mm1PaXZQcEMtbUlaNmdaT0FUT2RndTFR?oc=5",
+   "title": "Brighton and Hove Albion Women v Chelsea Women | Match",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPYklXRFF3bWZ1blRQVTUzMWpXWExuVzhSSmlkcnhKOW1pZ0J1S3dYTW95TTRqRTQ1bTFYNlFzZFlFZk9UY091LUZsZ0ItNk5NdUVCdGxLQklpZDFvb3RrbThBaUtpbE41MEJuMW40Ym1ObzJUeDRzOFJvbTlVbkJVX2NOSG01Ql94WlNBWjJ5YzczcThGSXhqcUkxQW9iMVBKaEFNVEk0Mm1PaXZQcEMtbUlaNmdaT0FUT2RndTFR?oc=5",
+   "source": "첼시 공식",
+   "group": "공식·FotMob",
+   "date": 1797725836000,
+   "added": 1797782353667,
+   "cat": null,
+   "titleKo": "브라이턴 앤 호브 앨비언 여자팀 vs 첼시 여자팀 | 경기"
   },
   {
    "id": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBEbWJGdEplMjhlaFFCeXk0akllbjVwYld1RHMxOExvMm4xUVAwWDRSNmZ0XzBwNzdfbDk0?oc=5",
@@ -4184,86 +4265,6 @@
    "titleKo": "맨유·첼시가 탐내고 리버풀은 ‘1,016억 원’ 바이백 카드까지… 레버쿠젠, 콴사 영입 문의 전부 거절",
    "imgTried": true,
    "image": "https://cdn.besteleven.com/news/photo/202612/314943_247212_1650.jpg"
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9uQ2VUV2xyVzY2eXV4LTNBNjBmS0xISlhWRWFTUEE5ZVNMRTA1Nll5blNoX25NdGZiNXpoNWZYemYyd0lsV0hMTXlfWkZ0RFU3TkpQN2xpUHpGazc0c0RBR2VKMG53a2VPTEx5Uw?oc=5",
-   "title": "고려 수막새·신라 기마토우가 회화로…김희경, 뉴욕 첼시서 초대 개인전",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9uQ2VUV2xyVzY2eXV4LTNBNjBmS0xISlhWRWFTUEE5ZVNMRTA1Nll5blNoX25NdGZiNXpoNWZYemYyd0lsV0hMTXlfWkZ0RFU3TkpQN2xpUHpGazc0c0RBR2VKMG53a2VPTEx5Uw?oc=5",
-   "source": "뉴스탭",
-   "group": "한국 언론",
-   "date": 1797444473000,
-   "added": 1797447247245,
-   "cat": null,
-   "titleKo": "고려 수막새·신라 기마토우가 회화로…김희경, 뉴욕 첼시서 초대 개인전"
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQMll0X1BGZXhQaVR4RjJsSU45eFcwc3BydnY1elExdmtTaDBSaVpNUGhGeDUxREVWZGx6cklOeXFGaVowcmdCYWc0enRVaDVaRGptdV9VSFdpdnVCaFNJVVNHWjJJSF9VQ0NSb1lEZ0R0X0RmLTFjTHpaUzFUTWdJMnYzWHZMSGtjdTlua3hWQXNlUWZBZndvb3dKRDA3SVBMSUJkWWpPSGZMblR5eWRZZm4tU3RtWkNSVEs0YlcySEJ1NWgyZXBxV1RnTGhhX05CRHlpY1VmUUVLbndnMGJZ?oc=5",
-   "title": "Why Unai Emery will rub his hands with glee at Premier League announcement for Aston Villa clash vs Chelsea",
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQMll0X1BGZXhQaVR4RjJsSU45eFcwc3BydnY1elExdmtTaDBSaVpNUGhGeDUxREVWZGx6cklOeXFGaVowcmdCYWc0enRVaDVaRGptdV9VSFdpdnVCaFNJVVNHWjJJSF9VQ0NSb1lEZ0R0X0RmLTFjTHpaUzFUTWdJMnYzWHZMSGtjdTlua3hWQXNlUWZBZndvb3dKRDA3SVBMSUJkWWpPSGZMblR5eWRZZm4tU3RtWkNSVEs0YlcySEJ1NWgyZXBxV1RnTGhhX05CRHlpY1VmUUVLbndnMGJZ?oc=5",
-   "source": "Villa News",
-   "group": "영국 언론",
-   "date": 1797444000000,
-   "added": 1797469069021,
-   "cat": "오피셜",
-   "titleKo": "우나이 에메리가 아스톤 빌라와 첼시의 프리미어리그 맞대결 소식을 듣고 기뻐하는 이유"
-  },
-  {
-   "id": "https://talksport.com/football/4771751/chelsea-transfer-moroccan-messi-ibrahim-rabbaj/",
-   "title": "Four clubs want Chelsea’s ‘Moroccan Messi’ as Blues fight to keep wonderkid",
-   "link": "https://talksport.com/football/4771751/chelsea-transfer-moroccan-messi-ibrahim-rabbaj/",
-   "source": "talkSPORT",
-   "group": "영국 언론",
-   "date": 1797442479000,
-   "added": 1797444666664,
-   "cat": null,
-   "titleKo": "첼시의 '모로코 메시'를 원하는 4개 구단, 첼시는 원더키드를 지키기 위해 고군분투",
-   "imgTried": true,
-   "image": "https://talksport.com/wp-content/uploads/2026/12/crop-4771868.jpg?strip=all&quality=100&w=1920&h=1080&crop=1"
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQd0lrRWVQU2NROHd3dU0xYlNfcnR3enZnd1ZtYndBMG9MU2Q4Vlo1SEFJS3F0MzcyUmpkWGhXeUhJN2JCUnNkSVQycWdRUXl5TDhQbng2cUFWejJFVFdWM29xV19lUS1WcjNTM19KUWJLSWU4QUZ0V1p6cGhFUTJTeDBzV1A3X3JHajRFQVNsZkg5dF8yc3ROc1NxQ0UwcFhVQkdJQ1RiNzZnOUF2b3g1N2dSbWcyRUdJTWZnX0Q5MTdzWVVPaHlTN2E3b3hTZlRRS1pydlJRMXVndkFn?oc=5",
-   "title": "Tottenham's 'relationship' with Chelsea could have blocked Nicolas Jackson deal - ex-Spurs scout",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQd0lrRWVQU2NROHd3dU0xYlNfcnR3enZnd1ZtYndBMG9MU2Q4Vlo1SEFJS3F0MzcyUmpkWGhXeUhJN2JCUnNkSVQycWdRUXl5TDhQbng2cUFWejJFVFdWM29xV19lUS1WcjNTM19KUWJLSWU4QUZ0V1p6cGhFUTJTeDBzV1A3X3JHajRFQVNsZkg5dF8yc3ROc1NxQ0UwcFhVQkdJQ1RiNzZnOUF2b3g1N2dSbWcyRUdJTWZnX0Q5MTdzWVVPaHlTN2E3b3hTZlRRS1pydlJRMXVndkFn?oc=5",
-   "source": "Football Insider",
-   "group": "영국 언론",
-   "date": 1797442200000,
-   "added": 1797442545889,
-   "cat": null,
-   "titleKo": "토트넘의 첼시와의 '관계'가 니콜라스 잭슨 영입을 막았을 수 있다 - 전 토트넘 스카우트"
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA4MGhHRDdwbWFqTC1LX1Zab1ZWUDJEbm1jeDh5V0V0VU5RalEwNkhmUHR5M0JvSFF4VXhGTHBZdnlQdHphNG80QUE5cXhpSVFLdERyeU5tYnFWRWVSSS1JX2VSVTBxcGZrbFU0?oc=5",
-   "title": "Super Frank | Only on CFC+ | Video",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA4MGhHRDdwbWFqTC1LX1Zab1ZWUDJEbm1jeDh5V0V0VU5RalEwNkhmUHR5M0JvSFF4VXhGTHBZdnlQdHphNG80QUE5cXhpSVFLdERyeU5tYnFWRWVSSS1JX2VSVTBxcGZrbFU0?oc=5",
-   "source": "첼시 공식",
-   "group": "공식·FotMob",
-   "date": 1797440480000,
-   "added": 1797442545890,
-   "cat": null,
-   "titleKo": "슈퍼 프랭크 | CFC+ 독점 | 동영상"
-  },
-  {
-   "id": "https://www.dailymail.com/sport/football/article-16373903/Chelsea-striker-injury-transfers-ritual.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-   "title": "Chelsea Confidential: Xabi Alonso's emergency option to fix striker injury crisis, Blues' January transfer plans and squad ditch half-time ritual",
-   "link": "https://www.dailymail.com/sport/football/article-16373903/Chelsea-striker-injury-transfers-ritual.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-   "source": "Daily Mail",
-   "group": "영국 언론",
-   "date": 1797440456000,
-   "image": "https://i.dailymail.com/1s/2026/12/16/13/113124371-0-image-a-12_1797429189492.jpg",
-   "added": 1797442545889,
-   "cat": "부상",
-   "titleKo": "첼시 내부 소식: 스트라이커 부상 위기를 극복하기 위한 사비 알론소의 비상 옵션, 첼시의 1월 이적 계획, 그리고 하프타임 의식을 포기한 선수단"
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQWU5ucU0xQUZPZjF3eFpuUUZSb1pDdUdvajdsYTZsM0hPRHNlWF83SEdNODNKZ21HSEFHX05zMEJodVp2TjJXWG1PWWprRW5yVUdmV1I5YmNLazFTSXNXVVN3VDNlcXhGUjVJOGdWcDNFeWFOUllXYkZhYzVPbnZaM3hGOA?oc=5",
-   "title": "Super Frank – Out now!",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQWU5ucU0xQUZPZjF3eFpuUUZSb1pDdUdvajdsYTZsM0hPRHNlWF83SEdNODNKZ21HSEFHX05zMEJodVp2TjJXWG1PWWprRW5yVUdmV1I5YmNLazFTSXNXVVN3VDNlcXhGUjVJOGdWcDNFeWFOUllXYkZhYzVPbnZaM3hGOA?oc=5",
-   "source": "첼시 공식",
-   "group": "공식·FotMob",
-   "date": 1797440400000,
-   "added": 1797534668426,
-   "cat": null,
-   "titleKo": "슈퍼 프랭크 – 지금 출시!"
   }
  ]
 }
