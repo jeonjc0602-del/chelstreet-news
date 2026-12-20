@@ -1,23 +1,23 @@
 {
- "updated": 1797767438430,
+ "updated": 1797769132504,
  "stats": {
   "BBC Sport": 24,
   "Sky Sports": 0,
   "talkSPORT": 3,
   "The Guardian": "실패: 403",
   "football.london": 25,
-  "Evening Standard": 4,
+  "Evening Standard": 3,
   "The Sun": 1,
   "Mirror": 1,
-  "Daily Mail": 1,
+  "Daily Mail": 3,
   "Telegraph": 7,
   "Independent": 1,
-  "Express": "실패: 403",
+  "Express": 0,
   "Sports Mole": 4,
   "CaughtOffside": 1,
   "90min": 1,
   "The Athletic": 0,
-  "구글뉴스(영어)": 55,
+  "구글뉴스(영어)": 56,
   "인터풋볼": 0,
   "풋볼리스트": 0,
   "베스트일레븐": 3,
@@ -28,7 +28,7 @@
   "Chelsea Supporters Trust": 10,
   "첼시 공식": 80,
   "FotMob": 10,
-  "이번 상대": "Aston Villa · 새 기사 58건"
+  "이번 상대": "Aston Villa · 새 기사 60건"
  },
  "match": {
   "id": "6135949337861911232",
@@ -40,6 +40,26 @@
   "kickoff": 1797883200000,
   "state": "pre",
   "items": [
+   {
+    "id": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPV1NCT1dDQktzOW5yejRMNlNvb1ZqMU90ZXE0bmpOOWdwNG5xMGg2emo2RmtjS3JmSndXUXBQaUEwTnRpdklIVU9iRVRkZjhMbGdjWWQ2VmJqdkd4U0UtcHdmZURwTmRqWl8xNUdqYWVvRXlrbnhjS19HUU1nbEkxODVCajFCaUljeWd0Ymx5VXE2b2pnTHpwQ1pzSVJUWl9zX0NfWnZGR1YtOHdF?oc=5",
+    "title": "John McGinn expects unpredictable Chelsea outing",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPV1NCT1dDQktzOW5yejRMNlNvb1ZqMU90ZXE0bmpOOWdwNG5xMGg2emo2RmtjS3JmSndXUXBQaUEwTnRpdklIVU9iRVRkZjhMbGdjWWQ2VmJqdkd4U0UtcHdmZURwTmRqWl8xNUdqYWVvRXlrbnhjS19HUU1nbEkxODVCajFCaUljeWd0Ymx5VXE2b2pnTHpwQ1pzSVJUWl9zX0NfWnZGR1YtOHdF?oc=5",
+    "source": "Aston Villa",
+    "date": 1797768168000,
+    "added": 1797769126473,
+    "tag": "상대 소식",
+    "titleKo": "존 맥긴, 예측 불허의 첼시 원정 경기를 예상하다"
+   },
+   {
+    "id": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZGtoLTJGaDc4Y1BqSUlrZ1NMUXVQN0ZrXzBCWGluRGw1U0ZoNDlyd0llVlFsbUF4STllckR4X2gzb09ZN3B4cW10QUxOV1p6YVJLYWwtZ09UaFRaeS11LW1jU0dSME9LOGdSaVVWTGRqM3FoQnlqQzVPYTNyX1JUcElidEd5YzFr?oc=5",
+    "title": "Alan Shearer gives exciting Chelsea vs Aston Villa prediction as Nicolas Jackson point made",
+    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZGtoLTJGaDc4Y1BqSUlrZ1NMUXVQN0ZrXzBCWGluRGw1U0ZoNDlyd0llVlFsbUF4STllckR4X2gzb09ZN3B4cW10QUxOV1p6YVJLYWwtZ09UaFRaeS11LW1jU0dSME9LOGdSaVVWTGRqM3FoQnlqQzVPYTNyX1JUcElidEd5YzFr?oc=5",
+    "source": "AOL.co.uk",
+    "date": 1797768000000,
+    "added": 1797769126473,
+    "tag": "라인업·팀뉴스",
+    "titleKo": "앨런 시어러, 니콜라스 잭슨의 활약에 힘입어 첼시 vs 아스톤 빌라전 흥미로운 예측 제시"
+   },
    {
     "id": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQU0E1dGdUOXFxRXdMWkFBOUZLQ0djb0RFem9DYzJWVkIxS2RrRGxJR0IyMnkxb0VfQnFKVkNKcEJ3YnU1QXBSRDVUV3RkQkR2RjdTNEQ4Ynh6QUpIVkcwZ3BxRk9JM1B4Rm5obElNaWxpSXN6ellpUHFOQ2V5QTRIelY2VXk3b3dERkFYSUF4VlJneG1CUDV4N2sxenA?oc=5",
     "title": "Chelsea vs Aston Villa Prediction: Premier League Preview",
@@ -591,6 +611,16 @@
     "titleKo": "첼시 vs 아스톤 빌라 예상 선발 명단 + FPL 팀 소식"
    },
    {
+    "id": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPemdKczFIMjMwVUhVbEozQ0t3WnEwRndFT3NHNHBScWd5d2FDYU1zdEFRRFREc2xpTVQxaTZNVjhla3RlRl9FZG5vNW9ndG5nVmZxT1Eya3NQV0F2VzhqbkYtb0VBN1J6MXZiV2VyOVJGU25nTUVUczZJNzM0aVVQck5xTnJ0dTZ6cFE?oc=5",
+    "title": "Team news for Chelsea clash",
+    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPemdKczFIMjMwVUhVbEozQ0t3WnEwRndFT3NHNHBScWd5d2FDYU1zdEFRRFREc2xpTVQxaTZNVjhla3RlRl9FZG5vNW9ndG5nVmZxT1Eya3NQV0F2VzhqbkYtb0VBN1J6MXZiV2VyOVJGU25nTUVUczZJNzM0aVVQck5xTnJ0dTZ6cFE?oc=5",
+    "source": "Aston Villa",
+    "date": 1797651631000,
+    "added": 1797769126473,
+    "tag": "라인업·팀뉴스",
+    "titleKo": "첼시와의 맞대결을 위한 팀 소식"
+   },
+   {
     "id": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOU2g4YkZPVnpFbjFESU9DUllBSFJsNHZlZ0Rnd1ZDVnEyUzFVRFdMeVB6TzN0ZkZWTFVYb2szQVoteW4tUmYyZjF1MEdPNHI4NXFaVnhWN1l2Qy1RdUtNV3FhV3BtbmJUYUN1Y0htWTBCUTRDdGJFb1d0TmhiMjBjMHZ2NWhDZE5nM29yaVEtbmpId1R0U1Bzc3VuRnNYeXJGVWJqaVJZOGk4dWIteGg5Ui1aN1hQVlJ3X3J1RHk2cw?oc=5",
     "title": "How to watch Chelsea v Aston Villa in the UK: kick-off time, live streaming and TV channels",
     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOU2g4YkZPVnpFbjFESU9DUllBSFJsNHZlZ0Rnd1ZDVnEyUzFVRFdMeVB6TzN0ZkZWTFVYb2szQVoteW4tUmYyZjF1MEdPNHI4NXFaVnhWN1l2Qy1RdUtNV3FhV3BtbmJUYUN1Y0htWTBCUTRDdGJFb1d0TmhiMjBjMHZ2NWhDZE5nM29yaVEtbmpId1R0U1Bzc3VuRnNYeXJGVWJqaVJZOGk4dWIteGg5Ui1aN1hQVlJ3X3J1RHk2cw?oc=5",
@@ -809,40 +839,34 @@
     "added": 1797605465887,
     "tag": "라인업·팀뉴스",
     "titleKo": "첼시, 애스턴 빌라전에서 세 명의 주축 선수가 부상으로 결장하며 트리플 부상 부스트를 받았습니다."
-   },
-   {
-    "id": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQc01sWGVNd2ZfSVZnXzJJS0c4T0x6RGpTeGRPal9TM3hHSlZiMlJHT2hwdVgtbUgzNlZXeGxSVDhmT1dPNVhaSmV2TXBicThrMlU2eml4LUVzVEd1MmZrLW1GdnJubmx4aEFscWxqUEZBZnh2OE5OR3M2ZGhhLXh6RUVNdXU1NERyOWloR0NxX1VIRFVq?oc=5",
-    "title": "Joao Pedro Injury Latest: Is the Chelsea forward fit to face Aston Villa?",
-    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQc01sWGVNd2ZfSVZnXzJJS0c4T0x6RGpTeGRPal9TM3hHSlZiMlJHT2hwdVgtbUgzNlZXeGxSVDhmT1dPNVhaSmV2TXBicThrMlU2eml4LUVzVEd1MmZrLW1GdnJubmx4aEFscWxqUEZBZnh2OE5OR3M2ZGhhLXh6RUVNdXU1NERyOWloR0NxX1VIRFVq?oc=5",
-    "source": "news.bet365.com",
-    "date": 1797604352000,
-    "added": 1797605465887,
-    "tag": "라인업·팀뉴스",
-    "titleKo": "주앙 페드로 부상 소식: 첼시의 공격수가 아스톤 빌라와의 경기에 출전할 수 있을까요?"
-   },
-   {
-    "id": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQc2xSbXJJTzNEekNBSURiUHNlWW9uX0ZuYkJUQ3ZHY2hGYnRMQVdsdFJwcGxmTGZSNHpSUE1Fd3k2RTRXekxySTBNTVBleE1HMXp0dHk4WUQyRmhXMFZsLTlqSTN0TjRKZ2xxMnRTMDA3SGozUWZhQ2p4ODZqZE5SN0FTc1lxUmJlbEFqSg?oc=5",
-    "title": "Aston Villa predicted XI vs Chelsea | Emery faces Alysson dilemma",
-    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQc2xSbXJJTzNEekNBSURiUHNlWW9uX0ZuYkJUQ3ZHY2hGYnRMQVdsdFJwcGxmTGZSNHpSUE1Fd3k2RTRXekxySTBNTVBleE1HMXp0dHk4WUQyRmhXMFZsLTlqSTN0TjRKZ2xxMnRTMDA3SGozUWZhQ2p4ODZqZE5SN0FTc1lxUmJlbEFqSg?oc=5",
-    "source": "Read Aston Villa",
-    "date": 1797604200000,
-    "added": 1797605465887,
-    "tag": "라인업·팀뉴스",
-    "titleKo": "애스턴 빌라 예상 선발 명단 vs 첼시 | 에메리 감독, 알리송 관련 딜레마에 직면"
-   },
-   {
-    "id": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNcjdXYWthZjE3ZWY0LXVtNzl0Ulg2T0ZlcEt5MnAtQURWWGpXOVlwQm53dUtxLTRBZDJNQXRSYzRDYmg5V2NsZmFjZGJVVjYtNlpXdnFqVU40U253dUppX2FqcEN5VGVlZkoxamdFakpFclFrZWFGWUxFOVRSNG1Sb3lhb2VxNW5OTHdZRHZzZGFPNUdJREFiUlYzckcyWkxTUW50TU5BMUxZeFVKMmpVVFl6SFM3S0t3cWlkUFk3UThlZmVhem80akl6S1ZVMzR4a3hYQVh4OG8xS3dFZ291OVdoeWY4MWxBeW1FbU5qd2c2QQ?oc=5",
-    "title": "Aston Villa transfer news, rumours and gossip: Live updates and latest on deals, signings, loans and contracts",
-    "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNcjdXYWthZjE3ZWY0LXVtNzl0Ulg2T0ZlcEt5MnAtQURWWGpXOVlwQm53dUtxLTRBZDJNQXRSYzRDYmg5V2NsZmFjZGJVVjYtNlpXdnFqVU40U253dUppX2FqcEN5VGVlZkoxamdFakpFclFrZWFGWUxFOVRSNG1Sb3lhb2VxNW5OTHdZRHZzZGFPNUdJREFiUlYzckcyWkxTUW50TU5BMUxZeFVKMmpVVFl6SFM3S0t3cWlkUFk3UThlZmVhem80akl6S1ZVMzR4a3hYQVh4OG8xS3dFZ291OVdoeWY4MWxBeW1FbU5qd2c2QQ?oc=5",
-    "source": "Sky Sports",
-    "date": 1797603776000,
-    "added": 1797629487979,
-    "tag": "상대 소식",
-    "titleKo": "애스턴 빌라 이적 소식, 루머 및 가십: 이적, 영입, 임대 및 계약에 대한 실시간 업데이트 및 최신 소식"
    }
   ]
  },
  "items": [
+  {
+   "id": "https://www.dailymail.com/sport/football/article-16374409/Emi-Martinez-Chelsea-Villa-team-mates.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+   "title": "The Emi Martinez Enigma: A pain, a wind-up, an uncomfortable team-mate... and why his Chelsea and Aston Villa managers have been happy to turn a blind eye to it all",
+   "link": "https://www.dailymail.com/sport/football/article-16374409/Emi-Martinez-Chelsea-Villa-team-mates.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+   "source": "Daily Mail",
+   "group": "영국 언론",
+   "date": 1797768251000,
+   "image": "https://i.dailymail.com/1s/2026/12/18/17/113172175-0-image-a-2_1797614449969.jpg",
+   "added": 1797769125908,
+   "cat": null,
+   "titleKo": "에미 마르티네스 수수께끼: 골칫거리, 괴롭힘, 불편한 팀 동료... 그리고 첼시와 아스톤 빌라 감독들이 왜 이 모든 것에 눈감고 싶어했는지"
+  },
+  {
+   "id": "https://www.football.london/chelsea-fc/news/alan-shearer-gives-exciting-chelsea-35075529",
+   "title": "Alan Shearer gives exciting Chelsea vs Aston Villa prediction as Nicolas Jackson point made",
+   "link": "https://www.football.london/chelsea-fc/news/alan-shearer-gives-exciting-chelsea-35075529",
+   "source": "football.london",
+   "group": "영국 언론",
+   "date": 1797768000000,
+   "image": "https://i2-prod.football.london/incoming/article34643987.ece/ALTERNATES/s615/0_Screenshot-2026-09-20-090956.jpg",
+   "added": 1797769125908,
+   "cat": null,
+   "titleKo": "앨런 시어러, 니콜라스 잭슨의 활약에 힘입어 첼시 vs 아스톤 빌라전 흥미로운 예측 발표"
+  },
   {
    "id": "https://www.caughtoffside.com/2026/12/20/chelsea-scout-ligue-1-teenager-alongside-barcelona-real-madrid/",
    "title": "Chelsea scout €40m-rated Ligue 1 teenager alongside Barcelona and Real Madrid",
@@ -4243,28 +4267,6 @@
    "added": 1797435998145,
    "cat": "오피셜",
    "titleKo": "공식 테킬라 공급업체로 선정된 Bandero"
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPSVdaUVZ2WGdvWUZuS2NGMnRUZGk2by1rUm55ZW9BWEY3Tm5uSGQzajhBa3ZTcXBaTDhyeUp6S2xFT2ZnbTdQcDZVcUF5MEJYVUJfS2hhYnNwal9zYnJybmFIYk1RbkFLSDJtemRhZmlSUEd5YkFoa1NEZmhTdE5kRFRZU1ZRRndMT1Z5em1ybUFiXzh2?oc=5",
-   "title": "Official: Wieke Kaptein signs new Chelsea FCW contract",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPSVdaUVZ2WGdvWUZuS2NGMnRUZGk2by1rUm55ZW9BWEY3Tm5uSGQzajhBa3ZTcXBaTDhyeUp6S2xFT2ZnbTdQcDZVcUF5MEJYVUJfS2hhYnNwal9zYnJybmFIYk1RbkFLSDJtemRhZmlSUEd5YkFoa1NEZmhTdE5kRFRZU1ZRRndMT1Z5em1ybUFiXzh2?oc=5",
-   "source": "Yahoo Sports",
-   "group": "영국 언론",
-   "date": 1797432914000,
-   "added": 1797433737209,
-   "cat": "오피셜",
-   "titleKo": "공식 발표: 비케 카프테인이 첼시 FCW와 새 계약 체결"
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMibkFVX3lxTE15OEdLMXQwLUw5WE9aTTVkQjBZcURiaXRRbVg1cmJoYUpNS0NrZ2ZqTXhNdXV1M0tUdlZZbWVZOEg3c093WGVicnZCUUNua1FmV3NZOW1zQ1JWeEZyaDEtRV9jY3ZqUXNrZ0F6eGRR?oc=5",
-   "title": "신라·고려 유물, 뉴욕 현대미술로 재탄생…김희경 작가 첼시서 개인전",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE15OEdLMXQwLUw5WE9aTTVkQjBZcURiaXRRbVg1cmJoYUpNS0NrZ2ZqTXhNdXV1M0tUdlZZbWVZOEg3c093WGVicnZCUUNua1FmV3NZOW1zQ1JWeEZyaDEtRV9jY3ZqUXNrZ0F6eGRR?oc=5",
-   "source": "뉴스코리아",
-   "group": "한국 언론",
-   "date": 1797432699000,
-   "added": 1797442545889,
-   "cat": null,
-   "titleKo": "신라·고려 유물, 뉴욕 현대미술로 재탄생…김희경 작가 첼시서 개인전"
   }
  ]
 }
