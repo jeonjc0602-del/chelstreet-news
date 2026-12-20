@@ -1,5 +1,5 @@
 {
- "updated": 1797764031671,
+ "updated": 1797765472137,
  "stats": {
   "BBC Sport": 24,
   "Sky Sports": 0,
@@ -17,7 +17,7 @@
   "CaughtOffside": 1,
   "90min": 1,
   "The Athletic": 0,
-  "구글뉴스(영어)": 54,
+  "구글뉴스(영어)": 55,
   "인터풋볼": 0,
   "풋볼리스트": 0,
   "베스트일레븐": 3,
@@ -28,7 +28,7 @@
   "Chelsea Supporters Trust": 10,
   "첼시 공식": 80,
   "FotMob": 10,
-  "이번 상대": "Aston Villa · 새 기사 57건"
+  "이번 상대": "Aston Villa · 새 기사 58건"
  },
  "match": {
   "id": "6135949337861911232",
@@ -41,13 +41,24 @@
   "state": "pre",
   "items": [
    {
+    "id": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQTnA2emNrYkNrcVpMelA1YTItck1jSnFKdER5SGN1OHhiTkkwcV9UN0d5amJMeG1rWEc5UFNvU09FaS1FejkxaVJNaHlwdEhOc3RTVFlUM29zMmdPNDJiWXlWZjZwMEZsc3B4c1hrclpYNHdnY2c2UWxZUzZYRnlld2pJSFJDWGNQU0NMbVlFenl1THA5REdRSmNKVFlINjNoUm1ZOHZpckoyQVNBcElpRUEwdkNBOTIxUG1N?oc=5",
+    "title": "The three individual match-ups Chelsea must win against Aston Villa",
+    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQTnA2emNrYkNrcVpMelA1YTItck1jSnFKdER5SGN1OHhiTkkwcV9UN0d5amJMeG1rWEc5UFNvU09FaS1FejkxaVJNaHlwdEhOc3RTVFlUM29zMmdPNDJiWXlWZjZwMEZsc3B4c1hrclpYNHdnY2c2UWxZUzZYRnlld2pJSFJDWGNQU0NMbVlFenl1THA5REdRSmNKVFlINjNoUm1ZOHZpckoyQVNBcElpRUEwdkNBOTIxUG1N?oc=5",
+    "source": "The Chelsea Chronicle",
+    "date": 1797764400000,
+    "added": 1797765460867,
+    "tag": "상대 소식",
+    "titleKo": "첼시가 아스톤 빌라를 상대로 승리하기 위해 이겨야 하는 세 가지 매치업"
+   },
+   {
     "id": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPOVl0dWo3MzVNME90MVVKZGtZVnhSdVhicUVJVV9pd1JucF9ZQUl6YU1FUXh1X0lycVhGcm8wNVhvTXRJd3RxY2VteHl0S0NrNkdyUkdOU0tiNHoyeTBwc0xNWkphWGMyeXRSVC1ITUs5UldEc1pyMHhpb01WVkFWcVFOanVBOGZkY1QtTGhSOGRwc0RYWmVHd3ZOZ3NQM21hMTJRWnExWTdPWFZWa1E?oc=5",
     "title": "Chelsea vs. Aston Villa head-to-head record: All-time results, wins and top scorers",
     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPOVl0dWo3MzVNME90MVVKZGtZVnhSdVhicUVJVV9pd1JucF9ZQUl6YU1FUXh1X0lycVhGcm8wNVhvTXRJd3RxY2VteHl0S0NrNkdyUkdOU0tiNHoyeTBwc0xNWkphWGMyeXRSVC1ITUs5UldEc1pyMHhpb01WVkFWcVFOanVBOGZkY1QtTGhSOGRwc0RYWmVHd3ZOZ3NQM21hMTJRWnExWTdPWFZWa1E?oc=5",
     "source": "The Pride of London",
     "date": 1797760800000,
     "added": 1797762053990,
-    "tag": "상대 소식"
+    "tag": "상대 소식",
+    "titleKo": "첼시 대 아스톤 빌라 상대 전적: 역대 결과, 승리 및 최다 득점자"
    },
    {
     "id": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQRDZMV3h0cGlRUzRsblhRcVRvaGpVVVRpTnMxdUxrc3NLNnFpTHRkQ09IZVJSa3R1Yjlkd2Z4QVpEOTYzR0tXTHlxZng0R3dXbWVxQWxkZVJuMHJnMUdXZXhIQ2pUYW5iZzV2bHZONTJLUTJMdXE5ZExrdlR0VzNJMERwUFQ3Y0ZXTWNQdkZ6eWxOM2FhWXpibnJCS2J5Z1V1WGZUUEhyZ08xYzdOejl3Ug?oc=5",
@@ -828,20 +839,21 @@
     "added": 1797605465887,
     "tag": "라인업·팀뉴스",
     "titleKo": "첼시와의 경기 관련 팀 소식"
-   },
-   {
-    "id": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOOU15SHJUSkU4VFdYTHdwZzhVWEo5V19zOWVmOHFMQ01sbHZ2UTI2MnYzQU82RWtvNGhnQTQxYmkwNG9YZVhua2R4MDloc1hLVms0Y0lhOXZlX1pjRnJlU290WWFRQU1OelZ6bGpKenhMNWFJYUJxMlY3R2Z4ZUN4R0dDY3dzZFN2QnNPalYyQUJITVlvU0IwMTZIblRYWFVUcjBDQg?oc=5",
-    "title": "Unai Emery rules players out 'for some weeks' as Aston Villa dealt blow before Chelsea",
-    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOOU15SHJUSkU4VFdYTHdwZzhVWEo5V19zOWVmOHFMQ01sbHZ2UTI2MnYzQU82RWtvNGhnQTQxYmkwNG9YZVhua2R4MDloc1hLVms0Y0lhOXZlX1pjRnJlU290WWFRQU1OelZ6bGpKenhMNWFJYUJxMlY3R2Z4ZUN4R0dDY3dzZFN2QnNPalYyQUJITVlvU0IwMTZIblRYWFVUcjBDQg?oc=5",
-    "source": "Birmingham Live",
-    "date": 1797603300000,
-    "added": 1797611969673,
-    "tag": "상대 소식",
-    "titleKo": "우나이 에메리 감독, 아스톤 빌라가 첼시전을 앞두고 타격을 입으며 선수들이 '몇 주 동안' 결장할 것이라고 밝힘"
    }
   ]
  },
  "items": [
+  {
+   "id": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNY1ZWcDZhQUYtNkotZWdsbk1BM3JGTy1CMnk3aVNDbEdXNm9JbldQS2s0OEp0dUo0ODVZRE5jVkp2OC1JSmR1SU5kYUFOUE00ZmFfbm9wcjFNS0J0SXhGVE0ycU1aOGhHbUZwelR3cUZJRzFjRGJWM2FsdEpKa05FcGhOcVhRT3JL?oc=5",
+   "title": "Chelsea vs Aston Villa Preview, prediction, injury news & lineups | Premier League 2026-27",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNY1ZWcDZhQUYtNkotZWdsbk1BM3JGTy1CMnk3aVNDbEdXNm9JbldQS2s0OEp0dUo0ODVZRE5jVkp2OC1JSmR1SU5kYUFOUE00ZmFfbm9wcjFNS0J0SXhGVE0ycU1aOGhHbUZwelR3cUZJRzFjRGJWM2FsdEpKa05FcGhOcVhRT3JL?oc=5",
+   "source": "Khel Now",
+   "group": "영국 언론",
+   "date": 1797764100000,
+   "added": 1797765458639,
+   "cat": "부상",
+   "titleKo": "첼시 vs 아스톤 빌라 경기 프리뷰, 예상, 부상 소식 및 선발 명단 | 2026-27 프리미어리그"
+  },
   {
    "id": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQaDctNUVmd3VDV3dTeEd6UE5hY3ZIRFNtVHJtRUZqMkxWQ0Q2alRGdFVQZjROem1wZUJTeHpDRGR2eldaemMySDR4cTNyUTZwdExxcjFoSldQOUxjMHFlRHlEelREaGgwS2dWOGdwbnRVMEpCemRaaGhRcTQzcmttUkx4d2I0Y1hXR2QxOFlHOXhzSGpJeGVLVg?oc=5",
    "title": "Chelsea Star of the Match against Brighton revealed! | News | Official Site",
@@ -850,7 +862,19 @@
    "group": "영국 언론",
    "date": 1797763200000,
    "added": 1797764028978,
-   "cat": "오피셜"
+   "cat": "오피셜",
+   "titleKo": "브라이턴과의 경기에서 첼시의 경기 최우수 선수(Star of the Match)가 선정되었습니다! | 뉴스 | 공식 사이트"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZXZQRDNCSFBsTDRwc1VJUHJtS3VGMHFaaWk2OGdmSUNfWlQ0TlBTaHI0cVJPeTZXWFlNMmp2cU5IMjhtRW9NTlBMbDJJNThPWTdOcm5XTE4waURFajROWjJFUDhseEd1UzhzR3QxUi02eDFwZzFOR2RIQW00UzVxREI2QXd1NVNDN3ZaQ0Jzd0VGWlNQUDdkTUlMbw?oc=5",
+   "title": "Roma now speaking to Chelsea for Jamie Bynoe-Gittens",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZXZQRDNCSFBsTDRwc1VJUHJtS3VGMHFaaWk2OGdmSUNfWlQ0TlBTaHI0cVJPeTZXWFlNMmp2cU5IMjhtRW9NTlBMbDJJNThPWTdOcm5XTE4waURFajROWjJFUDhseEd1UzhzR3QxUi02eDFwZzFOR2RIQW00UzVxREI2QXd1NVNDN3ZaQ0Jzd0VGWlNQUDdkTUlMbw?oc=5",
+   "source": "Get Italian Football News",
+   "group": "영국 언론",
+   "date": 1797763189000,
+   "added": 1797765458639,
+   "cat": null,
+   "titleKo": "로마, 현재 제이미 비노-기텐스 영입을 위해 첼시와 협상 중"
   },
   {
    "id": "https://news.google.com/rss/articles/CBMibkFVX3lxTE04U2U0Y25RaWdmZWxJNVE3SEdwYURuSEMwSWktR0NnOC1XLWV3ajBzb0Y0R09nbDBESlpYUnJmUGp5V3JId2NXRE9Lb2E2MnBPXzNObkE3a01VZU5uYjFYR0xCOWZwRkU3S3h1WkRB?oc=5",
@@ -872,7 +896,8 @@
    "date": 1797760909000,
    "image": "https://static.standard.co.uk/2026/12/20/09/2233585822..?width=1200&auto=webp&crop=3%3A2",
    "added": 1797762052219,
-   "cat": "오피셜"
+   "cat": "오피셜",
+   "titleKo": "첼시, 1월 이적 시장 전 이적 합의 완료 및 이적 확정"
   },
   {
    "id": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNdEk2TzVsQ1UwV2N4eWRQTUkwRTZwUVA5UUF0eHVkeWV4b2VRbDVuSjZYRmx1bDM2eHJrZjFTUlNacWJ1QjZrLXlRNEtPU0pXMkJyZ0FQeE1UeGNYSkZORjlYWUMxUi1qMVVyeGJYazNVRWNKSTRyZWtRQ0hWWF9UQzd5TDYyY3U2a0RDaWYwY2FOQ0hucUwxdE16dWNvOFdDYVVJ?oc=5",
@@ -882,7 +907,8 @@
    "group": "영국 언론",
    "date": 1797760392000,
    "added": 1797762052219,
-   "cat": null
+   "cat": null,
+   "titleKo": "첼시와 뉴캐슬, 존 스톤스 영입을 위한 5파전 경쟁에 합류"
   },
   {
    "id": "https://www.football.london/chelsea-fc/news/cole-palmer-morgan-rogers-handed-35073878",
@@ -907,6 +933,17 @@
    "added": 1797756320794,
    "cat": "이적",
    "titleKo": "이적 시장 소식 실시간: 아스널, 새로운 스트라이커 영입 협상 중, 누사 관련 반전; 맨유, 전력 강화; 첼시, 리버풀 관련 최신 소식"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOdklOcm5rcE5zM3ZqTC02dXIxcnoycE9UQndVUDk4dHRuRFA3MERQZGpURmxFS1dzbll5V0JXYnptQjI1UW5RMi1mV2l3eHpReWw0NHhlRm9fN3pKc2RJbnFBeUJacFY4dnI4d2JVNlkzdDBuOHBhTDNidDFYQWhlbEtrQV9WOGR5LTVzd0hvblRXXzJsU2c?oc=5",
+   "title": "Alonso on adapting to face unique Villa challenge",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOdklOcm5rcE5zM3ZqTC02dXIxcnoycE9UQndVUDk4dHRuRFA3MERQZGpURmxFS1dzbll5V0JXYnptQjI1UW5RMi1mV2l3eHpReWw0NHhlRm9fN3pKc2RJbnFBeUJacFY4dnI4d2JVNlkzdDBuOHBhTDNidDFYQWhlbEtrQV9WOGR5LTVzd0hvblRXXzJsU2c?oc=5",
+   "source": "첼시 공식",
+   "group": "공식·FotMob",
+   "date": 1797753600000,
+   "added": 1797765458640,
+   "cat": null,
+   "titleKo": "알론소, 아스톤 빌라라는 특별한 도전에 적응하기"
   },
   {
    "id": "https://chelsea.news/2026/12/chelsea-women-win-2-1-at-brighton-to-go-seven-clear-before-the-winter-break/",
@@ -1104,6 +1141,17 @@
    "titleKo": "첼시 대 아스톤 빌라: 골을 기대하고 16/1 베트 빌더로 월요일 빅매치를 즐기세요"
   },
   {
+   "id": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPNTFOb0MwbFEzOXoyLTRXR3lBT1ZMZ3EwbmR0S3VjcE5UaG9ZbmNGNy1GaV9pLVU0NmJrcFhocE05N1dqTER0bjlDX1BUd01Bc29Lb2I0Q3dKd2N3MnRtQ1hwODNjckNfUWJUNDFSNDV6QnB2OHB5clZVdWhBT0VyUXkxTlBNNGEzUndPMXFicDBSYzRqZjl2MkNvSUxJVFpnQ1dEQXdsdExFYTBxSWw2dnhldE5rRmJramZINHpB?oc=5",
+   "title": "How Aston Villa can get last laugh over Emi Martinez as Chelsea issues highlighted",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPNTFOb0MwbFEzOXoyLTRXR3lBT1ZMZ3EwbmR0S3VjcE5UaG9ZbmNGNy1GaV9pLVU0NmJrcFhocE05N1dqTER0bjlDX1BUd01Bc29Lb2I0Q3dKd2N3MnRtQ1hwODNjckNfUWJUNDFSNDV6QnB2OHB5clZVdWhBT0VyUXkxTlBNNGEzUndPMXFicDBSYzRqZjl2MkNvSUxJVFpnQ1dEQXdsdExFYTBxSWw2dnhldE5rRmJramZINHpB?oc=5",
+   "source": "Villa News",
+   "group": "영국 언론",
+   "date": 1797699600000,
+   "added": 1797765458639,
+   "cat": null,
+   "titleKo": "첼시의 문제점이 부각되면서 아스톤 빌라가 에미 마르티네스를 두고 마지막에 웃을 수 있는 방법"
+  },
+  {
    "id": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPY1pyTnJ2eXVWTHJpb2FsQ2NSb1R6bzZEaTc0UEdQSHRPbFRocFZrUXM5VF9ETUVYYTZLekxyRHNDakNwMlJYM3d5SG1uRDk0SmFVWDdpVWQza25XRTdpMXZFeXk0MDZKWXhFMHN1Q0s5LVdfZm1YaXY4UjRHc1VCN2R1VDBuVExXOGdKRm1NRldyb3NMVjUw?oc=5",
    "title": "Blues looking to continue fine Monday night record",
    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPY1pyTnJ2eXVWTHJpb2FsQ2NSb1R6bzZEaTc0UEdQSHRPbFRocFZrUXM5VF9ETUVYYTZLekxyRHNDakNwMlJYM3d5SG1uRDk0SmFVWDdpVWQza25XRTdpMXZFeXk0MDZKWXhFMHN1Q0s5LVdfZm1YaXY4UjRHc1VCN2R1VDBuVExXOGdKRm1NRldyb3NMVjUw?oc=5",
@@ -1157,7 +1205,8 @@
    "group": "영국 언론",
    "date": 1797692590000,
    "added": 1797764028978,
-   "cat": null
+   "cat": null,
+   "titleKo": "첼시, 브라이턴을 2-1로 꺾고 WSL 무패 행진 이어가"
   },
   {
    "id": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNdkVsRWMxcXlHTnJuZ2gybFo4b1JhTU9HcDhNdWpnYmc3Tl9SdFRFaHdReVlxc0VWNm1zeXdFcEhrNEJET3FOYklCVkhzWWVPVUdnS05aSW1SLW94akRZc09LMUtyd2plcUNmN19rRUxYc2VpSlhyUk8yMmtsbXA3dkh0MHNELTV2bEVRbldnVFBUMElLYWc?oc=5",
@@ -4215,53 +4264,6 @@
    "added": 1797437919284,
    "cat": null,
    "titleKo": "보도: 인터밀란, 도르트문트와 첼시 출신 미드필더 추우에메카 영입 제안"
-  },
-  {
-   "id": "https://www.mirror.co.uk/sport/football/news/elliot-anderson-moment-during-man-37984430",
-   "title": "Elliot Anderson moment during Man City vs Chelsea named as best of the weekend",
-   "link": "https://www.mirror.co.uk/sport/football/news/elliot-anderson-moment-during-man-37984430",
-   "source": "Mirror",
-   "group": "영국 언론",
-   "date": 1797430791000,
-   "image": "https://i2-prod.mirror.co.uk/incoming/article37984478.ece/ALTERNATES/s615/0_Manchester-City-v-Chelsea-FC-Premier-League-202627.jpg",
-   "added": 1797433737209,
-   "cat": null,
-   "titleKo": "맨체스터 시티와 첼시의 경기에서 엘리엇 앤더슨이 보여준 순간이 주말 최고의 순간으로 선정되었습니다."
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQaEtZanVtVEtLODR2VnBhblZQalZ6cWdfclRiSy1Ia3JKZk1ZYnc3U0xGREpfemhteGo4cm1JNDNURVAxY1RVblp4dHZIaVluR0FxV0FfWGd3TXpQc242Tk80NUtEMVB5eVNhOVdXNHdGRndoc1A0UFhhenp5b2pEeV84bmxxeXRtSUZIdkhFbU1EVEVHV3dORHQteGdCTmxYSDI5MHUwZzFFZEpsblVYVVQ4Sm51NHN2YjhKSzJVWWNCUWF4MXBTTWtR?oc=5",
-   "title": "Chelsea face January raid that could gift Alonso his two top transfer targets",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQaEtZanVtVEtLODR2VnBhblZQalZ6cWdfclRiSy1Ia3JKZk1ZYnc3U0xGREpfemhteGo4cm1JNDNURVAxY1RVblp4dHZIaVluR0FxV0FfWGd3TXpQc242Tk80NUtEMVB5eVNhOVdXNHdGRndoc1A0UFhhenp5b2pEeV84bmxxeXRtSUZIdkhFbU1EVEVHV3dORHQteGdCTmxYSDI5MHUwZzFFZEpsblVYVVQ4Sm51NHN2YjhKSzJVWWNCUWF4MXBTTWtR?oc=5",
-   "source": "FootballTransfers.com",
-   "group": "영국 언론",
-   "date": 1797430140000,
-   "added": 1797493714061,
-   "cat": "이적",
-   "titleKo": "첼시, 1월 이적 시장에서 알론소 감독에게 두 명의 주요 영입 대상을 선사할 수 있는 대대적인 영입 활동을 앞두고 있음"
-  },
-  {
-   "id": "https://www.bbc.co.uk/sport/football/articles/c1kx39230dzo?at_medium=RSS&at_campaign=rss",
-   "title": "When is the EFL Cup semi-final draw?",
-   "link": "https://www.bbc.co.uk/sport/football/articles/c1kx39230dzo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "group": "영국 언론",
-   "date": 1797429759000,
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/71fa/live/dc712160-a09c-11f1-8a1f-314a01485cf4.jpg",
-   "added": 1797430858686,
-   "cat": null,
-   "titleKo": "EFL컵 준결승 대진 추첨은 언제인가요?"
-  },
-  {
-   "id": "https://www.skysports.com/football/news/11095/13624483/liverpool-transfer-news-club-interested-in-monaco-midfielder-lamine-camara-ahead-of-january-window",
-   "title": "Liverpool eye Monaco midfielder previously targeted by Chelsea",
-   "link": "https://www.skysports.com/football/news/11095/13624483/liverpool-transfer-news-club-interested-in-monaco-midfielder-lamine-camara-ahead-of-january-window",
-   "source": "Sky Sports",
-   "group": "영국 언론",
-   "date": 1797429600000,
-   "image": "https://e1.365dm.com/26/09/1920x1080/skysports-lamine-camara-monaco_7338521.jpg?20260902095102",
-   "added": 1797433737209,
-   "cat": "이적",
-   "titleKo": "리버풀, 첼시가 관심을 보였던 AS 모나코 미드필더 영입 추진"
   }
  ]
 }
