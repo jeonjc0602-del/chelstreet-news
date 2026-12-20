@@ -1,23 +1,23 @@
 {
- "updated": 1797778036607,
+ "updated": 1797780275849,
  "stats": {
   "BBC Sport": 24,
   "Sky Sports": 0,
-  "talkSPORT": 3,
+  "talkSPORT": "실패: 기사 목록 없음",
   "The Guardian": "실패: 403",
   "football.london": 25,
-  "Evening Standard": 3,
+  "Evening Standard": 2,
   "The Sun": 1,
   "Mirror": 1,
   "Daily Mail": 3,
   "Telegraph": 7,
-  "Independent": 1,
-  "Express": "실패: 403",
+  "Independent": 2,
+  "Express": 0,
   "Sports Mole": 5,
   "CaughtOffside": 1,
   "90min": 1,
   "The Athletic": 0,
-  "구글뉴스(영어)": 57,
+  "구글뉴스(영어)": 58,
   "인터풋볼": 0,
   "풋볼리스트": 0,
   "베스트일레븐": 3,
@@ -27,8 +27,8 @@
   "The Chelsea Blog": 10,
   "Chelsea Supporters Trust": 10,
   "첼시 공식": 80,
-  "FotMob": 10,
-  "이번 상대": "Aston Villa · 새 기사 56건"
+  "FotMob": "실패: 403",
+  "이번 상대": "Aston Villa · 새 기사 53건"
  },
  "match": {
   "id": "6135949337861911232",
@@ -844,6 +844,28 @@
  },
  "items": [
   {
+   "id": "https://www.talkchelsea.net/news/alonsos-chelsea-behind-contes-team-one-stat/",
+   "title": "Xabi Alonso’s Chelsea behind only Antonio Conte’s team in one stat that tells you their strategy",
+   "link": "https://www.talkchelsea.net/news/alonsos-chelsea-behind-contes-team-one-stat/",
+   "source": "Talk Chelsea",
+   "group": "팬 블로그",
+   "date": 1797778800000,
+   "image": "https://icdn.talkchelsea.net/wp-content/uploads/2026/12/Getty-Images-22-414x280.jpg",
+   "added": 1797780273281,
+   "cat": null
+  },
+  {
+   "id": "https://www.independent.co.uk/sport/football/man-city-everton-result-wsl-arsenal-charlton-athletic-b3105926.html",
+   "title": "Manchester City thrash Everton to keep pressure on WSL leaders Chelsea",
+   "link": "https://www.independent.co.uk/sport/football/man-city-everton-result-wsl-arsenal-charlton-athletic-b3105926.html",
+   "source": "Independent",
+   "group": "영국 언론",
+   "date": 1797777789000,
+   "image": "https://static.independent.co.uk/2026/12/20/14/2026-12-20T121243Z_1748408011_UP1EMCK0XX5KB_RTRMADP_3_SOCCER-ENGLAND-MCI-EVE.JPG?width=1200&auto=webp&trim=33%2C0%2C33%2C0",
+   "added": 1797780273281,
+   "cat": null
+  },
+  {
    "id": "https://news.google.com/rss/articles/CBMitAFBVV95cUxONG9nS2Q0VlZseDlsSVYzVklFei1SUXc3cGE5cndKNGFlWC1uTDZxd2dieHQ1MkM1b3N5OWRqcmJhd25OOEFBR1pFMGgxeWxhOHlDUmtvQXduYm00SW43NTh5QlIyZW1NNjRVNTVkQ3laTUN5V1lQSkxJSWM5WjdjYW5pYkNiSkdGN0FhdEh0ajZyWnNkcDJZWWVoMjdMc0VaN28xTGo0NngzcGY5Y1dycjZwUnY?oc=5",
    "title": "Moises Caicedo's message to Chelsea fans ahead of final home game of 2026 | News | Official Site",
    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxONG9nS2Q0VlZseDlsSVYzVklFei1SUXc3cGE5cndKNGFlWC1uTDZxd2dieHQ1MkM1b3N5OWRqcmJhd25OOEFBR1pFMGgxeWxhOHlDUmtvQXduYm00SW43NTh5QlIyZW1NNjRVNTVkQ3laTUN5V1lQSkxJSWM5WjdjYW5pYkNiSkdGN0FhdEh0ajZyWnNkcDJZWWVoMjdMc0VaN28xTGo0NngzcGY5Y1dycjZwUnY?oc=5",
@@ -865,6 +887,16 @@
    "added": 1797775283170,
    "cat": "이적",
    "titleKo": "첼시 이적 소식: 10대 골키퍼 프레디 베르날, 임대 이적 확정"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNM25UZE5yNjVMVGRfbXl6emRGWEl1dzZna2Y3QThKanJhb1d3dm1YUENsYzVDT2VvdUZsakpFRlVLUGRndnhhTFVLeWh4OW5aRVV6aDBMaTVNQ0hXR0hlNDhGbjJJRFMxaW9vc25SSjhRUGxpZ01FZS0zTUxYMXd3VWFQTXNPYjZwX2xsNS1td2JzTmNaVHhvb3Y2Tjd2VnprbXfSAacBQVVfeXFMTmVKdEpEYUlNWHB4WmJONldES2FsNlhoa0xENmtnM0FNMGRjQnhsZG1lVmVYRXV4VXNrTFhGMDBHclp1X1JQc0p3TGgtSnJvbEdnRkJEVVBZTHpiSGVUQlB3a0FQRDJKZmZScmZaLWI4YW1uUGRZU1lsMnZKaVRTYmlYLU9VX3V6YWlWM1IwaFVRTXhCV3BPZWN0V3Nha1p0OTZUbmFvTDg?oc=5",
+   "title": "Alonso warns Chelsea of unique challenge against Aston Villa",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNM25UZE5yNjVMVGRfbXl6emRGWEl1dzZna2Y3QThKanJhb1d3dm1YUENsYzVDT2VvdUZsakpFRlVLUGRndnhhTFVLeWh4OW5aRVV6aDBMaTVNQ0hXR0hlNDhGbjJJRFMxaW9vc25SSjhRUGxpZ01FZS0zTUxYMXd3VWFQTXNPYjZwX2xsNS1td2JzTmNaVHhvb3Y2Tjd2VnprbXfSAacBQVVfeXFMTmVKdEpEYUlNWHB4WmJONldES2FsNlhoa0xENmtnM0FNMGRjQnhsZG1lVmVYRXV4VXNrTFhGMDBHclp1X1JQc0p3TGgtSnJvbEdnRkJEVVBZTHpiSGVUQlB3a0FQRDJKZmZScmZaLWI4YW1uUGRZU1lsMnZKaVRTYmlYLU9VX3V6YWlWM1IwaFVRTXhCV3BPZWN0V3Nha1p0OTZUbmFvTDg?oc=5",
+   "source": "Tribuna.com",
+   "group": "영국 언론",
+   "date": 1797770541000,
+   "added": 1797780273281,
+   "cat": null
   },
   {
    "id": "https://www.dailymail.com/sport/football/article-16374409/Emi-Martinez-Chelsea-Villa-team-mates.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
@@ -901,6 +933,16 @@
    "added": 1797767431271,
    "cat": null,
    "titleKo": "첼시, 바르셀로나 및 레알 마드리드와 함께 4천만 유로 가치의 리그 1 청소년 선수 스카우트"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPTTIyQlkzZUFFLTZNYnJNUkxYbFcwZEdBcFEzZWhUR3pEeDRBbTB6dktXWlRHc2J0MEdUR1YwTURlU05reGZUU0FCclJvTXh0UmZmLVdZVTV2QTNiOWpGSUZUbHNHaHRzRy1aYW9QdzZwMGh1Y3hXbnl3emtqRHkyWFlST1lDelN0aVAxYQ?oc=5",
+   "title": "Chelsea - Manchester City",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPTTIyQlkzZUFFLTZNYnJNUkxYbFcwZEdBcFEzZWhUR3pEeDRBbTB6dktXWlRHc2J0MEdUR1YwTURlU05reGZUU0FCclJvTXh0UmZmLVdZVTV2QTNiOWpGSUZUbHNHaHRzRy1aYW9QdzZwMGh1Y3hXbnl3emtqRHkyWFlST1lDelN0aVAxYQ?oc=5",
+   "source": "Flashscore.com",
+   "group": "영국 언론",
+   "date": 1797766963000,
+   "added": 1797780273281,
+   "cat": null
   },
   {
    "id": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOcUVFVnFROTVENk5IOVh4d3FadzlUN1dRN3RLQmhmdG1wa0dZY2wyYjlIMXVwMEZNdkR6UllSb3ZsZnBNWlBUc0lGRldYYUcyZXk1bmlxVUpOOW9Ua1E3MURfNk5Jd2dTaF9nb0pwNUs2LTl6U3M1Qm01OUhrUEs3THA2b19QeTMyZTJxWWJmQkNEcDlUazEzNm1B?oc=5",
@@ -4222,51 +4264,6 @@
    "added": 1797534668426,
    "cat": null,
    "titleKo": "슈퍼 프랭크 – 지금 출시!"
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1SSjQ3c1Jxb29MSGdnbDFjTGxpUEl0dlF2NkIzaDhjV1pSalRKNWpDSWZTa29JU0VLQU1vdndYME5ycjdXNDNvalpLV1Nydmc?oc=5",
-   "title": "OH Leuven face Chelsea in Women's Champions League with Van den Abbeel expecting last match",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1SSjQ3c1Jxb29MSGdnbDFjTGxpUEl0dlF2NkIzaDhjV1pSalRKNWpDSWZTa29JU0VLQU1vdndYME5ycjdXNDNvalpLV1Nydmc?oc=5",
-   "source": "懂球帝",
-   "group": "영국 언론",
-   "date": 1797439860000,
-   "added": 1797449318579,
-   "cat": null,
-   "titleKo": "OH 뢰벤, 여자 챔피언스리그에서 첼시와 맞붙다. 반 덴 아벨은 마지막 경기를 기대하고 있다."
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNREo3UzJQZlFOQVQwWG5vRkNlZWhaaVhEekxRZ3BSR3lNUzdtUEZHVUNOeUpKYko5dDdkZkE0a3FBSE9qYlB6NmFNVi10bUNlX1p5ejRKcjM0R0hGWUtZbjZMbDlmSWQ2cnJiR0RYb2ZxUlctU0JiSFBydmhzSWVOdjNFOGFSOHZEX25hZmgxYmxTTmNULXFNbTkxRWNrY3dlWFpR?oc=5",
-   "title": "Arsenal and Chelsea boost as easiest festive fixture schedules ranked",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNREo3UzJQZlFOQVQwWG5vRkNlZWhaaVhEekxRZ3BSR3lNUzdtUEZHVUNOeUpKYko5dDdkZkE0a3FBSE9qYlB6NmFNVi10bUNlX1p5ejRKcjM0R0hGWUtZbjZMbDlmSWQ2cnJiR0RYb2ZxUlctU0JiSFBydmhzSWVOdjNFOGFSOHZEX25hZmgxYmxTTmNULXFNbTkxRWNrY3dlWFpR?oc=5",
-   "source": "London Evening Standard",
-   "group": "영국 언론",
-   "date": 1797438807000,
-   "added": 1797449318579,
-   "cat": null,
-   "titleKo": "아스널과 첼시, 연말연시 일정 순위에서 가장 쉬운 일정으로 유리한 고지 점령"
-  },
-  {
-   "id": "https://www.standard.co.uk/sport/football/arsenal-fc-chelsea-tottenham-festive-fixtures-b1309244.html",
-   "title": "Arsenal and Chelsea boost but trouble for Tottenham as easiest festive fixture schedules ranked",
-   "link": "https://www.standard.co.uk/sport/football/arsenal-fc-chelsea-tottenham-festive-fixtures-b1309244.html",
-   "source": "Evening Standard",
-   "group": "영국 언론",
-   "date": 1797438807000,
-   "image": "https://static.standard.co.uk/2026/12/16/15/53/tottenhamarsenalchelseamanchesterunited.jpeg?width=1200&auto=webp&crop=3%3A2",
-   "added": 1797440516148,
-   "cat": null,
-   "titleKo": "아스널과 첼시의 상승세, 토트넘의 어려움 - 연말연시 경기 일정 난이도 순위"
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5qMkxaRi00Y21CQWJpYVBja3FfdkxDR1ZaQlRycUFNa3R4cjhIbkdJRUZZS2NISFE0UVpjQkdQakgyd2QzZjd4QVFBQ2h4Qmo0RlBSdDlhbWFNWWlCczRkWWlrZjRJY0FkYllMTTFmOThMVTFKNTdxWkFR?oc=5",
-   "title": "- Chelsea Football Club",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5qMkxaRi00Y21CQWJpYVBja3FfdkxDR1ZaQlRycUFNa3R4cjhIbkdJRUZZS2NISFE0UVpjQkdQakgyd2QzZjd4QVFBQ2h4Qmo0RlBSdDlhbWFNWWlCczRkWWlrZjRJY0FkYllMTTFmOThMVTFKNTdxWkFR?oc=5",
-   "source": "첼시 공식",
-   "group": "공식·FotMob",
-   "date": 1797434327000,
-   "added": 1797515154200,
-   "cat": null,
-   "titleKo": "- 첼시 축구 클럽"
   }
  ]
 }
