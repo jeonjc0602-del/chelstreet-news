@@ -1,5 +1,5 @@
 {
- "updated": 1797765472137,
+ "updated": 1797767438430,
  "stats": {
   "BBC Sport": 24,
   "Sky Sports": 0,
@@ -7,12 +7,12 @@
   "The Guardian": "실패: 403",
   "football.london": 25,
   "Evening Standard": 4,
-  "The Sun": 0,
+  "The Sun": 1,
   "Mirror": 1,
   "Daily Mail": 1,
   "Telegraph": 7,
   "Independent": 1,
-  "Express": 0,
+  "Express": "실패: 403",
   "Sports Mole": 4,
   "CaughtOffside": 1,
   "90min": 1,
@@ -21,7 +21,7 @@
   "인터풋볼": 0,
   "풋볼리스트": 0,
   "베스트일레븐": 3,
-  "구글뉴스(한국어)": 10,
+  "구글뉴스(한국어)": 9,
   "Talk Chelsea": 10,
   "Chelsea News": 10,
   "The Chelsea Blog": 10,
@@ -40,6 +40,16 @@
   "kickoff": 1797883200000,
   "state": "pre",
   "items": [
+   {
+    "id": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQU0E1dGdUOXFxRXdMWkFBOUZLQ0djb0RFem9DYzJWVkIxS2RrRGxJR0IyMnkxb0VfQnFKVkNKcEJ3YnU1QXBSRDVUV3RkQkR2RjdTNEQ4Ynh6QUpIVkcwZ3BxRk9JM1B4Rm5obElNaWxpSXN6ellpUHFOQ2V5QTRIelY2VXk3b3dERkFYSUF4VlJneG1CUDV4N2sxenA?oc=5",
+    "title": "Chelsea vs Aston Villa Prediction: Premier League Preview",
+    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQU0E1dGdUOXFxRXdMWkFBOUZLQ0djb0RFem9DYzJWVkIxS2RrRGxJR0IyMnkxb0VfQnFKVkNKcEJ3YnU1QXBSRDVUV3RkQkR2RjdTNEQ4Ynh6QUpIVkcwZ3BxRk9JM1B4Rm5obElNaWxpSXN6ellpUHFOQ2V5QTRIelY2VXk3b3dERkFYSUF4VlJneG1CUDV4N2sxenA?oc=5",
+    "source": "Opta Analyst",
+    "date": 1797765860000,
+    "added": 1797767432775,
+    "tag": "라인업·팀뉴스",
+    "titleKo": "첼시 vs 아스톤 빌라 경기 예측: 프리미어리그 프리뷰"
+   },
    {
     "id": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQTnA2emNrYkNrcVpMelA1YTItck1jSnFKdER5SGN1OHhiTkkwcV9UN0d5amJMeG1rWEc5UFNvU09FaS1FejkxaVJNaHlwdEhOc3RTVFlUM29zMmdPNDJiWXlWZjZwMEZsc3B4c1hrclpYNHdnY2c2UWxZUzZYRnlld2pJSFJDWGNQU0NMbVlFenl1THA5REdRSmNKVFlINjNoUm1ZOHZpckoyQVNBcElpRUEwdkNBOTIxUG1N?oc=5",
     "title": "The three individual match-ups Chelsea must win against Aston Villa",
@@ -829,20 +839,45 @@
     "added": 1797629487979,
     "tag": "상대 소식",
     "titleKo": "애스턴 빌라 이적 소식, 루머 및 가십: 이적, 영입, 임대 및 계약에 대한 실시간 업데이트 및 최신 소식"
-   },
-   {
-    "id": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPemdKczFIMjMwVUhVbEozQ0t3WnEwRndFT3NHNHBScWd5d2FDYU1zdEFRRFREc2xpTVQxaTZNVjhla3RlRl9FZG5vNW9ndG5nVmZxT1Eya3NQV0F2VzhqbkYtb0VBN1J6MXZiV2VyOVJGU25nTUVUczZJNzM0aVVQck5xTnJ0dTZ6cFE?oc=5",
-    "title": "Team news for Chelsea clash",
-    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPemdKczFIMjMwVUhVbEozQ0t3WnEwRndFT3NHNHBScWd5d2FDYU1zdEFRRFREc2xpTVQxaTZNVjhla3RlRl9FZG5vNW9ndG5nVmZxT1Eya3NQV0F2VzhqbkYtb0VBN1J6MXZiV2VyOVJGU25nTUVUczZJNzM0aVVQck5xTnJ0dTZ6cFE?oc=5",
-    "source": "Aston Villa",
-    "date": 1797603424000,
-    "added": 1797605465887,
-    "tag": "라인업·팀뉴스",
-    "titleKo": "첼시와의 경기 관련 팀 소식"
    }
   ]
  },
  "items": [
+  {
+   "id": "https://www.caughtoffside.com/2026/12/20/chelsea-scout-ligue-1-teenager-alongside-barcelona-real-madrid/",
+   "title": "Chelsea scout €40m-rated Ligue 1 teenager alongside Barcelona and Real Madrid",
+   "link": "https://www.caughtoffside.com/2026/12/20/chelsea-scout-ligue-1-teenager-alongside-barcelona-real-madrid/",
+   "source": "CaughtOffside",
+   "group": "영국 언론",
+   "date": 1797767221000,
+   "image": "https://icdn.caughtoffside.com/2026/12/COS-FeaturedHero-Image-Templates-60.jpg",
+   "added": 1797767431271,
+   "cat": null,
+   "titleKo": "첼시, 바르셀로나 및 레알 마드리드와 함께 4천만 유로 가치의 리그 1 청소년 선수 스카우트"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOcUVFVnFROTVENk5IOVh4d3FadzlUN1dRN3RLQmhmdG1wa0dZY2wyYjlIMXVwMEZNdkR6UllSb3ZsZnBNWlBUc0lGRldYYUcyZXk1bmlxVUpOOW9Ua1E3MURfNk5Jd2dTaF9nb0pwNUs2LTl6U3M1Qm01OUhrUEs3THA2b19QeTMyZTJxWWJmQkNEcDlUazEzNm1B?oc=5",
+   "title": "Xabi Alonso 'informs Chelsea chiefs of top two targets ahead of January market'",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOcUVFVnFROTVENk5IOVh4d3FadzlUN1dRN3RLQmhmdG1wa0dZY2wyYjlIMXVwMEZNdkR6UllSb3ZsZnBNWlBUc0lGRldYYUcyZXk1bmlxVUpOOW9Ua1E3MURfNk5Jd2dTaF9nb0pwNUs2LTl6U3M1Qm01OUhrUEs3THA2b19QeTMyZTJxWWJmQkNEcDlUazEzNm1B?oc=5",
+   "source": "The Irish Sun",
+   "group": "영국 언론",
+   "date": 1797766376000,
+   "added": 1797767431271,
+   "cat": "이적",
+   "titleKo": "사비 알론소, 1월 이적 시장을 앞두고 첼시 구단 수뇌부에 최우선 영입 대상 2명을 알리다"
+  },
+  {
+   "id": "https://www.thesun.co.uk/sport/41459703/xabi-alonso-chelsea-transfer-news-alex-scott-bournemouth/",
+   "title": "Xabi Alonso ‘informs Chelsea sporting directors of top two targets ahead of January transfer window’",
+   "link": "https://www.thesun.co.uk/sport/41459703/xabi-alonso-chelsea-transfer-news-alex-scott-bournemouth/",
+   "source": "The Sun",
+   "group": "영국 언론",
+   "date": 1797766236000,
+   "image": "https://www.thesun.co.uk/wp-content%2Fuploads%2F2026%2F12%2Fcrop-41459986.jpg?quality%3D90%26strip%3Dall%261797766221%261797766221",
+   "added": 1797767431271,
+   "cat": "이적",
+   "titleKo": "사비 알론소, 1월 이적 시장을 앞두고 첼시 스포츠 디렉터들에게 최우선 영입 대상 2명을 알리다"
+  },
   {
    "id": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNY1ZWcDZhQUYtNkotZWdsbk1BM3JGTy1CMnk3aVNDbEdXNm9JbldQS2s0OEp0dUo0ODVZRE5jVkp2OC1JSmR1SU5kYUFOUE00ZmFfbm9wcjFNS0J0SXhGVE0ycU1aOGhHbUZwelR3cUZJRzFjRGJWM2FsdEpKa05FcGhOcVhRT3JL?oc=5",
    "title": "Chelsea vs Aston Villa Preview, prediction, injury news & lineups | Premier League 2026-27",
@@ -1370,6 +1405,17 @@
    "image": "https://cdn.besteleven.com/news/photo/202612/315031_247455_2618.jpg"
   },
   {
+   "id": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPdl9PZEpwZFBBRS1SVkRhZ3dEdVpZSWNLVHJtdDNUcS1PRlJiVEtjM09QZTA4RVkyQWQ2Y2JSUUYxUHdNcWM2MlgzaVlkOVV6WEtENGxURVExZE9oRUtyR2tzLVJzV3pTcFF0VkQ1c1lRdnVMdEpac3NNNjdqa0hRaFQ3bFRfcHVfNUJ3cnlZUHJKQWtCem1RRGxwVDA2c1YwLXpwV3JOUi1Lb2FoeWNlZ0NPQllCQmd1YUZWYXd0aWN0RmdMU0hDMktXOE5vVmsyZV82UzBGVDdHUQ?oc=5",
+   "title": "Brighton Women vs Chelsea Women: Wieke Kaptein opens the scoring for Chelsea with cool finish",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPdl9PZEpwZFBBRS1SVkRhZ3dEdVpZSWNLVHJtdDNUcS1PRlJiVEtjM09QZTA4RVkyQWQ2Y2JSUUYxUHdNcWM2MlgzaVlkOVV6WEtENGxURVExZE9oRUtyR2tzLVJzV3pTcFF0VkQ1c1lRdnVMdEpac3NNNjdqa0hRaFQ3bFRfcHVfNUJ3cnlZUHJKQWtCem1RRGxwVDA2c1YwLXpwV3JOUi1Lb2FoeWNlZ0NPQllCQmd1YUZWYXd0aWN0RmdMU0hDMktXOE5vVmsyZV82UzBGVDdHUQ?oc=5",
+   "source": "Sky Sports",
+   "group": "영국 언론",
+   "date": 1797685576000,
+   "added": 1797767431271,
+   "cat": null,
+   "titleKo": "브라이턴 여자팀 vs 첼시 여자팀: 비케 카프테인이 침착한 마무리로 첼시의 선제골을 넣었습니다."
+  },
+  {
    "id": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOVGRQOTdWWVlacWFvdnFPS25FZGtuelVJRDZMVEdZZzhodklkV2FDNXZSM1dWQk5hZFdDUnlmWk9hS0VrcnRNN042bTg1Q3ZOSjcwRC01MDRaVUxzdkw2RUZ6Y3hEYkpFdXlqbkZSazN5UWxvMEJRNU1lbWxDNXdYVjI0OU5rbjBVQ3NCelRYcFI2alM4bldxbWhaZFlrMTJNdGphbi1xa3E3SnFmWVlsaEJlcEsyMDczZXd5dFdMWnZFR0NNblh3dlpNNVBJRE9OM0VZZFg1ejBST2c?oc=5",
    "title": "Brighton Women vs Chelsea Women! WSL score updates, news, lineups and how to watch or stream",
    "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOVGRQOTdWWVlacWFvdnFPS25FZGtuelVJRDZMVEdZZzhodklkV2FDNXZSM1dWQk5hZFdDUnlmWk9hS0VrcnRNN042bTg1Q3ZOSjcwRC01MDRaVUxzdkw2RUZ6Y3hEYkpFdXlqbkZSazN5UWxvMEJRNU1lbWxDNXdYVjI0OU5rbjBVQ3NCelRYcFI2alM4bldxbWhaZFlrMTJNdGphbi1xa3E3SnFmWVlsaEJlcEsyMDczZXd5dFdMWnZFR0NNblh3dlpNNVBJRE9OM0VZZFg1ejBST2c?oc=5",
@@ -1654,6 +1700,17 @@
    "added": 1797665961117,
    "cat": null,
    "titleKo": "주앙 페드로 영입 합의 및 에스테바오 영입 결정 - 아스톤 빌라전 첼시 선발 명단"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQZmFBdzNvZEU5ejN0TmM5T0pRd1FacFdBTmxmQmZPR1BqRU5aZGM1MUVuVGtNLTRIN1N3RVJ3eXBMU3Q3U2FaWld2WVhkTHlHOXBFMUs0dG1ZOFNhc24xNWRxaHFIekUzdlhfR1VlTUh5NURDQVlmYU95YmRuTUZNRkhneFhaa3c?oc=5",
+   "title": "Chelsea Talking Points: Alonso’s Villa team news, James siblings train and transfer wishlist",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQZmFBdzNvZEU5ejN0TmM5T0pRd1FacFdBTmxmQmZPR1BqRU5aZGM1MUVuVGtNLTRIN1N3RVJ3eXBMU3Q3U2FaWld2WVhkTHlHOXBFMUs0dG1ZOFNhc24xNWRxaHFIekUzdlhfR1VlTUh5NURDQVlmYU95YmRuTUZNRkhneFhaa3c?oc=5",
+   "source": "Dave.Sport",
+   "group": "영국 언론",
+   "date": 1797663480000,
+   "added": 1797767431271,
+   "cat": "이적",
+   "titleKo": "첼시 주요 소식: 알론소의 아스톤 빌라 팀 소식, 제임스 남매의 훈련 및 이적 희망 목록"
   },
   {
    "id": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQc0hpOWViMkRFanFMQTFad3ZUQUp1NFNHNFoxMnRrZmtfUUtNYXBENkZEMUJTdzRMYjdIUmZseEc4amZzZXIzbFc5Y2o0enFvSzhPLVkzeUZkVjRJRjNWLVhwNGItdURpa1I2eElWVDNiUUNwSjB3alBaTjJSZjJlSS1RaGdWdG1FUUdieEpXa3kxV295ZUMw?oc=5",
@@ -4208,62 +4265,6 @@
    "added": 1797442545889,
    "cat": null,
    "titleKo": "신라·고려 유물, 뉴욕 현대미술로 재탄생…김희경 작가 첼시서 개인전"
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBybWhaOGhfR3JNUHBRX3J3SU9xMTZqMzVKUjByaGpQcjktQURfd2lJYWNyQWQ2TlA4QWRfR1BUNThzRlhLSXhrbEE3M0tMVzk0OEstWWVmenNOeHlRcXl5OXBsN3JBNEI1STFLMjc5UHdfZHVsbHRzcDBB?oc=5",
-   "title": "Chelsea injury list: Caicedo concern and six updates before Aston Villa",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBybWhaOGhfR3JNUHBRX3J3SU9xMTZqMzVKUjByaGpQcjktQURfd2lJYWNyQWQ2TlA4QWRfR1BUNThzRlhLSXhrbEE3M0tMVzk0OEstWWVmenNOeHlRcXl5OXBsN3JBNEI1STFLMjc5UHdfZHVsbHRzcDBB?oc=5",
-   "source": "Dave.Sport",
-   "group": "영국 언론",
-   "date": 1797432440000,
-   "added": 1797487215625,
-   "cat": "부상",
-   "titleKo": "첼시 부상자 명단: 아스톤 빌라전을 앞두고 카이세도에 대한 우려와 6건의 업데이트"
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPTnZUZzlPU29hdFRwcDhST1FrYVNzVGxJV2k4RW85RzVpYzJXWGRqQVRVRGM2eHNybE4yc1BIWUNSME03cHRjT18xYkdXanhCeDdfWmNTZmcwcUF6VmJqYi1qWTBwSXdMVnpyeHlwYlZGengwcHFsZUNraWYwbG40clo4X2dISXd3R09aX2t2RQ?oc=5",
-   "title": "FA Cup ticket news: Manchester United at home",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPTnZUZzlPU29hdFRwcDhST1FrYVNzVGxJV2k4RW85RzVpYzJXWGRqQVRVRGM2eHNybE4yc1BIWUNSME03cHRjT18xYkdXanhCeDdfWmNTZmcwcUF6VmJqYi1qWTBwSXdMVnpyeHlwYlZGengwcHFsZUNraWYwbG40clo4X2dISXd3R09aX2t2RQ?oc=5",
-   "source": "첼시 공식",
-   "group": "공식·FotMob",
-   "date": 1797432300000,
-   "added": 1797435998145,
-   "cat": null,
-   "titleKo": "FA컵 티켓 소식: 맨체스터 유나이티드 홈경기"
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPY19XYU11S3l3Mm4zWjZWOWZzR21RdllncmNZaHRpaEozRmxWSDg3RmZndS0zaGdSM1M2Rl9EcjhQUFM3M0tmZEk2RklNOFhnaGhJRTZpZDUxMGtfOVNTaWNYVG1FdTM3RzdnckNUQTBkMVZ6eWJJWlc1WWIxbFJZRjhNamhJTHRIZGk0dThZQkV4VVFrZDFXdTlTdWlpTFNmZ1JZX2tNQnZrZ0lGZHc?oc=5",
-   "title": "Chelsea must now unleash Valentin Barco as midfield woes intensify",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPY19XYU11S3l3Mm4zWjZWOWZzR21RdllncmNZaHRpaEozRmxWSDg3RmZndS0zaGdSM1M2Rl9EcjhQUFM3M0tmZEk2RklNOFhnaGhJRTZpZDUxMGtfOVNTaWNYVG1FdTM3RzdnckNUQTBkMVZ6eWJJWlc1WWIxbFJZRjhNamhJTHRIZGk0dThZQkV4VVFrZDFXdTlTdWlpTFNmZ1JZX2tNQnZrZ0lGZHc?oc=5",
-   "source": "Football Insider",
-   "group": "영국 언론",
-   "date": 1797431781000,
-   "added": 1797433737209,
-   "cat": null,
-   "titleKo": "첼시, 미드필더진의 어려움이 심화됨에 따라 발렌틴 바르코를 투입해야"
-  },
-  {
-   "id": "https://www.football.london/chelsea-fc/news/chelsea-reminded-stamford-bridge-dilemma-35064118",
-   "title": "Chelsea reminded of Stamford Bridge dilemma as Newcastle make new stadium announcement",
-   "link": "https://www.football.london/chelsea-fc/news/chelsea-reminded-stamford-bridge-dilemma-35064118",
-   "source": "football.london",
-   "group": "영국 언론",
-   "date": 1797431066000,
-   "image": "https://i2-prod.football.london/incoming/article35064193.ece/ALTERNATES/s615/0_GettyImages-2305073109.jpg",
-   "added": 1797433737209,
-   "cat": "오피셜",
-   "titleKo": "뉴캐슬이 새로운 경기장 건설을 발표하면서 첼시에게 스탬퍼드 브리지 딜레마를 상기시킴"
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNUDhYelZSOGhHRDllRHpMRUJTMmtOdVo5OUR6ZEg1M1JnUUpSbXJ3WmlORWF0LU1OOER4d1d3VnVXb0doMGZpOElVSzdOLTJmbGlRRXRrLUFfMWRwS2gyeVpPa25vRTdhc2lzTzNLSThfN29XSUJqMEpHdnVITkJZMFlCcDRXRFZSR0hlVTBNb0F6YkJET0E5NHdSZ1h4YlZuT2E1OC1SRFlWMVlhMHpFZjRwa0F0V0JoN2ktSUs5TmJzdlo1TmtueVk0OHk2a2Fib1dJSQ?oc=5",
-   "title": "Report: Inter offered Dortmund and former Chelsea midfielder Chuwuemeka",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNUDhYelZSOGhHRDllRHpMRUJTMmtOdVo5OUR6ZEg1M1JnUUpSbXJ3WmlORWF0LU1OOER4d1d3VnVXb0doMGZpOElVSzdOLTJmbGlRRXRrLUFfMWRwS2gyeVpPa25vRTdhc2lzTzNLSThfN29XSUJqMEpHdnVITkJZMFlCcDRXRFZSR0hlVTBNb0F6YkJET0E5NHdSZ1h4YlZuT2E1OC1SRFlWMVlhMHpFZjRwa0F0V0JoN2ktSUs5TmJzdlo1TmtueVk0OHk2a2Fib1dJSQ?oc=5",
-   "source": "LiveScore",
-   "group": "영국 언론",
-   "date": 1797430921000,
-   "added": 1797437919284,
-   "cat": null,
-   "titleKo": "보도: 인터밀란, 도르트문트와 첼시 출신 미드필더 추우에메카 영입 제안"
   }
  ]
 }
