@@ -1,9 +1,9 @@
 {
- "updated": 1797727266721,
+ "updated": 1797730234708,
  "stats": {
   "BBC Sport": 24,
   "Sky Sports": 0,
-  "talkSPORT": "실패: 기사 목록 없음",
+  "talkSPORT": 3,
   "The Guardian": "실패: 403",
   "football.london": 25,
   "Evening Standard": 5,
@@ -17,18 +17,18 @@
   "CaughtOffside": 0,
   "90min": 1,
   "The Athletic": 0,
-  "구글뉴스(영어)": "실패: 503",
+  "구글뉴스(영어)": 55,
   "인터풋볼": 0,
   "풋볼리스트": 0,
   "베스트일레븐": 3,
-  "구글뉴스(한국어)": "실패: 503",
+  "구글뉴스(한국어)": 13,
   "Talk Chelsea": 10,
   "Chelsea News": 10,
   "The Chelsea Blog": 10,
   "Chelsea Supporters Trust": 10,
-  "첼시 공식": "실패: 503",
+  "첼시 공식": 80,
   "FotMob": 10,
-  "이번 상대": "Aston Villa · 새 기사 0건"
+  "이번 상대": "Aston Villa · 새 기사 62건"
  },
  "match": {
   "id": "6135949337861911232",
@@ -259,6 +259,16 @@
     "added": 1797709786912,
     "tag": "라인업·팀뉴스",
     "titleKo": "첼시 vs 아스톤 빌라 전력 분석, 통계 및 선발 명단"
+   },
+   {
+    "id": "https://news.google.com/rss/articles/CBMipgFBVV95cUxObEJmSkh3ZDMwMzBMdWhJcC1KSGZHTFl0WkRZaXAxQ0JNSG9sb3QtY3pEakMyc045YXB4WjlzdjJ0cVpHQlcyX0NMa3h6R1YwaGk0Y2JWRVNIbFNOdVdaQ0N0VXpYeDVPcl9LRWZ4VDJwMVhjeXA0ckFrLU5MVXVvUkhrNmtxWE0zTGhsMGtzc015cWNGRkc5MXdMSUN0ZnBFTVlIdW1R?oc=5",
+    "title": "The set piece duel in Chelsea v Aston Villa is more than meets the eye",
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxObEJmSkh3ZDMwMzBMdWhJcC1KSGZHTFl0WkRZaXAxQ0JNSG9sb3QtY3pEakMyc045YXB4WjlzdjJ0cVpHQlcyX0NMa3h6R1YwaGk0Y2JWRVNIbFNOdVdaQ0N0VXpYeDVPcl9LRWZ4VDJwMVhjeXA0ckFrLU5MVXVvUkhrNmtxWE0zTGhsMGtzc015cWNGRkc5MXdMSUN0ZnBFTVlIdW1R?oc=5",
+    "source": "AVillaFan.com",
+    "date": 1797684850000,
+    "added": 1797730231053,
+    "tag": "상대 소식",
+    "titleKo": "첼시와 아스톤 빌라의 세트피스 대결은 눈에 보이는 것 이상입니다."
    },
    {
     "id": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPQkVHR2dKU1dZNjVNRzVXVHZkWWl2aDduVnRRbDlJNDFual83OElwbHkxdVJMd2V3VXVka1locGFmZGNKZ0NwOFlrclJKSGRpUmRFbEUtRVBNRlhycW9idUpDOUg0SFl5ejBvU2NQaUtMMFlaZmFQSzdneTdaemVscFpNSm1KZkJYUVhqRzJUeGV3cm1kclVldzNpcDA?oc=5",
@@ -829,20 +839,21 @@
     "added": 1797594043144,
     "tag": "라인업·팀뉴스",
     "titleKo": "첼시와 아스톤 빌라의 경기에 9명의 선수가 결장할 수 있지만, 사비 알론소는 중요한 부상 복귀 소식을 전했습니다."
-   },
-   {
-    "id": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQeF9KWlZzaldYVXVwcTNYc2NiZVNFejR0UEJ2a2VLTW1xWkxHeGNnX3BmUGl6aElIOXN6R2FxdmF3TDVMLWNSXzBoSFg3VXJJVHZ5cUg5YWYxb1RrYjZDSVpIVXJlLUVGcWNpaGRMMUh0SmtpRmVwTG9RY0FxZkw0MFQ3TUdmSGMxQU16YnJlYw?oc=5",
-    "title": "Xabi Alonso drops Danny Welbeck hint ahead of Aston Villa",
-    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQeF9KWlZzaldYVXVwcTNYc2NiZVNFejR0UEJ2a2VLTW1xWkxHeGNnX3BmUGl6aElIOXN6R2FxdmF3TDVMLWNSXzBoSFg3VXJJVHZ5cUg5YWYxb1RrYjZDSVpIVXJlLUVGcWNpaGRMMUh0SmtpRmVwTG9RY0FxZkw0MFQ3TUdmSGMxQU16YnJlYw?oc=5",
-    "source": "The Pride of London",
-    "date": 1797591601000,
-    "added": 1797594043144,
-    "tag": "상대 소식",
-    "titleKo": "사비 알론소 감독, 아스톤 빌라전을 앞두고 대니 웰벡에 대한 힌트 제공"
    }
   ]
  },
  "items": [
+  {
+   "id": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOUkJBbm5XdGtIVkw0U09DN1pZREhEMlIzc1ljYlJhSjBsdUVXd3BjQW9iMnNCNlhSZWdnd25KSVRVeFhfT1hjZlV0Ui1FNnA3a0FGeXUyWHV1eXdPYjNFX1c1bFMxczgxQTg4aC1fd1hfeGItSnNQNXZHY3JUNXNBRTVQd21XZEpVY0xIbWNNeTBvc3M?oc=5",
+   "title": "아스널, 리버풀, 첼시는 1월에 맨체스터 유나이티드를 구하기 위해 전력 보강을 할까요?",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOUkJBbm5XdGtIVkw0U09DN1pZREhEMlIzc1ljYlJhSjBsdUVXd3BjQW9iMnNCNlhSZWdnd25KSVRVeFhfT1hjZlV0Ui1FNnA3a0FGeXUyWHV1eXdPYjNFX1c1bFMxczgxQTg4aC1fd1hfeGItSnNQNXZHY3JUNXNBRTVQd21XZEpVY0xIbWNNeTBvc3M?oc=5",
+   "source": "Vietnam.vn",
+   "group": "한국 언론",
+   "date": 1797727147000,
+   "added": 1797730229319,
+   "cat": null,
+   "titleKo": "아스널, 리버풀, 첼시는 1월에 맨체스터 유나이티드를 구하기 위해 전력 보강을 할까요?"
+  },
   {
    "id": "https://www.sportsmole.co.uk/football/aston-villa/predicted-lineups/jacksons-stamford-bridge-test-predicted-aston-villa-xi-vs-chelsea_611530.html",
    "title": "Aston Villa predicted lineup vs. Chelsea: Nicolas Jackson plots old-club return",
@@ -866,6 +877,17 @@
    "added": 1797721761368,
    "cat": "프리뷰",
    "titleKo": "첼시 vs 아스톤 빌라 예상 선발 명단: 조앙 페드로 벤치 대기, 대니 웰벡 선발 출전"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNMGpoazdwM1JTeXFaWHFUb1NOSWxkbGdxcE81R0doWVd4RDlMcldmSWZwcjN2a0ZIeW5lYkJVbXU5LU9tWTFuY21LNGtFWDNDNHIzaTdwanJxT0Q2N0dWZHVQcm4yam1ZX2Vkai1ydGpQZjJBOTkzZ3g5NmtVV0JSNzhQYUdOQ1hoeEF6UVNDczR1c2poVTJWOXBWN0dlajB5SmhkN3ZOSEV0LWZSdjZNWXFNem1LMUU3VWdwTkpWZ0R1Qjd1WFh4Q0dQcw?oc=5",
+   "title": "Preview: Chelsea vs. Aston Villa - prediction, team news, lineups",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNMGpoazdwM1JTeXFaWHFUb1NOSWxkbGdxcE81R0doWVd4RDlMcldmSWZwcjN2a0ZIeW5lYkJVbXU5LU9tWTFuY21LNGtFWDNDNHIzaTdwanJxT0Q2N0dWZHVQcm4yam1ZX2Vkai1ydGpQZjJBOTkzZ3g5NmtVV0JSNzhQYUdOQ1hoeEF6UVNDczR1c2poVTJWOXBWN0dlajB5SmhkN3ZOSEV0LWZSdjZNWXFNem1LMUU3VWdwTkpWZ0R1Qjd1WFh4Q0dQcw?oc=5",
+   "source": "Sports Mole",
+   "group": "영국 언론",
+   "date": 1797717700000,
+   "added": 1797730229318,
+   "cat": "프리뷰",
+   "titleKo": "프리뷰: 첼시 vs. 아스톤 빌라 - 예측, 팀 소식, 선발 명단"
   },
   {
    "id": "https://www.sportsmole.co.uk/football/chelsea/top-four-race/preview/chelsea-vs-aston-villa-prediction-team-news-lineups_611527.html",
@@ -1587,6 +1609,17 @@
    "titleKo": "6경기 5골 3도움 찍고 쓰러졌던 골잡이… 첼시가 두 달간 애타게 기다린 주앙 페드루가 돌아온다",
    "imgTried": true,
    "image": "https://cdn.besteleven.com/news/photo/202612/315008_247388_3811.jpg"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOMl9rZEFJLXE4MmVibGJpOFpncEtlbUxJdndoMUQ0dWhzMjhNSlZwT1U5WU1HN1RVdGpERHFfbGlkajN3SzlmMHF1LWtVdHJ6RkhUMURFOUJNVWVPczl6LVNPWnZ2a3hrT21mb3ZpVUN2ZDhMSHFUUlVVRDd1cjZCek5sT0NXak5lb3c2cWJKUTM2YXpNeWNZZVR4bFV6ZHQzWTFLbmZNbEx3aExl?oc=5",
+   "title": "Training gallery: Reece and Lauren James back on the pitch together",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOMl9rZEFJLXE4MmVibGJpOFpncEtlbUxJdndoMUQ0dWhzMjhNSlZwT1U5WU1HN1RVdGpERHFfbGlkajN3SzlmMHF1LWtVdHJ6RkhUMURFOUJNVWVPczl6LVNPWnZ2a3hrT21mb3ZpVUN2ZDhMSHFUUlVVRDd1cjZCek5sT0NXak5lb3c2cWJKUTM2YXpNeWNZZVR4bFV6ZHQzWTFLbmZNbEx3aExl?oc=5",
+   "source": "첼시 공식",
+   "group": "공식·FotMob",
+   "date": 1797615000000,
+   "added": 1797730229319,
+   "cat": null,
+   "titleKo": "훈련 갤러리: 리스와 로렌 제임스가 함께 다시 그라운드에 서다"
   },
   {
    "id": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPNjM2UWgtcllyNmpGMkV3Rzl2UU1hNmVsU3pYLS1PZXB5Q3ZJWC02b3VQdFBVcHhqSjZ3WUgzRXhDX0FFbUtrRFhqRGYzbDVDQTVvdk9jMUR2Z1dZcXpyTmtxWlJxYmlNN2ttSjc4Wm5PV0J3b2Q5ZU4zdERCV1N2UHpNOF9JOGhONnpGVmVjQ1dCbWFTUFE?oc=5",
@@ -3678,6 +3711,17 @@
    "titleKo": "OH 뢰벤전 첼시 선발 명단 확정 | 뉴스 | 공식 사이트"
   },
   {
+   "id": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQTVJCWnNIZjlNUE1RLUl0Qk9yR3lhOVNSek5DbU4tZ2dvREk4Xy1nbWxZdTdxRnlrcEtFVUQwalprMHZlbkZReTdHLW1xaldBSjVQN2JUcDAteXlXUVltQVEwWHRGNjFXVnUzTE1zek9DTjh2dWNQeFR1VHE1bWRMQ2RKazZEaXlrX3J2UA?oc=5",
+   "title": "Training gallery: Building through the week",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQTVJCWnNIZjlNUE1RLUl0Qk9yR3lhOVNSek5DbU4tZ2dvREk4Xy1nbWxZdTdxRnlrcEtFVUQwalprMHZlbkZReTdHLW1xaldBSjVQN2JUcDAteXlXUVltQVEwWHRGNjFXVnUzTE1zek9DTjh2dWNQeFR1VHE1bWRMQ2RKazZEaXlrX3J2UA?oc=5",
+   "source": "첼시 공식",
+   "group": "공식·FotMob",
+   "date": 1797445800000,
+   "added": 1797730229319,
+   "cat": null,
+   "titleKo": "트레이닝 갤러리: 주간 빌드업"
+  },
+  {
    "id": "https://www.caughtoffside.com/2026/12/16/chelsea-close-in-on-50m-signing-after-agreement-in-principle-with-25-year-old-star/",
    "title": "Chelsea close in on £50m signing after agreement in principle with 25-year-old star",
    "link": "https://www.caughtoffside.com/2026/12/16/chelsea-close-in-on-50m-signing-after-agreement-in-principle-with-25-year-old-star/",
@@ -4230,51 +4274,6 @@
    "added": 1797421314021,
    "cat": null,
    "titleKo": "하이라이트 첼시 대 맨체스터 시티: 첼시 5-1 맨체스터 시티, 골 장면과 주요 장면 | All Football"
-  },
-  {
-   "id": "https://www.caughtoffside.com/2026/12/16/man-united-eye-archie-brown-transfer/",
-   "title": "Man United step up interest in €25m star also eyed by Arsenal, Liverpool & Chelsea",
-   "link": "https://www.caughtoffside.com/2026/12/16/man-united-eye-archie-brown-transfer/",
-   "source": "CaughtOffside",
-   "group": "영국 언론",
-   "date": 1797413798000,
-   "image": "https://icdn.caughtoffside.com/2026/12/COS-FeaturedHero-Image-Templates-3-1.jpg",
-   "added": 1797415954061,
-   "cat": "이적",
-   "titleKo": "맨유, 아스널, 리버풀, 첼시가 관심을 보이는 2,500만 유로의 스타 선수에 대한 관심을 높이다"
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOTFo5aEhkdGNsZXFENjhvVXFNTWp1QzZNX1Q4dzZkMVhCbE9KT3VZbS1KVnREUWx0VTk5Z0VfeGl3NXJFSVRxeFQxZ1ptMXpKY1hwTUpPS214a1M4UnlfbjYyNkhuZXlqcFlNdWlHSGpkOC1IYlBWVjcwUEV1dS10WWhPRHpXamhTb2plN2tYSWtQakh2RmFqTGlxaGw2WVVHczZDLVlKcFpsNHB6d19TeVA3XzRkQTBIYkFQSzR1aXJfeFZ5MnljUERR?oc=5",
-   "title": "Transfer news LIVE: Real Madrid to open Kylian Mbappé talks as Chelsea eye Manu Kone",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOTFo5aEhkdGNsZXFENjhvVXFNTWp1QzZNX1Q4dzZkMVhCbE9KT3VZbS1KVnREUWx0VTk5Z0VfeGl3NXJFSVRxeFQxZ1ptMXpKY1hwTUpPS214a1M4UnlfbjYyNkhuZXlqcFlNdWlHSGpkOC1IYlBWVjcwUEV1dS10WWhPRHpXamhTb2plN2tYSWtQakh2RmFqTGlxaGw2WVVHczZDLVlKcFpsNHB6d19TeVA3XzRkQTBIYkFQSzR1aXJfeFZ5MnljUERR?oc=5",
-   "source": "Transfermarkt",
-   "group": "영국 언론",
-   "date": 1797413646000,
-   "added": 1797415954062,
-   "cat": "이적",
-   "titleKo": "이적 시장 뉴스 라이브: 레알 마드리드가 킬리안 음바페 영입 협상을 시작할 예정이며, 첼시는 마누 코네 영입을 노리고 있습니다."
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNeWlOdXJaeFJVbktjeEhsWnh3eTdzcXlnYTg2TEcyWWc3YlNsekdPMncwaUw2TVZMQ2FKOXE2Mmg2bUVFTDBkYXJaM3FodTFrak5IR3JhSklsbmNxaEhmZjVaTzRKUl9yMzA0MjFGWVFRZ1hKR0ZGUjVYT2dUcnVsNTRYSUpKMXhuZUU4eWtISXp6UlpYU0ZtckxNcjFiSG8tb3JxNk5hYklNWEk5Wk9uNVk3QzlWOFN3cFZ5M2hyMC1PdmdmcHZQckd4WGVpZVliRDZyZ1VTZ0YxeHc?oc=5",
-   "title": "OH Leuven 0-4 Chelsea: Blues reach Women's Champions League quarter-finals with emphatic victory",
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNeWlOdXJaeFJVbktjeEhsWnh3eTdzcXlnYTg2TEcyWWc3YlNsekdPMncwaUw2TVZMQ2FKOXE2Mmg2bUVFTDBkYXJaM3FodTFrak5IR3JhSklsbmNxaEhmZjVaTzRKUl9yMzA0MjFGWVFRZ1hKR0ZGUjVYT2dUcnVsNTRYSUpKMXhuZUU4eWtISXp6UlpYU0ZtckxNcjFiSG8tb3JxNk5hYklNWEk5Wk9uNVk3QzlWOFN3cFZ5M2hyMC1PdmdmcHZQckd4WGVpZVliRDZyZ1VTZ0YxeHc?oc=5",
-   "source": "Sky Sports",
-   "group": "영국 언론",
-   "date": 1797412558000,
-   "added": 1797523107830,
-   "cat": null,
-   "titleKo": "OH 뢰벤 0-4 첼시: 첼시, 압도적인 승리로 여자 챔피언스리그 8강 진출"
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE02RW1xOTRNRjl5cFhqUmhJcTZRcGJmdlpiY3RmMzBPOGctMFowSFlVVnZLbGhaVmNjMWtGYzk1dkRnUnU4Uzg5bHZaOGJodlU?oc=5",
-   "title": "Chelsea's £288m summer spend assessed: Morgan Rogers rated best signing",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE02RW1xOTRNRjl5cFhqUmhJcTZRcGJmdlpiY3RmMzBPOGctMFowSFlVVnZLbGhaVmNjMWtGYzk1dkRnUnU4Uzg5bHZaOGJodlU?oc=5",
-   "source": "懂球帝",
-   "group": "영국 언론",
-   "date": 1797411900000,
-   "added": 1797509077418,
-   "cat": null,
-   "titleKo": "첼시의 2억 8,800만 파운드 여름 이적 시장 지출 평가: 모건 로저스가 최고의 영입으로 평가받음"
   }
  ]
 }
