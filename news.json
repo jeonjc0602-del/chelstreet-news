@@ -1,9 +1,9 @@
 {
- "updated": 1797772454701,
+ "updated": 1797775286606,
  "stats": {
   "BBC Sport": 24,
   "Sky Sports": 0,
-  "talkSPORT": "실패: 기사 목록 없음",
+  "talkSPORT": 3,
   "The Guardian": "실패: 403",
   "football.london": 25,
   "Evening Standard": 3,
@@ -13,22 +13,22 @@
   "Telegraph": 7,
   "Independent": 1,
   "Express": 0,
-  "Sports Mole": 4,
+  "Sports Mole": 5,
   "CaughtOffside": 1,
   "90min": 1,
   "The Athletic": 0,
-  "구글뉴스(영어)": 57,
+  "구글뉴스(영어)": "실패: 429",
   "인터풋볼": 0,
   "풋볼리스트": 0,
   "베스트일레븐": 3,
-  "구글뉴스(한국어)": 9,
+  "구글뉴스(한국어)": "실패: 429",
   "Talk Chelsea": 10,
   "Chelsea News": 10,
   "The Chelsea Blog": 10,
   "Chelsea Supporters Trust": 10,
   "첼시 공식": 80,
   "FotMob": 10,
-  "이번 상대": "Aston Villa · 새 기사 57건"
+  "이번 상대": "Aston Villa · 새 기사 50건"
  },
  "match": {
   "id": "6135949337861911232",
@@ -844,6 +844,18 @@
  },
  "items": [
   {
+   "id": "https://www.sportsmole.co.uk/football/chelsea/transfer-talk/news/chelsea-kick-off-january-transfer-business-with-18-year-old-goalkeeper-move_611569.html",
+   "title": "Chelsea transfer news: Teenage goalkeeper Freddy Bernal seals loan exit",
+   "link": "https://www.sportsmole.co.uk/football/chelsea/transfer-talk/news/chelsea-kick-off-january-transfer-business-with-18-year-old-goalkeeper-move_611569.html",
+   "source": "Sports Mole",
+   "group": "영국 언론",
+   "date": 1797773385000,
+   "image": "https://www.sportsmole.co.uk/thumbor/ZHHROFXndK7RfmSzFG9CkPFAIak=/1200x0/smart/filters:format(webp)/https%3A%2F%2Fsportsmole-media-prod.s3.gra.io.cloud.ovh.net%2Fuploads%2F2026%2F10%2Fxabi-alonso-alex-scott-email-sportmole-6acdd45daf58f530188022.png",
+   "added": 1797775283170,
+   "cat": "이적",
+   "titleKo": "첼시 이적 소식: 10대 골키퍼 프레디 베르날, 임대 이적 확정"
+  },
+  {
    "id": "https://www.dailymail.com/sport/football/article-16374409/Emi-Martinez-Chelsea-Villa-team-mates.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
    "title": "The Emi Martinez Enigma: A pain, a wind-up, an uncomfortable team-mate... and why his Chelsea and Aston Villa managers have been happy to turn a blind eye to it all",
    "link": "https://www.dailymail.com/sport/football/article-16374409/Emi-Martinez-Chelsea-Villa-team-mates.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
@@ -1423,7 +1435,8 @@
    "group": "영국 언론",
    "date": 1797688051000,
    "added": 1797772452925,
-   "cat": null
+   "cat": null,
+   "titleKo": "브라이턴 vs 첼시 WSL: 알리사 톰프슨은 마누엘라 바네가스와의 몸싸움에서 퇴장당하지 않고 운 좋게 벗어날 수 있었을까요?"
   },
   {
    "id": "https://www.besteleven.com/news/articleView.html?idxno=315031",
@@ -4254,18 +4267,6 @@
    "added": 1797433737209,
    "cat": null,
    "titleKo": "반데로 프리미엄 테킬라, 첼시 축구 클럽과의 계약을 통해 스포츠 마케팅 전략을 전 세계로 확대"
-  },
-  {
-   "id": "https://www.bbc.co.uk/sport/football/articles/cqn4e9kmmd7ro?at_medium=RSS&at_campaign=rss",
-   "title": "Arsenal won title despite most injuries in Europe",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cqn4e9kmmd7ro?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "group": "영국 언론",
-   "date": 1797433209000,
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/e711/live/107f62c0-f95b-11f1-b36e-f5b06db2f034.jpg",
-   "added": 1797433737208,
-   "cat": null,
-   "titleKo": "아스널은 유럽에서 가장 많은 부상자가 있음에도 불구하고 우승을 차지했습니다."
   }
  ]
 }
