@@ -1,9 +1,9 @@
 {
- "updated": 1797743709758,
+ "updated": 1797745780969,
  "stats": {
   "BBC Sport": 24,
   "Sky Sports": 0,
-  "talkSPORT": "실패: 기사 목록 없음",
+  "talkSPORT": 3,
   "The Guardian": "실패: 403",
   "football.london": 25,
   "Evening Standard": 5,
@@ -17,7 +17,7 @@
   "CaughtOffside": 0,
   "90min": 1,
   "The Athletic": 0,
-  "구글뉴스(영어)": 54,
+  "구글뉴스(영어)": 55,
   "인터풋볼": 0,
   "풋볼리스트": 0,
   "베스트일레븐": 3,
@@ -28,7 +28,7 @@
   "Chelsea Supporters Trust": 10,
   "첼시 공식": 80,
   "FotMob": 10,
-  "이번 상대": "Aston Villa · 새 기사 61건"
+  "이번 상대": "Aston Villa · 새 기사 60건"
  },
  "match": {
   "id": "6135949337861911232",
@@ -40,6 +40,16 @@
   "kickoff": 1797883200000,
   "state": "pre",
   "items": [
+   {
+    "id": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQNE5tVFZJVWJzQ2paVGxYaE5VYWlUQWw0X05VZnRKVDBQWkIxUHNtcUdwMUoyWGlPVEFhZE5QOVlWaHd3b1ozTmlWeTlIVHZXOVZ0ZDJhdmhfb2JyVzcwUHpjSlMtcEZlVjNwNHF4RFZOSEk0SHZiVEtFNDFpeTBRQV96WDBJX2E1Ul9HMVRrREV0TkFjOXg4dE5DMVlJUkNN?oc=5",
+    "title": "Is Emiliano Martinez a ‘tainted’ Aston Villa legend as he prepares to face them with Chelsea?",
+    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQNE5tVFZJVWJzQ2paVGxYaE5VYWlUQWw0X05VZnRKVDBQWkIxUHNtcUdwMUoyWGlPVEFhZE5QOVlWaHd3b1ozTmlWeTlIVHZXOVZ0ZDJhdmhfb2JyVzcwUHpjSlMtcEZlVjNwNHF4RFZOSEk0SHZiVEtFNDFpeTBRQV96WDBJX2E1Ul9HMVRrREV0TkFjOXg4dE5DMVlJUkNN?oc=5",
+    "source": "The New York Times",
+    "date": 1797743552000,
+    "added": 1797745777475,
+    "tag": "상대 소식",
+    "titleKo": "에밀리아노 마르티네스는 첼시와의 경기를 준비하면서 아스톤 빌라의 '오점을 남긴' 전설이 되었습니까?"
+   },
    {
     "id": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPZFc0OU5yZFVjZUFSd1lHOTA1cWhoVEtFUFBMcUNPOW91UFRQMS1wbGpUVVZvU1p0WHlKNzNyTGpGNDZwTU5uZkVZcHRMX1Mzajh1eDVKWG5wdE1sOExXOC1iczBiSHJBRVJyT3ZIbVJDcDZHT2NOR2thaFE5anc4dUVLOTBPQzlwNzhselR6dEZUR19PbHRjSTc3M05hZzRaNFN2dmVQemRfN0d2WmtjVWt4Z2VrckEwTWR5UTEwc0V3d2Y5MXRxM3lMNWFoQWxhYThtWnhGUmo5N2dZQ0E?oc=5",
     "title": "Aston Villa predicted lineup vs. Chelsea: Nicolas Jackson plots old-club return",
@@ -477,7 +487,8 @@
     "source": "AVillaFan.com",
     "date": 1797651610000,
     "added": 1797743709180,
-    "tag": "상대 소식"
+    "tag": "상대 소식",
+    "titleKo": "영국에서 첼시 대 아스톤 빌라 경기를 시청하는 방법: 킥오프 시간, 라이브 스트리밍 및 TV 채널"
    },
    {
     "id": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQRmVmOUpMNW9zZTJGR09waWtlOEJYdWJsRXl5WVJlWER1SlpSeFBLSnVlWXZMMVpLTV9uZmJkUVBRb0gzMmpEcU01WGl0TEpxVTVHUUNEUHNNcmJVY2hCQkwxam0yUHVKVzVBLUZKRmtBRkRnXzRiaTlZR1dfbFFRLVV6Q1VSU2lvZ0M0SFhGYURNLWR5XzFtbjEzSklfd3M?oc=5",
@@ -828,16 +839,6 @@
     "added": 1797594043144,
     "tag": "상대 소식",
     "titleKo": "12월 18일 축구 속보: 첼시, 아스톤 빌라전 앞두고 희소식 접해"
-   },
-   {
-    "id": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNaU9Rc0FlLVFwVlFaanE3WXZqQzFiX1Z4NFROM3ZqQ0xBbzA5elBZRE1RemROTnEzal9SMWoxck8wVzNiVmtOMGw1VXhiT3BJNGtXb1pkVXEyZmNoRjJhcERBZ3Bac0FEeXZuYzdMc1VUdS1LQ3lBTWN3em8zSGFNN2c4UjIwTWs1NFowSU56TzJLeUdCbHN4bTJlcFR6ak0xdFNUUHdB?oc=5",
-    "title": "John McGinn makes exciting Aston Villa declaration after Unai Emery decision",
-    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNaU9Rc0FlLVFwVlFaanE3WXZqQzFiX1Z4NFROM3ZqQ0xBbzA5elBZRE1RemROTnEzal9SMWoxck8wVzNiVmtOMGw1VXhiT3BJNGtXb1pkVXEyZmNoRjJhcERBZ3Bac0FEeXZuYzdMc1VUdS1LQ3lBTWN3em8zSGFNN2c4UjIwTWs1NFowSU56TzJLeUdCbHN4bTJlcFR6ak0xdFNUUHdB?oc=5",
-    "source": "Birmingham Live",
-    "date": 1797592807000,
-    "added": 1797611969673,
-    "tag": "상대 소식",
-    "titleKo": "우나이 에메리의 결정에 대해 존 맥긴이 아스톤 빌라에 대한 흥미로운 선언을 하다"
    }
   ]
  },
@@ -1572,6 +1573,17 @@
    "added": 1797625432038,
    "cat": "오피셜",
    "titleKo": "첼시 이적 소식 오늘: 알렉스 스콧 영입 결정이 확정되고 거래가 발표됨"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMifkFVX3lxTE12LXFPWDltYmFYLWhqcFJ6bUlsa0RoQVVBaEhDbnlKZmNScHNKRmhpam5mNnpOdHhRSTRXeXlpemRpMXp3TVVSdG8yLTJNNThmSjByYmdhX0VVMHN0bHh1Yl83aXdId3lUVTVPd0pybktWY3JiOFo3UC1hWWNtQQ?oc=5",
+   "title": "France forward Nkunku signs for Milan from Chelsea",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE12LXFPWDltYmFYLWhqcFJ6bUlsa0RoQVVBaEhDbnlKZmNScHNKRmhpam5mNnpOdHhRSTRXeXlpemRpMXp3TVVSdG8yLTJNNThmSjByYmdhX0VVMHN0bHh1Yl83aXdId3lUVTVPd0pybktWY3JiOFo3UC1hWWNtQQ?oc=5",
+   "source": "New Age BD",
+   "group": "영국 언론",
+   "date": 1797618420000,
+   "added": 1797745776059,
+   "cat": "오피셜",
+   "titleKo": "프랑스 공격수 은쿤쿠, 첼시에서 AC밀란으로 이적"
   },
   {
    "id": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRXpXWnBxTzFTMmZJdC16UDdrbzdIUllWMGlHSlR5YWstWnZSTVpCTm55VzJnOHo3QzRaeGt6WGlQakFseXpmRWFGWEdUb0drSVhMLUdVVTNrWDhSZlRubk9nS2lnRk9iMGh1TlJJSHZDUDE4SlJudXdlaGlwTEFCVlJzbzdyX1pEWXZZeHgtUkpldUNVMjJfSWdOQUs1WHBzZDdwRk9PRXA?oc=5",
@@ -4262,17 +4274,6 @@
    "added": 1797527753275,
    "cat": "오피셜",
    "titleKo": "첼시 vs 아스톤 빌라 경기 프리뷰: TV 채널, 킥오프 시간 및 시청 방법 | 뉴스 | 공식 사이트"
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1RZGtFeXU0WmtFMDc5VC1NMmxaV2ZGM1R4VnFCUjFmRUV0OVJ2T0FzSksxVUxkaGVsbkI0SjlDZmtkR3Jsalo4WUdPdnREbjU5MGVDVW5BSDJXQQ?oc=5",
-   "title": "하이라이트 첼시 대 맨체스터 시티: 첼시 5-1 맨체스터 시티, 골 장면과 주요 장면 | All Football",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1RZGtFeXU0WmtFMDc5VC1NMmxaV2ZGM1R4VnFCUjFmRUV0OVJ2T0FzSksxVUxkaGVsbkI0SjlDZmtkR3Jsalo4WUdPdnREbjU5MGVDVW5BSDJXQQ?oc=5",
-   "source": "懂球帝",
-   "group": "한국 언론",
-   "date": 1797414007000,
-   "added": 1797421314021,
-   "cat": null,
-   "titleKo": "하이라이트 첼시 대 맨체스터 시티: 첼시 5-1 맨체스터 시티, 골 장면과 주요 장면 | All Football"
   }
  ]
 }
