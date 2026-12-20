@@ -1,9 +1,9 @@
 {
- "updated": 1797769132504,
+ "updated": 1797772454701,
  "stats": {
   "BBC Sport": 24,
   "Sky Sports": 0,
-  "talkSPORT": 3,
+  "talkSPORT": "실패: 기사 목록 없음",
   "The Guardian": "실패: 403",
   "football.london": 25,
   "Evening Standard": 3,
@@ -17,7 +17,7 @@
   "CaughtOffside": 1,
   "90min": 1,
   "The Athletic": 0,
-  "구글뉴스(영어)": 56,
+  "구글뉴스(영어)": 57,
   "인터풋볼": 0,
   "풋볼리스트": 0,
   "베스트일레븐": 3,
@@ -28,7 +28,7 @@
   "Chelsea Supporters Trust": 10,
   "첼시 공식": 80,
   "FotMob": 10,
-  "이번 상대": "Aston Villa · 새 기사 60건"
+  "이번 상대": "Aston Villa · 새 기사 57건"
  },
  "match": {
   "id": "6135949337861911232",
@@ -1414,6 +1414,16 @@
    "added": 1797688835902,
    "cat": null,
    "titleKo": "바르셀로나, 알론소 감독의 1군에 들지 못하는 첼시 윙어 영입 추진"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPMF8yRlR2TzlEZFBhM29Gb3gwOXJWdUU3YURCLWx5NWlwMDNVRTRpTTlHWW9YNVU4VngxMmhMZmRnTm1Hd0kwa01adVFmMEFrZTVLdmJid3Z3R3hyQ0xoRkNuWlV4VlhGcGE0WnhTaDJOaGw5S29yQVRXbllHWTMxM2RCWi1TdTd6N3k5OHB4Y1Z4MFFGMHl6TS0yMTA3dlBkR1B3ZUltaXd0dDVXSVkwTUg4Z1hlRVEydVYtNnZheWIzYWpCRUI3N3I5STJ5WXlaWDhKMGNoUnFMVlQ2Y21rdmxB?oc=5",
+   "title": "Brighton vs Chelsea WSL: Was Alyssa Thompson lucky to escape red for Manuela Vanegas tussle?",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPMF8yRlR2TzlEZFBhM29Gb3gwOXJWdUU3YURCLWx5NWlwMDNVRTRpTTlHWW9YNVU4VngxMmhMZmRnTm1Hd0kwa01adVFmMEFrZTVLdmJid3Z3R3hyQ0xoRkNuWlV4VlhGcGE0WnhTaDJOaGw5S29yQVRXbllHWTMxM2RCWi1TdTd6N3k5OHB4Y1Z4MFFGMHl6TS0yMTA3dlBkR1B3ZUltaXd0dDVXSVkwTUg4Z1hlRVEydVYtNnZheWIzYWpCRUI3N3I5STJ5WXlaWDhKMGNoUnFMVlQ2Y21rdmxB?oc=5",
+   "source": "Sky Sports",
+   "group": "영국 언론",
+   "date": 1797688051000,
+   "added": 1797772452925,
+   "cat": null
   },
   {
    "id": "https://www.besteleven.com/news/articleView.html?idxno=315031",
@@ -4256,17 +4266,6 @@
    "added": 1797433737208,
    "cat": null,
    "titleKo": "아스널은 유럽에서 가장 많은 부상자가 있음에도 불구하고 우승을 차지했습니다."
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNbk84QlN1QXJOVjdUbllnVVlNNzVMbEUtRnRFV2VyVFR1Wjg4OFhkb01DTW1nYURCWDFmcEhmd0ZmN1lWOEFSdW9UVTlOdnRkbXludC1OakRnTWVsbDBnb0NndWc2ZjgyNGdESlRFamR0ekF3UDBlUkI0aEJmM1NocGctZlZ0aWFsWWxNWlFhNC0?oc=5",
-   "title": "Bandero welcomed as Official Tequila Supplier",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNbk84QlN1QXJOVjdUbllnVVlNNzVMbEUtRnRFV2VyVFR1Wjg4OFhkb01DTW1nYURCWDFmcEhmd0ZmN1lWOEFSdW9UVTlOdnRkbXludC1OakRnTWVsbDBnb0NndWc2ZjgyNGdESlRFamR0ekF3UDBlUkI0aEJmM1NocGctZlZ0aWFsWWxNWlFhNC0?oc=5",
-   "source": "첼시 공식",
-   "group": "공식·FotMob",
-   "date": 1797433200000,
-   "added": 1797435998145,
-   "cat": "오피셜",
-   "titleKo": "공식 테킬라 공급업체로 선정된 Bandero"
   }
  ]
 }
