@@ -1,34 +1,34 @@
 {
- "updated": 1797924588470,
+ "updated": 1797952523778,
  "stats": {
   "BBC Sport": 24,
   "Sky Sports": 4,
-  "talkSPORT": 0,
+  "talkSPORT": 1,
   "The Guardian": "실패: 403",
   "football.london": 25,
-  "Evening Standard": 13,
-  "The Sun": 5,
-  "Mirror": 4,
-  "Daily Mail": 4,
+  "Evening Standard": 14,
+  "The Sun": 6,
+  "Mirror": 3,
+  "Daily Mail": 6,
   "Telegraph": 8,
-  "Independent": 3,
+  "Independent": 4,
   "Express": 0,
-  "Sports Mole": 9,
-  "CaughtOffside": 2,
+  "Sports Mole": 10,
+  "CaughtOffside": 0,
   "90min": 1,
   "The Athletic": 1,
-  "구글뉴스(영어)": 74,
+  "구글뉴스(영어)": 70,
   "인터풋볼": 2,
   "풋볼리스트": 3,
   "베스트일레븐": 0,
-  "구글뉴스(한국어)": 44,
+  "구글뉴스(한국어)": 54,
   "Talk Chelsea": 10,
   "Chelsea News": 10,
   "The Chelsea Blog": 10,
   "Chelsea Supporters Trust": 10,
   "첼시 공식": 80,
-  "FotMob": 10,
-  "이번 상대": "Coventry City · 새 기사 11건"
+  "FotMob": "실패: 403",
+  "이번 상대": "Coventry City · 새 기사 20건"
  },
  "match": {
   "id": "7925064469202080232",
@@ -40,6 +40,96 @@
   "kickoff": 1798380000000,
   "state": "pre",
   "items": [
+   {
+    "id": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNOGwyeXROS0pFRzF4ODdYMXJUS2FYa1cyb3pZWGNDWWhaNFZGX2h4c09Wd3lWMldNTzljZDhGN3htWXZrLUdRQXNMOGZvWjMwNmtJM1RFdGdLQjlTRy0zNGoxdGRDRDZwLTItcUx0eVo2dWpIeHJPUHZZc3VOemZnMF9OcEd0cjNvVndQVy1UaWh4ejJqRTNMTmtCNFE4SEVabDlteTliRk1SVk3SAbABQVVfeXFMTmRQamdFbWhfYVZYTWIxX3VrdkxDUGY3YnZ1X21ZMUJ2Q0wwR1ZXR2o1X2F6NnVkbU9uaVZ1UHM3RGFRRmtfZVF6ZTgyVHR0Uy10UXNzUlpfTTBmWkRGcmxqUjJoRkpCUHBJdmlaTmhfOW9wNzVRVWU4UTBUb1NPQ2VEbV9JOTNhc3pDU1p5anBEM290N1I3NGdqZFlrU2hKekNWZDhKZFltNFJkWVJvNmM?oc=5",
+    "title": "Gustavo Hamer's Coventry City transfer cast in new light as latest figures emerge",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNOGwyeXROS0pFRzF4ODdYMXJUS2FYa1cyb3pZWGNDWWhaNFZGX2h4c09Wd3lWMldNTzljZDhGN3htWXZrLUdRQXNMOGZvWjMwNmtJM1RFdGdLQjlTRy0zNGoxdGRDRDZwLTItcUx0eVo2dWpIeHJPUHZZc3VOemZnMF9OcEd0cjNvVndQVy1UaWh4ejJqRTNMTmtCNFE4SEVabDlteTliRk1SVk3SAbABQVVfeXFMTmRQamdFbWhfYVZYTWIxX3VrdkxDUGY3YnZ1X21ZMUJ2Q0wwR1ZXR2o1X2F6NnVkbU9uaVZ1UHM3RGFRRmtfZVF6ZTgyVHR0Uy10UXNzUlpfTTBmWkRGcmxqUjJoRkpCUHBJdmlaTmhfOW9wNzVRVWU4UTBUb1NPQ2VEbV9JOTNhc3pDU1p5anBEM290N1I3NGdqZFlrU2hKekNWZDhKZFltNFJkWVJvNmM?oc=5",
+    "source": "Coventry Telegraph",
+    "date": 1797946599000,
+    "added": 1797952522356,
+    "tag": "상대 소식"
+   },
+   {
+    "id": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPcDhFc292RnpxT0ZNWjV1M01qdENBMDZCN2FGUzVMSU9SSzhiekd6a2hRTGUxVVZHZlppVFNJb0xMcGhOeHhrNkhPX0dmTnd5cDFWcXNhSzVpTDhNYVNRdHFJOFlJXzgxb3IxNFdFYVVCelZBOHV0YWZhOXM0SkhoOGczSnVqdk0tRGItdGRMRS02S0psdjFLZDRhRGJldnlHSzhCbE1R?oc=5",
+    "title": "Chelsea Defence: 29 Conceded, Fifth-Worst in the League",
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPcDhFc292RnpxT0ZNWjV1M01qdENBMDZCN2FGUzVMSU9SSzhiekd6a2hRTGUxVVZHZlppVFNJb0xMcGhOeHhrNkhPX0dmTnd5cDFWcXNhSzVpTDhNYVNRdHFJOFlJXzgxb3IxNFdFYVVCelZBOHV0YWZhOXM0SkhoOGczSnVqdk0tRGItdGRMRS02S0psdjFLZDRhRGJldnlHSzhCbE1R?oc=5",
+    "source": "The False 9",
+    "date": 1797943409000,
+    "added": 1797952522356,
+    "tag": "상대 소식"
+   },
+   {
+    "id": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOV29CUTV5bVhHTUUweFhyS2h4cGsyWFcxejMtYUVLNnVJWXBBN0tCeTgyWldqS3lEOXZMSkxsZmE2R2s0aG5wRm1ZcXQtQ1M3V25hZVVyQjNMMkMweXpCYzlUcUVNWklWa2JCRUVrOC1lX2tOYXo3RHpJNng3NFBJR2txeVY?oc=5",
+    "title": "Who is Chelsea's shirt sponsor? The USDC deal explained",
+    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOV29CUTV5bVhHTUUweFhyS2h4cGsyWFcxejMtYUVLNnVJWXBBN0tCeTgyWldqS3lEOXZMSkxsZmE2R2s0aG5wRm1ZcXQtQ1M3V25hZVVyQjNMMkMweXpCYzlUcUVNWklWa2JCRUVrOC1lX2tOYXo3RHpJNng3NFBJR2txeVY?oc=5",
+    "source": "Premier League News Now",
+    "date": 1797942960000,
+    "added": 1797952522356,
+    "tag": "상대 소식"
+   },
+   {
+    "id": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNNS1WcmN2dGVCNWhjdWZoQlc4MU5MRVdRVllFU1YySkF6NmVuN2ZUdnB3a0ZzWmhFU19tY3FCWnNKZDRQQUcxVGpSTnJ4eFNUd1d2Rk9Ga1hlZHY3c1U4NkFkVm5URWFTTlFFdERsY0FOXzlGdWpKcTh2RFVkeE1Yb1NJT3luRGYwNVpVWA?oc=5",
+    "title": "Coventry vs Chelsea Preview: Team News & Prediction",
+    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNNS1WcmN2dGVCNWhjdWZoQlc4MU5MRVdRVllFU1YySkF6NmVuN2ZUdnB3a0ZzWmhFU19tY3FCWnNKZDRQQUcxVGpSTnJ4eFNUd1d2Rk9Ga1hlZHY3c1U4NkFkVm5URWFTTlFFdERsY0FOXzlGdWpKcTh2RFVkeE1Yb1NJT3luRGYwNVpVWA?oc=5",
+    "source": "The Stats Zone",
+    "date": 1797942660000,
+    "added": 1797952522356,
+    "tag": "라인업·팀뉴스"
+   },
+   {
+    "id": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUW8tSVhCdURZT0x2bE1BTDZqSjZhdkptY0NmZXBDLUhIckt6ZXNzSGF6Z3JnMEIteVVBRjROQW1Lb2NjbDFJb0h3aGtnYk1BLXpzQlZacjNWSVlYUVhGXzhSZjZjSzhfa3M1aUU2cVJfa1FybnRXeUZ0c3poV1BVYk1vd05HRGotS2daQzJSVUEzM0NoWTVmdk5Kcm9KSm9rT1VrTGxIUUV0cXZ5?oc=5",
+    "title": "A major reunion in the Premier League? Coventry City eye Manchester United star",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUW8tSVhCdURZT0x2bE1BTDZqSjZhdkptY0NmZXBDLUhIckt6ZXNzSGF6Z3JnMEIteVVBRjROQW1Lb2NjbDFJb0h3aGtnYk1BLXpzQlZacjNWSVlYUVhGXzhSZjZjSzhfa3M1aUU2cVJfa1FybnRXeUZ0c3poV1BVYk1vd05HRGotS2daQzJSVUEzM0NoWTVmdk5Kcm9KSm9rT1VrTGxIUUV0cXZ5?oc=5",
+    "source": "Dailysports",
+    "date": 1797939900000,
+    "added": 1797952522356,
+    "tag": "상대 소식"
+   },
+   {
+    "id": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPNVkyZUpxekV3VWhYV1lFU2NpREZibVUwZXloUHNUV1JGLXl1YWdmVEYtQlhfZWZSRXlmZDZJbFY3SDhrN0lYeG1CR29GTWJPRExIcWcyYXVydmozVHZlTnJtZElVUmh2cDVIalBXanZrVC1LNHBlQnhCSkttUTR3aUlUU1M4dFR6VkZHb2dOZjFnSkU2OGJ6MmpRcWNqNmZ3a1ZQYkxR?oc=5",
+    "title": "Coventry City vs Chelsea injury latest as Xabi Alonso issues Joao Pedro and Cole Palmer update",
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPNVkyZUpxekV3VWhYV1lFU2NpREZibVUwZXloUHNUV1JGLXl1YWdmVEYtQlhfZWZSRXlmZDZJbFY3SDhrN0lYeG1CR29GTWJPRExIcWcyYXVydmozVHZlTnJtZElVUmh2cDVIalBXanZrVC1LNHBlQnhCSkttUTR3aUlUU1M4dFR6VkZHb2dOZjFnSkU2OGJ6MmpRcWNqNmZ3a1ZQYkxR?oc=5",
+    "source": "Coventry Telegraph",
+    "date": 1797939636000,
+    "added": 1797952522356,
+    "tag": "라인업·팀뉴스"
+   },
+   {
+    "id": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNanRfQWFic21XbUhzUFAtem5jUXhnbXlTQ2U0czdVeHRGNlA3SFdvd09nb1luQlJuaWItU1FGRElvY0tOVXJkVjE3amJOWHViZjZWMThaVjAzYWxLQVZyNkNwYmVNMXhIZVkwVXBEMWxUTjFVc1AwWDRzUjlpMlMweE9jcWllb19CVUFiRjAteWpvUkdQbFV2YjVOaU9yVkFKVW0wbE5EUmNJcEJRMFoyMTltSl9DbTZuRjh6WC0tOTVXQQ?oc=5",
+    "title": "Unai Emery hails Brazilian bargain Alysson as Aston Villa winger upstages Chelsea's Estevao with match-winning Stamford Bridge double",
+    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNanRfQWFic21XbUhzUFAtem5jUXhnbXlTQ2U0czdVeHRGNlA3SFdvd09nb1luQlJuaWItU1FGRElvY0tOVXJkVjE3amJOWHViZjZWMThaVjAzYWxLQVZyNkNwYmVNMXhIZVkwVXBEMWxUTjFVc1AwWDRzUjlpMlMweE9jcWllb19CVUFiRjAteWpvUkdQbFV2YjVOaU9yVkFKVW0wbE5EUmNJcEJRMFoyMTltSl9DbTZuRjh6WC0tOTVXQQ?oc=5",
+    "source": "Goal.com",
+    "date": 1797939191000,
+    "added": 1797952522356,
+    "tag": "상대 소식"
+   },
+   {
+    "id": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxON0htR1hnVnN6bGZnWHFfa3dFbXhwVGNta2lSQUtSYXk0Y3VNZ2tkR0dnQktiTWpiSDRGam5yNU9fNkdOdHkybUF2S3B5Q1kyQlRLQWxSQ0lYalFiNjc5WTZZMUEtM0VVc0cwNVVHRzZTYll0Y2hQRTZtVGl6Z0d2RDEzbTJObXhTaTNj?oc=5",
+    "title": "Xabi Alonso faces Levi Colwill replacement decision as Chelsea star hit with one-match ban",
+    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxON0htR1hnVnN6bGZnWHFfa3dFbXhwVGNta2lSQUtSYXk0Y3VNZ2tkR0dnQktiTWpiSDRGam5yNU9fNkdOdHkybUF2S3B5Q1kyQlRLQWxSQ0lYalFiNjc5WTZZMUEtM0VVc0cwNVVHRzZTYll0Y2hQRTZtVGl6Z0d2RDEzbTJObXhTaTNj?oc=5",
+    "source": "Football London",
+    "date": 1797937628000,
+    "added": 1797952522356,
+    "tag": "상대 소식"
+   },
+   {
+    "id": "https://news.google.com/rss/articles/CBMickFVX3lxTE9PbzZvaldwYXNCdWUxb1JyRXZicGktenZ1dkdDY1FUUWxwWTZSNzY0ODVDZDU4U0ZaWEwwSno3eVdnX2VpWV9XeE4tangyNFhhb0huRE10bDQtbkxTczh4VGVqZng0ZGpVUld3MlM2QWtndw?oc=5",
+    "title": "Levi Colwill: essential update on painful 1-game Chelsea ban",
+    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9PbzZvaldwYXNCdWUxb1JyRXZicGktenZ1dkdDY1FUUWxwWTZSNzY0ODVDZDU4U0ZaWEwwSno3eVdnX2VpWV9XeE4tangyNFhhb0huRE10bDQtbkxTczh4VGVqZng0ZGpVUld3MlM2QWtndw?oc=5",
+    "source": "Dave.Sport",
+    "date": 1797936999000,
+    "added": 1797952522356,
+    "tag": "상대 소식"
+   },
+   {
+    "id": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPS3l1d2ZKcml0MFlVenhXYzZaazY0THBuYWlaejd2dWpDUlRodG01Vlp6VE40TG12alg3UkxCMGlobGk1a1k1OUtFV3FTWTFBb1ZfM2E0Zy16YWlVaFdNTkItR1JnUnhicVdGTmdYM29DS0VKdjlQaUNyaVV0SVVxYTU2Zm5wTkRJbFBxU3ZVck5KRmt6bTV1N3czVVc4Q1U?oc=5",
+    "title": "Gary Neville slams Chelsea after disappointing Aston Villa defeat",
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPS3l1d2ZKcml0MFlVenhXYzZaazY0THBuYWlaejd2dWpDUlRodG01Vlp6VE40TG12alg3UkxCMGlobGk1a1k1OUtFV3FTWTFBb1ZfM2E0Zy16YWlVaFdNTkItR1JnUnhicVdGTmdYM29DS0VKdjlQaUNyaVV0SVVxYTU2Zm5wTkRJbFBxU3ZVck5KRmt6bTV1N3czVVc4Q1U?oc=5",
+    "source": "EPL Index",
+    "date": 1797933023000,
+    "added": 1797952522356,
+    "tag": "도발·발언"
+   },
    {
     "id": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPcV9wck1DaGlQZVFkeW4yUVNGRlJRTDlWc2FyRU9rRnJVQ1laUmt1a2xBRGc3QlRvcUIxWUtYdlBiX2trdnNnX3RobHZIUkJjcDNYbkc0by01UC1MMTVyZjFDR2ROc0ctZHJZRDl1YWJCelRhR2ttS1V2emhXR3V5WjRUYXJoWEZBYjliSTgzdC1YMi1jSVZGdklJUjJhZXNM?oc=5",
     "title": "How to get Coventry City vs Everton tickets: Premier League prices, fixture information, last-minute sales & more",
@@ -311,6 +401,15 @@
     "titleKo": "아들리, 코번트리와의 무승부에 대한 실망감을 토로하다"
    },
    {
+    "id": "https://news.google.com/rss/articles/CBMic0FVX3lxTE55cGVUYkZRYTRNcnMySGkxWU5OSXNxTDVhWlBTc0g1NTE0ZjJ6cDBrNFpaRU5aY0M4TnNRX0t2MFBtUGRmblYxVm4tV1A4cXVOOWtVQ0ZNRW5oNXJJYzl4amNTbENjN1VSOVk3NU4yYmZjWWM?oc=5",
+    "title": "Live Commentary - B'mouth vs Coventry | 19.12.2026",
+    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE55cGVUYkZRYTRNcnMySGkxWU5OSXNxTDVhWlBTc0g1NTE0ZjJ6cDBrNFpaRU5aY0M4TnNRX0t2MFBtUGRmblYxVm4tV1A4cXVOOWtVQ0ZNRW5oNXJJYzl4amNTbENjN1VSOVk3NU4yYmZjWWM?oc=5",
+    "source": "Sky Sports",
+    "date": 1797722323000,
+    "added": 1797952522356,
+    "tag": "상대 소식"
+   },
+   {
     "id": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBVM0ZkMDlvb2hHbXVvODFoUzJRTzhKVVl4a25IcHRVN0t4b0txa0tyeVJfN1YxSjdZcFl4MFJKQWNuOENRdFQ5RzhIb19jSDJRaE1SdVd3?oc=5",
     "title": "Coventry City live score, table and standings",
     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBVM0ZkMDlvb2hHbXVvODFoUzJRTzhKVVl4a25IcHRVN0t4b0txa0tyeVJfN1YxSjdZcFl4MFJKQWNuOENRdFQ5RzhIb19jSDJRaE1SdVd3?oc=5",
@@ -421,6 +520,15 @@
     "titleKo": "구스타보 하메르와 사카모토 다쓰히로가 본머스를 막아낸 코번트리 시티 선수 평점"
    },
    {
+    "id": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5FRVRCSVhQUmhxaGtYc2R1X1lTbi1oZEpUT0c4VmdTTTBqV1dVLTY3RHpKRGtYamxsMU5KQk5TUjM1OUxuRzUyWFZndEJ0TWhudDV3bU1NbGg1cGN3Sy1Sa3F2aWhDUXpLY0VmYUZtUQ?oc=5",
+    "title": "Bournemouth 1-1 Coventry: stunning Sakamoto rescue in 89th minute",
+    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5FRVRCSVhQUmhxaGtYc2R1X1lTbi1oZEpUT0c4VmdTTTBqV1dVLTY3RHpKRGtYamxsMU5KQk5TUjM1OUxuRzUyWFZndEJ0TWhudDV3bU1NbGg1cGN3Sy1Sa3F2aWhDUXpLY0VmYUZtUQ?oc=5",
+    "source": "Dave.Sport",
+    "date": 1797700090000,
+    "added": 1797952522356,
+    "tag": "상대 소식"
+   },
+   {
     "id": "https://news.google.com/rss/articles/CBMixAFBVV95cUxON1ZNSTFHTXRzbVNjVzg5OHcwX2o4dnJnSDVxbWZtX3JyWGJNYzF0SFRsMWhmVjFTa3cxVUdoUDJza0prZnVNN3JDMnhJYnc5SXZSLVFzN3BVRVpaamsyZjNGaFhaek53RTAzQWNRMHlWSzA5c3U0a1pKekFtQ1dkanUwVkhOSGdMWmNZczJEV0RzNU5DdTNQaEo4aHd1b0hlNFJXWlJUVVRRcjRnM1RjSzJEcmVlbzE5SG9xcjVJdGxMYkxB?oc=5",
     "title": "Bournemouth 1-1 Coventry highlights & rate the players",
     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxON1ZNSTFHTXRzbVNjVzg5OHcwX2o4dnJnSDVxbWZtX3JyWGJNYzF0SFRsMWhmVjFTa3cxVUdoUDJza0prZnVNN3JDMnhJYnc5SXZSLVFzN3BVRVpaamsyZjNGaFhaek53RTAzQWNRMHlWSzA5c3U0a1pKekFtQ1dkanUwVkhOSGdMWmNZczJEV0RzNU5DdTNQaEo4aHd1b0hlNFJXWlJUVVRRcjRnM1RjSzJEcmVlbzE5SG9xcjVJdGxMYkxB?oc=5",
@@ -459,6 +567,15 @@
     "added": 1797901412728,
     "tag": "상대 소식",
     "titleKo": "우나이 에메리 감독, '특별한' 첼시 복귀를 앞두고 니콜라스 잭슨의 더 나은 활약 기대"
+   },
+   {
+    "id": "https://news.google.com/rss/articles/CBMixwFBVV95cUxORzFDcXVYU0lqWU5lR05McEtaQThEemhzQWtYaHBKZDlVSGNxNkhFc2puVEJOY0NrcGw5Q2hyWG01a1UzMnljTlM1Vmk0czItbzA3SzJIcnUwZ0kwSTBaNDA1cHpVWTZzT0Z6VHFSeHV0QUM5Z2t1MjZ6SlMxUzhZR0lqNGFqaFdBZzM5cmpnUmhsdzI4YjNkTm8zekJIRTdtLVluTE43OVlNN242R0RhZkpNR21kbjZ4enNqalhPRE5ua3B5bTFN?oc=5",
+    "title": "Frank Lampard to celebrate 100th game in charge of Coventry City v AFC Bournemouth",
+    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxORzFDcXVYU0lqWU5lR05McEtaQThEemhzQWtYaHBKZDlVSGNxNkhFc2puVEJOY0NrcGw5Q2hyWG01a1UzMnljTlM1Vmk0czItbzA3SzJIcnUwZ0kwSTBaNDA1cHpVWTZzT0Z6VHFSeHV0QUM5Z2t1MjZ6SlMxUzhZR0lqNGFqaFdBZzM5cmpnUmhsdzI4YjNkTm8zekJIRTdtLVluTE43OVlNN242R0RhZkpNR21kbjZ4enNqalhPRE5ua3B5bTFN?oc=5",
+    "source": "Coventry City Football Club",
+    "date": 1797690075000,
+    "added": 1797952522356,
+    "tag": "상대 소식"
    },
    {
     "id": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQV2JERUhnNTU5WU5rUE0xemFERjFQRzNDRUQ0N2xKQTY1N2p1T3dSZkliYjFaNFlVTEhKV0lZTVphYjM1a29pVlRGZ1l1TzBjMmU5VWI0TDZLNnlvb25Hd2ZlQlIxNi1TSlBKdHozeEUzS240RlotTHZkNTVqbzBPVjR0c0lMNEtIWXlfTHdrSDNOYzJoVnV5N0xydmEwcWFZX1p5dmROVEZlSXFqRnJFeDdlb1FmY1cySjJrOG5oS0w3dW1k?oc=5",
@@ -559,6 +676,15 @@
     "added": 1797901412728,
     "tag": "상대 소식",
     "titleKo": "프랭크 램파드 감독, 코번트리 시티의 이적 시장에 바라는 바를 밝히다"
+   },
+   {
+    "id": "https://news.google.com/rss/articles/CBMikAFBVV95cUxORl9PTTB1UDNxdkROb0hjNW0xSHhtQ3lUNlVWcWctR1U4R3NJRFZ6a1B2R2dFaUotQS1vN09PR05VQnZnaFRVRkNDRnh1d0JydHhsLW5CZkRraWlfcUl5X24wazR5aDBoaTlfSTJQQWNwd0g0cThiUzBTcEJwOHJjNkFtdEJDTGlZbHJvc0Q3UnI?oc=5",
+    "title": "Coventry City XI vs Bournemouth – Predicted lineup and team news",
+    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxORl9PTTB1UDNxdkROb0hjNW0xSHhtQ3lUNlVWcWctR1U4R3NJRFZ6a1B2R2dFaUotQS1vN09PR05VQnZnaFRVRkNDRnh1d0JydHhsLW5CZkRraWlfcUl5X24wazR5aDBoaTlfSTJQQWNwd0g0cThiUzBTcEJwOHJjNkFtdEJDTGlZbHJvc0Q3UnI?oc=5",
+    "source": "Yahoo Sports",
+    "date": 1797656400000,
+    "added": 1797952522356,
+    "tag": "라인업·팀뉴스"
    },
    {
     "id": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPemdKczFIMjMwVUhVbEozQ0t3WnEwRndFT3NHNHBScWd5d2FDYU1zdEFRRFREc2xpTVQxaTZNVjhla3RlRl9FZG5vNW9ndG5nVmZxT1Eya3NQV0F2VzhqbkYtb0VBN1J6MXZiV2VyOVJGU25nTUVUczZJNzM0aVVQck5xTnJ0dTZ6cFE?oc=5",
@@ -699,150 +825,99 @@
     "added": 1797901412728,
     "tag": "상대 소식",
     "titleKo": "축구 - 조 콜, 코번트리 시티에 1월 이적 시장에서 프랭크 램파드 영입을 촉구"
-   },
-   {
-    "id": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPT0NvOGh1ZHdMZkZxOTJtSm10LXhlbXcxbG43eU02OEQtb2NKWVhubVByZ3N2aTJUTTFCcFQweENTeDR1cVJoanU4VERqV0d2OXY0QWZwbEZCcFk2YjRxcS1QS08zVDE0TGdMc0MtalljQjFOTGNmcWZyMzZnS01sdWJMeWMxTkp3YW5rMndJYkp5ZVRrZkZxRUNGMURjTnR1d3cybHNYWUNlUkE4WTg2MFcyTE50UlJ3cE9xWHVIQ2RhRzFwTzBfWldTTE1MOTZSYXZzcjlpV21XTVVV?oc=5",
-    "title": "Team News: Bournemouth vs. Coventry injury, suspension list, predicted XIs",
-    "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPT0NvOGh1ZHdMZkZxOTJtSm10LXhlbXcxbG43eU02OEQtb2NKWVhubVByZ3N2aTJUTTFCcFQweENTeDR1cVJoanU4VERqV0d2OXY0QWZwbEZCcFk2YjRxcS1QS08zVDE0TGdMc0MtalljQjFOTGNmcWZyMzZnS01sdWJMeWMxTkp3YW5rMndJYkp5ZVRrZkZxRUNGMURjTnR1d3cybHNYWUNlUkE4WTg2MFcyTE50UlJ3cE9xWHVIQ2RhRzFwTzBfWldTTE1MOTZSYXZzcjlpV21XTVVV?oc=5",
-    "source": "Sports Mole",
-    "date": 1797606003000,
-    "added": 1797901412728,
-    "tag": "라인업·팀뉴스",
-    "titleKo": "팀 소식: 본머스 vs. 코번트리 부상, 출장 정지 명단, 예상 선발 명단"
-   },
-   {
-    "id": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPQlBDajFnOXl4Y3NVaXc4TURmUHlkSjNDRHNyY3ZRazkweEQtSEt6QS1nSEcyTTFXTFhWcGtPbEJ5MUdFUDNWbEt4VVlZNTZWNUJxYWszRDRmMU5sQVE4ZEJPU1V1Q0ZQNklIT3N2OUpqSW1VVUU4VWF3TGlERnIxWG9vbC1HVG9KTFZrYTU5V0M5d2hudHVCRnNVdnlybnBQdllGcFNuNUFaUWNmTXJFN2lYdlk?oc=5",
-    "title": "Bournemouth vs Coventry City Prediction, Stats & Lineups",
-    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPQlBDajFnOXl4Y3NVaXc4TURmUHlkSjNDRHNyY3ZRazkweEQtSEt6QS1nSEcyTTFXTFhWcGtPbEJ5MUdFUDNWbEt4VVlZNTZWNUJxYWszRDRmMU5sQVE4ZEJPU1V1Q0ZQNklIT3N2OUpqSW1VVUU4VWF3TGlERnIxWG9vbC1HVG9KTFZrYTU5V0M5d2hudHVCRnNVdnlybnBQdllGcFNuNUFaUWNmTXJFN2lYdlk?oc=5",
-    "source": "Squawka",
-    "date": 1797602329000,
-    "added": 1797901412728,
-    "tag": "라인업·팀뉴스",
-    "titleKo": "본머스 vs 코번트리 시티 예측, 통계 및 선발 명단"
-   },
-   {
-    "id": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOZ1BNUmpFaHNLVS11MU1WTG4yVWE2TG5KcEppSk91eGx5TTFXNHFDUmpxY1lmX1BaYWJUOUV2clhMd2JxdEVTemctX3ZGRE9QUGFqU2VGM21fRS1mNXduRDN4Vzl6QlJhalF1ZktLYXVwcThxeno0dVlQOGJRNUlRSGhoVDRlczh3SXpPNW44ZVBCeF9sSkgwLVk3azA2YnZTS2g4eS1Rald5TmYtLVRFMzg4VXRIQjFOS0VDTGRyR05XT0RraEtVMS02WmVWVnZNNDFKZ1ItUXFHT0NaN3U3OA?oc=5",
-    "title": "FOOTBALL - Jamie Redknapp questions Gustavo Hamer role at Coventry City but praises midfielder's passing ability",
-    "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOZ1BNUmpFaHNLVS11MU1WTG4yVWE2TG5KcEppSk91eGx5TTFXNHFDUmpxY1lmX1BaYWJUOUV2clhMd2JxdEVTemctX3ZGRE9QUGFqU2VGM21fRS1mNXduRDN4Vzl6QlJhalF1ZktLYXVwcThxeno0dVlQOGJRNUlRSGhoVDRlczh3SXpPNW44ZVBCeF9sSkgwLVk3azA2YnZTS2g4eS1Rald5TmYtLVRFMzg4VXRIQjFOS0VDTGRyR05XT0RraEtVMS02WmVWVnZNNDFKZ1ItUXFHT0NaN3U3OA?oc=5",
-    "source": "The Coventry Observer",
-    "date": 1797595455000,
-    "added": 1797901412728,
-    "tag": "상대 소식",
-    "titleKo": "축구 - 제이미 레드냅, 구스타보 하머의 코번트리 시티에서의 역할에 의문을 제기하면서도 미드필더의 패스 능력을 칭찬"
-   },
-   {
-    "id": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPanBHMFUzZEt6UWt1MUtKdXdnZVZFelJsVGdVd1pmTlhnaDlSRHc2emdrZkIwd0xIVlZKWk9Sc1F6SXgyMDE0TDc4cHpaaE5Kdm1CTzRjdDZMQ1hDUG9tUlZQWnU1aTUtWUx6QUtpR2JHX2s3OTBaT1d1a2pQejVYTDR6emlHSjB5eTVESGt4TC1mU2wwSmRmQ3l5QS1qeUI4VGswVzBIUDJlaF8tZVEtVw?oc=5",
-    "title": "Six players set to miss Bournemouth vs Coventry City as Sky Blues look to bounce back",
-    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPanBHMFUzZEt6UWt1MUtKdXdnZVZFelJsVGdVd1pmTlhnaDlSRHc2emdrZkIwd0xIVlZKWk9Sc1F6SXgyMDE0TDc4cHpaaE5Kdm1CTzRjdDZMQ1hDUG9tUlZQWnU1aTUtWUx6QUtpR2JHX2s3OTBaT1d1a2pQejVYTDR6emlHSjB5eTVESGt4TC1mU2wwSmRmQ3l5QS1qeUI4VGswVzBIUDJlaF8tZVEtVw?oc=5",
-    "source": "Coventry Telegraph",
-    "date": 1797594641000,
-    "added": 1797901412728,
-    "tag": "상대 소식",
-    "titleKo": "스카이 블루스가 반전을 노리는 가운데, 본머스가 코번트리 시티와의 경기에 6명의 선수를 기용하지 못할 전망"
-   },
-   {
-    "id": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNUy1KTTNpUDBnUjM4RXJLbVlCUm4zbkhhNHE2eVpuODh2cWp2MF9ibExGMk5lT0dNV09qSk9Kdk9RMGx0RGV0N0I4WVUwWWoyakNzdEZGcG43LXRybEM2UURZQVVHbzByd1QtZ3JaekE3Ml9nS2lldTFZazBLWmxMLThrc1Q0NEpJRE5hNWhULUY5TnBoWXZzc245UlMxVnlXQ2tUWWdn0gGrAUFVX3lxTFBtNklvUVhvbGo5di0ybHR6OG14c1BlSVBYVUFpX0lrUmUzTFpFV2txYS1XcXMyRFpHckM3a0VyMXVldWsyVi10dVl5bU94M3FWUU0wR2twVlVFbUVSeXlHUUw3Z3dTN0xuaW1xMFFJTTRvdUpEekF1MDVuMm95VGgzTnAxRl9mRnhRYXI1TzlPalZCRlM1djdtUEVSMHp0QXJlNzJlVWl1UzBLbw?oc=5",
-    "title": "Mount, Hudson-Odoi, Bassette - our take on Coventry City transfer talk",
-    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNUy1KTTNpUDBnUjM4RXJLbVlCUm4zbkhhNHE2eVpuODh2cWp2MF9ibExGMk5lT0dNV09qSk9Kdk9RMGx0RGV0N0I4WVUwWWoyakNzdEZGcG43LXRybEM2UURZQVVHbzByd1QtZ3JaekE3Ml9nS2lldTFZazBLWmxMLThrc1Q0NEpJRE5hNWhULUY5TnBoWXZzc245UlMxVnlXQ2tUWWdn0gGrAUFVX3lxTFBtNklvUVhvbGo5di0ybHR6OG14c1BlSVBYVUFpX0lrUmUzTFpFV2txYS1XcXMyRFpHckM3a0VyMXVldWsyVi10dVl5bU94M3FWUU0wR2twVlVFbUVSeXlHUUw3Z3dTN0xuaW1xMFFJTTRvdUpEekF1MDVuMm95VGgzTnAxRl9mRnhRYXI1TzlPalZCRlM1djdtUEVSMHp0QXJlNzJlVWl1UzBLbw?oc=5",
-    "source": "Coventry Telegraph",
-    "date": 1797592318000,
-    "added": 1797901412728,
-    "tag": "상대 소식",
-    "titleKo": "마운트, 허드슨-오도이, 바셋 - 코번트리 시티 이적설에 대한 우리의 견해"
-   },
-   {
-    "id": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPa3lyem9sbWJtZUtIOEV2RlZzSmotRldOSzNtQ3AzamVTYmphRmxYWmstSng5c18tWkNhTGdRTWFHRXdBUHNxWmVCb3AtMnJsalVEempkSkMyaWtERDhDWWhibkRHd0N5WFhlT2VlUmFEaUc3N0xSMnhOb2l4OVQ1RUE0R1lLYkJtSU9fX0FSX2h1cTBqblJsRzFxSGhwbldHV3lYYlJZanRCZkswNDc5MHFwWnplcU1MZ2xMUHk5N0R5VTRDSU0xQ0FiWGlMZV8t?oc=5",
-    "title": "Coventry City transfer news: Sky Blues, Fulham 'in the mix' for in-demand 19-year-old",
-    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPa3lyem9sbWJtZUtIOEV2RlZzSmotRldOSzNtQ3AzamVTYmphRmxYWmstSng5c18tWkNhTGdRTWFHRXdBUHNxWmVCb3AtMnJsalVEempkSkMyaWtERDhDWWhibkRHd0N5WFhlT2VlUmFEaUc3N0xSMnhOb2l4OVQ1RUE0R1lLYkJtSU9fX0FSX2h1cTBqblJsRzFxSGhwbldHV3lYYlJZanRCZkswNDc5MHFwWnplcU1MZ2xMUHk5N0R5VTRDSU0xQ0FiWGlMZV8t?oc=5",
-    "source": "Sports Mole",
-    "date": 1797588230000,
-    "added": 1797901412728,
-    "tag": "상대 소식",
-    "titleKo": "코번트리 시티 이적 소식: 스카이 블루스, 풀럼이 19세 유망주 영입 경쟁에 뛰어들다"
-   },
-   {
-    "id": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZGdGZWFoUGpMZVRremYtMk9TZVQySkZSSDRJa00xYU5sNEFlOW5iRFBZRVdtQTVsZVpKcU91QmVhN0tDWFdtMTdyREhVWnlhTFlsWXRCSDRjV2hfR1Bka0lFX2V0bFQzLTU4VDZtazNvMlhReEpKNm1Xeks2OVoxelBYSUNENTIzVzhsanIyTk4wTFE0T1Y5U0hRRmtQeHFqeUduNnR5OGFXaVFyY1JaSG9B?oc=5",
-    "title": "Coventry City - Chelsea Stats: Football Scores & Results",
-    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZGdGZWFoUGpMZVRremYtMk9TZVQySkZSSDRJa00xYU5sNEFlOW5iRFBZRVdtQTVsZVpKcU91QmVhN0tDWFdtMTdyREhVWnlhTFlsWXRCSDRjV2hfR1Bka0lFX2V0bFQzLTU4VDZtazNvMlhReEpKNm1Xeks2OVoxelBYSUNENTIzVzhsanIyTk4wTFE0T1Y5U0hRRmtQeHFqeUduNnR5OGFXaVFyY1JaSG9B?oc=5",
-    "source": "TNT Sports",
-    "date": 1797585455000,
-    "added": 1797901412728,
-    "tag": "상대 소식",
-    "titleKo": "코번트리 시티 - 첼시 통계: 축구 스코어 및 결과"
-   },
-   {
-    "id": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZnlpMUJVa2htMnJTNkd1TEtNMGpscTRmd25UVW9ON2RMUVQ2TXVISnB2NkQyQmU2RUx6akEyN3NZalpFUnM1ZUhHSTE2Ukl6UkxNUFl3UVpYbmxndWZoU3ViNFFWeHRYZXlsSjc2d3RyTlpPVDJVSVk2bm56REFWT1UzRkNwYW14ajdzMGhQT044NFMyZ1VEa1dIWW8zV2lwemNmSE42OWxYMUxXb3R4YW1Jdw?oc=5",
-    "title": "Coventry City - Chelsea Line-up: Premier League Football",
-    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZnlpMUJVa2htMnJTNkd1TEtNMGpscTRmd25UVW9ON2RMUVQ2TXVISnB2NkQyQmU2RUx6akEyN3NZalpFUnM1ZUhHSTE2Ukl6UkxNUFl3UVpYbmxndWZoU3ViNFFWeHRYZXlsSjc2d3RyTlpPVDJVSVk2bm56REFWT1UzRkNwYW14ajdzMGhQT044NFMyZ1VEa1dIWW8zV2lwemNmSE42OWxYMUxXb3R4YW1Jdw?oc=5",
-    "source": "TNT Sports",
-    "date": 1797585349000,
-    "added": 1797901412728,
-    "tag": "라인업·팀뉴스",
-    "titleKo": "코번트리 시티 - 첼시 선발 명단: 프리미어리그 축구"
-   },
-   {
-    "id": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOSnNKQkRnM0NpWFIwLW8yVDhhS3FhbHBoNzd1QmJ1ZWdQUjVnSHhRcC1QRTRVNUhHRXNXVjJfY3RORHU3RmZ1enJJV2pBTVBYOEJsWEluMEktalNEOFBhanFuSy1pWXoxelVJTWVyeFJyOFlER0FPTDJLM0NUWnA2azd1cFNmcXNvekk3a3F0R1pDdEVfTEMzc1NUeS1yUXNmSGlfSWVObnZqQQ?oc=5",
-    "title": "Coventry City - Chelsea Live - Premier League: Football Scores & Highlights - 27/12/2026",
-    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOSnNKQkRnM0NpWFIwLW8yVDhhS3FhbHBoNzd1QmJ1ZWdQUjVnSHhRcC1QRTRVNUhHRXNXVjJfY3RORHU3RmZ1enJJV2pBTVBYOEJsWEluMEktalNEOFBhanFuSy1pWXoxelVJTWVyeFJyOFlER0FPTDJLM0NUWnA2azd1cFNmcXNvekk3a3F0R1pDdEVfTEMzc1NUeS1yUXNmSGlfSWVObnZqQQ?oc=5",
-    "source": "TNT Sports",
-    "date": 1797584947000,
-    "added": 1797901412728,
-    "tag": "상대 소식",
-    "titleKo": "코번트리 시티 - 첼시 실시간 - 프리미어리그: 축구 스코어 및 하이라이트 - 2026년 12월 27일"
-   },
-   {
-    "id": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOcUg2WFF1cTlZcGYzMU52dDF3ZFFva2toaW5fa1JndHZEZWwtYUJrMWRlbFQyMDdPSHFPUjhqTGxZLXlMcFpXcnZFSzh3emVnOFhtbVh0R3NzcnUxQ20wUk1LV0dsU2VnaDBhNnNiNnhVT3Z4dDYyd294Ny1zNGh4UkRIOTh5QmFrcVYwWUw4ZkJSUWM?oc=5",
-    "title": "Le Bris Gives Isidor Update Ahead Of Coventry",
-    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOcUg2WFF1cTlZcGYzMU52dDF3ZFFva2toaW5fa1JndHZEZWwtYUJrMWRlbFQyMDdPSHFPUjhqTGxZLXlMcFpXcnZFSzh3emVnOFhtbVh0R3NzcnUxQ20wUk1LV0dsU2VnaDBhNnNiNnhVT3Z4dDYyd294Ny1zNGh4UkRIOTh5QmFrcVYwWUw4ZkJSUWM?oc=5",
-    "source": "Sunderland AFC",
-    "date": 1797559370000,
-    "added": 1797901412728,
-    "tag": "상대 소식",
-    "titleKo": "르 브리스 감독, 코번트리전을 앞두고 이시도르의 최근 소식 전해"
-   },
-   {
-    "id": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQYjY2cHZQdzBNa3V2SUwxbjRoTTg5NmZuWlltdFhDdVRMSlJ6cWNUUU9HeHpvd2RVb2RzT0FNay1aeTdMZldsM2IyTERORUpEZlRyOG5VcXVOdGJQTTFqQUhIWWY1SEJOZUYxdS1WUDJ0WDRSUFgyREtnNF9mWi12ZklDODM2N3laTF9UT3huT3JZYXlGelVOSnlieTBVclpaZElpQXk4RnZ1MURpdmxoa0FMMjVBLUN2c0htaTdfb3lHeUFqNDBQa2s3MjkwbU4xUVE?oc=5",
-    "title": "Bournemouth vs. Coventry: Head-to-head record and past meetings",
-    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQYjY2cHZQdzBNa3V2SUwxbjRoTTg5NmZuWlltdFhDdVRMSlJ6cWNUUU9HeHpvd2RVb2RzT0FNay1aeTdMZldsM2IyTERORUpEZlRyOG5VcXVOdGJQTTFqQUhIWWY1SEJOZUYxdS1WUDJ0WDRSUFgyREtnNF9mWi12ZklDODM2N3laTF9UT3huT3JZYXlGelVOSnlieTBVclpaZElpQXk4RnZ1MURpdmxoa0FMMjVBLUN2c0htaTdfb3lHeUFqNDBQa2s3MjkwbU4xUVE?oc=5",
-    "source": "Sports Mole",
-    "date": 1797532500000,
-    "added": 1797901412728,
-    "tag": "상대 소식",
-    "titleKo": "본머스 vs. 코번트리: 상대 전적 및 과거 맞대결"
-   },
-   {
-    "id": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOR1g2V3V5bjFPdFFna3NpLXB3MXpMdFNxRzVqYmxyNkZtalFYcTZPb0hkbF9SN3cyeDBaUEVnT3Y3MWZtX01WUk9xQ2VTdzhkVXR1dEhueTRKeGY0SWpOOVVWQzVoYTZxUEZKVEg1WEx3U1dOckh3NTctTzUySU53OGFDbURvalV4R1J6TDFRNU8zOU0wV0l3ZUtNQUM4aGxSQU9WZNIBqgFBVV95cUxQUEJXaU1FNDVsUG9sbVVNeUJnSkVkWXhMUUVKRWZDWHZBU0paaTNGRnYwS3VQY1NGY0tYX2VtSGtfdHNMaGVKNU5NNVZpWXJSSERjb2dGcVNCODUwX3VUWjdwdWdTZjlobFlkRURJcC0yOF9WSjROQTVLa3UzZFAtaXVRVlJWbkxDN2NnVEVIT3p0VEJNdnY2YnUwUUlKa0Mwb2NOQkRmb3A0QQ?oc=5",
-    "title": "Transfer windows, squads and 100 up - inside Frank Lampard's Coventry City press conference",
-    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOR1g2V3V5bjFPdFFna3NpLXB3MXpMdFNxRzVqYmxyNkZtalFYcTZPb0hkbF9SN3cyeDBaUEVnT3Y3MWZtX01WUk9xQ2VTdzhkVXR1dEhueTRKeGY0SWpOOVVWQzVoYTZxUEZKVEg1WEx3U1dOckh3NTctTzUySU53OGFDbURvalV4R1J6TDFRNU8zOU0wV0l3ZUtNQUM4aGxSQU9WZNIBqgFBVV95cUxQUEJXaU1FNDVsUG9sbVVNeUJnSkVkWXhMUUVKRWZDWHZBU0paaTNGRnYwS3VQY1NGY0tYX2VtSGtfdHNMaGVKNU5NNVZpWXJSSERjb2dGcVNCODUwX3VUWjdwdWdTZjlobFlkRURJcC0yOF9WSjROQTVLa3UzZFAtaXVRVlJWbkxDN2NnVEVIT3p0VEJNdnY2YnUwUUlKa0Mwb2NOQkRmb3A0QQ?oc=5",
-    "source": "Coventry Telegraph",
-    "date": 1797529395000,
-    "added": 1797901412728,
-    "tag": "상대 소식",
-    "titleKo": "이적 시장, 선수단, 100경기 출전 - 프랭크 램퍼드의 코번트리 시티 기자회견 현장"
-   },
-   {
-    "id": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5tNUxRd0ktZHJSeGR1OVBOWjFJYnRaM1ZaNFliQzR4VWxEZk1uX3pmXzhjLV9qSzRTVVpXb1dabUdPTFE2Q3F4X1ZVVjd0bGFfM3FJRXVUcmw5WFc3OWgwNUNmbjZqMmVn?oc=5",
-    "title": "Frank Lampard press conference: Bournemouth vs Coventry City",
-    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5tNUxRd0ktZHJSeGR1OVBOWjFJYnRaM1ZaNFliQzR4VWxEZk1uX3pmXzhjLV9qSzRTVVpXb1dabUdPTFE2Q3F4X1ZVVjd0bGFfM3FJRXVUcmw5WFc3OWgwNUNmbjZqMmVn?oc=5",
-    "source": "BBC",
-    "date": 1797523699000,
-    "added": 1797901412728,
-    "tag": "상대 소식",
-    "titleKo": "프랭크 램퍼드 기자회견: 본머스 vs 코번트리 시티"
-   },
-   {
-    "id": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPLVVjMmYyUEQ4bElpdzBMcmI5blVDWC03ODdpQ3luaURUdDJTVVBFWngtTlhUWm5FZVVUT0VQelV5b3cxdmg4aUJHRk1IRkVCVndLRnk5cUtDVzV6X0ZNQWhVYzBqbVdKajRkNlBGUTN3LXlSV09Nc19nTlBFZ1UwR2E2cmItTmM3VUt1bWp0NU1ldw?oc=5",
-    "title": "Coventry City striker set to be out until at least February",
-    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPLVVjMmYyUEQ4bElpdzBMcmI5blVDWC03ODdpQ3luaURUdDJTVVBFWngtTlhUWm5FZVVUT0VQelV5b3cxdmg4aUJHRk1IRkVCVndLRnk5cUtDVzV6X0ZNQWhVYzBqbVdKajRkNlBGUTN3LXlSV09Nc19nTlBFZ1UwR2E2cmItTmM3VUt1bWp0NU1ldw?oc=5",
-    "source": "Yahoo Sports",
-    "date": 1797520740000,
-    "added": 1797901412728,
-    "tag": "상대 소식",
-    "titleKo": "코번트리 시티의 스트라이커, 적어도 2월까지는 결장할 예정"
    }
   ]
  },
  "items": [
+  {
+   "id": "https://www.interfootball.co.kr/news/articleView.html?idxno=701246",
+   "title": "[PL STAR] '멀티골+퇴장 번복' 혼자 북 치고 장구 치고 다했다! 알론소 첼시 깨부순 20살 빌라 초신성 알리송... 에메리도 극찬 \"엄청난 잠재력 가진 선수\"",
+   "link": "https://www.interfootball.co.kr/news/articleView.html?idxno=701246",
+   "source": "인터풋볼",
+   "group": "한국 언론",
+   "date": 1797966000000,
+   "added": 1797952521121,
+   "cat": null,
+   "titleKo": "[PL STAR] '멀티골+퇴장 번복' 혼자 북 치고 장구 치고 다했다! 알론소 첼시 깨부순 20살 빌라 초신성 알리송... 에메리도 극찬 \"엄청난 잠재력 가진 선수\"",
+   "imgTried": true,
+   "image": "https://cdn.interfootball.co.kr/news/thumbnail/202612/701246_837755_3555_v150.jpg"
+  },
+  {
+   "id": "https://www.talkchelsea.net/news-now/valentin-barcos-agents-talking-to-new-clubs/",
+   "title": "Romano: Chelsea summer transfer’s agents already talking to new clubs about January loan",
+   "link": "https://www.talkchelsea.net/news-now/valentin-barcos-agents-talking-to-new-clubs/",
+   "source": "Talk Chelsea",
+   "group": "팬 블로그",
+   "date": 1797952194000,
+   "image": "https://icdn.talkchelsea.net/wp-content/uploads/2026/09/brentford-v-chelsea-fc-premier-league-2026-27-1-550x384.jpg",
+   "added": 1797952521121,
+   "cat": "이적"
+  },
+  {
+   "id": "https://www.standard.co.uk/sport/football/chelsea-fc-dario-essugo-injury-b1309955.html",
+   "title": "Chelsea midfielder facing months out after serious injury blow",
+   "link": "https://www.standard.co.uk/sport/football/chelsea-fc-dario-essugo-injury-b1309955.html",
+   "source": "Evening Standard",
+   "group": "영국 언론",
+   "date": 1797951927000,
+   "image": "https://static.standard.co.uk/2026/08/21/17/2288568935..?width=1200&auto=webp&crop=3%3A2",
+   "added": 1797952521120,
+   "cat": "부상"
+  },
+  {
+   "id": "https://www.dailymail.com/sport/football/article-16388349/Xabi-Alonso-asked-lot-questions-not-clear-answers-erratic-Chelsea-stuck-no-mans-land-writes-OLIVER-HOLT.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+   "title": "Xabi Alonso is being asked a lot of questions and it's not clear he has the answers... erratic Chelsea are stuck in no-man's land, writes OLIVER HOLT",
+   "link": "https://www.dailymail.com/sport/football/article-16388349/Xabi-Alonso-asked-lot-questions-not-clear-answers-erratic-Chelsea-stuck-no-mans-land-writes-OLIVER-HOLT.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+   "source": "Daily Mail",
+   "group": "영국 언론",
+   "date": 1797948178000,
+   "image": "https://i.dailymail.com/1s/2026/12/22/13/113229493-0-image-a-13_1797944413526.jpg",
+   "added": 1797952521120,
+   "cat": null
+  },
+  {
+   "id": "https://www.standard.co.uk/sport/football/transfer-news-live-arsenal-fc-man-utd-chelsea-liverpool-froholdt-fernandez-kvaratskhelia-b1303142.html",
+   "title": "Transfer news LIVE: Arsenal plot £84m bid; Man Utd striker twist; Chelsea want Kvaratskhelia; Liverpool latest",
+   "link": "https://www.standard.co.uk/sport/football/transfer-news-live-arsenal-fc-man-utd-chelsea-liverpool-froholdt-fernandez-kvaratskhelia-b1303142.html",
+   "source": "Evening Standard",
+   "group": "영국 언론",
+   "date": 1797947816000,
+   "image": "https://static.standard.co.uk/2026/12/22/7/44/tornikekvaratskheliavictorfroholdtrobertofernandez.jpeg?width=1200&auto=webp&crop=3%3A2",
+   "added": 1797952521120,
+   "cat": "이적"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBwWEJpUFJFMHJlMWx4al9haFpVbFR1SXRLcEhPRktTSVd0NURxeHFBcThjLTFuRWJCd2s5VEx1eV83RFZlSTItODB5b0J2aVhIbnJaY2Zxdm5RMFBQZXF3SU5jcjViczRzaFhtNFYzLWExR1FHSklIY2F30gF_QVVfeXFMUDdXejFyUXpQaEo5cEpfSkU0c1JuSlFRRy1FODY3TkVCUmVKdHFCNDFyc0RlbGlmT3ZNQ3N6eEVKTTNmVThhMV9odldSdk1tSHgtYWJrd2RmSVZzaGJyZENVdmJKejJsSFhlcWlQRG9RdkhyeXRrREJ2V3lVeTBrQQ?oc=5",
+   "title": "Roma eye Tottenham and Man Utd defenders as Chelsea attacker remains top target",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBwWEJpUFJFMHJlMWx4al9haFpVbFR1SXRLcEhPRktTSVd0NURxeHFBcThjLTFuRWJCd2s5VEx1eV83RFZlSTItODB5b0J2aVhIbnJaY2Zxdm5RMFBQZXF3SU5jcjViczRzaFhtNFYzLWExR1FHSklIY2F30gF_QVVfeXFMUDdXejFyUXpQaEo5cEpfSkU0c1JuSlFRRy1FODY3TkVCUmVKdHFCNDFyc0RlbGlmT3ZNQ3N6eEVKTTNmVThhMV9odldSdk1tSHgtYWJrd2RmSVZzaGJyZENVdmJKejJsSFhlcWlQRG9RdkhyeXRrREJ2V3lVeTBrQQ?oc=5",
+   "source": "Football Italia",
+   "group": "영국 언론",
+   "date": 1797945939000,
+   "added": 1797952521120,
+   "cat": "이적"
+  },
+  {
+   "id": "https://www.thesun.co.uk/sport/41481481/fans-in-stitches-over-cole-palmers-bizarre/",
+   "title": "Fans in stitches over Cole Palmer’s bizarre antics while warming up during Chelsea’s defeat to Villa",
+   "link": "https://www.thesun.co.uk/sport/41481481/fans-in-stitches-over-cole-palmers-bizarre/",
+   "source": "The Sun",
+   "group": "영국 언론",
+   "date": 1797943944000,
+   "image": "https://www.thesun.co.uk/wp-content%2Fuploads%2F2026%2F12%2Fcrop-41474406_b9b4c1.jpg?quality%3D90%26strip%3Dall",
+   "added": 1797952521120,
+   "cat": null
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE00WVZpRk81N0dVeDlkWmRjUnJoeWJ0QW9XNlZJMmNUVDljZjZXem85NktzcVcwbVBYUFdHM3pyQmtyN2lOVF9OU1Zmbi05alloYV9n?oc=5",
+   "title": "‘5838억 쓰고 10위’ 첼시의 무색한 새판짜기…“알론소 감독 승률 43.7%, 과거보다 뒤처져”",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE00WVZpRk81N0dVeDlkWmRjUnJoeWJ0QW9XNlZJMmNUVDljZjZXem85NktzcVcwbVBYUFdHM3pyQmtyN2lOVF9OU1Zmbi05alloYV9n?oc=5",
+   "source": "매일경제",
+   "group": "한국 언론",
+   "date": 1797943740000,
+   "added": 1797952521121,
+   "cat": null,
+   "titleKo": "‘5838억 쓰고 10위’ 첼시의 무색한 새판짜기…“알론소 감독 승률 43.7%, 과거보다 뒤처져”"
+  },
   {
    "id": "https://www.interfootball.co.kr/news/articleView.html?idxno=701214",
    "title": "“오늘은 뜻대로 되지 않는 날이었다” 알론소의 첼시 어쩌나…10명 뛴 빌라에도 0-2 완패→네빌 “순진하고 미성숙한 팀”",
@@ -855,6 +930,92 @@
    "titleKo": "“오늘은 뜻대로 되지 않는 날이었다” 알론소의 첼시 어쩌나…10명 뛴 빌라에도 0-2 완패→네빌 “순진하고 미성숙한 팀”",
    "imgTried": true,
    "image": "https://cdn.interfootball.co.kr/news/thumbnail/202612/701214_837699_3043_v150.jpg"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1YUlFObktTaWMxS01CU184V3ZaMGpobjhBUXU0NGR4aGRORDJJbTJqbDFsTC1aQ1pRUEZMSU1uR0UzQ01mOS04XzdKVlpPLTZLOFpXUGJRbw?oc=5",
+   "title": "Veerle Buurman shines across key stats after signing new Chelsea FC Women deal",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1YUlFObktTaWMxS01CU184V3ZaMGpobjhBUXU0NGR4aGRORDJJbTJqbDFsTC1aQ1pRUEZMSU1uR0UzQ01mOS04XzdKVlpPLTZLOFpXUGJRbw?oc=5",
+   "source": "懂球帝",
+   "group": "영국 언론",
+   "date": 1797943380000,
+   "added": 1797952521120,
+   "cat": "프리뷰"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5tMVIxXy1HWkVyZW8tMEVPcXRneFBuRFlCX21sQVJ4NjhySGxaZ09Rd241QU1qVG5jaU8zdDhlZk5wZzN1Q2dSay1IMFVjUWxCYXczd0d6Zw?oc=5",
+   "title": "프리미어리그: 주드 벨링엄과 첼시의 모건 로저스, 고향에서 최고 시민 훈장 받는다",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5tMVIxXy1HWkVyZW8tMEVPcXRneFBuRFlCX21sQVJ4NjhySGxaZ09Rd241QU1qVG5jaU8zdDhlZk5wZzN1Q2dSay1IMFVjUWxCYXczd0d6Zw?oc=5",
+   "source": "懂球帝",
+   "group": "한국 언론",
+   "date": 1797942600000,
+   "added": 1797952521121,
+   "cat": null,
+   "titleKo": "프리미어리그: 주드 벨링엄과 첼시의 모건 로저스, 고향에서 최고 시민 훈장 받는다"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBzQk1DRE9JYVhyMU41M2ZLTmQxY3Z3VlpzNlJFaE1VRkV6NzE5TTlVeWJVck9icFRCUHJiN2djOFdMczFoV3BUczl4VENUenlIZnIxSnFxMA?oc=5",
+   "title": "프리미어리그: 메일: 웰벡의 11터치, 첼시에 필요한 주앙 페드루의 가치 입증",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBzQk1DRE9JYVhyMU41M2ZLTmQxY3Z3VlpzNlJFaE1VRkV6NzE5TTlVeWJVck9icFRCUHJiN2djOFdMczFoV3BUczl4VENUenlIZnIxSnFxMA?oc=5",
+   "source": "懂球帝",
+   "group": "한국 언론",
+   "date": 1797941640000,
+   "added": 1797952521121,
+   "cat": null,
+   "titleKo": "프리미어리그: 메일: 웰벡의 11터치, 첼시에 필요한 주앙 페드루의 가치 입증"
+  },
+  {
+   "id": "https://www.thesun.co.uk/sport/41479891/man-utd-fall-chelsea-could-sneak-into-europe/",
+   "title": "Man Utd fall to damning stat and Chelsea could sneak into Europe as supercomputer predicts final Premier League table",
+   "link": "https://www.thesun.co.uk/sport/41479891/man-utd-fall-chelsea-could-sneak-into-europe/",
+   "source": "The Sun",
+   "group": "영국 언론",
+   "date": 1797939885000,
+   "image": "https://www.thesun.co.uk/wp-content%2Fuploads%2F2026%2F12%2FTM-22-12-Prem-supercomputer_OP.jpg?quality%3D90%26strip%3Dall",
+   "added": 1797952521120,
+   "cat": null
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMinwJBVV95cUxOOFpoWjZfYlJRc0lsckl0dmlTaGgyRUdKREJFeFVRVEhCVUhrTzlmZ2VzMVFqNWhGaVRmUmIyYnpyend2Vk5KNFVySVJFNDZyNDFNcnYtX1UybG8xSndwQ2dBZHpYb09hV2lXYVRZdWxuSTVvTDR2bWhZVW80Ui0xVS1va2h4bUhTR1pOVThESUVqclRlMVcyMEptZ3pmM1gyQm0yWjRqRGNhZmVETUlJNXJsaUVCLUI2MUc0MHRWRy1FUkZHV04waC1SRDhXc0ppNXQtRFRzQktZa1B1QWJscVlqQm5OVENVejRyZUtYcmFxUllUVWhEbUkxVVgtdFVuTE9LOEt4LWx0cndXRlpOcW9qZFU1VXdrVEZLZnNqcw?oc=5",
+   "title": "알리송 멀티골로 첼시 격파, 그래도 에메리 감독은 애스턴 빌라 신성을 서두르지 않는다",
+   "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxOOFpoWjZfYlJRc0lsckl0dmlTaGgyRUdKREJFeFVRVEhCVUhrTzlmZ2VzMVFqNWhGaVRmUmIyYnpyend2Vk5KNFVySVJFNDZyNDFNcnYtX1UybG8xSndwQ2dBZHpYb09hV2lXYVRZdWxuSTVvTDR2bWhZVW80Ui0xVS1va2h4bUhTR1pOVThESUVqclRlMVcyMEptZ3pmM1gyQm0yWjRqRGNhZmVETUlJNXJsaUVCLUI2MUc0MHRWRy1FUkZHV04waC1SRDhXc0ppNXQtRFRzQktZa1B1QWJscVlqQm5OVENVejRyZUtYcmFxUllUVWhEbUkxVVgtdFVuTE9LOEt4LWx0cndXRlpOcW9qZFU1VXdrVEZLZnNqcw?oc=5",
+   "source": "Martin Cid Magazine",
+   "group": "한국 언론",
+   "date": 1797938562000,
+   "added": 1797952521121,
+   "cat": null,
+   "titleKo": "알리송 멀티골로 첼시 격파, 그래도 에메리 감독은 애스턴 빌라 신성을 서두르지 않는다"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVGVYNkt3d3ZuWmMtX0UxckRXUVh6QzEtaTd4UmhPYXEtX0p0aGhxeEF4cTJ2dlQ3cG1tT3dhZW52RXhMa0QyOU5uQ1hfVlNkNDUtSklJd0s2SHpjRkJXaGV1eEVKeWdWMldnaGQxVXVQRUFrc0ZfMWZYNTF5NGlPTmZzMzJhOGNoVjRMYzJaTG9VajJJN0tCeDNJUkFCUXprVnY3Y1Y0LXVVUnE4X1gxaE9UaEJUdDRfaHc?oc=5",
+   "title": "Jamie O'Hara thinks 'bang average' Chelsea lack leaders like John Terry.",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVGVYNkt3d3ZuWmMtX0UxckRXUVh6QzEtaTd4UmhPYXEtX0p0aGhxeEF4cTJ2dlQ3cG1tT3dhZW52RXhMa0QyOU5uQ1hfVlNkNDUtSklJd0s2SHpjRkJXaGV1eEVKeWdWMldnaGQxVXVQRUFrc0ZfMWZYNTF5NGlPTmZzMzJhOGNoVjRMYzJaTG9VajJJN0tCeDNJUkFCUXprVnY3Y1Y0LXVVUnE4X1gxaE9UaEJUdDRfaHc?oc=5",
+   "source": "Sky Sports",
+   "group": "영국 언론",
+   "date": 1797937910000,
+   "added": 1797952521120,
+   "cat": null
+  },
+  {
+   "id": "https://www.football.london/chelsea-fc/news/xabi-alonso-faces-levi-colwill-35089217",
+   "title": "Xabi Alonso faces Levi Colwill replacement decision as Chelsea star hit with one-match ban",
+   "link": "https://www.football.london/chelsea-fc/news/xabi-alonso-faces-levi-colwill-35089217",
+   "source": "football.london",
+   "group": "영국 언론",
+   "date": 1797937481000,
+   "image": "https://i2-prod.football.london/incoming/article35089684.ece/ALTERNATES/s615/0_GettyImages-2310417772.jpg",
+   "added": 1797952521120,
+   "cat": null
+  },
+  {
+   "id": "https://www.standard.co.uk/sport/football/liverpool-fc-transfer-news-scott-camara-balde-b1309861.html",
+   "title": "Liverpool set for Chelsea transfer battle as January exit moves closer",
+   "link": "https://www.standard.co.uk/sport/football/liverpool-fc-transfer-news-scott-camara-balde-b1309861.html",
+   "source": "Evening Standard",
+   "group": "영국 언론",
+   "date": 1797937257000,
+   "image": "https://static.standard.co.uk/2026/12/22/10/44/alexscottalejandrobaldelaminecamara.jpeg?width=1200&auto=webp&crop=3%3A2",
+   "added": 1797952521120,
+   "cat": "이적"
   },
   {
    "id": "http://www.footballist.co.kr/news/articleView.html?idxno=218154",
@@ -870,6 +1031,61 @@
    "image": "https://cdn.footballist.co.kr/news/thumbnail/202612/218154_184688_021_v150.jpg"
   },
   {
+   "id": "https://www.independent.co.uk/sport/football/xabi-alonso-chelsea-gary-neville-b3106953.html",
+   "title": "Xabi Alonso responds to Gary Neville’s ‘immature’ Chelsea criticism",
+   "link": "https://www.independent.co.uk/sport/football/xabi-alonso-chelsea-gary-neville-b3106953.html",
+   "source": "Independent",
+   "group": "영국 언론",
+   "date": 1797935281000,
+   "image": "https://static.independent.co.uk/2026/12/17/17/2309803917..?width=1200&auto=webp&crop=3%3A2",
+   "added": 1797952521120,
+   "cat": null
+  },
+  {
+   "id": "https://www.sportsmole.co.uk/football/chelsea/transfer-talk/news/chelsea-blueco-make-decision-over-essugo-loan-potential-barco-strasbourg-reunion_611634.html",
+   "title": "Chelsea transfer news: BlueCo 'make decisions' over Dario Essugo, Valentin Barco ahead of winter window",
+   "link": "https://www.sportsmole.co.uk/football/chelsea/transfer-talk/news/chelsea-blueco-make-decision-over-essugo-loan-potential-barco-strasbourg-reunion_611634.html",
+   "source": "Sports Mole",
+   "group": "영국 언론",
+   "date": 1797934709000,
+   "image": "https://www.sportsmole.co.uk/thumbor/NUsqz5tT5bo-NlxkCTcbCEWBjxw=/1200x0/smart/filters:format(webp)/https%3A%2F%2Fsportsmole-media-prod.s3.gra.io.cloud.ovh.net%2Fuploads%2F2026%2F12%2Fbarco-chelsea-6b1d59bd0fa60252586213.png",
+   "added": 1797952521120,
+   "cat": "이적"
+  },
+  {
+   "id": "https://www.sportsmole.co.uk/football/man-utd/transfer-talk/news/facundo-herrera-man-uniteds-new-defensive-star_611633.html",
+   "title": "Man United transfer news: Boca Juniors' Facundo Herrera could be English club's new defensive star",
+   "link": "https://www.sportsmole.co.uk/football/man-utd/transfer-talk/news/facundo-herrera-man-uniteds-new-defensive-star_611633.html",
+   "source": "Sports Mole",
+   "group": "영국 언론",
+   "date": 1797934260000,
+   "image": "https://www.sportsmole.co.uk/thumbor/6abKn_Q0ZflkVLm3_jEirf46g_A=/1200x0/smart/filters:format(webp)/https%3A%2F%2Fsportsmole-media-prod.s3.gra.io.cloud.ovh.net%2Fuploads%2F2026%2F12%2Fns-photo-badge-email-sportmole-82-6b2a4c423b879452172660.jpg",
+   "added": 1797952521120,
+   "cat": "이적"
+  },
+  {
+   "id": "https://talksport.com/football/4782045/jason-cundy-chelsea-aston-villa-jamie-ohara/",
+   "title": "Distraught Jason Cundy arrives late and immediately dishes out furious Chelsea rant",
+   "link": "https://talksport.com/football/4782045/jason-cundy-chelsea-aston-villa-jamie-ohara/",
+   "source": "talkSPORT",
+   "group": "영국 언론",
+   "date": 1797931962000,
+   "added": 1797952521120,
+   "cat": null,
+   "imgTried": true,
+   "image": "https://talksport.com/wp-content/uploads/2026/12/DK-TS-OP-CUNDY.jpg?strip=all&quality=100&w=1920&h=1080&crop=1"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiowFBVV95cUxObDE1NFRXTUlHbGpkclBGZ294M2lYMEVNOXlLWVIwdDVfVzE4cEt5a3hlU0wydDhvS056Y1cyMmQyejJSX0VQYWctQkJQOEg1dDVsbHgtcnl5TFhzMUxzZ2NFZ1gzU0FFUGxsMFBOLTZ5UnJYNGM0VTBMRGZOZy1YU1I2b2dSWU41ZHlJbF9hamZRY3ZJZTYxSWYyZzk5bWVpTFE0?oc=5",
+   "title": "PL Highlights: Chelsea 0-2 Aston Villa | Video | Official Site",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxObDE1NFRXTUlHbGpkclBGZ294M2lYMEVNOXlLWVIwdDVfVzE4cEt5a3hlU0wydDhvS056Y1cyMmQyejJSX0VQYWctQkJQOEg1dDVsbHgtcnl5TFhzMUxzZ2NFZ1gzU0FFUGxsMFBOLTZ5UnJYNGM0VTBMRGZOZy1YU1I2b2dSWU41ZHlJbF9hamZRY3ZJZTYxSWYyZzk5bWVpTFE0?oc=5",
+   "source": "Chelsea Football Club",
+   "group": "영국 언론",
+   "date": 1797931911000,
+   "added": 1797952521120,
+   "cat": "오피셜"
+  },
+  {
    "id": "http://www.footballist.co.kr/news/articleView.html?idxno=218148",
    "title": "PSG에 이어 첼시전까지 어시스트 작렬! 만잠비, 빌라의 초대형 영입 성공작",
    "link": "http://www.footballist.co.kr/news/articleView.html?idxno=218148",
@@ -883,6 +1099,144 @@
    "image": "https://cdn.footballist.co.kr/news/thumbnail/202612/218148_184677_2348_v150.jpg"
   },
   {
+   "id": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPNkx4VVJpYXNNcmZma01aZGdTS3NOamxsQzJuVWdMalJybi1EODU1NlRNVTN6WHBYTHJ2bTN0Zlp4ZGtXYzJjZFRqQWJCZjluLWNsZVl5U29WcXUwcE1HWGU0TUZWMVI5QmdhOC1UbmRzN2hBampZM1pOVDJieG1ydE9mSW1WUUp3eDF2bFpQak5XeWFFNlR5UHNtUm8wOXNyX1A2U0hqU1hndEN6?oc=5",
+   "title": "Colwill backs Chelsea to recover after Aston Villa loss leaves Blues six points off top four",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPNkx4VVJpYXNNcmZma01aZGdTS3NOamxsQzJuVWdMalJybi1EODU1NlRNVTN6WHBYTHJ2bTN0Zlp4ZGtXYzJjZFRqQWJCZjluLWNsZVl5U29WcXUwcE1HWGU0TUZWMVI5QmdhOC1UbmRzN2hBampZM1pOVDJieG1ydE9mSW1WUUp3eDF2bFpQak5XeWFFNlR5UHNtUm8wOXNyX1A2U0hqU1hndEN6?oc=5",
+   "source": "https://www.footballmuse.com/",
+   "group": "영국 언론",
+   "date": 1797930900000,
+   "added": 1797952521120,
+   "cat": null
+  },
+  {
+   "id": "https://www.independent.co.uk/sport/football/chelsea-aston-villa-goals-xabi-alonso-b3106900.html",
+   "title": "The most alarming part of Chelsea’s disastrous first-half collapse against Aston Villa",
+   "link": "https://www.independent.co.uk/sport/football/chelsea-aston-villa-goals-xabi-alonso-b3106900.html",
+   "source": "Independent",
+   "group": "영국 언론",
+   "date": 1797930854000,
+   "image": "https://static.independent.co.uk/2026/12/21/22/2311093933..?width=1200&auto=webp&trim=0%2C0%2C0%2C0",
+   "added": 1797952521120,
+   "cat": null
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNdXphRl9GbkV6V0xGanloa2t5bDl1UHMxX2RuVkotMUJNWXN0Q3JXbzNiQnBKY19hd2ZjVUw3cDNvMmlIcUpEQTAwWjU0ajVwQzhBSnkxQUNhdnVwSTFZbmNrT0lCNmg0MlMtRWZCcVlKLTBJT0RfZmFSMlNjaUxnUEJJSGRURGVMa1U4dHNlM1lHY1l0YUFvUTB4dTJ3TFRLa3BZTV80OG5vS3FOZWhaTjJBYW9NU2gzN2pWSHdCa1gwUQ?oc=5",
+   "title": "Emery calls Aston Villa’s win at Chelsea his “Christmas Day” as unbeaten run reaches 12 games",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNdXphRl9GbkV6V0xGanloa2t5bDl1UHMxX2RuVkotMUJNWXN0Q3JXbzNiQnBKY19hd2ZjVUw3cDNvMmlIcUpEQTAwWjU0ajVwQzhBSnkxQUNhdnVwSTFZbmNrT0lCNmg0MlMtRWZCcVlKLTBJT0RfZmFSMlNjaUxnUEJJSGRURGVMa1U4dHNlM1lHY1l0YUFvUTB4dTJ3TFRLa3BZTV80OG5vS3FOZWhaTjJBYW9NU2gzN2pWSHdCa1gwUQ?oc=5",
+   "source": "https://www.footballmuse.com/",
+   "group": "영국 언론",
+   "date": 1797930300000,
+   "added": 1797952521120,
+   "cat": null
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOc1E5N0JxOGZpcHBQc0xlQXQyM3lQbjhWYURVOXBuM05saWZRTGhSWXBiSmo3Ml8wOTk3bHhGYjREN3dvRFFfMkhwUHRzemJPa3VwSFE0cUduQm9oN0hTTk5pWm1hbXRUdmxzSU05OW81d0FYdXN2bzY1cmpNdXpJaWMxUDl1cGhncWc?oc=5",
+   "title": "'It would have lifted the momentum!' - Xabi Alonso admits Chelsea missed a huge opportunity against Villa",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOc1E5N0JxOGZpcHBQc0xlQXQyM3lQbjhWYURVOXBuM05saWZRTGhSWXBiSmo3Ml8wOTk3bHhGYjREN3dvRFFfMkhwUHRzemJPa3VwSFE0cUduQm9oN0hTTk5pWm1hbXRUdmxzSU05OW81d0FYdXN2bzY1cmpNdXpJaWMxUDl1cGhncWc?oc=5",
+   "source": "Yahoo",
+   "group": "영국 언론",
+   "date": 1797929965000,
+   "added": 1797952521120,
+   "cat": "인터뷰"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1CWXQtb2JZMzhuU0hIOUJFU2VjNUZKcVk4T2w1b0R1cVJLeC1LbWNaMlpCMF9ucXBLUVBhTktES200QTRLWVBQQUJocEo0MTVGT2N3VWFJX3ZDQjc5ejBhQk43bjhHY19hSFE?oc=5",
+   "title": "'알리송 멀티골' 애스턴 빌라, 첼시 2-0 제압…12경기 무패",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1CWXQtb2JZMzhuU0hIOUJFU2VjNUZKcVk4T2w1b0R1cVJLeC1LbWNaMlpCMF9ucXBLUVBhTktES200QTRLWVBQQUJocEo0MTVGT2N3VWFJX3ZDQjc5ejBhQk43bjhHY19hSFE?oc=5",
+   "source": "한국연예스포츠신문",
+   "group": "한국 언론",
+   "date": 1797929421000,
+   "added": 1797952521121,
+   "cat": null,
+   "titleKo": "'알리송 멀티골' 애스턴 빌라, 첼시 2-0 제압…12경기 무패"
+  },
+  {
+   "id": "https://www.bbc.co.uk/sport/football/videos/ckjwwd2d142zo?at_medium=RSS&at_campaign=rss",
+   "title": "Chelsea fan calls overturned red card 'disgustingly dangerous'",
+   "link": "https://www.bbc.co.uk/sport/football/videos/ckjwwd2d142zo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "group": "영국 언론",
+   "date": 1797928661000,
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/cb3c/live/d4144350-fde2-11f1-b462-6bbda1ac84cb.jpg",
+   "added": 1797952521119,
+   "cat": null
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPRVRDeDdNZHlhSVNWU0hvNGg5N1QtSEtTcExRcTRHOG9IcHc2b1RaYzV0RWJqUTJfejNGVER5U09HbGJSNEpiSGQ2NDNZb241bFNwN3c3MnhMSWxoU0dQckg1Z05kVHo5RGl0U3V2VWFzOEVIemRzTjNyMlJTMTRnLVg1TDdPUERySE9YenRZU0ZjRG1uQW5HUUtR?oc=5",
+   "title": "Chelsea on alert for Scott swoop as two stars face uncertain futures",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPRVRDeDdNZHlhSVNWU0hvNGg5N1QtSEtTcExRcTRHOG9IcHc2b1RaYzV0RWJqUTJfejNGVER5U09HbGJSNEpiSGQ2NDNZb241bFNwN3c3MnhMSWxoU0dQckg1Z05kVHo5RGl0U3V2VWFzOEVIemRzTjNyMlJTMTRnLVg1TDdPUERySE9YenRZU0ZjRG1uQW5HUUtR?oc=5",
+   "source": "London Evening Standard",
+   "group": "영국 언론",
+   "date": 1797926449000,
+   "added": 1797952521120,
+   "cat": null
+  },
+  {
+   "id": "https://www.standard.co.uk/sport/football/chelsea-fc-transfer-news-january-scott-b1309631.html",
+   "title": "Chelsea on alert for Alex Scott swoop as two stars face uncertain futures",
+   "link": "https://www.standard.co.uk/sport/football/chelsea-fc-transfer-news-january-scott-b1309631.html",
+   "source": "Evening Standard",
+   "group": "영국 언론",
+   "date": 1797926402000,
+   "image": "https://static.standard.co.uk/2026/12/21/12/39/alexscottchelsea.jpeg?width=1200&auto=webp&crop=3%3A2",
+   "added": 1797952521120,
+   "cat": null
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNTHBRZDBFRS0wY2Jucm9ycHJaRXNyQkxMajJZZFgybXByWEZ5SWt5SXVObkNydXAyMlpXclFSWERsU2N1OFotRDFvc1c0eW5jRnRTM01YcHZFUFhUeXBPaG5vcVk2NUJQYWtoR3YyYkJmM2xSU05ZNzZsZjRjOWM5SnJPSjdUenVublo1bHVKcERqZXdNTjI2SHhkOGstSXB3VDgzV0ZfbC1XMU9HdXVUdkdybmxEU1F1?oc=5",
+   "title": "Veerle Buurman on the pivotal role family has played in her Chelsea success | News | Official Site",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNTHBRZDBFRS0wY2Jucm9ycHJaRXNyQkxMajJZZFgybXByWEZ5SWt5SXVObkNydXAyMlpXclFSWERsU2N1OFotRDFvc1c0eW5jRnRTM01YcHZFUFhUeXBPaG5vcVk2NUJQYWtoR3YyYkJmM2xSU05ZNzZsZjRjOWM5SnJPSjdUenVublo1bHVKcERqZXdNTjI2SHhkOGstSXB3VDgzV0ZfbC1XMU9HdXVUdkdybmxEU1F1?oc=5",
+   "source": "Chelsea Football Club",
+   "group": "영국 언론",
+   "date": 1797926400000,
+   "added": 1797952521120,
+   "cat": "오피셜"
+  },
+  {
+   "id": "https://www.talkchelsea.net/news/carragher-excuses-chelsea-alonso/",
+   "title": "Carragher makes excuses for Alonso and Chelsea",
+   "link": "https://www.talkchelsea.net/news/carragher-excuses-chelsea-alonso/",
+   "source": "Talk Chelsea",
+   "group": "팬 블로그",
+   "date": 1797926400000,
+   "image": "https://icdn.talkchelsea.net/wp-content/uploads/2026/12/Jamie-Carragher-on-Sky-Sports-414x268.jpg",
+   "added": 1797952521121,
+   "cat": null
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMinwJBVV95cUxNMGlmcTZVWVp0VUdQcE92Z25zZ3NiZkdvSTJGdEdlZVI5eWFEV29UQUtJUkd2M2VuXzRMSXhLSjN3TjZWTWNTLXA1UVRwLVdzZGNqY094OTR6dVdYS0lXU05BNk0wQkV4dXdqRlpWX0RLZGRNTVhYMGVPamtha2RhZHBOTHNNTTJHQ1FmdWd3RHNhMi1sTHZsSEt5Z29FVmUtU0VycFR0TUxIMzI4WDE2d1lzY0dreUIyWFVPUFBQcmpMOUlsNkVENHN1bGFMTTdRSTE5REpZdktGUm1uR3BHM0VQQmFmeVNyYTJGQ0NFVDhNS0ltWmdGRXdmR3FlVkJ6WlQ4Mmg2eDVfell0SWFNUDlXbjRUY0lXVllhWGoxOA?oc=5",
+   "title": "대니 웰벡, 35세에 커리어 최고 시즌을 보내고 첼시를 택한 공격수",
+   "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxNMGlmcTZVWVp0VUdQcE92Z25zZ3NiZkdvSTJGdEdlZVI5eWFEV29UQUtJUkd2M2VuXzRMSXhLSjN3TjZWTWNTLXA1UVRwLVdzZGNqY094OTR6dVdYS0lXU05BNk0wQkV4dXdqRlpWX0RLZGRNTVhYMGVPamtha2RhZHBOTHNNTTJHQ1FmdWd3RHNhMi1sTHZsSEt5Z29FVmUtU0VycFR0TUxIMzI4WDE2d1lzY0dreUIyWFVPUFBQcmpMOUlsNkVENHN1bGFMTTdRSTE5REpZdktGUm1uR3BHM0VQQmFmeVNyYTJGQ0NFVDhNS0ltWmdGRXdmR3FlVkJ6WlQ4Mmg2eDVfell0SWFNUDlXbjRUY0lXVllhWGoxOA?oc=5",
+   "source": "Martin Cid Magazine",
+   "group": "한국 언론",
+   "date": 1797925731000,
+   "added": 1797952521121,
+   "cat": null,
+   "titleKo": "대니 웰벡, 35세에 커리어 최고 시즌을 보내고 첼시를 택한 공격수"
+  },
+  {
+   "id": "https://thechelseablog.com/2026/12/22/chelsea-in-transfer-battle-with-bayern-and-barcelona-for-georgian-wonderkid/",
+   "title": "Chelsea in transfer battle with Bayern and Barcelona for Georgian wonderkid",
+   "link": "https://thechelseablog.com/2026/12/22/chelsea-in-transfer-battle-with-bayern-and-barcelona-for-georgian-wonderkid/",
+   "source": "The Chelsea Blog",
+   "group": "팬 블로그",
+   "date": 1797924757000,
+   "added": 1797952521121,
+   "cat": "이적",
+   "imgTried": true,
+   "image": "https://thechelseablog.com/wp-content/uploads/2026/12/germany-v-georgia-2027-uefa-european-mens-under-21-championship-qualifier-1000x600.jpg"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNTXIyOUJmdjRSSkNpSjdKTlJobE9EUE1aek5rTUhVdlBiRGJEOVNWM1FLY21hdk5yZ1YxZ2R0Q2pvd1c0QnpKeEZDeFNvNnFtamtnN3JyS3FDY0NUaUhTTTBIQUUzeGp6MXhpLVhMT1RGRTFNUHRhM01tdXlJbV9HdFpJcktPSzY3?oc=5",
+   "title": "Young authors, aged 11 and 18, to write biography of Chelsea’s first Black footballer",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNTXIyOUJmdjRSSkNpSjdKTlJobE9EUE1aek5rTUhVdlBiRGJEOVNWM1FLY21hdk5yZ1YxZ2R0Q2pvd1c0QnpKeEZDeFNvNnFtamtnN3JyS3FDY0NUaUhTTTBIQUUzeGp6MXhpLVhMT1RGRTFNUHRhM01tdXlJbV9HdFpJcktPSzY3?oc=5",
+   "source": "Black Current News",
+   "group": "영국 언론",
+   "date": 1797924652000,
+   "added": 1797952521120,
+   "cat": null
+  },
+  {
    "id": "https://www.interfootball.co.kr/news/articleView.html?idxno=701198",
    "title": "[PL REVIEW] '맨유급 수비 불안' 첼시, 골 취소만 2번→고메스 퇴장에도 무득점...빌라에 0-2 패배! 10위로 추락",
    "link": "https://www.interfootball.co.kr/news/articleView.html?idxno=701198",
@@ -894,6 +1248,17 @@
    "titleKo": "[PL REVIEW] '맨유급 수비 불안' 첼시, 골 취소만 2번→고메스 퇴장에도 무득점...빌라에 0-2 패배! 10위로 추락",
    "imgTried": true,
    "image": "https://cdn.interfootball.co.kr/news/thumbnail/202612/701198_837663_1854_v150.jpg"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNaW9XQnFwOHlOeFc5ZE05YVRlR1NwT0NrUnpTZW1zajllOFlPM3YwUUpwZXo2NkQzU2RvazhQSndOSDZEdC1KYUE2SDBKMUV1ZXhNQzhrb0VLalRwY09UcHUweGJRNHpNM1VBSWNQbTBnZUNVNGJKeER2c2picTRySHlpeWRhcGZxUHRLaHRjb0N0WlVGbV9ldnhuZnpNa21OaHd5cHJBN1hMY2pIY2pVWEoxdnZDNk8wdWR4dWhtWQ?oc=5",
+   "title": "주요 내용: 첼시, 아스톤 빌라에게 0-2로 뼈아픈 패배 당해. 알리송, 극적인 경기 속에서 두 골 기록.",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNaW9XQnFwOHlOeFc5ZE05YVRlR1NwT0NrUnpTZW1zajllOFlPM3YwUUpwZXo2NkQzU2RvazhQSndOSDZEdC1KYUE2SDBKMUV1ZXhNQzhrb0VLalRwY09UcHUweGJRNHpNM1VBSWNQbTBnZUNVNGJKeER2c2picTRySHlpeWRhcGZxUHRLaHRjb0N0WlVGbV9ldnhuZnpNa21OaHd5cHJBN1hMY2pIY2pVWEoxdnZDNk8wdWR4dWhtWQ?oc=5",
+   "source": "Vietnam.vn",
+   "group": "한국 언론",
+   "date": 1797924159000,
+   "added": 1797952521121,
+   "cat": null,
+   "titleKo": "주요 내용: 첼시, 아스톤 빌라에게 0-2로 뼈아픈 패배 당해. 알리송, 극적인 경기 속에서 두 골 기록."
   },
   {
    "id": "https://www.caughtoffside.com/2026/12/22/report-italian-club-explore-january-loan-option-chelsea-winger/",
@@ -918,6 +1283,17 @@
    "titleKo": "'와!' 첼시 상대로 무실점 경기라니…아시아 최고 골키퍼, 연쇄 선방에 현지도 반했다"
   },
   {
+   "id": "https://chelsea.news/2026/12/alysson-edward-double-sinks-chelsea-as-ten-man-aston-villa-win-at-stamford-bridge/",
+   "title": "Alysson double and VAR reprieve help ten-man Aston Villa beat Chelsea 2-0 at Stamford Bridge",
+   "link": "https://chelsea.news/2026/12/alysson-edward-double-sinks-chelsea-as-ten-man-aston-villa-win-at-stamford-bridge/",
+   "source": "Chelsea News",
+   "group": "팬 블로그",
+   "date": 1797923491000,
+   "image": "https://chelsea.news/wp-content/uploads/2026/12/match-268114.jpg",
+   "added": 1797952521121,
+   "cat": null
+  },
+  {
    "id": "http://www.footballist.co.kr/news/articleView.html?idxno=218144",
    "title": "빌라, 퇴장 공백 이겨내고 첼시 원정에서 2-0 승리! 12경기 무패행진 쭉 [PL 리뷰]",
    "link": "http://www.footballist.co.kr/news/articleView.html?idxno=218144",
@@ -931,6 +1307,26 @@
    "image": "https://cdn.footballist.co.kr/news/thumbnail/202612/218144_184671_155_v150.jpg"
   },
   {
+   "id": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1iM3NhSG1scUNqaHg1TE5pSjE4aUJpclNCV2VnOTF5Z01MenBQNDJiMWs1UnpXNHZKQ0VtUFJvSDQ1Tm9NdmVCa0haTEZ3NEZnR0Y4alNnWVVFZw?oc=5",
+   "title": "Football: Zion Suzuki helps 10-man Aston Villa shut out Chelsea in away win",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1iM3NhSG1scUNqaHg1TE5pSjE4aUJpclNCV2VnOTF5Z01MenBQNDJiMWs1UnpXNHZKQ0VtUFJvSDQ1Tm9NdmVCa0haTEZ3NEZnR0Y4alNnWVVFZw?oc=5",
+   "source": "Japan Wire by Kyodo News",
+   "group": "영국 언론",
+   "date": 1797922980000,
+   "added": 1797952521120,
+   "cat": null
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNWFVMb2Z4ZXpmaGpCT2R3dWFhaUdxMVJYR2htbjlvRnhCWjRjMmwwNW4wQ3JGdHVDNlAtU3RXYW9FbjNJejRWRzJDYndpbHNxaHA2MVBBd19QakVGNGtCMU8yc2E2cHBJT3hTSHNTa0pnR0MyWGRkTGN5NXhRb2ZJcTRFN1R5ZDQ?oc=5",
+   "title": "Unai Emery shouts at Joao Pedro and Chelsea's clear January transfer priority",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNWFVMb2Z4ZXpmaGpCT2R3dWFhaUdxMVJYR2htbjlvRnhCWjRjMmwwNW4wQ3JGdHVDNlAtU3RXYW9FbjNJejRWRzJDYndpbHNxaHA2MVBBd19QakVGNGtCMU8yc2E2cHBJT3hTSHNTa0pnR0MyWGRkTGN5NXhRb2ZJcTRFN1R5ZDQ?oc=5",
+   "source": "Football London",
+   "group": "영국 언론",
+   "date": 1797922903000,
+   "added": 1797952521120,
+   "cat": "이적"
+  },
+  {
    "id": "https://www.football.london/chelsea-fc/news/unai-emery-loses-joao-pedro-35088344",
    "title": "Unai Emery loses it with Joao Pedro and Chelsea's undeniable January transfer priority",
    "link": "https://www.football.london/chelsea-fc/news/unai-emery-loses-joao-pedro-35088344",
@@ -940,6 +1336,16 @@
    "image": "https://i2-prod.football.london/incoming/article35088350.ece/ALTERNATES/s615/0_GettyImages-2311091824.jpg",
    "added": 1797924554692,
    "cat": "이적"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQSzktYVczNFZFZzNtaE1SLW5rSldiamZSMGFoYUdQQVRGSmNMV3pyVGRYZmYtRGl3aWNNRXlwdHFBLXF0dE9IU2c2T05JWlN0eHZCNGg4Z2lMSFppRThYWGtBdVExNGpzMzc2NndpdlpuT0NucXFCOThKdTVpSHNNSXpVZXZKRXFxQVN1QmlGN2tLS2tGWFFZVVNn?oc=5",
+   "title": "Alysson double fires Aston Villa to 2-0 win over Chelsea",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQSzktYVczNFZFZzNtaE1SLW5rSldiamZSMGFoYUdQQVRGSmNMV3pyVGRYZmYtRGl3aWNNRXlwdHFBLXF0dE9IU2c2T05JWlN0eHZCNGg4Z2lMSFppRThYWGtBdVExNGpzMzc2NndpdlpuT0NucXFCOThKdTVpSHNNSXpVZXZKRXFxQVN1QmlGN2tLS2tGWFFZVVNn?oc=5",
+   "source": "Citi Sports Online",
+   "group": "영국 언론",
+   "date": 1797922536000,
+   "added": 1797952521120,
+   "cat": null
   },
   {
    "id": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQZUFmUWFoalN0R1VRblNUQ3VOak4wLWRBTm1fdVk4WmY4dUxPZmQzQjFXTTlxdE1LUVlVbDhQTXBDYTdDR29Xa2xjbDd1ZE15eGYxYVhLZHJCdWZSQ0lUdWlIQzZKd2VnTzlyY3BkZnlBSHFScGtsRVVHZjhyN3FQVTNLMmxEYmlYQnVyTl9ySzNJMlU?oc=5",
@@ -972,6 +1378,16 @@
    "date": 1797919253000,
    "added": 1797924554693,
    "cat": "부상"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQV19YdndIUUNsVXhxaUJzMmdtV3RsTFRncUNBXzkyQU9vd3hnV2tscDctSlY2WmZxMVRTeHNRbVIyWEx4akxqeDVDcTJMYlBZdi1FWHU3QThxbHVkSGRsODJ0cUg4MjZhcHdlaVlHTEhITW9YemdXZGpoVVdZVWVKeGJQbWZ3aHZBMU9N?oc=5",
+   "title": "Colwill: We trust ourselves to bounce back",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQV19YdndIUUNsVXhxaUJzMmdtV3RsTFRncUNBXzkyQU9vd3hnV2tscDctSlY2WmZxMVRTeHNRbVIyWEx4akxqeDVDcTJMYlBZdi1FWHU3QThxbHVkSGRsODJ0cUg4MjZhcHdlaVlHTEhITW9YemdXZGpoVVdZVWVKeGJQbWZ3aHZBMU9N?oc=5",
+   "source": "첼시 공식",
+   "group": "공식·FotMob",
+   "date": 1797919200000,
+   "added": 1797952521121,
+   "cat": null
   },
   {
    "id": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNSDd4WW1zQm5FMUVhTGNxZG9oNURsQjB2bXl6MXdEUkdBb0VpbEQwdDVRVDFjWGFjUG0xc3ZESGE3UnA3ZlJKcmJlakJBUHpBM29WeFhJdjlqR1Y3ZWVkeElDTFhiM29XNzZTLTR1ZE9nMTJTd0Y5U1NkRklKRktBcDZMQ1NTbDRJMHhB?oc=5",
@@ -1026,6 +1442,17 @@
    "cat": null
   },
   {
+   "id": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOazRWMmxKNTdyanpJZzR5R0lZY2EwUDFYRVA2ckJpNklOZ2NHbE5xandZQk1zdFQwSTVQdEJwU2RvWWczWGNDU3NmTE1Nbmc4VzdGc3Rjb1RXdWh6aXFDcU04M3NTTEtnS2tMdjhQTUxnekNaRTRreExla0xMa3VZYjhRWTJJTjJDZ2pONUJZZlM?oc=5",
+   "title": "알리손의 두 골 덕분에 아스톤 빌라는 10명으로 싸우는 상황에서도 첼시를 꺾을 수 있었다.",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOazRWMmxKNTdyanpJZzR5R0lZY2EwUDFYRVA2ckJpNklOZ2NHbE5xandZQk1zdFQwSTVQdEJwU2RvWWczWGNDU3NmTE1Nbmc4VzdGc3Rjb1RXdWh6aXFDcU04M3NTTEtnS2tMdjhQTUxnekNaRTRreExla0xMa3VZYjhRWTJJTjJDZ2pONUJZZlM?oc=5",
+   "source": "Vietnam.vn",
+   "group": "한국 언론",
+   "date": 1797907679000,
+   "added": 1797952521121,
+   "cat": null,
+   "titleKo": "알리손의 두 골 덕분에 아스톤 빌라는 10명으로 싸우는 상황에서도 첼시를 꺾을 수 있었다."
+  },
+  {
    "id": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZnhNcS1ScDg1RXoxRzR3eDBuSkxCY0pjMmpacVp0VDczUmVQZWluRDhBbzYycmNwRzUwSkpqZEZtTG5Ddm5VRlpfanBCc3NTM0lSX2xPaThuT1EyZjkyNDFtU2c5LVZWelBud3JqNUZJMHlwMlpYa0JvZGFnTHFMUnEwUUJrTUs2ZE0yTjg0dDFnZFBEUEF3cXRJS3pSUHZrMllaQTVpa1E?oc=5",
    "title": "아스톤 빌라, 첼시에 축구 운영 방식에 대한 교훈을 가르치다",
    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZnhNcS1ScDg1RXoxRzR3eDBuSkxCY0pjMmpacVp0VDczUmVQZWluRDhBbzYycmNwRzUwSkpqZEZtTG5Ddm5VRlpfanBCc3NTM0lSX2xPaThuT1EyZjkyNDFtU2c5LVZWelBud3JqNUZJMHlwMlpYa0JvZGFnTHFMUnEwUUJrTUs2ZE0yTjg0dDFnZFBEUEF3cXRJS3pSUHZrMllaQTVpa1E?oc=5",
@@ -1078,6 +1505,17 @@
    "added": 1797924554694,
    "cat": null,
    "titleKo": "첼시 대 애스턴 빌라, 승부 가른 알리송의 전반 37분"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQWUlBWWFUaGdiLWhjNmhULTdrWnZNTHZLV3J4aXUyMFAtVGtYczRMWXF1Q0drREM4bzVNLUFTNG9ILVE1WDc5c2xYNTBQUkVHYjduYzBmdnN0dllOS1ZnUzBKQ1FPa1BONU5xYXROTVNuVUtkcHR2T1psazJiMmtGWU91RTNlMnU2?oc=5",
+   "title": "아스톤 빌라는 퇴장당할 뻔한 두 번의 위기를 넘겼고, 첼시는 골이 취소되었다.",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQWUlBWWFUaGdiLWhjNmhULTdrWnZNTHZLV3J4aXUyMFAtVGtYczRMWXF1Q0drREM4bzVNLUFTNG9ILVE1WDc5c2xYNTBQUkVHYjduYzBmdnN0dllOS1ZnUzBKQ1FPa1BONU5xYXROTVNuVUtkcHR2T1psazJiMmtGWU91RTNlMnU2?oc=5",
+   "source": "Vietnam.vn",
+   "group": "한국 언론",
+   "date": 1797904784000,
+   "added": 1797952521121,
+   "cat": null,
+   "titleKo": "아스톤 빌라는 퇴장당할 뻔한 두 번의 위기를 넘겼고, 첼시는 골이 취소되었다."
   },
   {
    "id": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPa1JtUTdwOUJGTm1hMWlTaHZDb01ibE15TVBLLUtWaHhIVDZJbXNyS002REFYQy0zR25WNVBNSG5hbHI0WmZrNGpTa1RZR0FJNTQydGQ5blo0Y2ZCOXdCaDNIZDFaeXlEZUJhODh6UFA5VHg5Qzd6Q1Eza2tFMkhGN3lqSGJLa1dEMk1sbkVvaS14VGktak5sTWRwY2RhWVBBQjJvTlo1VU5NNEpBT2h0REhvczVPdXhPbHVXZW56OUN6cTNRUTluVnQzQzN2Yk00UUZSN3RWd3g1YmFWSURRajgzN3ZSSm45OTd0TmZseVQ0dXMtRHM1UFBLZkJBZGEzSW1rblRB0gGLAkFVX3lxTE1GbGVIc2dwcDdOUDY5ZS1fT3ViazRzUVJyb2FQekFoV0FPSEstVDV0X3JQb2xHZ0N6ZktNem45bG1XR2FvNFN3Y2VxNkpvaFJoLUlrTXZaVmJ5WlYweTdLaERSaWZrVDhCT2dPUTA1ZkVDeWFfVkFUT1RVNnpiZDhmWWdmNDFYdmFERWlNM0hrbnM3S3U4ZmxIbmhXVExRRVdFdjFpUWwxclVTNmIwOW1SaVpVb2cyRzdZcWZKT3l3QURfTVhKVWIzYUIxMm5UaThkbWZZSzlBRlJmdU9lZElLSGhsMVNjNlM5ZlNqbmxGbkFreW5jU01WZzc1NEV6Tk50anlkUVBtZ0R0bw?oc=5",
@@ -1154,6 +1592,16 @@
    "added": 1797901412045,
    "cat": null,
    "titleKo": "애스턴 빌라, 10명으로 첼시 2-0 제압⋯EPL 12경기 무패"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPVGthclY2VWVCenRCNktnWVZnZ1VQUWwwZmdyTVREalI1aEpPUlUwNkVCREZldE9SSXVEcWdsbG1tekFfZG9CN2U2bXdKU2FXcVBmQXo0YWZLMS1NRzFJN1YwM2hiSlZmcU4wMHBfSkdueXVKQWpkeTJnbVNCUE55UDNvZS1nZjJxQ2lxTW9CamcycmNpQW9YNzlfbVhQUHFU?oc=5",
+   "title": "PL Extended: Chelsea 0-2 Aston Villa | Video | Official Site",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPVGthclY2VWVCenRCNktnWVZnZ1VQUWwwZmdyTVREalI1aEpPUlUwNkVCREZldE9SSXVEcWdsbG1tekFfZG9CN2U2bXdKU2FXcVBmQXo0YWZLMS1NRzFJN1YwM2hiSlZmcU4wMHBfSkdueXVKQWpkeTJnbVNCUE55UDNvZS1nZjJxQ2lxTW9CamcycmNpQW9YNzlfbVhQUHFU?oc=5",
+   "source": "Chelsea Football Club",
+   "group": "영국 언론",
+   "date": 1797899845000,
+   "added": 1797952521120,
+   "cat": "오피셜"
   },
   {
    "id": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNcVg1dFdzM0J0SkdyYmx5aUl0NkJIVmRRZTQ4cm5mQVE2VHdBcDZLVmhLUC1tSlNCdHotbVNpS09RdzhVZ1ctMXdxNFJpdEt2aWVXbjlhZzJCVFRrWUFPZ2lCSl9welVJUEg5Q2k2My1lN01oMlF0WTdrY0JQdDRWTEUtQUJ0cGVqdkNTM28tczhLbHc?oc=5",
@@ -1616,6 +2064,16 @@
    "titleKo": "'알리송 멀티골·만잠비 2도움' 애스턴 빌라, 첼시 원정 2-0 승리…프리미어리그 7위·승점 25"
   },
   {
+   "id": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPUzlmVF8yWnJXa0RxS1ZVQjZaYUppU2FPeFIxWFphV0xIMGxzR2NzcjJUX1JDVmE3X3QxbncxTjhQMlVfSVhKRVpiR3paNXBDcTZIWTNYSnF5QmljVW1qNlA5dzhiN1FlVllzYjlTdUlOTWxTeFUyMWxfa3hvbjd1YTJnVTJsdEhQWjFmZU93?oc=5",
+   "title": "Match report: Chelsea 0-2 Aston Villa",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPUzlmVF8yWnJXa0RxS1ZVQjZaYUppU2FPeFIxWFphV0xIMGxzR2NzcjJUX1JDVmE3X3QxbncxTjhQMlVfSVhKRVpiR3paNXBDcTZIWTNYSnF5QmljVW1qNlA5dzhiN1FlVllzYjlTdUlOTWxTeFUyMWxfa3hvbjd1YTJnVTJsdEhQWjFmZU93?oc=5",
+   "source": "첼시 공식",
+   "group": "공식·FotMob",
+   "date": 1797890700000,
+   "added": 1797952521121,
+   "cat": null
+  },
+  {
    "id": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQTHE0ZjN4cEhTYzZtNE42Q2NKZ1FJb050T0NYNUMxUjZmeW05QTJ5emhLVElIQXpTRmpsWE55QmhZYXVWaU5TZDk1bF9MU243Z1U0Mkx3ZW45WENadmFtXzdPaUhKYmRORExTM1ljdmhnUVFpZXpEenYxZEJMcWJvb0RPVks?oc=5",
    "title": "Match report: Chelsea 0-2 Aston Villa | News | Official Site",
    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQTHE0ZjN4cEhTYzZtNE42Q2NKZ1FJb050T0NYNUMxUjZmeW05QTJ5emhLVElIQXpTRmpsWE55QmhZYXVWaU5TZDk1bF9MU243Z1U0Mkx3ZW45WENadmFtXzdPaUhKYmRORExTM1ljdmhnUVFpZXpEenYxZEJMcWJvb0RPVks?oc=5",
@@ -1750,6 +2208,16 @@
    "date": 1797889105000,
    "image": "https://www.thesun.co.uk/wp-content%2Fuploads%2F2026%2F12%2FLB-OFF-villa-red.jpg?quality%3D90%26strip%3Dall",
    "added": 1797901412044,
+   "cat": null
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPTHlpZjRKVTA1eDFqMm9FZXc2ZUlucVlHRlRBb3laOUwxZnhEZV95TlBTUHQ5NHE3bzBrU08xOVhOSGRWZ1dzUFBHTHlhcDRURU43bU9HaWJuVU1YZXpkQW14ZWdCVzdHSWVLaWpJRGx2YWVrZzRwRllFYkZsUmFONUNHNlY1T2Z1UU1zNGxhYU1wNWZmZlF0SFZKclRyZ0ZucEdHSVJTQQ?oc=5",
+   "title": "Premier League 2 report: Leicester City U21 2-1 Cobham Next Gen",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPTHlpZjRKVTA1eDFqMm9FZXc2ZUlucVlHRlRBb3laOUwxZnhEZV95TlBTUHQ5NHE3bzBrU08xOVhOSGRWZ1dzUFBHTHlhcDRURU43bU9HaWJuVU1YZXpkQW14ZWdCVzdHSWVLaWpJRGx2YWVrZzRwRllFYkZsUmFONUNHNlY1T2Z1UU1zNGxhYU1wNWZmZlF0SFZKclRyZ0ZucEdHSVJTQQ?oc=5",
+   "source": "첼시 공식",
+   "group": "공식·FotMob",
+   "date": 1797887700000,
+   "added": 1797952521121,
    "cat": null
   },
   {
@@ -2726,6 +3194,17 @@
    "cat": null
   },
   {
+   "id": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE83MEI2Y19ZcGlDRjNEUU9HRW9MTWE0OTZsb0EwWXZQUzlxMFNyeEQ4bDJlYjU4SksxRHNBUmJadkZpeG1DMlJ2d2k2bzRtc0E?oc=5",
+   "title": "첼시 vs 아스톤 빌라, 잭슨·로저스·마르티네스 모두 스탬퍼드 브리지 복귀",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE83MEI2Y19ZcGlDRjNEUU9HRW9MTWE0OTZsb0EwWXZQUzlxMFNyeEQ4bDJlYjU4SksxRHNBUmJadkZpeG1DMlJ2d2k2bzRtc0E?oc=5",
+   "source": "懂球帝",
+   "group": "한국 언론",
+   "date": 1797852840000,
+   "added": 1797952521121,
+   "cat": null,
+   "titleKo": "첼시 vs 아스톤 빌라, 잭슨·로저스·마르티네스 모두 스탬퍼드 브리지 복귀"
+  },
+  {
    "id": "https://news.google.com/rss/articles/CBMizwRBVV95cUxQVmZ3UzRLR2tXSGhsc29KMDhaTFhVUDhyNnFINFZaUUlhOG44WTVzQTY0MzVOZUpBd0J4S2dOdDRVZGVEc0M2QnJ2MTNNdUZBOUJtQjRXd1EtYzYzejFReUM5VzQ1cDBOeXg4djl5NnBIRmJxc3JMdnNtNjItaDc3WjNtTlVsNm1TUTM2cV8tX3M1NXNmcjNXU2MwLUFJeDV4TmI5OXdGeXRoazJnN09nQmtOMGw4TEJnZWtSOXJrUXlKODV0TWZrcno2MHRraVZfWnR4dVcxRm5ZbzRXY2U4SjJUQ3dxLWo1QndiOXd2V3B5RnV4S1BMMXpjR1IzRlFDN0VEdW1Yb2doaUpTTEJLWGluZWlVc19nUXJrZVI1OXVBd3JpM09KRDZNaV8tNlQxeGZsejdfcWoxZ0I5a0szcElhTkRBRDlULWJZOWFhN0JXVVU4Nlh0Uk1oNEZ2dVVNWDhtOHV1RU16U2x0SmxnTHFseVB3TkVLZFlnUjVnWEFwc0wyLUhqX3NqYm9qSFVIZTVuNi1HQzRhVHdzeHhLOWNpd0hkYlM0Ri1vbHBVblE3UXJrRlB3WEJrbTJXLWFqTmNpY0dyQjIxcUxILVNRYmxtc0VqbFpQQVZudmhxMk1td3RDMlNUWmg5UXQtV2hIVHF1UWdFd3hiWHlfdzBKeFd4UFIyVmxueGx3RXEyWldZWWFKZW4ybjBvZDRhX1Fxd3Q1cUpFTmhrR21CODZ1WUdJN0pKeVhVd2syenY4WXJpXzVFQTJpQWVFbFFVcm8?oc=5",
    "title": "Leicester City U21 v Chelsea U21 | Match",
    "link": "https://news.google.com/rss/articles/CBMizwRBVV95cUxQVmZ3UzRLR2tXSGhsc29KMDhaTFhVUDhyNnFINFZaUUlhOG44WTVzQTY0MzVOZUpBd0J4S2dOdDRVZGVEc0M2QnJ2MTNNdUZBOUJtQjRXd1EtYzYzejFReUM5VzQ1cDBOeXg4djl5NnBIRmJxc3JMdnNtNjItaDc3WjNtTlVsNm1TUTM2cV8tX3M1NXNmcjNXU2MwLUFJeDV4TmI5OXdGeXRoazJnN09nQmtOMGw4TEJnZWtSOXJrUXlKODV0TWZrcno2MHRraVZfWnR4dVcxRm5ZbzRXY2U4SjJUQ3dxLWo1QndiOXd2V3B5RnV4S1BMMXpjR1IzRlFDN0VEdW1Yb2doaUpTTEJLWGluZWlVc19nUXJrZVI1OXVBd3JpM09KRDZNaV8tNlQxeGZsejdfcWoxZ0I5a0szcElhTkRBRDlULWJZOWFhN0JXVVU4Nlh0Uk1oNEZ2dVVNWDhtOHV1RU16U2x0SmxnTHFseVB3TkVLZFlnUjVnWEFwc0wyLUhqX3NqYm9qSFVIZTVuNi1HQzRhVHdzeHhLOWNpd0hkYlM0Ri1vbHBVblE3UXJrRlB3WEJrbTJXLWFqTmNpY0dyQjIxcUxILVNRYmxtc0VqbFpQQVZudmhxMk1td3RDMlNUWmg5UXQtV2hIVHF1UWdFd3hiWHlfdzBKeFd4UFIyVmxueGx3RXEyWldZWWFKZW4ybjBvZDRhX1Fxd3Q1cUpFTmhrR21CODZ1WUdJN0pKeVhVd2syenY4WXJpXzVFQTJpQWVFbFFVcm8?oc=5",
@@ -3141,6 +3620,16 @@
    "added": 1797819322312,
    "cat": null,
    "titleKo": "첼시 대 아스톤 빌라 프리미어 리그 축구 예측"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPM0pLTFZKWUg5OEhMMjJjMmwybmVVOVdiVnU5Sks3WHJaQ3FpalBORmdHekpEbkpJb2VTTHcySGtjT0poNFY4dEo4UzBQbXQxemM2c1g5ZGNFZlFrdDlpdzhjNTVrTmlLcF9SN2kwY3ljLVdvajFKNHh4bGRNcW1IWUhZRi0yU0Z4NHQ4b1dwdy10VktHejRBXzdfcDVTRnpYOUpuY3c0eUJxZ0hzOXNTTm5fczlaaTl3UllpUmdIazVFRGl3Y0tXTEJpcHpDTUswaTBLUzJsamxoWWxtYnJveUZHVTZidUU?oc=5",
+   "title": "Chelsea Football Kits",
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPM0pLTFZKWUg5OEhMMjJjMmwybmVVOVdiVnU5Sks3WHJaQ3FpalBORmdHekpEbkpJb2VTTHcySGtjT0poNFY4dEo4UzBQbXQxemM2c1g5ZGNFZlFrdDlpdzhjNTVrTmlLcF9SN2kwY3ljLVdvajFKNHh4bGRNcW1IWUhZRi0yU0Z4NHQ4b1dwdy10VktHejRBXzdfcDVTRnpYOUpuY3c0eUJxZ0hzOXNTTm5fczlaaTl3UllpUmdIazVFRGl3Y0tXTEJpcHpDTUswaTBLUzJsamxoWWxtYnJveUZHVTZidUU?oc=5",
+   "source": "첼시 공식",
+   "group": "공식·FotMob",
+   "date": 1797814180000,
+   "added": 1797952521121,
+   "cat": null
   },
   {
    "id": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNRmZRMFZ1MWhUazROVWsyOWxTMUxKQ3otRW5ONHRLalZHdTBTQkw4NGFKTllzQWFVaHhCSlAyNTlQZ1JfMjBNR0ZEMl9lcVNhZEpLMG5WcVBkR1l2NGxFOVNmN3dPNW1JVU5KYzVoY0VSSkZST3YzUTNRRDZjT0s0NEZUTmU5WkJFcE56NGp4SWktM0tQcW5rQ1kxVUI4YUdQWEHSAacBQVVfeXFMTi0ycno5NlVxeDZ5UDVoQVVZRmVEbVVQN19Db0lEZHdSQzFOVnB1ckJodVhhN3dldUtDRUNRdEJjQV9FVExUbGw4UVFraVIwREZfWDQ4WFY0NjY5UEgzZGpwQ2RmMEZMWjVQTlhiSjBBRW03TE5XRzBqdGxQTG1nLTV5UHZaRTdXTGxTV1pUMDdla19zcUt3bFdQZ3lyV0t6R0pkQVRZbms?oc=5",
@@ -3595,536 +4084,6 @@
    "added": 1797782353667,
    "cat": null,
    "titleKo": "- 첼시 축구 클럽"
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOcUVFVnFROTVENk5IOVh4d3FadzlUN1dRN3RLQmhmdG1wa0dZY2wyYjlIMXVwMEZNdkR6UllSb3ZsZnBNWlBUc0lGRldYYUcyZXk1bmlxVUpOOW9Ua1E3MURfNk5Jd2dTaF9nb0pwNUs2LTl6U3M1Qm01OUhrUEs3THA2b19QeTMyZTJxWWJmQkNEcDlUazEzNm1B?oc=5",
-   "title": "Xabi Alonso 'informs Chelsea chiefs of top two targets ahead of January market'",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOcUVFVnFROTVENk5IOVh4d3FadzlUN1dRN3RLQmhmdG1wa0dZY2wyYjlIMXVwMEZNdkR6UllSb3ZsZnBNWlBUc0lGRldYYUcyZXk1bmlxVUpOOW9Ua1E3MURfNk5Jd2dTaF9nb0pwNUs2LTl6U3M1Qm01OUhrUEs3THA2b19QeTMyZTJxWWJmQkNEcDlUazEzNm1B?oc=5",
-   "source": "The Irish Sun",
-   "group": "영국 언론",
-   "date": 1797766376000,
-   "added": 1797767431271,
-   "cat": "이적",
-   "titleKo": "사비 알론소, 1월 이적 시장을 앞두고 첼시 구단 수뇌부에 최우선 영입 대상 2명을 알리다"
-  },
-  {
-   "id": "https://www.thesun.co.uk/sport/41459703/xabi-alonso-chelsea-transfer-news-alex-scott-bournemouth/",
-   "title": "Xabi Alonso ‘informs Chelsea sporting directors of top two targets ahead of January transfer window’",
-   "link": "https://www.thesun.co.uk/sport/41459703/xabi-alonso-chelsea-transfer-news-alex-scott-bournemouth/",
-   "source": "The Sun",
-   "group": "영국 언론",
-   "date": 1797766236000,
-   "image": "https://www.thesun.co.uk/wp-content%2Fuploads%2F2026%2F12%2Fcrop-41459986.jpg?quality%3D90%26strip%3Dall%261797766221%261797766221",
-   "added": 1797767431271,
-   "cat": "이적",
-   "titleKo": "사비 알론소, 1월 이적 시장을 앞두고 첼시 스포츠 디렉터들에게 최우선 영입 대상 2명을 알리다"
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNQmYyU3QwZEM2b2ZzZ1c2cXF4UTZ6dktlR2I4V19QZDF5dXRHUU9CSl83bnpxem53alBzUm9zOVRpcEJNTHduaVBhZ1llYTlJTlg5bUdWdVNwSmRRdHhYMWI4elRPV2FOVmVoS29Lc0V6bzFnUUVDaEtqZG9EeThNX0NodG5DdFgwMlhROUsydGZEUEhpbGd4N3libHc3TVJoNnhrYlVCOGxld3hXWVdSVV9PWlhHOG84M1Jtc1JBTlA4VVVncUE?oc=5",
-   "title": "Chelsea stance on €107m double January transfer revealed",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNQmYyU3QwZEM2b2ZzZ1c2cXF4UTZ6dktlR2I4V19QZDF5dXRHUU9CSl83bnpxem53alBzUm9zOVRpcEJNTHduaVBhZ1llYTlJTlg5bUdWdVNwSmRRdHhYMWI4elRPV2FOVmVoS29Lc0V6bzFnUUVDaEtqZG9EeThNX0NodG5DdFgwMlhROUsydGZEUEhpbGd4N3libHc3TVJoNnhrYlVCOGxld3hXWVdSVV9PWlhHOG84M1Jtc1JBTlA4VVVncUE?oc=5",
-   "source": "www.footballtransfers.com",
-   "group": "영국 언론",
-   "date": 1797764400000,
-   "added": 1797811074034,
-   "cat": "이적",
-   "titleKo": "첼시, 1억 7백만 유로 규모의 1월 이적 시장 더블 영입에 대한 입장 밝혀"
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUmhJM2NBWU9ydlZwN2ctTUdRMlVydjlmQ05hOXVLUnQtRUc4U1ZmSWVmc2h0NENRU285UzJTTWJ2Y3RPNC1WVlRfSmxxUFlya1VXVXpUNUdkRFN6UTNwamFNVHRMSGFHQ3JCSlJHQmoyVHMzOThzX1l0SldIQnZzQWFwRnpjeWhmanlHLWVnVENveEwxZmlubENBM1gxZnZYbnZCR2xNa3lWb050?oc=5",
-   "title": "Chelsea Cobham Next Gen vs Leicester City U21: How to watch it live",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUmhJM2NBWU9ydlZwN2ctTUdRMlVydjlmQ05hOXVLUnQtRUc4U1ZmSWVmc2h0NENRU285UzJTTWJ2Y3RPNC1WVlRfSmxxUFlya1VXVXpUNUdkRFN6UTNwamFNVHRMSGFHQ3JCSlJHQmoyVHMzOThzX1l0SldIQnZzQWFwRnpjeWhmanlHLWVnVENveEwxZmlubENBM1gxZnZYbnZCR2xNa3lWb050?oc=5",
-   "source": "첼시 공식",
-   "group": "공식·FotMob",
-   "date": 1797764400000,
-   "added": 1797806356008,
-   "cat": null,
-   "titleKo": "첼시 코밤 넥스트 젠 vs 레스터 시티 U21: 실시간 시청 방법"
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNY1ZWcDZhQUYtNkotZWdsbk1BM3JGTy1CMnk3aVNDbEdXNm9JbldQS2s0OEp0dUo0ODVZRE5jVkp2OC1JSmR1SU5kYUFOUE00ZmFfbm9wcjFNS0J0SXhGVE0ycU1aOGhHbUZwelR3cUZJRzFjRGJWM2FsdEpKa05FcGhOcVhRT3JL?oc=5",
-   "title": "Chelsea vs Aston Villa Preview, prediction, injury news & lineups | Premier League 2026-27",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNY1ZWcDZhQUYtNkotZWdsbk1BM3JGTy1CMnk3aVNDbEdXNm9JbldQS2s0OEp0dUo0ODVZRE5jVkp2OC1JSmR1SU5kYUFOUE00ZmFfbm9wcjFNS0J0SXhGVE0ycU1aOGhHbUZwelR3cUZJRzFjRGJWM2FsdEpKa05FcGhOcVhRT3JL?oc=5",
-   "source": "Khel Now",
-   "group": "영국 언론",
-   "date": 1797764100000,
-   "added": 1797765458639,
-   "cat": "부상",
-   "titleKo": "첼시 vs 아스톤 빌라 경기 프리뷰, 예상, 부상 소식 및 선발 명단 | 2026-27 프리미어리그"
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQaDctNUVmd3VDV3dTeEd6UE5hY3ZIRFNtVHJtRUZqMkxWQ0Q2alRGdFVQZjROem1wZUJTeHpDRGR2eldaemMySDR4cTNyUTZwdExxcjFoSldQOUxjMHFlRHlEelREaGgwS2dWOGdwbnRVMEpCemRaaGhRcTQzcmttUkx4d2I0Y1hXR2QxOFlHOXhzSGpJeGVLVg?oc=5",
-   "title": "Chelsea Star of the Match against Brighton revealed! | News | Official Site",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQaDctNUVmd3VDV3dTeEd6UE5hY3ZIRFNtVHJtRUZqMkxWQ0Q2alRGdFVQZjROem1wZUJTeHpDRGR2eldaemMySDR4cTNyUTZwdExxcjFoSldQOUxjMHFlRHlEelREaGgwS2dWOGdwbnRVMEpCemRaaGhRcTQzcmttUkx4d2I0Y1hXR2QxOFlHOXhzSGpJeGVLVg?oc=5",
-   "source": "Chelsea Football Club",
-   "group": "영국 언론",
-   "date": 1797763200000,
-   "added": 1797764028978,
-   "cat": "오피셜",
-   "titleKo": "브라이턴과의 경기에서 첼시의 경기 최우수 선수(Star of the Match)가 선정되었습니다! | 뉴스 | 공식 사이트"
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZXZQRDNCSFBsTDRwc1VJUHJtS3VGMHFaaWk2OGdmSUNfWlQ0TlBTaHI0cVJPeTZXWFlNMmp2cU5IMjhtRW9NTlBMbDJJNThPWTdOcm5XTE4waURFajROWjJFUDhseEd1UzhzR3QxUi02eDFwZzFOR2RIQW00UzVxREI2QXd1NVNDN3ZaQ0Jzd0VGWlNQUDdkTUlMbw?oc=5",
-   "title": "Roma now speaking to Chelsea for Jamie Bynoe-Gittens",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZXZQRDNCSFBsTDRwc1VJUHJtS3VGMHFaaWk2OGdmSUNfWlQ0TlBTaHI0cVJPeTZXWFlNMmp2cU5IMjhtRW9NTlBMbDJJNThPWTdOcm5XTE4waURFajROWjJFUDhseEd1UzhzR3QxUi02eDFwZzFOR2RIQW00UzVxREI2QXd1NVNDN3ZaQ0Jzd0VGWlNQUDdkTUlMbw?oc=5",
-   "source": "Get Italian Football News",
-   "group": "영국 언론",
-   "date": 1797763189000,
-   "added": 1797765458639,
-   "cat": null,
-   "titleKo": "로마, 현재 제이미 비노-기텐스 영입을 위해 첼시와 협상 중"
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMibkFVX3lxTE04U2U0Y25RaWdmZWxJNVE3SEdwYURuSEMwSWktR0NnOC1XLWV3ajBzb0Y0R09nbDBESlpYUnJmUGp5V3JId2NXRE9Lb2E2MnBPXzNObkE3a01VZU5uYjFYR0xCOWZwRkU3S3h1WkRB?oc=5",
-   "title": "라스베이거스 에이스 첼시 그레이, 플레이어스 에라 여자 쇼케이스 관람",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE04U2U0Y25RaWdmZWxJNVE3SEdwYURuSEMwSWktR0NnOC1XLWV3ajBzb0Y0R09nbDBESlpYUnJmUGp5V3JId2NXRE9Lb2E2MnBPXzNObkE3a01VZU5uYjFYR0xCOWZwRkU3S3h1WkRB?oc=5",
-   "source": "국제뉴스",
-   "group": "한국 언론",
-   "date": 1797762230000,
-   "added": 1797764028978,
-   "cat": null,
-   "titleKo": "라스베이거스 에이스 첼시 그레이, 플레이어스 에라 여자 쇼케이스 관람"
-  },
-  {
-   "id": "https://www.standard.co.uk/sport/football/chelsea-fc-transfer-news-freddy-bernal-b1309679.html",
-   "title": "Chelsea agree deal before January transfer window as move confirmed",
-   "link": "https://www.standard.co.uk/sport/football/chelsea-fc-transfer-news-freddy-bernal-b1309679.html",
-   "source": "Evening Standard",
-   "group": "영국 언론",
-   "date": 1797760909000,
-   "image": "https://static.standard.co.uk/2026/12/20/09/2233585822..?width=1200&auto=webp&crop=3%3A2",
-   "added": 1797762052219,
-   "cat": "오피셜",
-   "titleKo": "첼시, 1월 이적 시장 전 이적 합의 완료 및 이적 확정"
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQV2pTNE9IWVdwcnZuLXhGUFRCNjZBMFlMVDY1ZFpDMTBVck0zSUMweHpuZTVvYXE3dElBTUNMclMycVM2WFI1Wlp1TXdzU3hqYWUwUzRhUHl3Ry1Yc3pZTUoxR1lqOWZOZVVGS2ZzMWRSYUxOaEVoeWFJeUdwVzJsYVFPZGgydTM2VlBjQ2RtMUFNaDh2eHBuWlZSZ1diTEVCSjVuMDRsUQ?oc=5",
-   "title": "Sonia Bompastor explains key second-half change in Chelsea win",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQV2pTNE9IWVdwcnZuLXhGUFRCNjZBMFlMVDY1ZFpDMTBVck0zSUMweHpuZTVvYXE3dElBTUNMclMycVM2WFI1Wlp1TXdzU3hqYWUwUzRhUHl3Ry1Yc3pZTUoxR1lqOWZOZVVGS2ZzMWRSYUxOaEVoeWFJeUdwVzJsYVFPZGgydTM2VlBjQ2RtMUFNaDh2eHBuWlZSZ1diTEVCSjVuMDRsUQ?oc=5",
-   "source": "첼시 공식",
-   "group": "공식·FotMob",
-   "date": 1797760800000,
-   "added": 1797782353667,
-   "cat": null,
-   "titleKo": "소니아 봄파스토르 감독, 첼시전 승리의 원동력이 된 후반전의 핵심적인 변화에 대해 설명"
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNdEk2TzVsQ1UwV2N4eWRQTUkwRTZwUVA5UUF0eHVkeWV4b2VRbDVuSjZYRmx1bDM2eHJrZjFTUlNacWJ1QjZrLXlRNEtPU0pXMkJyZ0FQeE1UeGNYSkZORjlYWUMxUi1qMVVyeGJYazNVRWNKSTRyZWtRQ0hWWF9UQzd5TDYyY3U2a0RDaWYwY2FOQ0hucUwxdE16dWNvOFdDYVVJ?oc=5",
-   "title": "Chelsea and Newcastle in five-way race to sign John Stones",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNdEk2TzVsQ1UwV2N4eWRQTUkwRTZwUVA5UUF0eHVkeWV4b2VRbDVuSjZYRmx1bDM2eHJrZjFTUlNacWJ1QjZrLXlRNEtPU0pXMkJyZ0FQeE1UeGNYSkZORjlYWUMxUi1qMVVyeGJYazNVRWNKSTRyZWtRQ0hWWF9UQzd5TDYyY3U2a0RDaWYwY2FOQ0hucUwxdE16dWNvOFdDYVVJ?oc=5",
-   "source": "Football Insider",
-   "group": "영국 언론",
-   "date": 1797760392000,
-   "added": 1797762052219,
-   "cat": null,
-   "titleKo": "첼시와 뉴캐슬, 존 스톤스 영입을 위한 5파전 경쟁에 합류"
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5jdGIwN3pNWmFnVzgtWF82RDhXMW1BckNKTk8tZG9KNi1ZZ1FsbEt6cnNrNkZ4c28tYVRN?oc=5",
-   "title": "Isaac Badu signs professional contract | News | Official Site | Chelsea Football Club",
-   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5jdGIwN3pNWmFnVzgtWF82RDhXMW1BckNKTk8tZG9KNi1ZZ1FsbEt6cnNrNkZ4c28tYVRN?oc=5",
-   "source": "Howl.link",
-   "group": "영국 언론",
-   "date": 1797758400000,
-   "added": 1797782353666,
-   "cat": "오피셜",
-   "titleKo": "아이작 바두, 프로 계약 체결 | 뉴스 | 공식 사이트 | 첼시 풋볼 클럽"
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNTTJhWUF2TUFsWVBYS2d4blBsMTJXamxwQTRHSVQ2bElraUdLLWFsOGlCclp0UXpucXg2Z2FJTS1xQUxxaTNlTlBiWklROXlSRl95c2ZrWUdzd0NybUQyRDVobUdzMjJwODA2ai0tNGxsNkJrOGo1NUJRdzJ1RFFRZlNZWlU3bkU?oc=5",
-   "title": "Isaac Badu signs professional contract",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNTTJhWUF2TUFsWVBYS2d4blBsMTJXamxwQTRHSVQ2bElraUdLLWFsOGlCclp0UXpucXg2Z2FJTS1xQUxxaTNlTlBiWklROXlSRl95c2ZrWUdzd0NybUQyRDVobUdzMjJwODA2ai0tNGxsNkJrOGo1NUJRdzJ1RFFRZlNZWlU3bkU?oc=5",
-   "source": "첼시 공식",
-   "group": "공식·FotMob",
-   "date": 1797758400000,
-   "added": 1797782353667,
-   "cat": "오피셜",
-   "titleKo": "아이작 바두, 프로 계약 체결"
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5sWmZLeUc4cG5FcldHc2RCNE52RklJYXV3T0ZISnRnSkhkUnpWb1BJY0VwT2ZNdFBnMzFJckxoZG9GTmpSZHNiUDJqT0hYYWc?oc=5",
-   "title": "Nicolas Jackson, 친정 첼시 상대 복귀…João Pedro·Emmanuel Emegha 동반 결장 가능성",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5sWmZLeUc4cG5FcldHc2RCNE52RklJYXV3T0ZISnRnSkhkUnpWb1BJY0VwT2ZNdFBnMzFJckxoZG9GTmpSZHNiUDJqT0hYYWc?oc=5",
-   "source": "懂球帝",
-   "group": "한국 언론",
-   "date": 1797757500000,
-   "added": 1797879075693,
-   "cat": "부상",
-   "titleKo": "Nicolas Jackson, 친정 첼시 상대 복귀…João Pedro·Emmanuel Emegha 동반 결장 가능성"
-  },
-  {
-   "id": "https://www.football.london/chelsea-fc/news/cole-palmer-morgan-rogers-handed-35073878",
-   "title": "Cole Palmer and Morgan Rogers handed crucial Chelsea boost as Xabi Alonso finally granted wish",
-   "link": "https://www.football.london/chelsea-fc/news/cole-palmer-morgan-rogers-handed-35073878",
-   "source": "football.london",
-   "group": "영국 언론",
-   "date": 1797757200000,
-   "image": "https://i2-prod.football.london/incoming/article35074712.ece/ALTERNATES/s615/0_GettyImages-2309805345.jpg",
-   "added": 1797758277658,
-   "cat": null,
-   "titleKo": "콜 파머와 모건 로저스가 첼시에 중요한 힘을 실어주었습니다. 샤비 알론소가 마침내 그들의 소원을 들어주었기 때문입니다."
-  },
-  {
-   "id": "https://www.standard.co.uk/sport/football/transfer-news-live-arsenal-fc-man-utd-chelsea-liverpool-nusa-watkins-balde-b1303142.html",
-   "title": "Transfer news LIVE: Arsenal in new striker talks, Nusa twist; Man Utd boost; Chelsea, Liverpool latest",
-   "link": "https://www.standard.co.uk/sport/football/transfer-news-live-arsenal-fc-man-utd-chelsea-liverpool-nusa-watkins-balde-b1303142.html",
-   "source": "Evening Standard",
-   "group": "영국 언론",
-   "date": 1797756045000,
-   "image": "https://static.standard.co.uk/2026/12/20/8/30/julianalvarezantonionusaolliewatkins.jpeg?width=1200&auto=webp&crop=3%3A2",
-   "added": 1797756320794,
-   "cat": "이적",
-   "titleKo": "이적 시장 소식 실시간: 아스널, 새로운 스트라이커 영입 협상 중, 누사 관련 반전; 맨유, 전력 강화; 첼시, 리버풀 관련 최신 소식"
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOMVpRVkwydHU2SnV0UElMREVIaEt5UlZpc3R5MjN2Tno3aFUxbWlFdEtYODdPc0xTc0VQRDduUnlacW1OSW9HaVg2Z0VuRkpFN2l5TEVEQi00OTc3WWJpdTk1QWh3MmlsWEZvLWdNdE1mV2FYN2JvdlRZN1BMeVJBSHVfOXdVclE2SDBZTXR1bWFIdw?oc=5",
-   "title": "How should Chelsea line up against Aston Villa?",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOMVpRVkwydHU2SnV0UElMREVIaEt5UlZpc3R5MjN2Tno3aFUxbWlFdEtYODdPc0xTc0VQRDduUnlacW1OSW9HaVg2Z0VuRkpFN2l5TEVEQi00OTc3WWJpdTk1QWh3MmlsWEZvLWdNdE1mV2FYN2JvdlRZN1BMeVJBSHVfOXdVclE2SDBZTXR1bWFIdw?oc=5",
-   "source": "Yahoo Sports",
-   "group": "영국 언론",
-   "date": 1797755634000,
-   "added": 1797801248165,
-   "cat": null,
-   "titleKo": "첼시는 아스톤 빌라를 상대로 어떤 선발 명단을 내세워야 할까요?"
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNanhkTEdzR1VvaUp1NkJBcktlQldqS252b3I0REJUcWtpTlRqUWtLUlZJYkZjQ0k2NVd0TGpkTVI1bG5GZ3lfcUkwLWszQ0JNOUdCbklWa190NDREbnZ6YmY2OWc0Y05KWVNUSHRPLXRhU2ZHc1pleldvYkpDM0pLWDRxWjhlSzEtQ2JUYktkU0VNWDR5TjE5YWtlTTQ2WVpzV0E?oc=5",
-   "title": "Full Match: Chelsea vs Aston Villa | Video | Official Site",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNanhkTEdzR1VvaUp1NkJBcktlQldqS252b3I0REJUcWtpTlRqUWtLUlZJYkZjQ0k2NVd0TGpkTVI1bG5GZ3lfcUkwLWszQ0JNOUdCbklWa190NDREbnZ6YmY2OWc0Y05KWVNUSHRPLXRhU2ZHc1pleldvYkpDM0pLWDRxWjhlSzEtQ2JUYktkU0VNWDR5TjE5YWtlTTQ2WVpzV0E?oc=5",
-   "source": "Chelsea Football Club",
-   "group": "영국 언론",
-   "date": 1797753600000,
-   "added": 1797901412045,
-   "cat": "오피셜"
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOdklOcm5rcE5zM3ZqTC02dXIxcnoycE9UQndVUDk4dHRuRFA3MERQZGpURmxFS1dzbll5V0JXYnptQjI1UW5RMi1mV2l3eHpReWw0NHhlRm9fN3pKc2RJbnFBeUJacFY4dnI4d2JVNlkzdDBuOHBhTDNidDFYQWhlbEtrQV9WOGR5LTVzd0hvblRXXzJsU2c?oc=5",
-   "title": "Alonso on adapting to face unique Villa challenge",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOdklOcm5rcE5zM3ZqTC02dXIxcnoycE9UQndVUDk4dHRuRFA3MERQZGpURmxFS1dzbll5V0JXYnptQjI1UW5RMi1mV2l3eHpReWw0NHhlRm9fN3pKc2RJbnFBeUJacFY4dnI4d2JVNlkzdDBuOHBhTDNidDFYQWhlbEtrQV9WOGR5LTVzd0hvblRXXzJsU2c?oc=5",
-   "source": "첼시 공식",
-   "group": "공식·FotMob",
-   "date": 1797753600000,
-   "added": 1797765458640,
-   "cat": null,
-   "titleKo": "알론소, 아스톤 빌라라는 특별한 도전에 적응하기"
-  },
-  {
-   "id": "https://chelsea.news/2026/12/chelsea-women-win-2-1-at-brighton-to-go-seven-clear-before-the-winter-break/",
-   "title": "Chelsea Women win 2-1 at Brighton to go seven clear before the winter break",
-   "link": "https://chelsea.news/2026/12/chelsea-women-win-2-1-at-brighton-to-go-seven-clear-before-the-winter-break/",
-   "source": "Chelsea News",
-   "group": "팬 블로그",
-   "date": 1797751118000,
-   "image": "https://chelsea.news/wp-content/uploads/2026/12/match-266351.jpg",
-   "added": 1797758277659,
-   "cat": null,
-   "titleKo": "첼시 여자팀, 브라이턴 원정에서 2-1로 승리하며 겨울 휴식기 전 7점 차 선두 유지"
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMibkFVX3lxTE90dzUxaGY3ZUxvVk5oS0pMLXU4M1hMRTdMUm1sVENfQ0tNTmJIeVZZbnJsMWNnbWdFMXF0RGhfZkZJWVQ2TGowYklsRmRaaktVTjlCZk5UeFJxWk9oNDU1UWc1RFI3UVZUVUdONVBn?oc=5",
-   "title": "한국 작가 김나원, 뉴욕 첼시서 첫 개인전…기억과 몸에 남은 흔적을 조각하다",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE90dzUxaGY3ZUxvVk5oS0pMLXU4M1hMRTdMUm1sVENfQ0tNTmJIeVZZbnJsMWNnbWdFMXF0RGhfZkZJWVQ2TGowYklsRmRaaktVTjlCZk5UeFJxWk9oNDU1UWc1RFI3UVZUVUdONVBn?oc=5",
-   "source": "뉴스코리아",
-   "group": "한국 언론",
-   "date": 1797750208000,
-   "added": 1797751349900,
-   "cat": null,
-   "titleKo": "한국 작가 김나원, 뉴욕 첼시서 첫 개인전…기억과 몸에 남은 흔적을 조각하다"
-  },
-  {
-   "id": "https://www.football.london/chelsea-fc/news/chelsea-duo-risk-suspension-vs-35074848",
-   "title": "Chelsea duo at risk of suspension vs Aston Villa with Xabi Alonso stance revealed",
-   "link": "https://www.football.london/chelsea-fc/news/chelsea-duo-risk-suspension-vs-35074848",
-   "source": "football.london",
-   "group": "영국 언론",
-   "date": 1797750000000,
-   "image": "https://i2-prod.football.london/incoming/article35075074.ece/ALTERNATES/s615/0_GettyImages-2308990472.jpg",
-   "added": 1797751349899,
-   "cat": null,
-   "titleKo": "아스톤 빌라와의 경기에서 출장 정지 위험에 처한 첼시 듀오, 사비 알론소의 입장 공개"
-  },
-  {
-   "id": "https://www.mirror.co.uk/sport/football/transfer-news/arsenal-chelsea-arteta-locatelli-juventus-37994445",
-   "title": "'Arsenal and Chelsea wanted to sign me - I regret snubbing Mikel Arteta'",
-   "link": "https://www.mirror.co.uk/sport/football/transfer-news/arsenal-chelsea-arteta-locatelli-juventus-37994445",
-   "source": "Mirror",
-   "group": "영국 언론",
-   "date": 1797750000000,
-   "image": "https://i2-prod.mirror.co.uk/incoming/article37994460.ece/ALTERNATES/s615/1_GettyImages-2309165259.jpg",
-   "added": 1797751349899,
-   "cat": null,
-   "titleKo": "'아스널과 첼시가 저를 영입하고 싶어 했습니다. 미켈 아르테타 감독을 거절한 것을 후회합니다.'"
-  },
-  {
-   "id": "https://www.caughtoffside.com/2026/12/20/report-chelsea-linked-with-serie-a-attacking-sensation/",
-   "title": "Report: Chelsea linked with €100m summer move for Serie A attacking sensation",
-   "link": "https://www.caughtoffside.com/2026/12/20/report-chelsea-linked-with-serie-a-attacking-sensation/",
-   "source": "CaughtOffside",
-   "group": "영국 언론",
-   "date": 1797749526000,
-   "image": "https://icdn.caughtoffside.com/2026/11/COS-FeaturedHero-Image-Templates-49.jpg",
-   "added": 1797751349900,
-   "cat": null,
-   "titleKo": "보도: 첼시, 세리에 A의 공격수 스타 영입을 위해 1억 유로의 여름 이적료를 제시할 것으로 예상"
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPWGJOMDJ6TDRZYWQ0cl9ybUk3X3Z4c1BNSVh6Zk94RnVfcFhhd19manNSb0tSUjQyTUVDRFducVQ1a1pVem9XdkhBWF85WEE0SktoaVM2bGJOMkd4d242UDhRNmRYQWx2YmJ5SkxDclhCTkJXUnRzendpUE80czU3Y0pvY3NIUS1WUFNNXzhyNG5LbmN6MDZBSWE1alowUXBtX0NnQ0ttcjJzUzlaMzIxYWY0c1RhVUk2OFhuWEw2TTRGMGRpUW9LZ21hTWozVjJLZEg2a2xKbkRuRjJSQ0VHLWJBakhxbE1neHZka2RSTQ?oc=5",
-   "title": "Chelsea vs Aston Villa: Premier League preview, predictions, team news and TV info",
-   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPWGJOMDJ6TDRZYWQ0cl9ybUk3X3Z4c1BNSVh6Zk94RnVfcFhhd19manNSb0tSUjQyTUVDRFducVQ1a1pVem9XdkhBWF85WEE0SktoaVM2bGJOMkd4d242UDhRNmRYQWx2YmJ5SkxDclhCTkJXUnRzendpUE80czU3Y0pvY3NIUS1WUFNNXzhyNG5LbmN6MDZBSWE1alowUXBtX0NnQ0ttcjJzUzlaMzIxYWY0c1RhVUk2OFhuWEw2TTRGMGRpUW9LZ21hTWozVjJLZEg2a2xKbkRuRjJSQ0VHLWJBakhxbE1neHZka2RSTQ?oc=5",
-   "source": "LiveScore",
-   "group": "영국 언론",
-   "date": 1797748031000,
-   "added": 1797843782226,
-   "cat": "프리뷰",
-   "titleKo": "첼시 vs 아스톤 빌라: 프리미어리그 프리뷰, 예상, 팀 소식 및 TV 정보"
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPRlZYTlMtYU53RTdKcUxKXzhsQWVEbUZNSEFPdVRaNUlNb3VzYjI3UWd1YlZUVnFpSXJhN0U3eGtQRVJ5VWhYMUh3R09QT2FIU1ItVmZZcF9pUDBHcDR5Vzk1T193YXdQUWMwdnp1Qk1kelFDTTE5ZWN5N0RON1FSMkljNklBOGo2anhrekg1a1Z5SDNGdUxaRVRJVy13aHFCcDQtRDNVVWJubnVTdGhteA?oc=5",
-   "title": "Erin Cuthbert: Brighton win will be important at the end of the season",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPRlZYTlMtYU53RTdKcUxKXzhsQWVEbUZNSEFPdVRaNUlNb3VzYjI3UWd1YlZUVnFpSXJhN0U3eGtQRVJ5VWhYMUh3R09QT2FIU1ItVmZZcF9pUDBHcDR5Vzk1T193YXdQUWMwdnp1Qk1kelFDTTE5ZWN5N0RON1FSMkljNklBOGo2anhrekg1a1Z5SDNGdUxaRVRJVy13aHFCcDQtRDNVVWJubnVTdGhteA?oc=5",
-   "source": "첼시 공식",
-   "group": "공식·FotMob",
-   "date": 1797746400000,
-   "added": 1797760408403,
-   "cat": null,
-   "titleKo": "에린 커스버트: 브라이턴전 승리는 시즌 막바지에 중요할 것"
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQbHVyTXdGV1BMd0hoVEl2Rk5uOUxoaC1xUFFLcmlJX2lsNkFta1Y1MFdZc0NuNjY5NVp0U09iWjFxNVM5dDRZTmxDZmxfVXhwVVdUTktLelN2eTNhbnY0ZTBTcjhqMTlwQVMzQUN0Z3k4T0RydzhTdGNBcGdfLWh2Y0JPUXZSX25FUGVoUWVWZ2NMc0NwcjR0eXJ4Vm9hRkRSLWt6V2l0d1c4ZFg1?oc=5",
-   "title": "Speculation about Julian Alvarez choosing Chelsea for January transfer heats up",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQbHVyTXdGV1BMd0hoVEl2Rk5uOUxoaC1xUFFLcmlJX2lsNkFta1Y1MFdZc0NuNjY5NVp0U09iWjFxNVM5dDRZTmxDZmxfVXhwVVdUTktLelN2eTNhbnY0ZTBTcjhqMTlwQVMzQUN0Z3k4T0RydzhTdGNBcGdfLWh2Y0JPUXZSX25FUGVoUWVWZ2NMc0NwcjR0eXJ4Vm9hRkRSLWt6V2l0d1c4ZFg1?oc=5",
-   "source": "The Pride of London",
-   "group": "영국 언론",
-   "date": 1797727740000,
-   "added": 1797793737001,
-   "cat": "이적",
-   "titleKo": "훌리안 알바레스가 1월 이적 시장에서 첼시를 선택할 것이라는 추측이 고조되고 있습니다."
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOUkJBbm5XdGtIVkw0U09DN1pZREhEMlIzc1ljYlJhSjBsdUVXd3BjQW9iMnNCNlhSZWdnd25KSVRVeFhfT1hjZlV0Ui1FNnA3a0FGeXUyWHV1eXdPYjNFX1c1bFMxczgxQTg4aC1fd1hfeGItSnNQNXZHY3JUNXNBRTVQd21XZEpVY0xIbWNNeTBvc3M?oc=5",
-   "title": "아스널, 리버풀, 첼시는 1월에 맨체스터 유나이티드를 구하기 위해 전력 보강을 할까요?",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOUkJBbm5XdGtIVkw0U09DN1pZREhEMlIzc1ljYlJhSjBsdUVXd3BjQW9iMnNCNlhSZWdnd25KSVRVeFhfT1hjZlV0Ui1FNnA3a0FGeXUyWHV1eXdPYjNFX1c1bFMxczgxQTg4aC1fd1hfeGItSnNQNXZHY3JUNXNBRTVQd21XZEpVY0xIbWNNeTBvc3M?oc=5",
-   "source": "Vietnam.vn",
-   "group": "한국 언론",
-   "date": 1797727147000,
-   "added": 1797730229319,
-   "cat": null,
-   "titleKo": "아스널, 리버풀, 첼시는 1월에 맨체스터 유나이티드를 구하기 위해 전력 보강을 할까요?"
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPYklXRFF3bWZ1blRQVTUzMWpXWExuVzhSSmlkcnhKOW1pZ0J1S3dYTW95TTRqRTQ1bTFYNlFzZFlFZk9UY091LUZsZ0ItNk5NdUVCdGxLQklpZDFvb3RrbThBaUtpbE41MEJuMW40Ym1ObzJUeDRzOFJvbTlVbkJVX2NOSG01Ql94WlNBWjJ5YzczcThGSXhqcUkxQW9iMVBKaEFNVEk0Mm1PaXZQcEMtbUlaNmdaT0FUT2RndTFR?oc=5",
-   "title": "Brighton and Hove Albion Women v Chelsea Women | Match",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPYklXRFF3bWZ1blRQVTUzMWpXWExuVzhSSmlkcnhKOW1pZ0J1S3dYTW95TTRqRTQ1bTFYNlFzZFlFZk9UY091LUZsZ0ItNk5NdUVCdGxLQklpZDFvb3RrbThBaUtpbE41MEJuMW40Ym1ObzJUeDRzOFJvbTlVbkJVX2NOSG01Ql94WlNBWjJ5YzczcThGSXhqcUkxQW9iMVBKaEFNVEk0Mm1PaXZQcEMtbUlaNmdaT0FUT2RndTFR?oc=5",
-   "source": "첼시 공식",
-   "group": "공식·FotMob",
-   "date": 1797725836000,
-   "added": 1797782353667,
-   "cat": null,
-   "titleKo": "브라이턴 앤 호브 앨비언 여자팀 vs 첼시 여자팀 | 경기"
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBEbWJGdEplMjhlaFFCeXk0akllbjVwYld1RHMxOExvMm4xUVAwWDRSNmZ0XzBwNzdfbDk0?oc=5",
-   "title": "Marco Palestra says team spirit will drive Chelsea's success | Football Presse",
-   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBEbWJGdEplMjhlaFFCeXk0akllbjVwYld1RHMxOExvMm4xUVAwWDRSNmZ0XzBwNzdfbDk0?oc=5",
-   "source": "Howl.link",
-   "group": "영국 언론",
-   "date": 1797722901000,
-   "added": 1797751349900,
-   "cat": "인터뷰",
-   "titleKo": "마르코 팔레스트라, 팀워크가 첼시의 성공을 이끌 것이라고 말하다 | Football Presse"
-  },
-  {
-   "id": "https://www.sportsmole.co.uk/football/aston-villa/predicted-lineups/jacksons-stamford-bridge-test-predicted-aston-villa-xi-vs-chelsea_611530.html",
-   "title": "Aston Villa predicted lineup vs. Chelsea: Nicolas Jackson plots old-club return",
-   "link": "https://www.sportsmole.co.uk/football/aston-villa/predicted-lineups/jacksons-stamford-bridge-test-predicted-aston-villa-xi-vs-chelsea_611530.html",
-   "source": "Sports Mole",
-   "group": "영국 언론",
-   "date": 1797720688000,
-   "image": "https://www.sportsmole.co.uk/thumbor/B1wOf5L_uB5E4ISzjlA1iVji9Dg=/1200x0/smart/filters:format(webp)/https%3A%2F%2Fsportsmole-media-prod.s3.gra.io.cloud.ovh.net%2Fuploads%2F2026%2F11%2Ficonsport-377943-0013-1-6ae713f35cb6d905907276.jpg",
-   "added": 1797721761368,
-   "cat": "프리뷰",
-   "titleKo": "아스톤 빌라의 첼시전 예상 선발 명단: 니콜라스 잭슨, 친정팀 복귀 준비"
-  },
-  {
-   "id": "https://www.sportsmole.co.uk/football/chelsea/predicted-lineups/joao-pedro-decision-how-chelsea-could-line-up-vs-aston-villa_611529.html",
-   "title": "Chelsea predicted lineup vs. Aston Villa: Joao Pedro bench call as Danny Welbeck leads",
-   "link": "https://www.sportsmole.co.uk/football/chelsea/predicted-lineups/joao-pedro-decision-how-chelsea-could-line-up-vs-aston-villa_611529.html",
-   "source": "Sports Mole",
-   "group": "영국 언론",
-   "date": 1797720600000,
-   "image": "https://www.sportsmole.co.uk/thumbor/N9Z9c_C-pXTge3qoqq8OZRIDm58=/1200x0/smart/filters:format(webp)/https%3A%2F%2Fsportsmole-media-prod.s3.gra.io.cloud.ovh.net%2Fuploads%2F2026%2F08%2Faaa-che-6a8d35d7a7602238727582.jpg",
-   "added": 1797721761368,
-   "cat": "프리뷰",
-   "titleKo": "첼시 vs 아스톤 빌라 예상 선발 명단: 조앙 페드로 벤치 대기, 대니 웰벡 선발 출전"
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNMGpoazdwM1JTeXFaWHFUb1NOSWxkbGdxcE81R0doWVd4RDlMcldmSWZwcjN2a0ZIeW5lYkJVbXU5LU9tWTFuY21LNGtFWDNDNHIzaTdwanJxT0Q2N0dWZHVQcm4yam1ZX2Vkai1ydGpQZjJBOTkzZ3g5NmtVV0JSNzhQYUdOQ1hoeEF6UVNDczR1c2poVTJWOXBWN0dlajB5SmhkN3ZOSEV0LWZSdjZNWXFNem1LMUU3VWdwTkpWZ0R1Qjd1WFh4Q0dQcw?oc=5",
-   "title": "Preview: Chelsea vs. Aston Villa - prediction, team news, lineups",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNMGpoazdwM1JTeXFaWHFUb1NOSWxkbGdxcE81R0doWVd4RDlMcldmSWZwcjN2a0ZIeW5lYkJVbXU5LU9tWTFuY21LNGtFWDNDNHIzaTdwanJxT0Q2N0dWZHVQcm4yam1ZX2Vkai1ydGpQZjJBOTkzZ3g5NmtVV0JSNzhQYUdOQ1hoeEF6UVNDczR1c2poVTJWOXBWN0dlajB5SmhkN3ZOSEV0LWZSdjZNWXFNem1LMUU3VWdwTkpWZ0R1Qjd1WFh4Q0dQcw?oc=5",
-   "source": "Sports Mole",
-   "group": "영국 언론",
-   "date": 1797717700000,
-   "added": 1797730229318,
-   "cat": "프리뷰",
-   "titleKo": "프리뷰: 첼시 vs. 아스톤 빌라 - 예측, 팀 소식, 선발 명단"
-  },
-  {
-   "id": "https://www.sportsmole.co.uk/football/chelsea/top-four-race/preview/chelsea-vs-aston-villa-prediction-team-news-lineups_611527.html",
-   "title": "Chelsea vs. Aston Villa - prediction, team news, lineups",
-   "link": "https://www.sportsmole.co.uk/football/chelsea/top-four-race/preview/chelsea-vs-aston-villa-prediction-team-news-lineups_611527.html",
-   "source": "Sports Mole",
-   "group": "영국 언론",
-   "date": 1797717700000,
-   "image": "https://www.sportsmole.co.uk/thumbor/4-1DyqkoqmkndTiUjKWvE2CxDlo=/1200x0/smart/filters:format(webp)/https%3A%2F%2Fsportsmole-media-prod.s3.gra.io.cloud.ovh.net%2Fuploads%2F2026%2F10%2Fimago1084953483h-6addee32b96bb790572189.jpg",
-   "added": 1797721761368,
-   "cat": "프리뷰",
-   "titleKo": "첼시 vs. 아스톤 빌라 - 경기 예측, 팀 소식, 선발 명단"
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOamVvVW9HVE45bFJLdTZvSWg5SDdmOFhqNDA3d2hLZVhTTWZuSF9iUUtnZUJ0ejIyLVViamNWaTM3eTJsMmRWMXkwdG9rNlQ5eC1pLVZKN2hhTFdDNW5EaWlrR0ZXSHNuaXk2OVhhYzJUcXp6c3JSZWhXV21yV2lnNmJVdFpqa3hRSWhWanQ2WGhRYldhRUd2Y1Z5c0drZHI4dXVRdkJIeHBUWEhSbjJPSVhB0gG3AUFVX3lxTE9WUkFmOVVxaFppcGlkV25hWWo3a19kNDRDX05Bd2x2SjlSc0kzQzVMcmlzdy1RZU1NZXVuWjU5NjRSbGt4X2QwYTNSUF9IUVlTcy1BQWpOSHV4eG9XN0phZUplenctTGxqUi1sTzB2LTFMNTY1WWI5NFhEM01BM3RDWUZQSmpmZXVQMmFEQWN0b2NsV3lJV1IwbjF3WG12T2JGd0MwUTM0TkppUGNnSC1ocy1ucEluVQ?oc=5",
-   "title": "Marco Palestra sends clear message on what Chelsea need to win trophies",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOamVvVW9HVE45bFJLdTZvSWg5SDdmOFhqNDA3d2hLZVhTTWZuSF9iUUtnZUJ0ejIyLVViamNWaTM3eTJsMmRWMXkwdG9rNlQ5eC1pLVZKN2hhTFdDNW5EaWlrR0ZXSHNuaXk2OVhhYzJUcXp6c3JSZWhXV21yV2lnNmJVdFpqa3hRSWhWanQ2WGhRYldhRUd2Y1Z5c0drZHI4dXVRdkJIeHBUWEhSbjJPSVhB0gG3AUFVX3lxTE9WUkFmOVVxaFppcGlkV25hWWo3a19kNDRDX05Bd2x2SjlSc0kzQzVMcmlzdy1RZU1NZXVuWjU5NjRSbGt4X2QwYTNSUF9IUVlTcy1BQWpOSHV4eG9XN0phZUplenctTGxqUi1sTzB2LTFMNTY1WWI5NFhEM01BM3RDWUZQSmpmZXVQMmFEQWN0b2NsV3lJV1IwbjF3WG12T2JGd0MwUTM0TkppUGNnSC1ocy1ucEluVQ?oc=5",
-   "source": "Tribuna.com",
-   "group": "영국 언론",
-   "date": 1797710021000,
-   "added": 1797788268571,
-   "cat": null,
-   "titleKo": "마르코 팔레스트라, 첼시가 우승 트로피를 들어 올리기 위해 필요한 것에 대한 명확한 메시지를 전하다"
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBuR2E4ZEcyeXpRMFNLNVpZQUcyWlVuVEtJNkp6RzY0ZlZVYm5RaGtJTUE3WV9YQ3hfZjlGRVZyVFpFM0ItM0M1Um1RMnl1R0JyeFlMQ3UyMFdfbkpDQ3hjaHlyWGExUkQ0c3hNNHRUZURrWWdvUWUzNFFMVlFHQQ?oc=5",
-   "title": "[오피셜]맨체스터 유나이티드 '공식발표', '강등 위기' 포체티노 원정 응원 사라질까 두렵나...FA컵 첼시전 티켓값 지원 \"팬들께 감사 전할 방식\"",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBuR2E4ZEcyeXpRMFNLNVpZQUcyWlVuVEtJNkp6RzY0ZlZVYm5RaGtJTUE3WV9YQ3hfZjlGRVZyVFpFM0ItM0M1Um1RMnl1R0JyeFlMQ3UyMFdfbkpDQ3hjaHlyWGExUkQ0c3hNNHRUZURrWWdvUWUzNFFMVlFHQQ?oc=5",
-   "source": "스포츠조선",
-   "group": "한국 언론",
-   "date": 1797705272000,
-   "added": 1797707841406,
-   "cat": "오피셜",
-   "titleKo": "[오피셜]맨체스터 유나이티드 '공식발표', '강등 위기' 포체티노 원정 응원 사라질까 두렵나...FA컵 첼시전 티켓값 지원 \"팬들께 감사 전할 방식\""
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQREtwWEE4SnFDUmdxb0Y0NnFjVGR1eDMtV3hLX0tua0hkcEtST0kyaVNvMjBfbnU1blpURzFtMHZLV0R5SVBXLTBHbnNvVEgxUHV6bm11LWUtUENYS0hicl9iN3lBX3l1cmk5RjFJSXJsVzVYdGluYjhWQ2t6U1ZEMFF2MjRva1VxODE4?oc=5",
-   "title": "Football Live Scores: Chelsea vs Aston Villa, English Premier League, 2026/27 | Nine Wide World of Sports",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQREtwWEE4SnFDUmdxb0Y0NnFjVGR1eDMtV3hLX0tua0hkcEtST0kyaVNvMjBfbnU1blpURzFtMHZLV0R5SVBXLTBHbnNvVEgxUHV6bm11LWUtUENYS0hicl9iN3lBX3l1cmk5RjFJSXJsVzVYdGluYjhWQ2t6U1ZEMFF2MjRva1VxODE4?oc=5",
-   "source": "Nine.com.au",
-   "group": "영국 언론",
-   "date": 1797704976000,
-   "added": 1797711233758,
-   "cat": null,
-   "titleKo": "축구 실시간 스코어: 첼시 vs 아스톤 빌라, 잉글랜드 프리미어리그, 2026/27 | Nine Wide World of Sports"
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9NVHdSZndXUjNyeFI1ekNEdE9MRllDVXJZSWhiaUR5VU82YllvTjBHS09WRUtQX3FlY1RiWjIxai11TVI1SWllNDR0cTV4bEV1eWpJNzE3SV9XcExrWnQ4UTdKM0EwQUNkblBvMVlKU1RzZlE?oc=5",
-   "title": "Chelsea Beat Brighton to Extend WSL Unbeaten Run",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9NVHdSZndXUjNyeFI1ekNEdE9MRllDVXJZSWhiaUR5VU82YllvTjBHS09WRUtQX3FlY1RiWjIxai11TVI1SWllNDR0cTV4bEV1eWpJNzE3SV9XcExrWnQ4UTdKM0EwQUNkblBvMVlKU1RzZlE?oc=5",
-   "source": "Limapagi",
-   "group": "영국 언론",
-   "date": 1797703320000,
-   "added": 1797705386752,
-   "cat": null,
-   "titleKo": "첼시, 브라이턴을 꺾고 WSL 무패 행진 이어가"
-  },
-  {
-   "id": "https://www.talkchelsea.net/news-now/alonso-improved-palestra-training-pitch/",
-   "title": "How Xabi Alonso improved Marco Palestra on the training pitch",
-   "link": "https://www.talkchelsea.net/news-now/alonso-improved-palestra-training-pitch/",
-   "source": "Talk Chelsea",
-   "group": "팬 블로그",
-   "date": 1797703200000,
-   "image": "https://icdn.talkchelsea.net/wp-content/uploads/2026/12/Chelsea-FC-via-Getty-Images-1-414x233.jpg",
-   "added": 1797703253206,
-   "cat": null,
-   "titleKo": "사비 알론소가 훈련장에서 마르코 팔레스트라를 어떻게 발전시켰는지"
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQTlkzdkJXcGpvQThiLTVJUDNfRVJsUXZRX1NRbWpDMWwwWE1Ld2lUZjVscWhKWWJTZ3NJLURjY0FFeV9ZUk9SNUJZWDhpVGdzVTBJY1ZlLTh0SFBWcWgzWHZlTlRBdXVaWHE2VVNDTUxuV2dzOVcxLVg5d1ZhVzFLd0dHUnJJaDdxbVRxcjRuZXQxTjBLejllelhleFdrS1o2cEZnNW9VNDJXWlN5a05STklBTE1YRGxiR1pucmFMY2h3S0didWhMWENtcGNnc29M0gHYAUFVX3lxTE15QnliNDFLaFJxUTFrX3dseE8xVDd0SV9mYUlVeDlMQWVOcEw4V1dNYlVXTzFTQ1FKdjI4b1BUUW8xZjRTMDBOWm5ZYUl4SGY5WFlYU3lVd3FkNmt6ZVlpWnJURlh3REVqOGRBcExTaEpfOVVBSGUyUHlBc2NHcWtVS2FGQ2dJY1VKLWNYaXBwbTFwaGN1NS1ySkpMdlJ0a3pDcWdoc0phNFpRNThsal9BZGRZMzh1a0xrbmNOLU42QmFNWXJQWW5xckZDaHd1NnFsNkhadG5GUg?oc=5",
-   "title": "Chelsea v Aston Villa: Go for goals and 16/1 Bet Builder in manic Monday showdown",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQTlkzdkJXcGpvQThiLTVJUDNfRVJsUXZRX1NRbWpDMWwwWE1Ld2lUZjVscWhKWWJTZ3NJLURjY0FFeV9ZUk9SNUJZWDhpVGdzVTBJY1ZlLTh0SFBWcWgzWHZlTlRBdXVaWHE2VVNDTUxuV2dzOVcxLVg5d1ZhVzFLd0dHUnJJaDdxbVRxcjRuZXQxTjBLejllelhleFdrS1o2cEZnNW9VNDJXWlN5a05STklBTE1YRGxiR1pucmFMY2h3S0didWhMWENtcGNnc29M0gHYAUFVX3lxTE15QnliNDFLaFJxUTFrX3dseE8xVDd0SV9mYUlVeDlMQWVOcEw4V1dNYlVXTzFTQ1FKdjI4b1BUUW8xZjRTMDBOWm5ZYUl4SGY5WFlYU3lVd3FkNmt6ZVlpWnJURlh3REVqOGRBcExTaEpfOVVBSGUyUHlBc2NHcWtVS2FGQ2dJY1VKLWNYaXBwbTFwaGN1NS1ySkpMdlJ0a3pDcWdoc0phNFpRNThsal9BZGRZMzh1a0xrbmNOLU42QmFNWXJQWW5xckZDaHd1NnFsNkhadG5GUg?oc=5",
-   "source": "Betfair",
-   "group": "영국 언론",
-   "date": 1797702432000,
-   "added": 1797711233758,
-   "cat": null,
-   "titleKo": "첼시 대 아스톤 빌라: 골을 기대하고 16/1 베트 빌더로 월요일 빅매치를 즐기세요"
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPNTFOb0MwbFEzOXoyLTRXR3lBT1ZMZ3EwbmR0S3VjcE5UaG9ZbmNGNy1GaV9pLVU0NmJrcFhocE05N1dqTER0bjlDX1BUd01Bc29Lb2I0Q3dKd2N3MnRtQ1hwODNjckNfUWJUNDFSNDV6QnB2OHB5clZVdWhBT0VyUXkxTlBNNGEzUndPMXFicDBSYzRqZjl2MkNvSUxJVFpnQ1dEQXdsdExFYTBxSWw2dnhldE5rRmJramZINHpB?oc=5",
-   "title": "How Aston Villa can get last laugh over Emi Martinez as Chelsea issues highlighted",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPNTFOb0MwbFEzOXoyLTRXR3lBT1ZMZ3EwbmR0S3VjcE5UaG9ZbmNGNy1GaV9pLVU0NmJrcFhocE05N1dqTER0bjlDX1BUd01Bc29Lb2I0Q3dKd2N3MnRtQ1hwODNjckNfUWJUNDFSNDV6QnB2OHB5clZVdWhBT0VyUXkxTlBNNGEzUndPMXFicDBSYzRqZjl2MkNvSUxJVFpnQ1dEQXdsdExFYTBxSWw2dnhldE5rRmJramZINHpB?oc=5",
-   "source": "Villa News",
-   "group": "영국 언론",
-   "date": 1797699600000,
-   "added": 1797765458639,
-   "cat": null,
-   "titleKo": "첼시의 문제점이 부각되면서 아스톤 빌라가 에미 마르티네스를 두고 마지막에 웃을 수 있는 방법"
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPY1pyTnJ2eXVWTHJpb2FsQ2NSb1R6bzZEaTc0UEdQSHRPbFRocFZrUXM5VF9ETUVYYTZLekxyRHNDakNwMlJYM3d5SG1uRDk0SmFVWDdpVWQza25XRTdpMXZFeXk0MDZKWXhFMHN1Q0s5LVdfZm1YaXY4UjRHc1VCN2R1VDBuVExXOGdKRm1NRldyb3NMVjUw?oc=5",
-   "title": "Blues looking to continue fine Monday night record",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPY1pyTnJ2eXVWTHJpb2FsQ2NSb1R6bzZEaTc0UEdQSHRPbFRocFZrUXM5VF9ETUVYYTZLekxyRHNDakNwMlJYM3d5SG1uRDk0SmFVWDdpVWQza25XRTdpMXZFeXk0MDZKWXhFMHN1Q0s5LVdfZm1YaXY4UjRHc1VCN2R1VDBuVExXOGdKRm1NRldyb3NMVjUw?oc=5",
-   "source": "첼시 공식",
-   "group": "공식·FotMob",
-   "date": 1797699600000,
-   "added": 1797709785153,
-   "cat": null,
-   "titleKo": "블루스가 월요일 밤의 좋은 성적을 이어가고자 합니다."
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNRldWeUNnNlliZ3FhZ3gwT2g3LUE2Mk1JYXN4WTJHYUJYb013M1NERDB2dExhUW9qTVdVUVlzZmtBeUtNOFdOWl8xem9URS0yYjdzUlBoZlBnemdXLW5mU1h3V1JKUjRBUEhNWVFTT1R5ekNEZ3E5NlBlSno0QXd6Mnl4OEk5Y3hhOUMxOExBb1JSblA2?oc=5",
-   "title": "Sonia Bompastor: We had to fight for Brighton win",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNRldWeUNnNlliZ3FhZ3gwT2g3LUE2Mk1JYXN4WTJHYUJYb013M1NERDB2dExhUW9qTVdVUVlzZmtBeUtNOFdOWl8xem9URS0yYjdzUlBoZlBnemdXLW5mU1h3V1JKUjRBUEhNWVFTT1R5ekNEZ3E5NlBlSno0QXd6Mnl4OEk5Y3hhOUMxOExBb1JSblA2?oc=5",
-   "source": "첼시 공식",
-   "group": "공식·FotMob",
-   "date": 1797696000000,
-   "added": 1797815260875,
-   "cat": null,
-   "titleKo": "소니아 봄파스토르: 브라이턴을 상대로 승리하기 위해 고군분투해야 했습니다."
-  },
-  {
-   "id": "https://www.talkchelsea.net/news-now/alonso-backs-struggling-star-succeed/",
-   "title": "“He will give it” – Alonso backs struggling star to succeed for Chelsea",
-   "link": "https://www.talkchelsea.net/news-now/alonso-backs-struggling-star-succeed/",
-   "source": "Talk Chelsea",
-   "group": "팬 블로그",
-   "date": 1797696000000,
-   "image": "https://icdn.talkchelsea.net/wp-content/uploads/2026/12/Danny-Welbeck-in-the-stands-after-being-taken-off-414x276.jpg",
-   "added": 1797696031482,
-   "cat": null,
-   "titleKo": "\"그는 해낼 것입니다\" – 알론소, 어려움을 겪고 있는 스타 선수가 첼시에서 성공할 것이라고 지지"
-  },
-  {
-   "id": "https://www.independent.co.uk/sport/football/wsl-chelsea-brighton-london-city-results-b3105720.html",
-   "title": "Chelsea extend lead at top of WSL table with win over Brighton",
-   "link": "https://www.independent.co.uk/sport/football/wsl-chelsea-brighton-london-city-results-b3105720.html",
-   "source": "Independent",
-   "group": "영국 언론",
-   "date": 1797695321000,
-   "image": "https://static.independent.co.uk/2026/12/19/15/2310686907..?width=1200&auto=webp&trim=18%2C0%2C18%2C0",
-   "added": 1797698086824,
-   "cat": null,
-   "titleKo": "첼시, 브라이턴을 꺾고 WSL 순위표 선두 자리를 더욱 공고히 하다"
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPc1BGRXRLdUx3Y2Z1LXFJZE9aVldnMHFXUElUalkwSGl2WDJxOENaeElmRjdxZmk3NG1MNU5BSEFNQmVyRURUNjYtWVRySjJwM0xYdS1vVVRiNnU5NnR0Q2N3b2tDT0NZOVZqR1BhZ3Z5OFZGZjA1ajMxTEI2eFBoYUlZdnkxNmhaRXVWLXo1Q1NwNHZrcER4VkxJQkxST2xiY0VHRUx6akFGUjJ3dmNfU0VIVlJDLVJMQ2lQM1hGRUl0c3ViT0J5OVhEOA?oc=5",
-   "title": "Brighton zeigt sich wehrhaft! Chelsea weiter Spitzenreiter| Brighton & Hove Albion - Chelsea FC",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPc1BGRXRLdUx3Y2Z1LXFJZE9aVldnMHFXUElUalkwSGl2WDJxOENaeElmRjdxZmk3NG1MNU5BSEFNQmVyRURUNjYtWVRySjJwM0xYdS1vVVRiNnU5NnR0Q2N3b2tDT0NZOVZqR1BhZ3Z5OFZGZjA1ajMxTEI2eFBoYUlZdnkxNmhaRXVWLXo1Q1NwNHZrcER4VkxJQkxST2xiY0VHRUx6akFGUjJ3dmNfU0VIVlJDLVJMQ2lQM1hGRUl0c3ViT0J5OVhEOA?oc=5",
-   "source": "OneFootball",
-   "group": "영국 언론",
-   "date": 1797693513000,
-   "added": 1797696031482,
-   "cat": null,
-   "titleKo": "브라이턴, 강한 저항을 보여줍니다! 첼시, 선두 자리를 지키다| 브라이턴 & 호브 앨비언 - 첼시 FC"
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMiakFVX3lxTE53X2M5ZXJ2UzE5Z1lzeXhWdklLbkp4NURyZWR5dzBvSnhGM0l0aGZ4Q0FrY0hnNlAwMnZiNHVKWjNkRnc5cm1CYUxUazY1blpzZnJ2NlZfYnR2QV9Ec01RSEEzc1V3UmpubHc?oc=5",
-   "title": "Chelsea Beat Brighton 2-1 to Extend WSL Unbeaten Run",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE53X2M5ZXJ2UzE5Z1lzeXhWdklLbkp4NURyZWR5dzBvSnhGM0l0aGZ4Q0FrY0hnNlAwMnZiNHVKWjNkRnc5cm1CYUxUazY1blpzZnJ2NlZfYnR2QV9Ec01RSEEzc1V3UmpubHc?oc=5",
-   "source": "www.suaralandak.co.id",
-   "group": "영국 언론",
-   "date": 1797692590000,
-   "added": 1797764028978,
-   "cat": null,
-   "titleKo": "첼시, 브라이턴을 2-1로 꺾고 WSL 무패 행진 이어가"
   }
  ]
 }
