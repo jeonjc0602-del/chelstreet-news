@@ -1,34 +1,34 @@
 {
- "updated": 1798477774335,
+ "updated": 1798506261754,
  "stats": {
   "BBC Sport": 24,
   "Sky Sports": 0,
-  "talkSPORT": 5,
+  "talkSPORT": 4,
   "The Guardian": "실패: 403",
   "football.london": 25,
-  "Evening Standard": 10,
+  "Evening Standard": 5,
   "The Sun": 4,
-  "Mirror": 1,
-  "Daily Mail": 6,
+  "Mirror": 0,
+  "Daily Mail": 4,
   "Telegraph": 7,
   "Independent": 0,
   "Express": 0,
-  "Sports Mole": 13,
+  "Sports Mole": 15,
   "CaughtOffside": 0,
   "90min": 1,
   "The Athletic": 1,
-  "구글뉴스(영어)": 64,
+  "구글뉴스(영어)": "실패: 503",
   "인터풋볼": 0,
   "풋볼리스트": 1,
   "베스트일레븐": 1,
-  "구글뉴스(한국어)": 70,
+  "구글뉴스(한국어)": "실패: 503",
   "Talk Chelsea": 10,
   "Chelsea News": 10,
   "The Chelsea Blog": 10,
   "Chelsea Supporters Trust": 10,
-  "첼시 공식": 80,
+  "첼시 공식": "실패: 503",
   "FotMob": 10,
-  "이번 상대": "Ipswich Town · 새 기사 49건"
+  "이번 상대": "Ipswich Town · 새 기사 0건"
  },
  "match": {
   "id": "8988926550861335232",
@@ -844,6 +844,90 @@
  },
  "items": [
   {
+   "id": "https://www.football.london/chelsea-fc/news/chelsea-joao-pedro-injury-update-35112496",
+   "title": "Chelsea get Joao Pedro injury update as Xabi Alonso learns severity of knee setback",
+   "link": "https://www.football.london/chelsea-fc/news/chelsea-joao-pedro-injury-update-35112496",
+   "source": "football.london",
+   "group": "영국 언론",
+   "date": 1798498266000,
+   "image": "https://i2-prod.football.london/incoming/article35112499.ece/ALTERNATES/s615/1_GettyImages-2311899219-1.jpg",
+   "added": 1798506221865,
+   "cat": "부상",
+   "titleKo": "첼시, 주앙 페드로 부상 소식 전해... 하비 알론소, 무릎 부상 심각성 파악"
+  },
+  {
+   "id": "https://www.sportsmole.co.uk/football/chelsea/transfer-talk/news/fofana-refuses-to-meet-alonso-demand-puts-chelsea-future-at-risk_611992.html",
+   "title": "Chelsea transfer news: Wesley Fofana 'refuses' Xabi Alonso demand to put Stamford Bridge future at risk",
+   "link": "https://www.sportsmole.co.uk/football/chelsea/transfer-talk/news/fofana-refuses-to-meet-alonso-demand-puts-chelsea-future-at-risk_611992.html",
+   "source": "Sports Mole",
+   "group": "영국 언론",
+   "date": 1798497513000,
+   "image": "https://www.sportsmole.co.uk/thumbor/eSN2ZsY3GC6vhN4pZAsWhhhT-u4=/1200x0/smart/filters:format(webp)/https%3A%2F%2Fsportsmole-media-prod.s3.gra.io.cloud.ovh.net%2Fuploads%2F2026%2F12%2Ficonsport-383140-0089-6b32e0a906f83059463901.jpg",
+   "added": 1798506221866,
+   "cat": "이적",
+   "titleKo": "첼시 이적 소식: 웨슬리 포파나, 스탬퍼드 브리지에서의 미래를 위험에 빠뜨리는 사비 알론소의 요구를 '거절'"
+  },
+  {
+   "id": "https://www.sportsmole.co.uk/football/chelsea/injury-news/news/chelsea-given-pedro-injury-update-ahead-of-ipswich-game_611991.html",
+   "title": "Chelsea injury news: Joao Pedro 'update' emerges amid fears over knee issue",
+   "link": "https://www.sportsmole.co.uk/football/chelsea/injury-news/news/chelsea-given-pedro-injury-update-ahead-of-ipswich-game_611991.html",
+   "source": "Sports Mole",
+   "group": "영국 언론",
+   "date": 1798493623000,
+   "image": "https://www.sportsmole.co.uk/thumbor/9OZUe6xlutdqOXsy8ShnOl5Ni8w=/1200x0/smart/filters:format(webp)/https%3A%2F%2Fsportsmole-media-prod.s3.gra.io.cloud.ovh.net%2Fuploads%2F2026%2F12%2Fjoao-pedro-email-sportmole-6b320c7c7f617691335491.png",
+   "added": 1798506221866,
+   "cat": "부상",
+   "titleKo": "첼시 부상 소식: 무릎 부상에 대한 우려 속에서 주앙 페드로의 '최신 소식'이 전해졌습니다."
+  },
+  {
+   "id": "https://www.football.london/chelsea-fc/news/chelsea-star-makes-emphatic-joao-35110442",
+   "title": "Chelsea star makes emphatic Joao Pedro admission after hat-trick heroics - 'Of course not'",
+   "link": "https://www.football.london/chelsea-fc/news/chelsea-star-makes-emphatic-joao-35110442",
+   "source": "football.london",
+   "group": "영국 언론",
+   "date": 1798491600000,
+   "image": "https://i2-prod.football.london/incoming/article35110684.ece/ALTERNATES/s615/0_GettyImages-2310885853.jpg",
+   "added": 1798506221865,
+   "cat": null,
+   "titleKo": "첼시의 스타 선수가 해트트릭을 기록한 후 조앙 페드로에 대해 단호하게 인정 - '물론 아니죠'"
+  },
+  {
+   "id": "https://www.thesun.co.uk/sport/41535501/joao-pedro-chelsea-injury-scan-xabi-alonso-coventry-ipswich/",
+   "title": "Joao Pedro a doubt for Ipswich game as Chelsea star forced to undergo scan on injury shortly after comeback hat-trick",
+   "link": "https://www.thesun.co.uk/sport/41535501/joao-pedro-chelsea-injury-scan-xabi-alonso-coventry-ipswich/",
+   "source": "The Sun",
+   "group": "영국 언론",
+   "date": 1798489237000,
+   "image": "https://www.thesun.co.uk/wp-content%2Fuploads%2F2026%2F12%2Ftp-Joao-Pedro-2812_OP-1.jpg?quality%3D90%26strip%3Dall",
+   "added": 1798506221865,
+   "cat": "부상",
+   "titleKo": "첼시의 스타 선수인 주앙 페드루가 해트트릭을 기록한 지 얼마 지나지 않아 부상으로 인해 검사를 받아야 했기 때문에, 입스위치와의 경기에 출전할 수 있을지 불투명합니다."
+  },
+  {
+   "id": "https://www.sportsmole.co.uk/football/chelsea/transfer-talk/news/chelsea-open-to-sending-out-of-favour-youngster-on-loan-to-strasbourg_611985.html",
+   "title": "Chelsea transfer news: BlueCo 'open' to sending out-of-favour youngster to Strasbourg",
+   "link": "https://www.sportsmole.co.uk/football/chelsea/transfer-talk/news/chelsea-open-to-sending-out-of-favour-youngster-on-loan-to-strasbourg_611985.html",
+   "source": "Sports Mole",
+   "group": "영국 언론",
+   "date": 1798484199000,
+   "image": "https://www.sportsmole.co.uk/thumbor/2k1oWL9EQFtIjRaC_2RwylgNoqI=/1200x0/smart/filters:format(webp)/https%3A%2F%2Fsportsmole-media-prod.s3.gra.io.cloud.ovh.net%2Fuploads%2F2026%2F01%2Fimago1061749834-6959011bcf7d4689342685.jpg",
+   "added": 1798506221866,
+   "cat": "이적",
+   "titleKo": "첼시 이적 소식: 블루코, 기회를 받지 못하는 유망주를 스트라스부르로 보내는 것에 '긍정적'"
+  },
+  {
+   "id": "https://www.talkchelsea.net/transfers/chelsea-consider-two-january-loan-moves-to-help-talented-teenagers-get-minutes/",
+   "title": "Chelsea consider two January loan moves to help talented teenagers get minutes",
+   "link": "https://www.talkchelsea.net/transfers/chelsea-consider-two-january-loan-moves-to-help-talented-teenagers-get-minutes/",
+   "source": "Talk Chelsea",
+   "group": "팬 블로그",
+   "date": 1798482600000,
+   "image": "https://icdn.talkchelsea.net/wp-content/uploads/2026/08/chelsea-fc-v-tottenham-sydney-super-cup-4-550x367.jpg",
+   "added": 1798506221866,
+   "cat": "이적",
+   "titleKo": "첼시, 유망한 청소년 선수들의 출전 시간을 늘리기 위해 1월 이적 시장에서 두 건의 임대 이적을 고려 중"
+  },
+  {
    "id": "https://www.besteleven.com/news/articleView.html?idxno=315280",
    "title": "첼시에서도, 빌라에서도 못 뛴다… 갈 곳 없는 '금쪽이' 가르나초, 이번에는 사우디 알 이티하드 이적설 제기",
    "link": "https://www.besteleven.com/news/articleView.html?idxno=315280",
@@ -1162,7 +1246,8 @@
    "date": 1798459526000,
    "image": "https://www.sportsmole.co.uk/thumbor/cz-tJ5rOfamq28HM438gk_igalA=/1200x0/smart/filters:format(webp)/https%3A%2F%2Fsportsmole-media-prod.s3.gra.io.cloud.ovh.net%2Fuploads%2F2026%2F10%2Fimago1084102780h-6ad8c3f2c7ce7744617825.jpg",
    "added": 1798477741188,
-   "cat": "이적"
+   "cat": "이적",
+   "titleKo": "첼시 이적 소식: AS 로마가 가르나초를 원하지만, 그가 어떻게 아스톤 빌라를 떠날 수 있을까요?"
   },
   {
    "id": "https://www.bbc.co.uk/sport/football/articles/c64gg9rz24pxo?at_medium=RSS&at_campaign=rss",
@@ -1173,7 +1258,8 @@
    "date": 1798459340000,
    "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/a812/live/9e10a450-021b-11f2-bd56-651598cca0c5.jpg",
    "added": 1798477741187,
-   "cat": null
+   "cat": null,
+   "titleKo": "맥널티의 프리미어리그 중간 성적표: 지금까지 팀들의 성적은 어땠을까요?"
   },
   {
    "id": "https://www.thesun.co.uk/sport/41531982/chelsea-form-with-joao-pedro/",
@@ -1184,7 +1270,8 @@
    "date": 1798456955000,
    "image": "https://www.thesun.co.uk/wp-content%2Fuploads%2F2026%2F12%2Fcrop-41532006.jpg?quality%3D90%26strip%3Dall",
    "added": 1798477741188,
-   "cat": null
+   "cat": null,
+   "titleKo": "페드로가 선발 출전한다면 첼시는 현재의 경기력으로 프리미어리그 순위에서 아스널을 앞지를 수 있지만, 그가 없다면 강등 싸움을 벌여야 할 것입니다."
   },
   {
    "id": "http://www.footballist.co.kr/news/articleView.html?idxno=218287",
@@ -1208,7 +1295,8 @@
    "date": 1798456207000,
    "image": "https://latest.fotmob.com/wp-content/uploads/2026/12/Covers_EPL-TOTW-2812.png",
    "added": 1798477741190,
-   "cat": "프리뷰"
+   "cat": "프리뷰",
+   "titleKo": "프리미어리그 FotMob TOTW: 17라운드에서 활약한 페드로, 홀란드, 소보슬라이"
   },
   {
    "id": "https://www.sportsmole.co.uk/football/chelsea/news/alonso-makes-fofana-request-after-chelsea-defenders-latest-frosty-reception_611952.html",
@@ -1219,7 +1307,8 @@
    "date": 1798455460000,
    "image": "https://www.sportsmole.co.uk/thumbor/6cKar8KRGtO8KUy8lNZjOlEgtvw=/1200x0/smart/filters:format(webp)/https%3A%2F%2Fsportsmole-media-prod.s3.gra.io.cloud.ovh.net%2Fuploads%2F2026%2F08%2Fns-photo-badge-email-3-6a9445b58f918079025424.jpg",
    "added": 1798477741188,
-   "cat": null
+   "cat": null,
+   "titleKo": "첼시 뉴스: 샤비 알론소, 최근 냉담한 반응 이후 웨슬리 포파나 영입 요청"
   },
   {
    "id": "https://www.football.london/chelsea-fc/news/how-joao-pedro-treated-chelsea-35110270",
@@ -1230,7 +1319,8 @@
    "date": 1798452759000,
    "image": "https://i2-prod.football.london/incoming/article35110277.ece/ALTERNATES/s615/0_GettyImages-2311910206.jpg",
    "added": 1798477741188,
-   "cat": "이적"
+   "cat": "이적",
+   "titleKo": "호아우 페드루가 첼시의 스타 선수를 대하는 태도는 사비 알론소의 1월 이적 딜레마를 잘 보여줍니다."
   },
   {
    "id": "https://www.standard.co.uk/sport/football/chelsea-fc-xi-vs-ipswich-confirmed-team-news-predicted-lineup-injury-latest-premier-league-2026-b1310394.html",
@@ -1241,7 +1331,8 @@
    "date": 1798452295000,
    "image": "https://static.standard.co.uk/2026/12/28/9/28/ChelseapredictedXI2627.png?width=1200&auto=webp&crop=3%3A2",
    "added": 1798477741188,
-   "cat": "오피셜"
+   "cat": "오피셜",
+   "titleKo": "첼시 XI vs 입스위치: 확정된 팀 소식, 예상 선발 명단, 프리미어리그 부상자 최신 소식"
   },
   {
    "id": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBJelNTblhVaGU0UzNDYXdTb01WTFNiNGNES0dOelNBWmRackdVb0hDSlJXM25Fenp6cHlwN3JiLW12NWR3Q19McFgzZWdJS1pZMV9GT0hPTW9fZ3B5eGoyOFVrQlktUQ?oc=5",
@@ -1274,7 +1365,8 @@
    "date": 1798450530000,
    "image": "https://www.sportsmole.co.uk/thumbor/Mt32Pnb4tYnnuNkJ7LeDcrLUjAk=/1200x0/smart/filters:format(webp)/https%3A%2F%2Fsportsmole-media-prod.s3.gra.io.cloud.ovh.net%2Fuploads%2F2026%2F12%2Fns-combined-xi-badges-email-sportmole-6b3226382a230267789721.jpg",
    "added": 1798477741188,
-   "cat": null
+   "cat": null,
+   "titleKo": "프리미어리그 이주의 팀: 브루노 페르난데스, 엘링 홀란드, 주앙 페드로"
   },
   {
    "id": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNMnE1ajB6V3U5LWtYVDhMX1d4NkUzM0NydUN2OGZaeUE0RkZTLXF3ek5SSWVpOVFablkxcldPaHVGcG1oajVTMktRR3BSTGt1WlBkeWd0eW9QXzFqUUJrM2EtUDJ4NEZBRmdPUDN0OVhCdmtjTUZvZWVNazBDU2YweGdDQlFBdWcxdGZQZzVyeHR0Ul9LVVE4?oc=5",
@@ -1284,7 +1376,8 @@
    "group": "공식·FotMob",
    "date": 1798449000000,
    "added": 1798477741189,
-   "cat": null
+   "cat": null,
+   "titleKo": "공개: 코번트리전에서 선정한 '오늘의 선수'!"
   },
   {
    "id": "https://www.thesun.co.uk/sport/39471356/chelsea-ticket-deal-price-hotel-premier-league-stamford-bridge/",
@@ -1295,7 +1388,8 @@
    "date": 1798448565000,
    "image": "https://www.thesun.co.uk/wp-content%2Fuploads%2F2026%2F08%2FDD-SPORT-TRAVEL-TICKETS-12-08_OP-chelsea-1.jpg?quality%3D90%26strip%3Dall",
    "added": 1798477741188,
-   "cat": null
+   "cat": null,
+   "titleKo": "스탬퍼드 브리지에서 열리는 프리미어리그 경기 관람을 위한 첼시 티켓 및 VIP 접대 패키지, 1인당 단돈 £155부터"
   },
   {
    "id": "https://news.google.com/rss/articles/CBMickFVX3lxTE5jcXNtSW9KYkVwQlp6RGVPY2x2RTgtbzZRc2RWS1BoQkx4UDBsbXE3dmhSNXhMWmI5amszT2tpNXRWR1hjdGdrRzdoUTFwT081SzJMNzRHTWNqQVVxZWZIeGhCcmRJN282UHRsRml3WTVTdw?oc=5",
@@ -1316,7 +1410,8 @@
    "group": "영국 언론",
    "date": 1798445228000,
    "added": 1798477741188,
-   "cat": "오피셜"
+   "cat": "오피셜",
+   "titleKo": "첼시의 꿈의 이적 시장이 두 명의 주요 영입 대상과 계약을 체결하며 공개되었습니다."
   },
   {
    "id": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQVDdTUm9fYi1CcmFESHpydmtKaGZNdG5UazRMcTN3aDViYXEwSUZCeVh3U0I0VVpsbzU5Sy1hUGFXWXduaFNGTzlqZUp1LTFvQm4tZVk1VUJVSmNxYjFJQnBKc2dmdU5KcFpJY25BUkF2amFmaS1kbW4xWHk1XzlkdEFEMUtxbU1aSTNzZzY2Qm1JUzBjS2ZYeEc2Yw?oc=5",
@@ -1326,7 +1421,8 @@
    "group": "영국 언론",
    "date": 1798444800000,
    "added": 1798477741188,
-   "cat": "오피셜"
+   "cat": "오피셜",
+   "titleKo": "엘리 카펜터, 첼시에서 '제2의 고향'을 찾다 | 뉴스 | 공식 사이트"
   },
   {
    "id": "https://www.talkchelsea.net/news/alonso-season-changing-star-best-world/",
@@ -1337,7 +1433,8 @@
    "date": 1798444800000,
    "image": "https://icdn.talkchelsea.net/wp-content/uploads/2026/12/Xabi-Alonso-with-Frank-Lampard-414x276.jpg",
    "added": 1798477741189,
-   "cat": null
+   "cat": null,
+   "titleKo": "\"세계 최고의 선수 중 한 명\" – 첼시 감독이 시즌을 바꾼 스타 선수를 칭찬하다"
   },
   {
    "id": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPMktOSndoempEbVhQTkM0UWJuMXVFaGRUXzRTUFVOQUVUVmh2V2tfUW9MVzR5cHZHSVBhR1E1UE1HaXFieEtXcmpacVdVblFlakRQWlhHVGpLVWZuWTBBVUhMOEJ5OEp4X1p4X0ZVb1NHRHVibHpzNUtoa2lYOVJyc1dabnNlMm9keGU2V0JFVk9JOWtEN1hvSm9aUFpGbWtNSmNNUEJyWnctMVYxYkhaRzhBRkdLQ0hYZmFmR3Judko0aGV1VE5tVzMtNmpoZm43d2JVSk10NEs1cElSTWxQOU5zNA?oc=5",
@@ -1347,7 +1444,8 @@
    "group": "영국 언론",
    "date": 1798444140000,
    "added": 1798477741188,
-   "cat": null
+   "cat": null,
+   "titleKo": "사비 알론소, 코번트리 시티와의 경기에서 '진지하고 매우 프로다운' 첼시의 경기력에 찬사를 보냄"
   },
   {
    "id": "https://www.standard.co.uk/sport/football/chelsea-fc-transfer-news-dream-window-b1310315.html",
@@ -1358,7 +1456,8 @@
    "date": 1798443041000,
    "image": "https://static.standard.co.uk/2026/12/27/10/08/FotoJet-(59).jpeg?width=1200&auto=webp&crop=3%3A2",
    "added": 1798477741188,
-   "cat": "이적"
+   "cat": "이적",
+   "titleKo": "첼시의 드림 이적 시장이 공개되면서 1월에 두 명의 주요 영입 대상이 합류합니다."
   },
   {
    "id": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNbzFLY1BudXkyWUV5Z1NZX1NQbnVwLVhjUm1WWUpZQjdqUjJRdHhBZ1hqREFQdHQ0VEpXR1JfeXJYa21XUThULVM4THVuY1hEYkVVRGQxcDNWWGNOWnJnYUswM2tadlN5bU1nRVZ3clV4LV9tS3lIbjBMbXkwdnU5aFVjdmQtOUk?oc=5",
@@ -1368,7 +1467,8 @@
    "group": "영국 언론",
    "date": 1798442775000,
    "added": 1798477741189,
-   "cat": null
+   "cat": null,
+   "titleKo": "사비 알론소, 코번트리전 승리 후 야유를 받은 첼시의 스타 웨슬리 포파나에게 공개 사과를 요구하다"
   },
   {
    "id": "https://www.sportsmole.co.uk/football/chelsea/feature/brazilian-media-rave-over-chelsea-star-joao-pedro-after-stellar-coventry-display_611937.html",
@@ -1379,7 +1479,8 @@
    "date": 1798442135000,
    "image": "https://www.sportsmole.co.uk/thumbor/9OZUe6xlutdqOXsy8ShnOl5Ni8w=/1200x0/smart/filters:format(webp)/https%3A%2F%2Fsportsmole-media-prod.s3.gra.io.cloud.ovh.net%2Fuploads%2F2026%2F12%2Fjoao-pedro-email-sportmole-6b320c7c7f617691335491.png",
    "added": 1798477741188,
-   "cat": "부상"
+   "cat": "부상",
+   "titleKo": "브라질 언론, 부상에서 복귀한 후 \"탁월한\" 활약을 펼친 첼시의 스타 주앙 페드로를 극찬"
   },
   {
    "id": "https://chelsea.news/2026/12/joao-pedro-hat-trick-fires-chelsea-to-3-1-win-over-lampards-coventry/",
@@ -1390,7 +1491,8 @@
    "date": 1798441924000,
    "image": "https://chelsea.news/wp-content/uploads/2026/12/match-270857.jpg",
    "added": 1798477741189,
-   "cat": null
+   "cat": null,
+   "titleKo": "주앙 페드루의 해트트릭, 첼시의 램파드 감독이 이끄는 코번트리전 3-1 승리로 이어져"
   },
   {
    "id": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOcFM3QXVDU1VuZXdnMWpRWGVxekhJMHV5a01fTGtoVDZRRDhuSHIyU29BUDBDaW5teS14Rlh6eVdqaW5JZXRvemVjaWY0bmV3R01wVW5IQjFkS1djcWkyWXBRU3lsdXl0MnlnWXBuRGJtVTdlZmZUUVpfQmVmNmsyS1JSLUh1R0E?oc=5",
@@ -1400,7 +1502,8 @@
    "group": "영국 언론",
    "date": 1798441740000,
    "added": 1798477741189,
-   "cat": "부상"
+   "cat": "부상",
+   "titleKo": "첼시 주요 논점: 주앙 페드로의 해트트릭과 무릎 부상 우려"
   },
   {
    "id": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQRVpCVGJ3aTNoMW14dnV5QjhpM0pmQVJYMkd6ZXRrSUVBem1BV0ZMUGhheDJlQ0xFcmR0SDdiN1VyUzMwNGlwUTR6UUpkeUlMT2dhNXg3YzZqak1QNmZkNXpxMENKZnhQOG1iTUZobDNpM09aTTludmE4WGl1UDNyRTNaSXRwNFZXRVFaV1pMTkYxZVRJYVZKTGNPME5VRnhLdEE?oc=5",
@@ -1736,7 +1839,8 @@
    "group": "공식·FotMob",
    "date": 1798410535000,
    "added": 1798477741190,
-   "cat": "오피셜"
+   "cat": "오피셜",
+   "titleKo": "- 첼시 공식 스토어"
   },
   {
    "id": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBLbnpacllGOGQ5clBwcjNHMHFNNXR2QjctQWxkbzdoX0xxMks3Tmk0S3BSTzk5UjdrNFlCeW5mckZYWW1nNVItbWswSUtlOEk?oc=5",
@@ -1757,7 +1861,8 @@
    "group": "영국 언론",
    "date": 1798407134000,
    "added": 1798477741188,
-   "cat": null
+   "cat": null,
+   "titleKo": "프리미어리그 하이라이트: 코번트리 1-3 첼시"
   },
   {
    "id": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE94UHZtSUNxOXRXODFJOXdnakxZblJmTVhlTzUteWZoR3c1TzFwZ3NxYkVPb2xaRFlBUjNIQmtneTVHV0NwR2tPdV9LTzdDLUl6a2pEWEZFY28xYktFOGZhcUVwSHg?oc=5",
@@ -2090,7 +2195,8 @@
    "group": "영국 언론",
    "date": 1798393380000,
    "added": 1798416676980,
-   "cat": null
+   "cat": null,
+   "titleKo": "사비 알론소 감독, 코번트리 시티전 승리 후 첼시 스타에게 '사과'를 요구하다"
   },
   {
    "id": "https://www.dailymail.com/sport/football/article-16388991/chelsea-joao-pedro-champions-league-fofana.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
@@ -2101,7 +2207,8 @@
    "date": 1798392929000,
    "image": "https://i.dailymail.com/1s/2026/12/27/15/113296563-0-image-a-3_1798386338685.jpg",
    "added": 1798403506764,
-   "cat": null
+   "cat": null,
+   "titleKo": "키에란 길 기자는 첼시의 챔피언스리그 진출 희망이 해트트릭의 주인공인 주앙 페드로에게 달려 있다고 전합니다. 또한, 자비 알론소가 웨슬리 포파나에게 사과하라고 말한 순간, 포파나의 시대가 끝났다는 것이 명확해졌다고 덧붙입니다."
   },
   {
    "id": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNd3JiZngxZy03bnE5R04wM0Q5VVEwYkxuOTdCdzN1VTBvUTFvTGFMYXpXU0pKeWtqX0M1OVRJaVk4enNEbWEzMU1JZktQWGt0bWIxclNST2RaeWpVeHRGRWtJeDR3RE1sZG1DSkVHY1ZDb2NzY3BaR2lUSE9vbkEtZDBuQTlCT0wxODV1ZDk3OElkcVExQXJXa0k1VjhvTmk1Z2F0QzRDWkVVb2d6dlBqRFA1R0Fla0hIYUpRYzZqenM1YkhOVnhoODE3Yw?oc=5",
@@ -2111,7 +2218,8 @@
    "group": "영국 언론",
    "date": 1798392481000,
    "added": 1798416676981,
-   "cat": null
+   "cat": null,
+   "titleKo": "주앙 페드로의 해트트릭으로 프리미어리그 승리를 확정지은 첼시, 기회를 놓친 코번트리를 징벌하다"
   },
   {
    "id": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOTHhrSmxiVUZDNzlrZjVLV3JhR0pjemFwZktSLVdReUREU1pZMmNqelpjYWEwNUxRRXNxWk5NdDlsNUtoX3h1MjlCdGs3aUUtLW90cXRwbmlnaktfWUZYYmJlVEZ1MThqVTZvVmJFbldHNEUyMk81V0JSNEp0OHpYT01NcXMwdkgwMVNIU2RnNjNrWnFvUHBqZnYzRnpDZFZDcGE3VmNDVQ?oc=5",
@@ -2121,7 +2229,8 @@
    "group": "영국 언론",
    "date": 1798391736000,
    "added": 1798416676981,
-   "cat": "인터뷰"
+   "cat": "인터뷰",
+   "titleKo": "첼시의 웨슬리 포파나는 논란이 된 인터뷰에 대해 팬들에게 사과해야 한다 – 사비 알론소 – The Athletic"
   },
   {
    "id": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTHBHbkc1ZUxYc1JlXzMtbUg3b0dhZHUzVDZ4elBocDlId0xlNzFXXzVKZjdFcE5haUp1TjJQZjh6WV9VS2tyRUx1ZDdGcG5zajJxZzJjOXgtVFRYS0V6TXlFVkdTdkc0Vk1RaW1zdXdjdVhzaUxOcllZdWJvLWQ4cDZMU21rZ1pmUWJ1SVRSTnBjREFLeXloMTRfN1gtVEVfSWFxa2MybE02WGVQNS1F?oc=5",
@@ -2131,7 +2240,8 @@
    "group": "공식·FotMob",
    "date": 1798391580000,
    "added": 1798416676982,
-   "cat": null
+   "cat": null,
+   "titleKo": "코번트리 원정에서 거둔 '탄탄하고, 진지하며, 매우 프로다운' 승리에 대한 사비 알론소 감독의 소감"
   },
   {
    "id": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQVWRqLXl4dmJHOEM0OWFQTk5XcjVLcWxGc09VQTkwSkN5WXQwT3N4X09MNGJuYmYyaXBYbVFUYWx2SGNOb2V6d3JXZm5aTlltRVphTG9uTVp5ZzlPSTEwRmZueUY5TG1pSDJxTndJcEl3UEVGemxabkRZaURZNmM0U1NjUTl3OUNkb2Q5bnYtQm5ORHZqcFBZ?oc=5",
@@ -2141,7 +2251,8 @@
    "group": "영국 언론",
    "date": 1798391394000,
    "added": 1798416676980,
-   "cat": null
+   "cat": null,
+   "titleKo": "알론소, 첼시 스타에게 불안한 활약 후 '책임감을 받아들이라'고 말하다"
   },
   {
    "id": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5DNGxiNGRWYXd4eTQ4VmY3UmhxWFNzT1VpaE1ubHAxcERpVFN5enpsb2pCb1Jfb0x4SmVjb0N0VFhhM0JmemF1SEUwQQ?oc=5",
@@ -2163,7 +2274,8 @@
    "date": 1798390800000,
    "image": "https://e2.365dm.com/26/10/1920x1080/skysports-chelsea-transfer_7378358.jpg?20261016150829",
    "added": 1798403506763,
-   "cat": null
+   "cat": null,
+   "titleKo": "첼시 최신 소식: 알론소, 포파나에게 추가 야유 이후 '해명' 요구"
   },
   {
    "id": "https://www.talkchelsea.net/injury-news/xabi-alonso-worrying-injury-update-returning-joao-pedro/",
@@ -2174,7 +2286,8 @@
    "date": 1798390800000,
    "image": "https://icdn.talkchelsea.net/wp-content/uploads/2026/12/Getty-Images-30-414x277.jpg",
    "added": 1798403506764,
-   "cat": "부상"
+   "cat": "부상",
+   "titleKo": "샤비 알론소 감독, 뛰어난 활약을 펼친 복귀 영웅 주앙 페드로의 부상 소식을 전하며 우려를 자아내다"
   },
   {
    "id": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNN1l2X2ZhVTVTaXFlNlh5dV9TbGp1QjNOcVBnX1l0LUZLeDk1cDFESXcwRmRUaUhYY3Y2bnhfLTZ0ZGFSdTVUNFpwRE5Hay1fZkd6ekRucElCNlBNTDBJc3VSTlJlODZ1NTlXX2RNYldlUnFXVDBhVlZqeTAyRTQ4bllRQ3hzdw?oc=5",
@@ -2196,7 +2309,8 @@
    "date": 1798390224000,
    "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/8a2e/live/96e203f0-0215-11f2-83aa-1be806eb3ef7.jpg",
    "added": 1798403506763,
-   "cat": null
+   "cat": null,
+   "titleKo": "'조앙 페드루가 이 팀에 있을 때... 우리는 환상적입니다' - 첼시 팬"
   },
   {
    "id": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPVU95SkdNbEZ3X0lpRi1paW9hcXBlOEkwZUEyODEwU2V4M3Z0Rk82VE9YdEJVWVB5ZXdfUFZDNkVDdU10RjV0SXNaekNVWjE4cnNKMVhPMkdZc1ZGc1RTX191UEhZT0hmYm9LTTJYSXpkeC1oTjk3ZDFJMHVfY04xTVJUVnlyc0ZqY296TEdkZDRBUldnRnhTeXNiMFo4MnBEZWlKeHI2WmM1WXh6U25IRw?oc=5",
@@ -2206,7 +2320,8 @@
    "group": "공식·FotMob",
    "date": 1798390200000,
    "added": 1798416676982,
-   "cat": "부상"
+   "cat": "부상",
+   "titleKo": "코번트리전에서 해트트릭을 기록한 후 주앙 페드로의 체력에 대해 이야기하는 사비 알론소"
   },
   {
    "id": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQTjBsTHpwanFUdDFySGZ3OEtwdmZiY1IwaUVGMXFsNDJZd1ZvNFB0VFAwV0Y4R2JXYkVpaGFGRlFZaVBKaXl6c3JQTVBDdnNreDZiaFNXUEw5RFJ0MjExenRONFY1ZTBrbVlpTWRKY19xeTlWdU1NdEVra0tDLTk1b2dJYXpCYVFPcWFWbWNoZ0dRWjZCWE4ybTB4S09GTW5FU0gwdUhocXUwVWo0cjVBcmRBbFBDVWlheHc?oc=5",
@@ -2216,7 +2331,8 @@
    "group": "영국 언론",
    "date": 1798389960000,
    "added": 1798416676980,
-   "cat": null
+   "cat": null,
+   "titleKo": "프랭크 램퍼드, 첼시전 패배 후 코번트리에 프리미어리그 경험이 더 필요하다고 조언"
   },
   {
    "id": "https://www.independent.co.uk/sport/football/joao-pedro-injury-update-chelsea-xabi-alonso-coventry-b3108861.html",
@@ -2227,7 +2343,8 @@
    "date": 1798389959000,
    "image": "https://static.independent.co.uk/2026/12/27/16/01MAW4238R5S69S6TYCYTB8E31.jpg?width=1200&auto=webp&trim=0%2C0%2C0%2C0",
    "added": 1798403506764,
-   "cat": "부상"
+   "cat": "부상",
+   "titleKo": "샤비 알론소, 주앙 페드로가 첼시전 해트트릭 이후 새로운 부상 문제를 겪고 있다고 밝힘"
   },
   {
    "id": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBuX1NmRDU1NE4tanZPT0NINnZsblZ5MXR5Ny1jTzcxVTFEY0wxWlhZdE4yVHMzNllpLW80N1M0ZHdjdlBJQXdjbHJfUUhHX3pWd2lR?oc=5",
@@ -4103,87 +4220,6 @@
    "added": 1798298504151,
    "cat": "이적",
    "titleKo": "첼시, 1월 이적 시장에서 바이에른 뮌헨 선수의 영입에 합의"
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE51bmNGX2FUekVhSVlSVHhkUFRUcUU5V01QN1ZVdlcybTB5eHpyN1dXWFp1LTBTUXlZWEpLUVQtMEFwOTdBYzhaTjR6MURTUlVHcTRfTWFfaw?oc=5",
-   "title": "코번트리 시티 대 첼시 킥오프 시간·방송·성적·맞대결·부상 | 프리미어리그",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE51bmNGX2FUekVhSVlSVHhkUFRUcUU5V01QN1ZVdlcybTB5eHpyN1dXWFp1LTBTUXlZWEpLUVQtMEFwOTdBYzhaTjR6MURTUlVHcTRfTWFfaw?oc=5",
-   "source": "懂球帝",
-   "group": "한국 언론",
-   "date": 1798287095000,
-   "added": 1798298504152,
-   "cat": "부상",
-   "titleKo": "코번트리 시티 대 첼시 킥오프 시간·방송·성적·맞대결·부상 | 프리미어리그"
-  },
-  {
-   "id": "https://www.dailymail.com/sport/football/article-16393503/Frank-Lampard-Coventry-City-Chelsea-manager.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-   "title": "The evolution of Frank Lampard: Coventry boss has made key changes to his style as he closes in on 300 games in management, with his beloved Chelsea up next",
-   "link": "https://www.dailymail.com/sport/football/article-16393503/Frank-Lampard-Coventry-City-Chelsea-manager.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-   "source": "Daily Mail",
-   "group": "영국 언론",
-   "date": 1798286446000,
-   "image": "https://i.dailymail.com/1s/2026/12/24/21/113273175-0-image-a-112_1798148364652.jpg",
-   "added": 1798298504151,
-   "cat": null,
-   "titleKo": "프랭크 램파드의 진화: 코번트리 감독은 300경기에 가까운 경기를 치르면서 자신의 스타일을 크게 변화시켰으며, 이제는 자신이 사랑하는 첼시를 상대하게 됩니다."
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOMElHNjduWFFDSDFiSFhYWDFIcVNDZWhVRmRaemprTnNoN3JZRXlEYUFQcDhvUXVPcTExUXIwU3RnOUQ4NFA4andTZmQ2SkI3bmtueFpsTXhUWG10WUNYZlpsYUREVUZLOVY4MjNHQ09mWERMOGcxM0NmSmZCOUN3U21JYUx3aHRXU1FtVnYzZkM?oc=5",
-   "title": "All you need to know: Coventry City vs Chelsea",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOMElHNjduWFFDSDFiSFhYWDFIcVNDZWhVRmRaemprTnNoN3JZRXlEYUFQcDhvUXVPcTExUXIwU3RnOUQ4NFA4andTZmQ2SkI3bmtueFpsTXhUWG10WUNYZlpsYUREVUZLOVY4MjNHQ09mWERMOGcxM0NmSmZCOUN3U21JYUx3aHRXU1FtVnYzZkM?oc=5",
-   "source": "첼시 공식",
-   "group": "공식·FotMob",
-   "date": 1798286400000,
-   "added": 1798313414744,
-   "cat": null,
-   "titleKo": "알아두어야 할 모든 것: 코번트리 시티 vs 첼시"
-  },
-  {
-   "id": "https://www.football.london/chelsea-fc/transfer-news/jamie-carragher-hit-nail-head-35090243",
-   "title": "Jamie Carragher hit nail on head with Chelsea transfer verdict with Xabi Alonso priority clear",
-   "link": "https://www.football.london/chelsea-fc/transfer-news/jamie-carragher-hit-nail-head-35090243",
-   "source": "football.london",
-   "group": "영국 언론",
-   "date": 1798286400000,
-   "image": "https://i2-prod.football.london/incoming/article35090269.ece/ALTERNATES/s615/0_GettyImages-2267260883.jpg",
-   "added": 1798298504150,
-   "cat": "이적",
-   "titleKo": "제이미 캐러거, 사비 알론소 영입 우선순위가 명확한 첼시의 이적 결정에 대해 정확한 지적"
-  },
-  {
-   "id": "https://www.sportsmole.co.uk/football/chelsea/transfer-talk/news/will-chelsea-starlets-emenalo-mheuka-stay-on-loan-at-celtic_611833.html",
-   "title": "Chelsea transfer news: Shim Mheuka, Landon Emenalo Celtic loans to be 'discussed in January'",
-   "link": "https://www.sportsmole.co.uk/football/chelsea/transfer-talk/news/will-chelsea-starlets-emenalo-mheuka-stay-on-loan-at-celtic_611833.html",
-   "source": "Sports Mole",
-   "group": "영국 언론",
-   "date": 1798286143000,
-   "image": "https://www.sportsmole.co.uk/thumbor/CmIQoutDrnYULO2xUSp0hskBKEM=/1200x0/smart/filters:format(webp)/https%3A%2F%2Fsportsmole-media-prod.s3.gra.io.cloud.ovh.net%2Fuploads%2F2026%2F11%2Fimago1085370058h-6af5dc3e17556107521607.jpg",
-   "added": 1798298504151,
-   "cat": "이적",
-   "titleKo": "첼시 이적 소식: 심 메우카, 랜던 에메날로의 셀틱 임대 '1월에 논의 예정'"
-  },
-  {
-   "id": "https://www.caughtoffside.com/2026/12/26/chelsea-still-targeting-alex-scott-transfer/",
-   "title": "Update on Alex Scott to Chelsea and two other midfield transfer targets",
-   "link": "https://www.caughtoffside.com/2026/12/26/chelsea-still-targeting-alex-scott-transfer/",
-   "source": "CaughtOffside",
-   "group": "영국 언론",
-   "date": 1798286057000,
-   "image": "https://icdn.caughtoffside.com/2026/12/COS-Featured_Hero-Image-Templates-49.jpg",
-   "added": 1798298504151,
-   "cat": "이적",
-   "titleKo": "알렉스 스콧의 첼시 이적 및 미드필더 영입 대상 2명에 대한 업데이트"
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNSDEyN1RTLXBfV0xueFdMRmhHVGhFNHhVYS1sM1pvQV9YX2NhT3FyTDVISlpvOHgtMHBJMC11dC1PUUhIcUV5cVZtREl3aU5Zei1sT01IaHJPeHFQbl90RkI0UnM3YWdGNUhDQ1JjMW5iZklLYUpOUDR2eldNejQybHZnallQenRxTGZZbGxXMkV6NFFKVnhYTEdNNHlpOHRSVWFLcEEyc3RHRkp5WHBSdnhNZndnYVFpc2I0dy0tYmV5d3RBejE2MWVtYi1keXVoMDJlOXBDaWM?oc=5",
-   "title": "Premier League transfer LATEST: Gittens offered Chelsea exit, Man Utd in for Brazilian striker",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNSDEyN1RTLXBfV0xueFdMRmhHVGhFNHhVYS1sM1pvQV9YX2NhT3FyTDVISlpvOHgtMHBJMC11dC1PUUhIcUV5cVZtREl3aU5Zei1sT01IaHJPeHFQbl90RkI0UnM3YWdGNUhDQ1JjMW5iZklLYUpOUDR2eldNejQybHZnallQenRxTGZZbGxXMkV6NFFKVnhYTEdNNHlpOHRSVWFLcEEyc3RHRkp5WHBSdnhNZndnYVFpc2I0dy0tYmV5d3RBejE2MWVtYi1keXVoMDJlOXBDaWM?oc=5",
-   "source": "Transfermarkt",
-   "group": "영국 언론",
-   "date": 1798285764000,
-   "added": 1798298504151,
-   "cat": "이적",
-   "titleKo": "프리미어리그 이적 최신 소식: 기텐스, 첼시 이적 제안 받음. 맨유, 브라질 공격수 영입 추진"
   }
  ]
 }
