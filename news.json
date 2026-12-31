@@ -1,27 +1,27 @@
 {
- "updated": 1798743167903,
+ "updated": 1798761392129,
  "stats": {
   "BBC Sport": 24,
   "Sky Sports": 1,
-  "talkSPORT": "실패: 기사 목록 없음",
+  "talkSPORT": 7,
   "The Guardian": "실패: 403",
   "football.london": 25,
-  "Evening Standard": 13,
+  "Evening Standard": 7,
   "The Sun": 4,
   "Mirror": 1,
   "Daily Mail": 6,
   "Telegraph": 7,
-  "Independent": 3,
+  "Independent": 0,
   "Express": 0,
-  "Sports Mole": 12,
+  "Sports Mole": 11,
   "CaughtOffside": 1,
   "90min": 1,
   "The Athletic": 1,
-  "구글뉴스(영어)": 65,
+  "구글뉴스(영어)": 61,
   "인터풋볼": 0,
   "풋볼리스트": 1,
   "베스트일레븐": 1,
-  "구글뉴스(한국어)": 52,
+  "구글뉴스(한국어)": 50,
   "Talk Chelsea": 10,
   "Chelsea News": 10,
   "The Chelsea Blog": 10,
@@ -844,6 +844,60 @@
  },
  "items": [
   {
+   "id": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5qRWM3UkkyYlBSZjUyaHZoaTd2UGZGT09sTjFnaUFoZVNkcWhYaklhSm1CQ0U3SVpoZVJXUDZrRWUydTlwMG1EQjhoNHlYRzg?oc=5",
+   "title": "Chuba Akpom, 시즌 첫 프리미어리그 선발… Ipswich는 Chelsea에 0-4 패배",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5qRWM3UkkyYlBSZjUyaHZoaTd2UGZGT09sTjFnaUFoZVNkcWhYaklhSm1CQ0U3SVpoZVJXUDZrRWUydTlwMG1EQjhoNHlYRzg?oc=5",
+   "source": "懂球帝",
+   "group": "한국 언론",
+   "date": 1798754520000,
+   "added": 1798761390753,
+   "cat": null,
+   "titleKo": "Chuba Akpom, 시즌 첫 프리미어리그 선발… Ipswich는 Chelsea에 0-4 패배"
+  },
+  {
+   "id": "https://www.thesun.co.uk/sport/41576202/transfer-news-andri-gudjohnsen-west-ham-blackburn-rover/",
+   "title": "West Ham target Chelsea legend’s £20m-rated son, 24, with Wolves and Southampton also keen on transfer",
+   "link": "https://www.thesun.co.uk/sport/41576202/transfer-news-andri-gudjohnsen-west-ham-blackburn-rover/",
+   "source": "The Sun",
+   "group": "영국 언론",
+   "date": 1798754327000,
+   "image": "https://www.thesun.co.uk/wp-content%2Fuploads%2F2026%2F12%2FLB-OFF-Andri-Gudjohnsen.jpg?quality%3D90%26strip%3Dall",
+   "added": 1798761390752,
+   "cat": "이적"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFA4QjNMaHZDMHNRN04wcGhTakk3V2FTaUFab0w2Q29FNEZSVXJuQVVfNnFOYy10Rk5ZeWwtRnJUVjVZTkN3blE?oc=5",
+   "title": "모이세스 카이체도, 첼시의 이프시츠 타운 4-0 완승의 주역",
+   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFA4QjNMaHZDMHNRN04wcGhTakk3V2FTaUFab0w2Q29FNEZSVXJuQVVfNnFOYy10Rk5ZeWwtRnJUVjVZTkN3blE?oc=5",
+   "source": "VOI.ID",
+   "group": "한국 언론",
+   "date": 1798750924000,
+   "added": 1798761390753,
+   "cat": null,
+   "titleKo": "모이세스 카이체도, 첼시의 이프시츠 타운 4-0 완승의 주역"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBQNE5KVDY0c1JEZFV0S0REcnFoZ1FNZ3JUMHdXUzB3LUpaYy15TU40empveTQ3UW1GQkl1N1JGQmliX3Zvd3lqcTFyenJrTHgtUTZJLVZWTGxMYmIyVk53ZWFSSlVkSnV5WXpEQw?oc=5",
+   "title": "Chelsea News Today: Alonso’s Joao Pedro Update",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBQNE5KVDY0c1JEZFV0S0REcnFoZ1FNZ3JUMHdXUzB3LUpaYy15TU40empveTQ3UW1GQkl1N1JGQmliX3Zvd3lqcTFyenJrTHgtUTZJLVZWTGxMYmIyVk53ZWFSSlVkSnV5WXpEQw?oc=5",
+   "source": "Dave.Sport",
+   "group": "영국 언론",
+   "date": 1798747860000,
+   "added": 1798761390752,
+   "cat": null
+  },
+  {
+   "id": "https://www.sportsmole.co.uk/football/chelsea/transfer-talk/news/garnacho-agrees-roma-move-as-chelsea-risk-repeat-of-gbp43m-mistake_612247.html",
+   "title": "Garnacho says 'yes' to Roma but Chelsea risk repeating £43m Aston Villa transfer mistake",
+   "link": "https://www.sportsmole.co.uk/football/chelsea/transfer-talk/news/garnacho-agrees-roma-move-as-chelsea-risk-repeat-of-gbp43m-mistake_612247.html",
+   "source": "Sports Mole",
+   "group": "영국 언론",
+   "date": 1798742200000,
+   "image": "https://www.sportsmole.co.uk/thumbor/5idfBrVfwabf5dYq9xRVfv7cuQI=/1200x0/smart/filters:format(webp)/https%3A%2F%2Fsportsmole-media-prod.s3.gra.io.cloud.ovh.net%2Fuploads%2F2026%2F12%2Fgarnacho-roma-6b36a09a4138f811270695.jpg",
+   "added": 1798761390752,
+   "cat": "이적"
+  },
+  {
    "id": "https://www.nytimes.com/athletic/7900404/2026/12/31/premier-league-performance-table-rankings-leeds-chelsea-man-united/",
    "title": "Leeds hit five, Chelsea score four and Man United show bite. Who won the Premier League gameweek?",
    "link": "https://www.nytimes.com/athletic/7900404/2026/12/31/premier-league-performance-table-rankings-leeds-chelsea-man-united/",
@@ -989,6 +1043,16 @@
    "cat": null
   },
   {
+   "id": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQS21MUC1TUXR6cXk2dF9EQVZPcF9fZGlJUTJZWTFWZ1U5UHVZRXZCNXpRUG1sZlcybmlvRjFib3hncUVUNXQwQkt5NkdGREtCWU00eFQ5RGZtZkxVY01xN1I3TTVCUXVfbXdGdHVFbDFoS3Jia0NaaVUzemtiVnp5aHd0cDkxNWJneFdtWnlwUDRQSEtVb1RvNXlieWM3VVp0VmF3LTByT19NUQ?oc=5",
+   "title": "Ezenwata on family, feeling comfortable and showing his qualities",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQS21MUC1TUXR6cXk2dF9EQVZPcF9fZGlJUTJZWTFWZ1U5UHVZRXZCNXpRUG1sZlcybmlvRjFib3hncUVUNXQwQkt5NkdGREtCWU00eFQ5RGZtZkxVY01xN1I3TTVCUXVfbXdGdHVFbDFoS3Jia0NaaVUzemtiVnp5aHd0cDkxNWJneFdtWnlwUDRQSEtVb1RvNXlieWM3VVp0VmF3LTByT19NUQ?oc=5",
+   "source": "첼시 공식",
+   "group": "공식·FotMob",
+   "date": 1798729200000,
+   "added": 1798761390753,
+   "cat": "이적"
+  },
+  {
    "id": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNYmkyWXRkb0wxOTFJc0VoWGlKMFZRUVctemJCTkR3eS1YOV9HQThSQWVVNGRVSWRaQ1E5WlM2alJObTFtc1h6cWdIMHBxSDljY1RmbUZtYkFvczN1V3lhTmIzcF9WT29ZaWpYc3hMbVZLYkhsVC14REhOaHJmcUZRazFETlBSVkUzSjJpMU1DYnpqSWk3ZnlsUlNXZzk5VUVkVHlOOFBnR21FRllKd2VRVlZQWjFmNWplTXc?oc=5",
    "title": "Xabi Alonso faces serious questions as Estevao treatment at Chelsea worsens",
    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNYmkyWXRkb0wxOTFJc0VoWGlKMFZRUVctemJCTkR3eS1YOV9HQThSQWVVNGRVSWRaQ1E5WlM2alJObTFtc1h6cWdIMHBxSDljY1RmbUZtYkFvczN1V3lhTmIzcF9WT29ZaWpYc3hMbVZLYkhsVC14REhOaHJmcUZRazFETlBSVkUzSjJpMU1DYnpqSWk3ZnlsUlNXZzk5VUVkVHlOOFBnR21FRllKd2VRVlZQWjFmNWplTXc?oc=5",
@@ -1030,6 +1094,16 @@
    "image": "https://i2-prod.mirror.co.uk/incoming/article37896165.ece/ALTERNATES/s615/0_GettyImages-2292577792.jpg",
    "added": 1798743166369,
    "cat": "이적"
+  },
+  {
+   "id": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNVlljcVVqa3ZqU3JKLThYUXN5TkRTbmtmY202VkFHbGJ4aFR1U0dwNnh3Ym5Qa2kzQ1lTWldFTFk4WkFPbG1VdGZPY3UwMnh5N2FOcW5vRlQ5UFo4OWN1THJpOHk5SDFaS3hVdHNMaW5heWhuWTl1WGNnZlhBMEpfbV9qUjhiZw?oc=5",
+   "title": "Chelsea Transfer Rumour: Estevao January Exit Ruled Out as Romano Says Chelsea Are Backing Brazilian Despite Alonso Omission",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNVlljcVVqa3ZqU3JKLThYUXN5TkRTbmtmY202VkFHbGJ4aFR1U0dwNnh3Ym5Qa2kzQ1lTWldFTFk4WkFPbG1VdGZPY3UwMnh5N2FOcW5vRlQ5UFo4OWN1THJpOHk5SDFaS3hVdHNMaW5heWhuWTl1WGNnZlhBMEpfbV9qUjhiZw?oc=5",
+   "source": "Dave.Sport",
+   "group": "영국 언론",
+   "date": 1798726200000,
+   "added": 1798761390752,
+   "cat": "부상"
   },
   {
    "id": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBJalQycEVhTjVPajVQbDM3dFk2VWNMaUZtREx5M3hYSUxCNXdBZXBlMnVxREFsQkhwQksyWXJsdFd6WUJzU2dDNWRXNzY2T295SXFqZ0M1X3N0QQ?oc=5",
@@ -2380,6 +2454,16 @@
    "titleKo": "Chelsea, Wesley Fofana 임대 거부…충분한 완전 이적 제안 없으면 Stamford Bridge 잔류"
   },
   {
+   "id": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNS20yUTZQOTZVRWNoQm9nelhMdDhLZEpNQmFHUEV4bUhQb1RQc1g2WVBsQnpTS2xYTjV5WW04cDJ5MDBUUHJGTmZEeTRqSDZyNGFtNGRxQjBqSTF1bVdnOHNuRUpELUExZEFjOFNmWEN2a0FIWUJQajhNUDkxdVZCbWhEQW9yTmNyYW9XWkFLQlIzSjdPUlhDZGh3?oc=5",
+   "title": "Chelsea set conditions for Fofana deal in January transfer window",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNS20yUTZQOTZVRWNoQm9nelhMdDhLZEpNQmFHUEV4bUhQb1RQc1g2WVBsQnpTS2xYTjV5WW04cDJ5MDBUUHJGTmZEeTRqSDZyNGFtNGRxQjBqSTF1bVdnOHNuRUpELUExZEFjOFNmWEN2a0FIWUJQajhNUDkxdVZCbWhEQW9yTmNyYW9XWkFLQlIzSjdPUlhDZGh3?oc=5",
+   "source": "London Evening Standard",
+   "group": "영국 언론",
+   "date": 1798666242000,
+   "added": 1798761390752,
+   "cat": "이적"
+  },
+  {
    "id": "https://www.talkchelsea.net/news/set-piece-routine-pays-off-chelsea-lead/",
    "title": "(Video): Another set piece routine pays off as Chelsea take the lead against Ipswich",
    "link": "https://www.talkchelsea.net/news/set-piece-routine-pays-off-chelsea-lead/",
@@ -3468,6 +3552,17 @@
    "cat": null
   },
   {
+   "id": "https://www.dailymail.com/sport/football/article-16399567/wesley-fofana-chelsea-apology.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+   "title": "Wesley Fofana apologises to Chelsea fans and team-mates - after Xabi Alonso told him to - having been booed and told to 'f*** off'...and club BAN stars from playing fantasy football after Joao Pedro leak",
+   "link": "https://www.dailymail.com/sport/football/article-16399567/wesley-fofana-chelsea-apology.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+   "source": "Daily Mail",
+   "group": "영국 언론",
+   "date": 1798615724000,
+   "image": "https://i.dailymail.com/1s/2026/12/29/13/113324351-0-image-a-20_1798549585654.jpg",
+   "added": 1798761390752,
+   "cat": null
+  },
+  {
    "id": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBhcF9tWk54M3htbmVwWHRRNEJoblZDWWM0U3FCTE5NUXJPcGdCZW1hMzJ3ZXRqREJmRTRpOTB0Z1hkUzMxc1I4NzhBZkQ4aGVOS3NaZzh4WGZON1phLVF3dDdwMHY?oc=5",
    "title": "[질문] 첼시 팀평 훈수",
    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBhcF9tWk54M3htbmVwWHRRNEJoblZDWWM0U3FCTE5NUXJPcGdCZW1hMzJ3ZXRqREJmRTRpOTB0Z1hkUzMxc1I4NzhBZkQ4aGVOS3NaZzh4WGZON1phLVF3dDdwMHY?oc=5",
@@ -4114,108 +4209,6 @@
    "added": 1798561859290,
    "cat": "인터뷰",
    "titleKo": "첼시 뉴스: 웨슬리 포파나, 사비 알론소의 요구에 따라 11월 인터뷰에서 한 발언에 대해 사과"
-  },
-  {
-   "id": "https://www.standard.co.uk/sport/football/wesley-fofana-apology-chelsea-fc-fans-b1310524.html",
-   "title": "Chelsea: Wesley Fofana issues apology over interview controversy: ‘I never tried to disrespect the club’",
-   "link": "https://www.standard.co.uk/sport/football/wesley-fofana-apology-chelsea-fc-fans-b1310524.html",
-   "source": "Evening Standard",
-   "group": "영국 언론",
-   "date": 1798553493000,
-   "image": "https://static.standard.co.uk/2026/12/29/14/01M197ZXGWRJV1KP0B925A0GN5.jpg?width=1200&auto=webp&crop=3%3A2",
-   "added": 1798561859289,
-   "cat": "인터뷰",
-   "titleKo": "첼시: 웨슬리 포파나, 논란이 된 인터뷰에 대해 사과: '클럽을 무시하려는 의도는 전혀 없었다'"
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPZ3J3UDd6UDdOZzh0bENBczFrZHlIaVhjSlNFTEhpNGozWml3d21XMW95SXVKN3Bybk5BNjJQNzJQdm15cGxzbEdJSmpnVDBOYkdSdk14WmpYOEZ6X2JPOWQ2ZHNGc1BnVElCbjVVWnVqVmdiT2ZnYTNpM3loeTgzS2FqMVVZdngwbWFzTmJQTExlV2pSc29lUg?oc=5",
-   "title": "Wesley Fofana apologises to Chelsea fans over interview controversy",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPZ3J3UDd6UDdOZzh0bENBczFrZHlIaVhjSlNFTEhpNGozWml3d21XMW95SXVKN3Bybk5BNjJQNzJQdm15cGxzbEdJSmpnVDBOYkdSdk14WmpYOEZ6X2JPOWQ2ZHNGc1BnVElCbjVVWnVqVmdiT2ZnYTNpM3loeTgzS2FqMVVZdngwbWFzTmJQTExlV2pSc29lUg?oc=5",
-   "source": "London Evening Standard",
-   "group": "영국 언론",
-   "date": 1798553493000,
-   "added": 1798561859290,
-   "cat": "인터뷰",
-   "titleKo": "웨슬리 포파나, 인터뷰 논란에 대해 첼시 팬들에게 사과"
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMUZmRmpyd2ZOTHIxTkZnaFFOdXlyTnI5TTduTThzRHotZTF5czVMTnM1Sm0wdDQ1bmsyUHpQZWRnYnBuM0ZCU2xHQnJkZkViTThFLXhzanVReS1VRVJZbkFrdnNVQ1hkdjNzdlNybjh6OVB0b0hZbHhsbnQzUndWbWhSdUFkcXpiVWRsYmFycmF3Mnh6WG5CdDBFZXlUTDdNVjlwZUFEUmZTM2lBYkdxbdIBtgFBVV95cUxNNlFRMXdwbnloc296WGpmdXFvS2dZXzg5SzdGTmgtY05ZWXMxYXdHMzFJQkdYYUR2c3N2c1BpSUkyU29oSmhxeWJmcW9HMUhjc3hzT3ZGLUhvVEpIdkstb3EyYTNBOHp6MDZoNnAzdThSaFMteGdwZjJSX3Z2NkIyZm1kdHhXenNQbFp2blV4YTliVklmekdCUk0tN2ExM0VLRWtNMk5ueGhCbk16ZWd0ZzJNSkc5Zw?oc=5",
-   "title": "Wesley Fofana breaks silence after Xabi Alonso orders Chelsea star to apologise",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMUZmRmpyd2ZOTHIxTkZnaFFOdXlyTnI5TTduTThzRHotZTF5czVMTnM1Sm0wdDQ1bmsyUHpQZWRnYnBuM0ZCU2xHQnJkZkViTThFLXhzanVReS1VRVJZbkFrdnNVQ1hkdjNzdlNybjh6OVB0b0hZbHhsbnQzUndWbWhSdUFkcXpiVWRsYmFycmF3Mnh6WG5CdDBFZXlUTDdNVjlwZUFEUmZTM2lBYkdxbdIBtgFBVV95cUxNNlFRMXdwbnloc296WGpmdXFvS2dZXzg5SzdGTmgtY05ZWXMxYXdHMzFJQkdYYUR2c3N2c1BpSUkyU29oSmhxeWJmcW9HMUhjc3hzT3ZGLUhvVEpIdkstb3EyYTNBOHp6MDZoNnAzdThSaFMteGdwZjJSX3Z2NkIyZm1kdHhXenNQbFp2blV4YTliVklmekdCUk0tN2ExM0VLRWtNMk5ueGhCbk16ZWd0ZzJNSkc5Zw?oc=5",
-   "source": "Metro.co.uk",
-   "group": "영국 언론",
-   "date": 1798553160000,
-   "added": 1798561859290,
-   "cat": null,
-   "titleKo": "웨슬리 포파나, 사비 알론소의 사과 요구 후 침묵을 깨고 입 열어"
-  },
-  {
-   "id": "https://www.standard.co.uk/sport/football/chelsea-fc-injury-latest-palestra-alonso-b1310523.html",
-   "title": "Why Marco Palestra missed Chelsea win as Xabi Alonso reveals return timeline",
-   "link": "https://www.standard.co.uk/sport/football/chelsea-fc-injury-latest-palestra-alonso-b1310523.html",
-   "source": "Evening Standard",
-   "group": "영국 언론",
-   "date": 1798553095000,
-   "image": "https://static.standard.co.uk/2026/12/29/13/2309268060..?width=1200&auto=webp&crop=3%3A2",
-   "added": 1798561859289,
-   "cat": "인터뷰",
-   "titleKo": "샤비 알론소가 복귀 시기를 밝히면서 마르코 팔레스트라가 첼시전 승리를 놓친 이유"
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNQTJmVklNVGYtU20tbE1Fek5DOGhPYmc5cXFaRHFlS3pFejlPZnR3ZEpWMTdmYVFTbUFXQ3Yza3Bka2d1N1ltVEFPUjBhREdfVkFIWFNPNWdtc3h2Ni1HRDNGWm93MVByVUNsTXlhRW52MUwxbFoxMWJmY1BWaDFGVEdISHlPSElpNDRDUkNGb1NDUDRqc0ZCdWNqR2U?oc=5",
-   "title": "Why Palestra missed Chelsea win as Alonso issues new update",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNQTJmVklNVGYtU20tbE1Fek5DOGhPYmc5cXFaRHFlS3pFejlPZnR3ZEpWMTdmYVFTbUFXQ3Yza3Bka2d1N1ltVEFPUjBhREdfVkFIWFNPNWdtc3h2Ni1HRDNGWm93MVByVUNsTXlhRW52MUwxbFoxMWJmY1BWaDFGVEdISHlPSElpNDRDUkNGb1NDUDRqc0ZCdWNqR2U?oc=5",
-   "source": "London Evening Standard",
-   "group": "영국 언론",
-   "date": 1798553095000,
-   "added": 1798561859290,
-   "cat": null,
-   "titleKo": "알론소가 새로운 소식을 전하면서 팔레스트라가 첼시의 승리를 놓친 이유"
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPS2QxeElFSmsxX2lydE80Y0xrdHhvSmNVbl92MTlvNEZtWXlSTi1scl9YTlBMTTNjWjg4blVmNWtNTzdlS29VdnJpbUVla2k0azA3WE9FUlRNMUg2R25aamI3aEdfRWlOaUtDdU9QSkRDbVBfd08xem1ldWFxQWtKY3NhUmNrYndqTkY4OVl2ZVc3c0ZObi1jRjhTUHFXUGplTHpjaC1Pc0s3RXdVMWsydzZxU01MOVpo?oc=5",
-   "title": "Chelsea latest: Wesley Fofana apologises over unsanctioned interview",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPS2QxeElFSmsxX2lydE80Y0xrdHhvSmNVbl92MTlvNEZtWXlSTi1scl9YTlBMTTNjWjg4blVmNWtNTzdlS29VdnJpbUVla2k0azA3WE9FUlRNMUg2R25aamI3aEdfRWlOaUtDdU9QSkRDbVBfd08xem1ldWFxQWtKY3NhUmNrYndqTkY4OVl2ZVc3c0ZObi1jRjhTUHFXUGplTHpjaC1Pc0s3RXdVMWsydzZxU01MOVpo?oc=5",
-   "source": "Sky Sports",
-   "group": "영국 언론",
-   "date": 1798552886000,
-   "added": 1798561859290,
-   "cat": "인터뷰",
-   "titleKo": "첼시 최신 소식: 웨슬리 포파나, 무단 인터뷰에 대해 사과"
-  },
-  {
-   "id": "https://www.thesun.co.uk/sport/41540953/wesley-fofana-issues-grovelling-apology-to-chelsea/",
-   "title": "‘I need to talk’ – Wesley Fofana issues grovelling apology to Chelsea and fans after being target of ‘f*** off’ chants",
-   "link": "https://www.thesun.co.uk/sport/41540953/wesley-fofana-issues-grovelling-apology-to-chelsea/",
-   "source": "The Sun",
-   "group": "영국 언론",
-   "date": 1798552774000,
-   "image": "https://www.thesun.co.uk/wp-content%2Fuploads%2F2026%2F12%2Fcrop-41541030.jpg?quality%3D90%26strip%3Dall",
-   "added": 1798561859289,
-   "cat": "이적",
-   "titleKo": "'이야기할 필요가 있습니다' – 웨슬리 포파나가 '꺼져'라는 구호의 표적이 된 후 첼시와 팬들에게 비굴한 사과를 전했습니다."
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPRmxQRUhkQ1RsRW54am5ZNkdBeVNWYTc1b0RjYU1KTjF2REZYRVFKbm1ncjRJZEpGNXlMYXZabzlHWkJ4RTBua0NXakI3a1NqUGp1bWUzbGx1TWJaZ0dHT1FFN0RkbTVtT054N2xXNndsNENmQVAxUWZGSThUQ1pZM2ltMW91VWRsQUhZUUdRUGhSTzFaUHJqMHpNSkVfWDA?oc=5",
-   "title": "Joao Pedro wins Premier League award for Coventry treble",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPRmxQRUhkQ1RsRW54am5ZNkdBeVNWYTc1b0RjYU1KTjF2REZYRVFKbm1ncjRJZEpGNXlMYXZabzlHWkJ4RTBua0NXakI3a1NqUGp1bWUzbGx1TWJaZ0dHT1FFN0RkbTVtT054N2xXNndsNENmQVAxUWZGSThUQ1pZM2ltMW91VWRsQUhZUUdRUGhSTzFaUHJqMHpNSkVfWDA?oc=5",
-   "source": "첼시 공식",
-   "group": "공식·FotMob",
-   "date": 1798552200000,
-   "added": 1798582875038,
-   "cat": null,
-   "titleKo": "조앙 페드로, 코번트리 트레블로 프리미어리그 상 수상"
-  },
-  {
-   "id": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPWmgxVGRwWTZDV1lqZU1PSnBmLXludGlNWXFMalEwRTdMbUVXRUhqVFZodHhVUVpGcDJPVWR4ZGhib1hlaV9WODFuOUhkQ2VLZGFLQjQzTy1QUUcwU2J2bGZxbEJuZDUzN3J3blJmRURQYVViNm5pQmNGN2JfcDJQRkpDWkhoa1F5dGN2RFlOaGhmaU5HYWxlUjNRYmxOOWU2Q0dv?oc=5",
-   "title": "Wesley Fofana apologises to Chelsea fans as club deny rift with Xabi Alonso",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPWmgxVGRwWTZDV1lqZU1PSnBmLXludGlNWXFMalEwRTdMbUVXRUhqVFZodHhVUVpGcDJPVWR4ZGhib1hlaV9WODFuOUhkQ2VLZGFLQjQzTy1QUUcwU2J2bGZxbEJuZDUzN3J3blJmRURQYVViNm5pQmNGN2JfcDJQRkpDWkhoa1F5dGN2RFlOaGhmaU5HYWxlUjNRYmxOOWU2Q0dv?oc=5",
-   "source": "The Times",
-   "group": "영국 언론",
-   "date": 1798552200000,
-   "added": 1798561859290,
-   "cat": null,
-   "titleKo": "웨슬리 포파나, 첼시 팬들에게 사과... 구단은 사비 알론소와의 불화설 부인"
   }
  ]
 }
